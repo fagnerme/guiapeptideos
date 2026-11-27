@@ -1637,4 +1637,13 @@ body>.skiptranslate{display:none!important}
 .combo-lista li{padding:.7rem .9rem;min-height:44px;box-sizing:border-box;border-radius:8px;cursor:pointer;display:flex;align-items:center}
 .combo-lista li:hover,.combo-lista li.ativa{background:rgba(11,127,165,.16)}
 .combo-lista li.combo-vazio{cursor:default;opacity:.7}
-@media(max-width:640px){.verif-linha{flex-direction:column;align-items:stretch}.verif-mais{align-self:center;line-height:1}.combo{flex:0 0 auto}}
+@media(max-width:640px){.verif-linha{flex-direction:column;align-items:stretch}.verif-mais{align-self:center;line-height:1}.combo{flex:0 0 auto}}.marcas{opacity:.85;font-size:.78em}
+
+/* Calculadora: abas em uma linha, sem quebrar palavras no celular */
+@media(max-width:480px){.calc-abas button{white-space:nowrap;overflow-wrap:normal;word-break:normal;font-size:.74rem;padding:.5rem .15rem;letter-spacing:-.01em;min-height:46px}}
+@media(max-width:360px){.calc-abas button{font-size:.68rem}}
+@media(max-width:360px){.calc-abas button{white-space:normal;line-height:1.1;font-size:.7rem}}
+
+/* Modo escuro: botão "Seções" com contraste suficiente */
+:root[data-tema="escuro"] .menu-ficha>details>summary{background:#0b5f78;color:#fff}
+@media (prefers-color-scheme:dark){:root:not([data-tema="claro"]) .menu-ficha>details>summary{background:#0b5f78;color:#fff}}

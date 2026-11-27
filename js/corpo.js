@@ -39,7 +39,7 @@ if (typeof MEDICAMENTOS !== "undefined") MEDICAMENTOS.itens.forEach(i => {
   (ATC_ORGAO[i.a.slice(0, 3)] || []).forEach(o => (MEDS_ORGAO[o] = MEDS_ORGAO[o] || new Map()).set(slug(i.n), [i.n, i.a.slice(0, 3)]));
 });
 const medsDe = (o, peps) => [...(MEDS_ORGAO[o] || new Map())].filter(([s]) => !peps.includes(s)).sort((a, b) => a[1][0].localeCompare(b[1][0], "pt"));
-let abaAtual = "guia";
+let abaAtual = new URLSearchParams(location.search).get("aba") === "med" ? "med" : "guia";
 const medsHtml = meds => { const g = {}; meds.forEach(([s, [n, c]]) => (g[c] = g[c] || []).push([s, n])); return Object.entries(g).sort((a, b) => (MEDICAMENTOS.atc2[a[0]] || a[0]).localeCompare(MEDICAMENTOS.atc2[b[0]] || b[0], "pt")).map(([c, l]) => `<section class="med-classe"><h4>${esc(MEDICAMENTOS.atc2[c] || c)} <small>(<span class="med-n">${l.length}</span>)</small></h4><ul class="peps-alvo peps-grade">${l.map(([s, n]) => `<li data-s="${esc(semAcento(n.toLowerCase()))}" data-f="ap"><a href="peptideo.html?p=${s}">${esc(n)}</a></li>`).join("")}</ul></section>`).join(""); };const CORPO = silhuetaBase();
 const GRUPOS = [["🧠 Cabeça", ["cerebro", "hipofise"]], ["🫀 Tórax e abdômen", ["coracao", "figado", "estomago", "pancreas", "intestino", "rim"]], ["💪 Corpo todo", ["gordura", "musculo", "osso", "pele", "sangue", "reprodutor"]]];
 const contar = o => new Set(Object.values(ALVOS).filter(a => a.orgaos.includes(o)).flatMap(a => a.peps)).size;

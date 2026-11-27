@@ -2,8 +2,8 @@ montarLayout();
 const lista = document.getElementById("lista-alvos");
 function desenhar(filtro = "") {
   const f = semAcento(filtro.toLowerCase());
-  const itens = Object.entries(ALVOS).filter(([, a]) => semAcento((a.nome + " " + a.tipo + " " + a.oque + " " + a.peps.map(nomeDe).join(" ")).toLowerCase()).includes(f));
-  lista.innerHTML = itens.map(([k, a]) => `<article class="boas card-alvo"><h3><a href="alvo.html?a=${k}">${esc(a.nome)}</a></h3><p><span class="tag">${esc(a.tipo)}</span></p><p>${esc(a.oque)}</p>${a.peps.length ? `<p><b>${tr("Substâncias:")}</b> ${a.peps.map(linkPep).join(" · ")}</p>` : ""}</article>`).join("") || "<p>Nada encontrado.</p>";
+  const itens = Object.entries(ALVOS).filter(([, a]) => semAcento((a.nome + " " + a.tipo + " " + a.oque + " " + a.peps.map(s => nomeDe(s) + " " + (porSlug(s) ? marcasDe(porSlug(s)).join(" ") : "")).join(" ")).toLowerCase()).includes(f));
+  lista.innerHTML = itens.map(([k, a]) => `<article class="boas card-alvo"><h3><a href="alvo.html?a=${k}">${esc(a.nome)}</a></h3><p><span class="tag">${esc(a.tipo)}</span></p><p>${esc(a.oque)}</p>${a.peps.length ? `<p><b>${tr("Substâncias:")}</b> ${a.peps.map(s => linkPep(s) + marcasPep(s, 2)).join(" · ")}</p>` : ""}</article>`).join("") || "<p>Nada encontrado.</p>";
 }
 document.getElementById("filtro-alvo").addEventListener("input", e => desenhar(e.target.value));
 desenhar();

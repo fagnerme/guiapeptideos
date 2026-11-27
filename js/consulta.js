@@ -23,6 +23,8 @@ function perguntasDe(p) {
   if (/WADA|doping/i.test([p.status, p.evidencia, p.riscos].join(" ")) || ["Secretagogos de GH", "Muscular"].includes(p.categoria))
     q.push("Pratico esporte com testes antidoping? Isso é proibido pela lista da WADA?");
   if (!aprovado) q.push("Como saber se um produto à venda é legal e de qualidade, já que não tem registro como medicamento?");
+  const mc = marcasDe(p);
+  if (p._med || mc.length) q.push(`Posso trocar entre marcas, genérico ou similar${mc.length ? ` (por exemplo: ${mc.slice(0, 3).join(", ")})` : ""}? O que a bula diz sobre doses, contraindicações e interações com os outros medicamentos que eu uso?`);
   return q;
 }
 const chk = (id, txt) => `<li><label><input type="checkbox" data-k="${esc(id)}" ${estado.ok?.[id] ? "checked" : ""}> ${esc(txt)}</label></li>`;

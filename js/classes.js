@@ -1,8 +1,8 @@
 montarLayout();
 function matriz(titulo, texto, linhas, colunas, notas) {
   const cab = colunas.map(c => `<th><a href="alvo.html?a=${c}">${esc(ALVOS[c].nome.replace(/ \(.*\)/, ""))}</a></th>`).join("");
-  const corpo = linhas.map(s => `<tr><th scope="row">${linkPep(s)}<br>${rotuloFase(s)}</th>${colunas.map(c => `<td>${ALVOS[c].peps.includes(s) ? ((ALVOS[c].prop || []).includes(s) ? "◐" : "●") : ""}</td>`).join("")}<td>${esc((notas || {})[s] || "")}</td></tr>`).join("");
-  return `<section class="boas"><h3>${esc(titulo)}</h3><p>${esc(texto)}</p><div class="tab-rolagem"><table class="tab-res matriz"><thead><tr><th>${tr("Substância")}</th>${cab}<th>Observação</th></tr></thead><tbody>${corpo}</tbody></table></div><p><small>● age no alvo · ◐ ação proposta · vazio = não age (no cadastro do guia).</small></p></section>`;
+  const corpo = linhas.map(s => `<tr><th scope="row">${linkPep(s)}<br>${rotuloFase(s)}${marcasPep(s, 2)}</th>${colunas.map(c => `<td>${ALVOS[c].peps.includes(s) ? ((ALVOS[c].prop || []).includes(s) ? "◐" : "●") : ""}</td>`).join("")}<td>${esc((notas || {})[s] || "")}</td></tr>`).join("");
+  return `<section class="boas"><h3>${esc(titulo)}</h3><p>${esc(texto)}</p><div class="tab-rolagem"><table class="tab-res matriz"><thead><tr><th>${tr("Substância")}</th>${cab}<th>Observação</th></tr></thead><tbody>${corpo}</tbody></table></div><p><small>● age no alvo · ◐ ação proposta · vazio = não age (no cadastro do guia). 💊 = marcas comerciais (lista não exaustiva); leia a bula e consulte um profissional.</small></p></section>`;
 }
 document.getElementById("classes-conteudo").innerHTML =
   matriz("Incretinas e hormônios do metabolismo", "Quanto mais alvos, maior a variedade de efeitos (e de efeitos colaterais). Agonista único ativa um receptor; duplo, dois; triplo, três.",

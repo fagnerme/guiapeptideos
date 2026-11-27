@@ -4,7 +4,9 @@ const linkPep = s => `<a href="peptideo.html?p=${s}">${esc(nomeDe(s))}</a>`;
 const alvosDe = s => Object.entries(ALVOS).filter(([, a]) => a.peps.includes(s));
 const orgaosDe = s => [...new Set(alvosDe(s).flatMap(([, a]) => a.orgaos))];
 const rotuloFase = s => { const p = porSlug(s); return p ? `<span class="tag ${faseClasse(p.fase)}">${esc(p.fase)}</span>` : ""; };
-const listaPeps = a => a.peps.length ? `<ul class="peps-alvo">${a.peps.map(s => `<li>${linkPep(s)} ${rotuloFase(s)}${(a.prop || []).includes(s) ? ' <small>(ação proposta)</small>' : ""}</li>`).join("")}</ul>` : `<p><small>${tr("Nenhuma substância do catálogo age diretamente neste alvo.")}</small></p>`;
+/* Marcas comerciais da substância (quando existem), em texto curto para listas. */
+const marcasPep = (s, n = 3) => { const p = porSlug(s), m = p ? marcasDe(p) : []; return m.length ? ` <small class="marcas">💊 ${m.slice(0, n).map(esc).join(", ")}${m.length > n ? "…" : ""}</small>` : ""; };
+const listaPeps = a => a.peps.length ? `<ul class="peps-alvo">${a.peps.map(s => `<li>${linkPep(s)} ${rotuloFase(s)}${(a.prop || []).includes(s) ? ' <small>(ação proposta)</small>' : ""}${marcasPep(s)}</li>`).join("")}</ul>` : `<p><small>${tr("Nenhuma substância do catálogo age diretamente neste alvo.")}</small></p>`;
 const GRAV = { alta: "Atenção alta", media: "Atenção moderada", baixa: "Atenção baixa" };
 
 function htmlAgeEm(p) {
