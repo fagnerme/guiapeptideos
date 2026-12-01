@@ -29,7 +29,10 @@
 <main>
   <h2>Duração no corpo e armazenamento</h2>
   <p>Meia-vida é o tempo para o corpo eliminar metade do medicamento. Barras em escala logarítmica: de minutos a semanas. Valores aproximados; confirme na bula.</p>
+  <p><label for="filtro-dur">Buscar substância ou marca</label> <input type="search" id="filtro-dur" autocomplete="off"></p>
+  <p id="dur-contagem" role="status"></p>
   <div class="tab-rolagem"><table class="tab-res"><thead><tr><th>Substância</th><th>Meia-vida</th><th>Comparativo</th><th>Armazenamento</th></tr></thead><tbody id="tab-dur"></tbody></table></div>
+  <p><small>A tabela inclui somente itens com dados de duração cadastrados. Não encontrar um medicamento aqui não significa que ele não tenha meia-vida: consulte a bula da apresentação específica.</small></p>
   <p><small>Itens experimentais não têm dados humanos confiáveis e, sem registro, não há garantia de armazenamento adequado.</small></p>
   <div class="ad-slot" data-slot="meio"></div>
 </main>
@@ -40,7 +43,7 @@
 <script defer src="dados/data-farmaco.js"></script>
 <script defer src="js/alvos-ui.js"></script>
 <script defer src="dados/aprovacoes.js"></script>
-<script defer src="dados/revisao-pendente.js"></script><script defer src="js/core.js"></script>
+<script defer src="dados/medicamentos.js"></script><script defer src="js/core.js"></script>
 <script defer src="js/i18n.js"></script>
 <script defer src="js/duracao.js"></script>
 <script defer src="js/ads.js"></script>

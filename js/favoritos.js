@@ -10,7 +10,7 @@ function desenhar() {
       <p><span class="tag">${esc(p.categoria)}</span> <span class="tag ${faseClasse(p.fase)}">${esc(p.fase)}</span> ${htmlSelo(p)}</p>
       <p><b>Status:</b> ${esc(p.status)}</p>
       ${secoesCompletas(p)}
-    </article>`).join("") + `<p><small>Conteúdo educativo; revisado em ${dataBR(DATA_REVISAO)}. Não substitui orientação médica.</small></p>`
+    </article>`).join("") + `<p><small>Conteúdo educativo. Consulte as fichas para ver fontes e situação da revisão; não substitui orientação médica.</small></p>`
     : `<section class="boas"><p>Você ainda não tem favoritos. Use o botão ☆ nos cards do <a href="index.html">catálogo</a>.</p></section>`;
 }
 alvo.addEventListener("click", e => {

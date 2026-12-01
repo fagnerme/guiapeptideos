@@ -28,13 +28,54 @@
 <header id="topo"></header>
 <main>
   <h2>Atualizações automáticas</h2>
-  <p>O guia consulta semanalmente FDA, EMA, Anvisa, Health Canada e ClinicalTrials.gov. Status regulatórios, registros encontrados e contagens de estudos são atualizados automaticamente nas fichas, inclusive quando não há registro localizado nas bases consultadas. Isso não prova ausência de aprovação em outros países ou indicações. Resumos editoriais de mecanismo, benefícios e riscos não são inferidos de contagens: sinais novos ficam registrados aqui para revisão, com data e fonte.</p>
+  <p>O guia programa consultas semanais a FDA, EMA, Anvisa, Health Canada e ClinicalTrials.gov, mas elas podem falhar ou ser parciais. Confira a situação e a data de cada fonte na ficha; ausência de registro não prova ausência de aprovação em outros países ou indicações. Resumos de mecanismo, benefícios e riscos não são inferidos de contagens: sinais novos ficam registrados aqui para revisão, com data e fonte.</p>
   <p id="resumo-revisao" class="contagem" aria-live="polite"></p>
   <section class="boas">
     <h3>Execuções da coleta</h3>
+    <p>Este histórico mostra os dados publicados, não necessariamente a tentativa mais recente: uma execução que falhou antes da publicação pode não aparecer aqui. <a href="https://github.com/fagnerme/guiapeptideos/actions/workflows/atualizar.yml" target="_blank" rel="noopener noreferrer">Ver execuções no GitHub (abre em nova aba)</a>.</p>
     <p id="status-coleta" aria-live="polite"></p>
     <ol id="log-coletas"></ol>
   </section>
+  <section class="boas" aria-labelledby="qualidade-fontes-titulo">
+    <h3 id="qualidade-fontes-titulo">Qualidade das consultas por fonte</h3>
+    <p><small>Mostra o estado registrado no último snapshot publicado, não uma verificação em tempo real. “Desatualizada” indica última consulta completa há mais de 8 dias; dados sem data ou estado são mostrados separadamente. Os avisos não classificam risco clínico.</small></p>
+    <div class="filtros">
+      <label class="filtros-pesquisa">Filtrar qualidade por nome <input id="qualidade-busca" type="search" autocomplete="off" disabled></label>
+      <label class="filtros-pesquisa">Fonte <select id="qualidade-fonte" disabled>
+        <option value="">Todas as fontes</option>
+        <option value="clinicalTrials">ClinicalTrials.gov</option>
+        <option value="pubmed">PubMed</option>
+        <option value="fda">FDA</option>
+        <option value="ema">EMA</option>
+        <option value="anvisa">Anvisa</option>
+        <option value="healthCanada">Health Canada</option>
+      </select></label>
+      <label class="filtros-pesquisa">Situação <select id="qualidade-situacao" disabled>
+        <option value="pendentes">Pontos de atenção</option>
+        <option value="incompleta">Consulta parcial ou falha</option>
+        <option value="desatualizada">Consulta completa desatualizada</option>
+        <option value="desconhecida">Estado ou data não registrados</option>
+        <option value="todas">Todas as consultas</option>
+      </select></label>
+    </div>
+    <p id="qualidade-contagem" role="status" aria-live="polite">Carregando dados publicados...</p>
+    <ul id="qualidade-lista"></ul>
+    <button type="button" class="btn" id="qualidade-mais" hidden>Mostrar mais</button>
+  </section>
+  <h3>Sinais pendentes de revisão</h3>
+  <p>Use os filtros para localizar uma ficha ou tipo de sinal. São avisos automáticos, não uma classificação de urgência ou diagnóstico.</p>
+  <div class="filtros">
+    <label class="filtros-pesquisa">Buscar ficha <input id="busca-revisao" type="search" autocomplete="off" placeholder="Nome da substância"></label>
+    <label class="filtros-pesquisa">Tipo de sinal <select id="tipo-revisao">
+      <option value="">Todos os tipos</option>
+      <option value="seguranca">Segurança</option>
+      <option value="aprovacao">Aprovação</option>
+      <option value="estudos">Estudos</option>
+      <option value="conteudo">Pesquisa</option>
+      <option value="fase">Fase</option>
+    </select></label>
+  </div>
+  <p id="contagem-revisao" class="contagem" aria-live="polite"></p>
   <div id="lista-revisao"></div>
   <div class="ad-slot" data-slot="meio"></div>
 </main>
@@ -44,6 +85,7 @@
 <script defer src="dados/revisoes.js"></script>
 <script defer src="dados/revisao-pendente.js"></script>
 <script defer src="dados/aprovacoes.js"></script>
+<script defer src="dados/medicamentos.js"></script>
 <script defer src="js/core.js"></script>
 <script defer src="js/i18n.js"></script>
 <script defer src="js/revisao.js"></script>

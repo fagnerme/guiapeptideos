@@ -152,7 +152,7 @@ $c("resetar").addEventListener("click", () => { est = { ...PADRAO }; document.qu
   if (pep) {
     const el = $c("calc-ctx");
     el.hidden = false;
-    el.innerHTML = `Calculando para <a href="${urlPeptideo(pep.nome)}"><b>${esc(pep.nome)}</b></a>. A via ${est.via === "im" ? "intramuscular" : "subcutânea"} foi pré-selecionada conforme as vias descritas na ficha; a dose é sempre a da sua prescrição ou bula.`;
+    el.innerHTML = `Contexto: <a href="${urlPeptideo(pep.nome)}"><b>${esc(pep.nome)}</b></a>. Confirme a apresentação, a via e a dose na prescrição ou bula. Esta calculadora não substitui as instruções do produto.`;
   }
 })();
 /* Estado compartilhado por link (?c=...): só aceita campos conhecidos, com tipos validados */
@@ -248,16 +248,18 @@ function rawMostrar(prefixo, big, conta) {
   $c(prefixo + "big").textContent = big; $c(prefixo + "conta").textContent = conta;
 }
 function rawCalcular() {
-  const total = rawNum("raw-a-total"), po = rawNum("raw-a-po"), un = parseFloat($c("raw-a-un").value), purNum = rawNum("raw-a-pur"), pur = Number.isFinite(purNum) ? purNum : 100;
+  const total = rawNum("raw-a-total"), po = rawNum("raw-a-po"), un = parseFloat($c("raw-a-un").value), pur = rawNum("raw-a-pur");
+  const purezaValida = pur > 0 && pur <= 100;
+  $c("raw-pureza-aviso").hidden = purezaValida;
   let ok = false;
-  if (total > 0 && po > 0 && pur > 0) {
+  if (total > 0 && po > 0 && purezaValida) {
     const mg = po * un, ativo = mg * pur / 100, pct = ativo / total / 10;
     rawMostrar("raw-", `${nf(pct, 3)}% de ativo`, `${nf(mg, 2)} mg de pó em ${nf(total, 2)} mL: ficam ${nf(ativo / total, 2)} mg de ativo por mL` + (pur < 100 ? ` (já corrigido pela pureza de ${nf(pur, 1)}%).` : "."));
     ok = true;
   } else rawMostrar("raw-", "", "");
   $c("raw-vazio").hidden = ok;
   const tb = rawNum("raw-b-total"), pb = rawNum("raw-b-pct");
-  if (tb > 0 && pb > 0 && pur > 0) {
+  if (tb > 0 && pb > 0 && purezaValida) {
     const mg = tb * pb * 10, p = pur;
     rawMostrar("raw-b-", `Coloque ${nf(mg / (p / 100), 1)} mg de pó`, `Isso dá ${nf(mg / (p / 100) / 1000, 3)} g de pó para ${nf(tb, 2)} mL, chegando a ${nf(pb, 2)}%.`);
   } else rawMostrar("raw-b-", "", "");
@@ -290,9 +292,6 @@ document.querySelectorAll("#raw input, #raw select").forEach(i => i.addEventList
   const q = new URLSearchParams(location.search), h = location.hash.slice(1);
   let salva = null; try { salva = localStorage.getItem(CHAVE); } catch { /* modo privado */ }
   abrir(PAINEL[h] ? h : q.has("p") || q.has("c") ? "reconst" : salva);
-  // o cabeçalho do site ocupa boa parte da tela: a página já abre nas abas
-  const voltando = performance.getEntriesByType("navigation")[0]?.type === "back_forward";
-  if (!voltando) requestAnimationFrame(() => document.querySelector("main h2").scrollIntoView());
 })();
 desenharProt();
 desenhar();

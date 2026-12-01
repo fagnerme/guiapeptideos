@@ -45,23 +45,100 @@ function corProtocolo(id) {
 }
 function guardarPersistente() { try { navigator.storage && navigator.storage.persist && navigator.storage.persist(); } catch { /* sem suporte */ } }
 function dadosBackup() {
+  lerListaLocal(CH_MEUS);
+  lerMedidasValidas();
   return { versao: 2, exportado: new Date().toISOString(), itens: lerProtocolos(), medidas: lerMedidas() };
+}
+function baixarJson(dados, nome) {
+  const blob = new Blob([JSON.stringify(dados, null, 1)], { type: "application/json" });
+  const url = URL.createObjectURL(blob), a = document.createElement("a");
+  a.href = url;
+  a.download = nome;
+  document.body.append(a);
+  a.click();
+  a.remove();
+  setTimeout(() => URL.revokeObjectURL(url), 1000);
 }
 function baixarBackup() {
   try {
-    const blob = new Blob([JSON.stringify(dadosBackup(), null, 1)], { type: "application/json" });
-    const url = URL.createObjectURL(blob), a = document.createElement("a");
-    a.href = url;
-    a.download = `meus-protocolos-${hojeISO()}.json`;
-    document.body.append(a);
-    a.click();
-    a.remove();
-    setTimeout(() => URL.revokeObjectURL(url), 1000);
+    baixarJson(dadosBackup(), `meus-protocolos-${hojeISO()}.json`);
     return true;
-  } catch {
-    $p("msg-imp").textContent = tr("Não foi possível gerar a cópia de segurança.");
+  } catch (erro) {
+    console.error("Não foi possível gerar a cópia de segurança:", erro);
+    $p("msg-imp").textContent = tr("Não foi possível gerar a cópia de segurança. Verifique os dados locais antes de apagá-los.");
     return false;
   }
+}
+const FORMATO_BACKUP_PROTEGIDO = "guiapeptideos-backup-criptografado";
+const ITERACOES_BACKUP = 600000;
+function base64Bytes(bytes) {
+  let texto = "";
+  for (let i = 0; i < bytes.length; i += 32768) texto += String.fromCharCode(...bytes.subarray(i, i + 32768));
+  return btoa(texto);
+}
+function bytesBase64(texto) {
+  if (typeof texto !== "string") throw new Error("Formato de cópia protegida inválido");
+  return Uint8Array.from(atob(texto), c => c.charCodeAt(0));
+}
+async function chaveBackup(senha, sal) {
+  if (!globalThis.crypto?.subtle) throw new Error("Criptografia indisponível neste navegador");
+  const material = await crypto.subtle.importKey("raw", new TextEncoder().encode(senha), "PBKDF2", false, ["deriveKey"]);
+  return crypto.subtle.deriveKey({ name: "PBKDF2", hash: "SHA-256", salt: sal, iterations: ITERACOES_BACKUP },
+    material, { name: "AES-GCM", length: 256 }, false, ["encrypt", "decrypt"]);
+}
+async function protegerBackup(dados, senha) {
+  const sal = crypto.getRandomValues(new Uint8Array(16)), iv = crypto.getRandomValues(new Uint8Array(12));
+  const chave = await chaveBackup(senha, sal);
+  const cifrado = await crypto.subtle.encrypt({ name: "AES-GCM", iv }, chave, new TextEncoder().encode(JSON.stringify(dados)));
+  return { formato: FORMATO_BACKUP_PROTEGIDO, versao: 1, derivacao: "PBKDF2-SHA-256", iteracoes: ITERACOES_BACKUP,
+    cifra: "AES-256-GCM", sal: base64Bytes(sal), iv: base64Bytes(iv), dados: base64Bytes(new Uint8Array(cifrado)) };
+}
+async function abrirBackupProtegido(dados, senha) {
+  if (dados.versao !== 1 || dados.derivacao !== "PBKDF2-SHA-256" || dados.iteracoes !== ITERACOES_BACKUP || dados.cifra !== "AES-256-GCM") {
+    throw new Error("Formato de cópia protegida não suportado");
+  }
+  const sal = bytesBase64(dados.sal), iv = bytesBase64(dados.iv), cifrado = bytesBase64(dados.dados);
+  if (sal.length !== 16 || iv.length !== 12 || cifrado.length < 16) throw new Error("Cópia protegida inválida");
+  const chave = await chaveBackup(senha, sal);
+  const claro = await crypto.subtle.decrypt({ name: "AES-GCM", iv }, chave, cifrado);
+  return JSON.parse(new TextDecoder("utf-8", { fatal: true }).decode(claro));
+}
+function pedirSenhaBackup(exportacao) {
+  return new Promise((resolve, reject) => {
+    const dialogo = $p("dialogo-senha-backup"), form = $p("form-senha-backup");
+    if (dialogo.open) { reject(new Error("Outra operação de cópia está em andamento")); return; }
+    form.reset();
+    $p("senha-backup-titulo").textContent = exportacao ? "Proteger cópia com senha" : "Abrir cópia protegida";
+    $p("senha-backup-confirmacao-wrap").hidden = !exportacao;
+    $p("senha-backup-confirmacao").required = exportacao;
+    $p("senha-backup-erro").textContent = "";
+    const concluir = senha => {
+      form.removeEventListener("submit", enviar);
+      dialogo.removeEventListener("cancel", cancelar);
+      $p("senha-backup-cancelar").removeEventListener("click", cancelar);
+      dialogo.close();
+      form.reset();
+      resolve(senha);
+    };
+    const cancelar = e => { e.preventDefault(); concluir(null); };
+    const enviar = e => {
+      e.preventDefault();
+      const senha = $p("senha-backup").value;
+      if (exportacao && (senha.length < 8 || !senha.trim())) {
+        $p("senha-backup-erro").textContent = tr("Use uma senha com pelo menos 8 caracteres.");
+        return;
+      }
+      if (exportacao && senha !== $p("senha-backup-confirmacao").value) {
+        $p("senha-backup-erro").textContent = tr("As senhas não coincidem.");
+        return;
+      }
+      concluir(senha);
+    };
+    form.addEventListener("submit", enviar);
+    dialogo.addEventListener("cancel", cancelar);
+    $p("senha-backup-cancelar").addEventListener("click", cancelar);
+    dialogo.showModal();
+  });
 }
 function atualizacaoDialogoExclusao(tipo, dados = { protocolos: lerProtocolos(), medidas: lerMedidas() }) {
   exclusaoPendente = { tipo, snapshot: JSON.stringify(dados), backupBaixado: false };
@@ -501,7 +578,7 @@ function dicaSubstancia() {
   const p = acharPorNome($p("f-nome").value), el = $p("f-dica");
   if (!p) { el.innerHTML = $p("f-nome").value.trim() ? `<small>${tr("Item fora do catálogo: será guardado só como texto, sem links.")}</small>` : ""; return; }
   const v = (typeof VIAS !== "undefined" && VIAS[slug(p.nome)]) || [];
-  el.innerHTML = `<small>${htmlSelo(p)} · <a href="${urlPeptideo(p.nome)}">${tr("Abrir a ficha")}</a>${v.length ? ` · ${tr("Vias descritas na ficha:")} ${v.map(x => tr(VIAS_ROT[x[0]] || x[0])).join(", ")}` : ""}</small>`;
+  el.innerHTML = `<small>${htmlSelo(p)} · <a href="${urlPeptideo(p.nome)}">${tr("Abrir a ficha")}</a>${v.length ? ` · ${tr("Vias descritas na ficha:")} ${v.map(x => tr(VIAS_ROT[x[0]] || x[0])).join(", ")}` : ""}${p._med ? ` · ${tr("Ficha automática: confira a bula e a prescrição. A ausência de alertas não garante segurança.")}` : ""}</small>`;
 }
 function abrirForm(it) {
   editando = it ? it.id : null;
@@ -542,7 +619,7 @@ function mudouDose(a, b) {
     JSON.stringify(a.diasSemana || []) !== JSON.stringify(b.diasSemana || []);
 }
 
-$p("f-nome").addEventListener("input", () => {
+function atualizarNomeFormulario() {
   const p = acharPorNome($p("f-nome").value);
   const v = p && typeof VIAS !== "undefined" ? VIAS[slug(p.nome)] : null;
   if (v && v.length && !editando) {
@@ -558,7 +635,9 @@ $p("f-nome").addEventListener("input", () => {
   atualizarAlertasFormulario();
   atualizarSugestaoMeiaVida();
   dicaSubstancia();
-});
+}
+$p("f-nome").addEventListener("input", atualizarNomeFormulario);
+$p("f-nome").addEventListener("change", atualizarNomeFormulario);
 $p("f-meia-vida").addEventListener("input", () => {
   meiaVidaEditada = true;
   $p("f-meia-vida-ajuda").textContent = tr("Este valor será usado somente na curva teórica deste protocolo.");
@@ -1132,7 +1211,7 @@ function alertas(ativos) {
   const out = [], slugs = ativos.filter(x => x.slug);
   const dup = {};
   slugs.forEach(x => { dup[x.slug] = (dup[x.slug] || 0) + 1; });
-  Object.entries(dup).filter(([, n]) => n > 1).forEach(([s]) => out.push(`<article class="boas g-media"><h3>${esc(porSlug(s).nome)} <span class="via-tag">${tr("Repetido")}</span></h3><p>${tr("Este item aparece mais de uma vez entre os ativos. Confira se não é duplicidade.")}</p></article>`));
+  Object.entries(dup).filter(([, n]) => n > 1).forEach(([s]) => out.push(`<article class="boas g-media"><h3>${esc(porSlug(s)?.nome || slugs.find(x => x.slug === s).nome)} <span class="via-tag">${tr("Repetido")}</span></h3><p>${tr("Este item aparece mais de uma vez entre os ativos. Confira se não é duplicidade.")}</p></article>`));
   const set = new Set(slugs.map(x => x.slug));
   const GRAV = { alta: tr("Gravidade alta"), media: tr("Gravidade média"), baixa: tr("Gravidade baixa") }, ord = { alta: 0, media: 1, baixa: 2 };
   if (typeof INTERACOES !== "undefined") {
@@ -1149,7 +1228,7 @@ function alertas(ativos) {
     });
   }
   const sem = slugs.map(x => porSlug(x.slug)).filter(p => p && !["Aprovado"].includes(p.fase));
-  if (sem.length) out.push(`<article class="boas g-media"><h3>${tr("Itens sem aprovação como medicamento")} <span class="via-tag">${tr("Atenção")}</span></h3><p>${tr("Não há dose ou protocolo validados para estes itens. Use somente com acompanhamento de profissional de saúde e conforme a lei do seu país.")}</p><p>${sem.map(p => `<a href="${urlPeptideo(p.nome)}">${esc(p.nome)}</a>`).join(" · ")}</p></article>`);
+  if (sem.length) out.push(`<article class="boas g-media"><h3>${tr("Situação regulatória a confirmar")} <span class="via-tag">${tr("Atenção")}</span></h3><p>${tr("A fase no catálogo não determina a aprovação de um produto ou indicação. Confira o registro e a bula nas fontes oficiais e converse com um profissional de saúde.")}</p><p>${sem.map(p => `<a href="${urlPeptideo(p.nome)}">${esc(p.nome)}</a>`).join(" · ")}</p></article>`);
   return out;
 }
 
@@ -1236,7 +1315,7 @@ function atualizarAlertasFormulario() {
     cards.push(`<article class="prot-alerta-item prot-alerta-neutro"><b>${tr("Substância fora do catálogo")}</b><span>${tr("Não foi possível verificar interações ou vias no guia.")}</span></article>`);
   }
 
-  painel.innerHTML = `<h3>${tr("Confira antes de salvar")}</h3>${cards.length ? cards.join("") : `<p class="prot-alerta-neutro">${tr("Nenhum alerta identificado na base do guia. Isso não garante segurança.")}</p>`}`;
+  painel.innerHTML = `<h3>${tr("Confira antes de salvar")}</h3><p>${tr("Esta checagem é limitada ao cadastro do guia e não verifica todas as interações ou contraindicações. Ausência de alerta não significa segurança.")}</p>${cards.length ? cards.join("") : `<p class="prot-alerta-neutro">${tr("Nenhum alerta identificado na base do guia.")}</p>`}`;
   painel.hidden = false;
 }
 
@@ -1246,7 +1325,8 @@ function textoResumo(l) {
 }
 
 function normalizarMedida(x) {
-  const valor = Number(x.valor);
+  const valor = (typeof x.valor === "number" || (typeof x.valor === "string" && x.valor.trim()))
+    ? Number(x.valor) : NaN;
   return {
     id: typeof x.id === "string" ? x.id.slice(0, 100) : novoIdProtocolo(),
     indicador: Object.prototype.hasOwnProperty.call(INDICADORES, x.indicador) ? x.indicador : "outro",
@@ -1259,11 +1339,20 @@ function normalizarMedida(x) {
     protocoloNomes: x.protocoloNomes && typeof x.protocoloNomes === "object" ? x.protocoloNomes : {},
   };
 }
+function lerMedidasValidas() {
+  const medidas = lerListaLocal(CH_EVOLUCAO).map(normalizarMedida);
+  if (medidas.some(x => !x.data || x.valor === null || !x.unidade || (x.indicador === "outro" && !x.nome))) {
+    throw new Error("Medições locais inválidas");
+  }
+  return medidas;
+}
 function lerMedidas() {
-  try { return (JSON.parse(localStorage.getItem(CH_EVOLUCAO)) || []).map(normalizarMedida).filter(x => x.data && x.valor !== null && x.unidade && (x.indicador !== "outro" || x.nome)); }
-  catch { return []; }
+  try { return lerMedidasValidas(); }
+  catch (erro) { avisarDadosLocais(CH_EVOLUCAO, erro); return []; }
 }
 function gravarMedidas(lista) {
+  try { lerMedidasValidas(); }
+  catch (erro) { avisarDadosLocais(CH_EVOLUCAO, erro); return false; }
   try { localStorage.setItem(CH_EVOLUCAO, JSON.stringify(lista)); return true; }
   catch { alert(tr("Não foi possível salvar as medições neste navegador.")); return false; }
 }
@@ -1613,7 +1702,7 @@ function desenhar() {
   $p("acomp-semanal").hidden = !at.length;
   $p("acomp-semanal").innerHTML = at.length ? `<h3>${tr("Acompanhamento semanal e mensal")}</h3><p>${tr("A semana começa na segunda-feira e a contagem reinicia ao mudar de semana. O calendário reúne os protocolos ativos; selecione um dia para ver e atualizar cada aplicação.")}</p>${lembretesHoje(at)}<div class="prot-mes-controle"><button type="button" class="btn" data-mes="-1" aria-label="${tr("Mês anterior")}">← ${tr("Mês anterior")}</button><b>${esc(rotuloMesAtual())}</b><button type="button" class="btn" data-mes="1" aria-label="${tr("Próximo mês")}">${tr("Próximo mês")} →</button></div><p class="prot-legenda"><span class="feita">✓ ${tr("Feita")}</span><span class="parcial">◐ ${tr("Parcial")}</span><span class="perdida">! ${tr("Não registrada")}</span><span class="futura">○ ${tr("Programada")}</span><span class="sem-agenda">— ${tr("Sem aplicação programada")}</span></p>${calendarioMensal(at)}` : "";
   const al = alertas(at);
-  $p("alertas-prot").innerHTML = al.length ? `<h3>${tr("Pontos de atenção nos seus protocolos")}</h3>` + al.join("") : "";
+  $p("alertas-prot").innerHTML = at.length ? `<h3>${tr("Pontos de atenção nos seus protocolos")}</h3><p>${tr("Os avisos são limitados ao cadastro do guia e podem se referir a apenas uma substância. Não verificam todas as interações ou contraindicações; ausência de alerta não significa segurança. Consulte um profissional de saúde.")}</p>${al.length ? al.join("") : `<p>${tr("Nenhum alerta identificado no cadastro do guia.")}</p>`}` : "";
   $p("apagar-protocolos").disabled = l.length === 0;
   $p("apagar-medidas").disabled = medidas.length === 0;
   $p("apagar-tudo").disabled = l.length === 0 && medidas.length === 0;
@@ -1708,6 +1797,33 @@ $p("lista-prot").addEventListener("click", e => {
 $p("exportar").addEventListener("click", () => {
   if (baixarBackup()) $p("msg-imp").textContent = tr("Cópia de segurança gerada. Guarde o arquivo em local seguro.");
 });
+$p("exportar-protegida").addEventListener("click", async e => {
+  const botao = e.currentTarget;
+  botao.disabled = true;
+  try {
+    const senha = await pedirSenhaBackup(true);
+    if (senha === null) { $p("msg-imp").textContent = tr("Exportação cancelada."); return; }
+    const dados = await protegerBackup(dadosBackup(), senha);
+    baixarJson(dados, `meus-protocolos-protegidos-${hojeISO()}.json`);
+    $p("msg-imp").textContent = tr("Cópia protegida gerada. Guarde o arquivo e a senha em local seguro.");
+  } catch (erro) {
+    console.error("Não foi possível gerar a cópia protegida:", erro);
+    $p("msg-imp").textContent = tr("Não foi possível gerar a cópia protegida. Verifique os dados locais e o suporte à criptografia do navegador.");
+  } finally { botao.disabled = false; }
+});
+$p("exportar-bruto").addEventListener("click", () => {
+  try {
+    const dados = {
+      formato: "guiapeptideos-resgate-bruto", versao: 1, exportado: new Date().toISOString(),
+      protocolos: localStorage.getItem(CH_MEUS), medidas: localStorage.getItem(CH_EVOLUCAO),
+    };
+    baixarJson(dados, `resgate-bruto-protocolos-${hojeISO()}.json`);
+    $p("msg-imp").textContent = tr("Cópia bruta gerada sem criptografia. Guarde-a em local seguro; a recuperação não é garantida.");
+  } catch (erro) {
+    console.error("Não foi possível gerar a cópia bruta:", erro);
+    $p("msg-imp").textContent = tr("Não foi possível ler ou salvar os dados brutos neste navegador.");
+  }
+});
 $p("importar").addEventListener("change", async e => {
   const f = e.target.files[0]; if (!f) return;
   let d;
@@ -1718,18 +1834,47 @@ $p("importar").addEventListener("change", async e => {
     e.target.value = "";
     return;
   }
+  if (d?.formato === FORMATO_BACKUP_PROTEGIDO) {
+    try {
+      const senha = await pedirSenhaBackup(false);
+      if (senha === null) {
+        $p("msg-imp").textContent = tr("Importação cancelada.");
+        e.target.value = "";
+        return;
+      }
+      d = await abrirBackupProtegido(d, senha);
+    } catch (erro) {
+      console.warn("Não foi possível abrir a cópia protegida:", erro);
+      $p("msg-imp").textContent = tr("Não foi possível abrir a cópia protegida. A senha pode estar incorreta ou o arquivo pode estar danificado ou não ser compatível.");
+      e.target.value = "";
+      return;
+    }
+  }
   const registrosProtocolo = Array.isArray(d) ? d : d && typeof d === "object" ? d.itens : null;
   const registrosMedida = Array.isArray(d) ? [] : d && typeof d === "object"
     ? d.medidas === undefined ? [] : d.medidas : null;
-  if (!Array.isArray(registrosProtocolo) || !Array.isArray(registrosMedida)
-    || registrosProtocolo.some(x => !x || typeof x !== "object" || typeof x.nome !== "string")
-    || registrosMedida.some(x => !x || typeof x !== "object")) {
+  if ((!Array.isArray(d) && d?.versao !== undefined && ![1, 2].includes(d.versao))
+    || !Array.isArray(registrosProtocolo) || !Array.isArray(registrosMedida)
+    || registrosProtocolo.some(x => !x || typeof x !== "object" || Array.isArray(x) || typeof x.nome !== "string" || !x.nome.trim())
+    || registrosMedida.some(x => !x || typeof x !== "object" || Array.isArray(x))) {
     $p("msg-imp").textContent = tr("Arquivo inválido.");
     e.target.value = "";
     return;
   }
   const novos = registrosProtocolo.map(normalizarProtocolo);
-  const medidasImportadas = registrosMedida.map(normalizarMedida).filter(x => x.data && x.valor !== null && x.unidade);
+  const medidasImportadas = registrosMedida.map(normalizarMedida);
+  if (medidasImportadas.some(x => !x.data || x.valor === null || !x.unidade || (x.indicador === "outro" && !x.nome))) {
+    $p("msg-imp").textContent = tr("Arquivo inválido: há medições incompletas. Nenhum dado foi importado.");
+    e.target.value = "";
+    return;
+  }
+  try { lerListaLocal(CH_MEUS); lerMedidasValidas(); }
+  catch (erro) {
+    console.error("Não foi possível importar devido a dados locais inválidos:", erro);
+    $p("msg-imp").textContent = tr("Importação cancelada: os dados locais não puderam ser lidos. Nenhum dado foi substituído.");
+    e.target.value = "";
+    return;
+  }
   const protocolosAtuais = lerProtocolos(), ids = new Set(protocolosAtuais.map(x => x.id));
   const listaProtocolos = [...protocolosAtuais];
   let n = 0;
@@ -1755,7 +1900,8 @@ $p("importar").addEventListener("change", async e => {
     return;
   }
   desenhar();
-  $p("msg-imp").textContent = `${n} ${tr("protocolo(s) importado(s).")} · ${medidasNovas.length} ${tr("medição(ões) importada(s).")}`;
+  const ignorados = novos.length - n + medidasImportadas.length - medidasNovas.length;
+  $p("msg-imp").textContent = `${n} ${tr("protocolo(s) importado(s).")} · ${medidasNovas.length} ${tr("medição(ões) importada(s).")}${ignorados ? ` · ${ignorados} ${tr("registro(s) com identificador repetido não substituído(s).")}` : ""}`;
   e.target.value = "";
 });
 $p("copiar-res").addEventListener("click", async e => {

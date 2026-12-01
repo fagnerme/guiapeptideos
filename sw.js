@@ -1,12 +1,12 @@
 // Rede primeiro (conteúdo sempre atual); se estiver offline, usa o cache.
-const VERSAO = "guia-202611302101";
-const BASE = ["index.html", "style.css", "manifest.webmanifest", "dados/data.js", "dados/data-extra.js", "dados/data-mecanismos.js", "dados/revisoes.js", "dados/aprovacoes.js", "js/core.js", "js/i18n.js", "js/app.js", "js/ads.js", "icons/icon-192.png"];
+const VERSAO = "guiapeptideos-e5d1166549631368de1a";
+const BASE = ["index.html", "offline.html", "style.css", "manifest.webmanifest", "dados/data.js", "dados/data-extra.js", "dados/data-mecanismos.js", "dados/revisoes.js", "dados/aprovacoes.js", "dados/revisao-pendente.js", "dados/medicamentos.js", "js/core.js", "js/i18n.js", "js/app.js", "js/ads.js", "icons/icon-192.png", "icons/logo.svg"];
 
 self.addEventListener("install", e => {
-  e.waitUntil(caches.open(VERSAO).then(c => Promise.all(BASE.map(u => c.add(u).catch(() => null)))).then(() => self.skipWaiting()));
+  e.waitUntil(caches.open(VERSAO).then(c => c.addAll(BASE.map(u => new Request(u, { cache: "reload" })))).then(() => self.skipWaiting()));
 });
 self.addEventListener("activate", e => {
-  e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k !== VERSAO).map(k => caches.delete(k)))).then(() => self.clients.claim()));
+  e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k.startsWith("guiapeptideos-") && k !== VERSAO).map(k => caches.delete(k)))).then(() => self.clients.claim()));
 });
 self.addEventListener("notificationclick", e => {
   e.notification.close();
@@ -38,13 +38,16 @@ self.addEventListener("fetch", e => {
       const res = await fetch(req);
       if (res.ok) await c.put(req, res.clone());
       return res;
-    }).catch(() => caches.match(req).then(r => r || caches.match("index.html"))));
+    }));
     return;
   }
   e.respondWith(
     fetch(req).then(res => {
       if (res.ok) { const copia = res.clone(); caches.open(VERSAO).then(c => c.put(req, copia)); }
       return res;
-    }).catch(() => caches.match(req, { ignoreSearch: req.mode === "navigate" }).then(r => r || caches.match("index.html")))
+    }).catch(() => caches.open(VERSAO).then(async c => {
+      const salva = await c.match(req, { ignoreSearch: true });
+      return salva || c.match("offline.html");
+    }))
   );
 });

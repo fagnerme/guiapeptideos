@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Página indisponível offline — Guia de Peptídeos</title>
+<style>
+body{margin:0;padding:2rem 1rem;font:1rem/1.6 system-ui,sans-serif;background:#f0f8f8;color:#18323b}
+main{max-width:36rem;margin:10vh auto;padding:1.5rem;background:#fff;border:1px solid #c1dddd;border-radius:1rem}
+h1{font-size:1.5rem;line-height:1.25}a{color:#075b73}a:focus-visible{outline:3px solid #087c9c;outline-offset:3px}
+@media(prefers-color-scheme:dark){body{background:#09252c;color:#e5f4f4}main{background:#102e36;border-color:#41626a}a{color:#80dff0}}
+</style>
+<!--seo-->
+<meta name="site-root" content="https://fagnerme.github.io/guiapeptideos">
+<link rel="canonical" href="https://fagnerme.github.io/guiapeptideos/offline.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Guia de Peptídeos, Hormônios, Suplementos e Medicamentos">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Página indisponível offline — Guia de Peptídeos">
+<meta property="og:description" content="">
+<meta property="og:url" content="https://fagnerme.github.io/guiapeptideos/offline.html">
+<meta property="og:image" content="https://fagnerme.github.io/guiapeptideos/icons/og-logo.png">
+<meta name="twitter:card" content="summary">
+<!--/seo-->
+</head>
+<body>
+<main>
+  <h1>Esta página não está disponível offline</h1>
+  <p>Conecte-se à internet e tente novamente. Páginas acessadas anteriormente podem estar disponíveis no cache deste aparelho.</p>
+  <p>Os dados salvos em Meus protocolos continuam neste navegador; não é necessário apagá-los.</p>
+  <p><a id="offline-catalogo" href="index.html">Voltar ao catálogo</a></p>
+</main>
+<script>
+const swOffline = navigator.serviceWorker?.controller?.scriptURL;
+if (swOffline) document.getElementById("offline-catalogo").href = new URL("index.html", swOffline).href;
+</script>
+</body>
+</html>

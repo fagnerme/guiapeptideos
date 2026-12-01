@@ -44,7 +44,7 @@ FONTES_CONSULTA = {
 }
 
 
-def _status_fontes(base, falhas, agora, anvisa_falhou=False):
+def _status_fontes(base, falhas, agora, anvisa_falhou=False, canada_parcial=False):
     estados_anteriores = base.get("fontesStatus", {})
     if not isinstance(estados_anteriores, dict):
         estados_anteriores = {}
@@ -54,9 +54,10 @@ def _status_fontes(base, falhas, agora, anvisa_falhou=False):
         if fonte == "anvisa" and anvisa_falhou:
             falhas_fonte = ["anvisa"]
         anterior = estados_anteriores.get(fonte, {})
-        completa = not falhas_fonte
+        parcial = fonte == "healthCanada" and canada_parcial
+        completa = not falhas_fonte and not parcial
         estados[fonte] = {
-            "status": "ok" if completa else "parcial" if len(falhas_fonte) < len(campos) else "falha",
+            "status": "ok" if completa else "parcial" if parcial or len(falhas_fonte) < len(campos) else "falha",
             "tentadoEm": agora,
             "ultimaConsultaCompletaEm": agora if completa else anterior.get("ultimaConsultaCompletaEm"),
             "consultasSemResposta": falhas_fonte,
@@ -435,8 +436,25 @@ def gerar_aprovacoes(cat, itens):
         "const APROVACOES_AUTO = " + json.dumps(auto, ensure_ascii=False, indent=1) + ";\n", encoding="utf-8")
     return auto
 
+
+def ler_fila_revisao(arquivo):
+    texto = arquivo.read_text(encoding="utf-8")
+    match = re.search(r"\bconst\s+REVISAO_PENDENTE\s*=\s*(\{.*\})\s*;\s*$", texto, re.S)
+    if not match:
+        raise ValueError(f"{arquivo}: fila de revisão inválida")
+    fila = json.loads(match.group(1))
+    if not isinstance(fila, dict) or any(
+        not isinstance(sinais, list) or any(not isinstance(sinal, dict) for sinal in sinais)
+        for sinais in fila.values()
+    ):
+        raise ValueError(f"{arquivo}: formato dos sinais de revisão inválido")
+    return fila
+
+
 def main():
     inicio = INICIO_EXECUCAO
+    arq_fila = raiz / "dados" / "revisao-pendente.js"
+    ler_fila_revisao(arq_fila)
     antigo = json.loads(SAIDA.read_text(encoding="utf-8")) if SAIDA.exists() else {"itens": {}}
     filtro = set(sys.argv[sys.argv.index("--so") + 1:]) if "--so" in sys.argv else None
     novo, sugestoes, historico = dict(antigo.get("itens", {})), [], []
@@ -471,7 +489,9 @@ def main():
             item.update({k: v for k, v in atual.items() if v is not FALHA})
             item["fdaOk"] = item.get("fdaRegistros") is not None
             agora = datetime.now(timezone.utc).isoformat()
-            item["fontesStatus"] = _status_fontes(base, falhas, agora, dados_anvisa is FALHA)
+            canada = atual.get("canada")
+            canada_parcial = isinstance(canada, dict) and (canada.get("parcial") or canada.get("situacao") == "consulta_parcial")
+            item["fontesStatus"] = _status_fontes(base, falhas, agora, dados_anvisa is FALHA, canada_parcial)
             if "fdaRegistros" not in falhas:
                 item["fdaVerificadoEm"] = agora
             item["emaVerificado"] = ema_base() is not FALHA if "ema" not in falhas else base.get("emaVerificado", False)
@@ -480,12 +500,11 @@ def main():
             if "fdaAprovacao" in item and item["fdaAprovacao"] is None: del item["fdaAprovacao"]
             if item.get("ema") is None: item.pop("ema", None)
             for ev in eventos(nome, s, base, item): historico.append(ev)
-            item["fdaRegistros"] = item.get("fdaRegistros") or 0
             item["quando"] = int(time.time() * 1000)
             novo[s] = item
     for nome, fase, _ in cat:
         i = novo.get(slug(nome), {})
-        if i.get("fdaRegistros", 0) > 0 and fase != "Aprovado" and not i.get("fdaAprovacao"):
+        if (i.get("fdaRegistros") or 0) > 0 and fase != "Aprovado" and not i.get("fdaAprovacao"):
             sugestoes.append(f"{nome}: há registro na FDA, mas o catálogo marca '{fase}'.")
         elif (i.get("fase3") or 0) > 0 and fase in ("In vitro", "Pré-clínico (animais)", "Fase 1", "Fase 2"):
             sugestoes.append(f"{nome}: {i['fase3']} ensaio(s) de fase 3 encontrados, catálogo marca '{fase}'.")
@@ -516,11 +535,7 @@ def main():
         for sug in sugestoes:
             if sug.startswith(nome + ":"):
                 fila.setdefault(slug(nome), []).append({"data": datetime.now(timezone.utc).strftime("%Y-%m-%d"), "tipo": "fase", "texto": sug.split(": ", 1)[1]})
-    antiga = {}
-    arq_fila = raiz / "dados" / "revisao-pendente.js"
-    if arq_fila.exists():
-        m = re.search(r"=\s*(\{.*\});", arq_fila.read_text(encoding="utf-8"), re.S)
-        if m: antiga = json.loads(m.group(1))
+    antiga = ler_fila_revisao(arq_fila)
     for s_, lst in fila.items():
         ja = {(x["tipo"], x["texto"]) for x in antiga.get(s_, [])}
         antiga[s_] = [x for x in lst if (x["tipo"], x["texto"]) not in ja] + antiga.get(s_, [])

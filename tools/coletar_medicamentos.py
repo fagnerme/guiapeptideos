@@ -4,7 +4,7 @@ Saidas:
   dados/medicamentos.js    indice leve (const MEDICAMENTOS), integrado ao catalogo em index, buscar e peptideo
   js/core.js               bloco MARCAS_AUTO (marcas das substancias que ja tem ficha no catalogo)
 Uso: python tools/coletar_medicamentos.py [--sem-anvisa]"""
-import csv, io, json, re, sys, time, unicodedata, urllib.request
+import csv, io, json, re, sys, time, unicodedata, urllib.error, urllib.request
 from pathlib import Path
 
 RAIZ = Path(__file__).resolve().parent.parent
@@ -85,17 +85,20 @@ def get(u, tent=4):
         try:
             with urllib.request.urlopen(urllib.request.Request(u, headers={"Accept": "application/json", "User-Agent": "guia-peptideos"}), timeout=120) as r:
                 return json.load(r)
-        except Exception as e:
+        except (urllib.error.URLError, OSError, json.JSONDecodeError) as e:
             print("  retry", i, e)
+            if i == tent - 1:
+                raise
             time.sleep(4)
-    return {}
 
 
 def chembl():
     out, off = [], 0
     while True:
         d = get(API + "molecule.json?max_phase=4&limit=500&offset=%d" % off)
-        mols = d.get("molecules") or []
+        if not isinstance(d, dict) or not isinstance(d.get("molecules"), list) or not isinstance(d.get("page_meta"), dict):
+            raise ValueError("Resposta ChEMBL sem lista de moléculas ou metadados")
+        mols = d["molecules"]
         out += mols
         print("ChEMBL", len(out), "/", (d.get("page_meta") or {}).get("total_count"), flush=True)
         if not (d.get("page_meta") or {}).get("next"):
@@ -133,9 +136,12 @@ def fda_combos():
     out, skip = [], 0
     while skip <= 25000:
         d = get("https://api.fda.gov/drug/drugsfda.json?limit=1000&skip=%d" % skip, tent=3)
-        res = d.get("results") or []
-        if not res:
-            break
+        if not isinstance(d, dict) or not isinstance(d.get("results"), list):
+            raise ValueError("Resposta openFDA sem lista de resultados")
+        res = d["results"]
+        total = (d.get("meta") or {}).get("results", {}).get("total")
+        if not isinstance(total, int) or not res:
+            raise ValueError("Resposta openFDA incompleta")
         for a in res:
             for p in a.get("products") or []:
                 ings = [i["name"] for i in p.get("active_ingredients") or [] if i.get("name")]
@@ -143,6 +149,8 @@ def fda_combos():
                     out.append((titulo(p["brand_name"]), ings))
         print("FDA", skip, len(out), flush=True)
         skip += 1000
+        if skip >= total:
+            break
     return out
 
 

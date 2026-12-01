@@ -29,7 +29,9 @@
 <main>
   <h2>Interações e cuidados</h2>
   <p>Resumo educativo, <b>não exaustivo</b>. Informe ao médico e ao farmacêutico tudo o que você usa e leia sempre a bula.</p>
-  <section class="boas"><h3>Verificador de sobreposição</h3><p>Escolha dois itens para ver se agem no mesmo alvo ou em alvos contrários.</p>
+  <section class="boas"><h3>Explorar sobreposição de alvos</h3>
+    <p class="aviso-det"><b>Não é um verificador completo de interações medicamentosas.</b> Esta ferramenta compara apenas os alvos cadastrados no guia e, quando disponível, a classe terapêutica. Ela não verifica todas as interações, contraindicações ou condições individuais. Mesmo sem alerta, uma combinação pode apresentar riscos. Consulte um médico ou farmacêutico e a bula.</p>
+    <p>Escolha dois itens para explorar os dados disponíveis no guia.</p>
     <div class="verif-linha"><select id="va" aria-label="Primeira substância"></select><span class="verif-mais">+</span><select id="vb" aria-label="Segunda substância"></select></div><div id="vres" aria-live="polite"></div></section>
   <h3>Medicamentos</h3><div id="lista-int"></div>
   <h3>Condições que pedem cuidado</h3><div id="lista-cond"></div>
@@ -44,7 +46,7 @@
 <script defer src="dados/data-interacoes.js"></script>
 <script defer src="js/alvos-ui.js"></script>
 <script defer src="dados/aprovacoes.js"></script>
-<script defer src="dados/revisao-pendente.js"></script><script defer src="js/core.js"></script>
+<script defer src="js/core.js"></script>
 <script defer src="js/i18n.js"></script>
 <script defer src="js/combo.js"></script>
 <script defer src="js/interacoes.js"></script>

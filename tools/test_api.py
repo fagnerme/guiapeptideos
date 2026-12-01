@@ -1,8 +1,11 @@
 import json
 import pathlib
+import tempfile
 import unittest
+from unittest.mock import patch
 
 from tools.gerar_api import construir
+from tools import atualizar
 from tools.atualizar import _status_fontes
 
 
@@ -34,6 +37,38 @@ class ApiTests(unittest.TestCase):
         self.assertEqual(result["anvisa"]["status"], "falha")
         self.assertEqual(result["anvisa"]["consultasSemResposta"], ["anvisa"])
         self.assertEqual(result["fda"]["status"], "ok")
+
+    def test_partial_canada_lookup_preserves_last_complete_timestamp(self):
+        anterior = "2026-11-17T00:00:00+00:00"
+        result = _status_fontes(
+            {"fontesStatus": {"healthCanada": {"ultimaConsultaCompletaEm": anterior}}},
+            [], "2026-11-24T00:00:00+00:00", canada_parcial=True,
+        )
+        self.assertEqual(result["healthCanada"]["status"], "parcial")
+        self.assertEqual(result["healthCanada"]["ultimaConsultaCompletaEm"], anterior)
+        self.assertEqual(result["fda"]["status"], "ok")
+
+    def test_failed_fda_collection_does_not_invent_zero_records(self):
+        with tempfile.TemporaryDirectory() as pasta:
+            raiz = pathlib.Path(pasta)
+            (raiz / "dados").mkdir()
+            (raiz / "dados" / "revisao-pendente.js").write_text("const REVISAO_PENDENTE = {};", encoding="utf-8")
+            saida = raiz / "dados" / "live-data.json"
+            coleta = {"fdaRegistros": atualizar.FALHA, "fdaAprovacao": atualizar.FALHA,
+                      "canada": {"situacao": "consulta_parcial", "parcial": True}}
+            with patch.object(atualizar, "raiz", raiz), patch.object(atualizar, "SAIDA", saida), \
+                 patch.object(atualizar, "catalogo", return_value=[("Exemplo", "Fase 1", "example")]), \
+                 patch.object(atualizar, "coletar_anvisa", return_value={"exemplo": {"situacao": "sem_registro"}}), \
+                 patch.object(atualizar, "ema_base", return_value=[]), \
+                 patch.object(atualizar, "coletar", return_value=coleta), \
+                 patch("sys.argv", ["atualizar.py"]):
+                atualizar.main()
+                atualizar.main()
+            item = json.loads(saida.read_text(encoding="utf-8"))["itens"]["exemplo"]
+            self.assertNotIn("fdaRegistros", item)
+            self.assertFalse(item["fdaOk"])
+            self.assertEqual("parcial", item["fontesStatus"]["healthCanada"]["status"])
+            self.assertIsNone(item["fontesStatus"]["healthCanada"]["ultimaConsultaCompletaEm"])
 
     def test_partial_source_failure_is_visible_and_old_success_date_is_preserved(self):
         live = {

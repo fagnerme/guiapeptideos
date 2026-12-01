@@ -16,8 +16,8 @@ barras("g-cat", conta(PEPTIDES, p => p.categoria));
 snapshot().then(snap => {
   const itens = snap?.itens || {};
   document.getElementById("quando-est").textContent = snap?.geradoEm
-    ? `Coleta automática mais recente: ${new Date(snap.geradoEm).toLocaleString(LOCALE)}. Conteúdo editorial revisado em ${dataBR(DATA_REVISAO)}.`
-    : `Sem coleta automática disponível. Conteúdo editorial revisado em ${dataBR(DATA_REVISAO)}.`;
+    ? `Coleta automática publicada em: ${new Date(snap.geradoEm).toLocaleString(LOCALE)}. Consulte as datas e limitações de cada fonte.`
+    : "Sem coleta automática disponível para consulta.";
   document.querySelector("#tab-verif tbody").innerHTML = PEPTIDES.slice().sort((a, b) => a.nome.localeCompare(b.nome, "pt")).map(p => {
     const d = itens[slug(p.nome)];
     return `<tr><td><a href="${urlPeptideo(p.nome)}">${esc(p.nome)}</a></td><td>${esc(p.fase)}</td><td>${d?.quando ? new Date(d.quando).toLocaleDateString(LOCALE) : "—"}</td><td>${num(d?.ensaios ?? null)}</td><td>${num(d?.artigosAno ?? null)}</td></tr>`;

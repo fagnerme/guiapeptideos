@@ -23,6 +23,6 @@ function checarPar() {
     (opos.length ? `<p>↔️ <b>Alvos com efeito contrário:</b></p><ul>${opos.map(([x, y, n]) => `<li>${esc(ALVOS[x].nome)} × ${esc(ALVOS[y].nome)} — ${esc(n)}</li>`).join("")}</ul>` : "") +
     classe +
     (ITENS.some(i => (i.s === a || i.s === b) && i.med) ? `<p>💊 <b>Atenção:</b> inclui medicamento. Não combine, troque ou suspenda nada sem orientação do seu médico ou farmacêutico; a bula e a prescrição valem mais que este resumo.</p>` : "") +
-    `<p><small>Esta checagem usa apenas o cadastro de alvos do guia. A ausência de alerta não significa que a combinação seja segura. Isto não é recomendação de combinar produtos; consulte um profissional.</small></p>`;
+    `<p><small>Esta comparação usa apenas os alvos cadastrados e, quando disponível, a classe terapêutica. Não verifica todas as interações. A ausência de alerta não significa que a combinação seja segura. Isto não é recomendação de combinar produtos; consulte um profissional.</small></p>`;
 }
 

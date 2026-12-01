@@ -1,0 +1,755 @@
+"""Testes de interação das páginas de medicamentos e da calculadora."""
+import functools
+import http.server
+import json
+import pathlib
+import re
+import threading
+import unittest
+from datetime import datetime, timedelta, timezone
+
+from playwright.sync_api import Error, sync_playwright
+from tools.gerar_fichas import html_dados_embutidos
+
+
+RAIZ = pathlib.Path(__file__).resolve().parent.parent
+
+
+class Silencioso(http.server.SimpleHTTPRequestHandler):
+    def log_message(self, *args):
+        pass
+
+
+class Integracoes(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.servidor = http.server.ThreadingHTTPServer(
+            ("127.0.0.1", 0), functools.partial(Silencioso, directory=str(RAIZ))
+        )
+        threading.Thread(target=cls.servidor.serve_forever, daemon=True).start()
+        cls.base = f"http://127.0.0.1:{cls.servidor.server_port}/"
+        cls.playwright = sync_playwright().start()
+        try:
+            cls.navegador = cls.playwright.chromium.launch()
+        except Error as exc:
+            if "Executable doesn't exist" not in str(exc):
+                raise
+            cls.navegador = cls.playwright.chromium.launch(channel="msedge")
+
+    @classmethod
+    def tearDownClass(cls):
+        cls.navegador.close()
+        cls.playwright.stop()
+        cls.servidor.shutdown()
+        cls.servidor.server_close()
+
+    def setUp(self):
+        self.ctx = self.navegador.new_context(
+            viewport={"width": 390, "height": 800}, service_workers="block"
+        )
+        self.pg = self.ctx.new_page()
+        self.pg.goto(self.base + "404.html")
+        self.pg.evaluate("""() => {
+            localStorage.setItem('onb_v1', '1');
+            localStorage.setItem('consent-ads', 'nao');
+            sessionStorage.setItem('apoio_exibido_v1', '1');
+        }""")
+
+    def tearDown(self):
+        self.ctx.close()
+
+    def test_busca_duracao_por_marca_e_sem_dados(self):
+        self.pg.goto(self.base + "duracao.html")
+        self.pg.locator("#filtro-dur").fill("ozempic")
+        self.assertIn("Semaglutida", self.pg.locator("#tab-dur").inner_text())
+        self.assertIn("Ozempic", self.pg.locator("#tab-dur").inner_text())
+        self.pg.locator("#filtro-dur").fill("nome inexistente")
+        self.assertIn("Consulte a bula", self.pg.locator("#dur-contagem").inner_text())
+
+    def test_alvos_distinguem_substancia_e_nome_comercial(self):
+        self.pg.goto(self.base + "alvos.html")
+        self.pg.locator("#filtro-alvo").fill("ozempic")
+        item = self.pg.locator('.alvo-substancias li:has(a[href="peptideo.html?p=semaglutida"])').first
+        self.assertIn("Semaglutida", item.locator(".alvo-substancia").inner_text())
+        self.assertIn("Nomes comerciais", item.locator(".alvo-marcas summary").inner_text())
+        self.assertIn("Ozempic", item.locator(".alvo-marcas summary").inner_text())
+        item.locator("summary").click()
+        self.assertIn("Wegovy", item.locator(".alvo-marcas span").inner_text())
+
+    def test_protocolo_de_medicamento_sem_meia_vida(self):
+        self.pg.goto(self.base + "meus-protocolos.html")
+        self.pg.locator("#novo").click()
+        self.pg.locator("#f-nome").fill("diazepam")
+        self.pg.locator(".ac-lista:visible li").first.click()
+        self.assertIn("Ficha automática", self.pg.locator("#f-dica").inner_text())
+        self.assertEqual("", self.pg.locator("#f-meia-vida").input_value())
+        self.assertIn("Sem valor confiável", self.pg.locator("#f-meia-vida-ajuda").inner_text())
+        self.assertIn("Via sem dados", self.pg.locator("#f-alertas").inner_text())
+
+    def test_pureza_invalida_nao_produz_resultado(self):
+        self.pg.goto(self.base + "calculadora.html#raw")
+        self.pg.locator("#raw-a-total").fill("30")
+        self.pg.locator("#raw-a-po").fill("1")
+        self.pg.locator("#raw-b-total").fill("30")
+        self.pg.locator("#raw-b-pct").fill("1")
+        self.pg.locator("#raw .raw-mais summary").click()
+        for valor in ("101", ""):
+            self.pg.locator("#raw-a-pur").fill(valor)
+            self.assertTrue(self.pg.locator("#raw-pureza-aviso").is_visible())
+            self.assertTrue(self.pg.locator("#raw-saida").is_hidden())
+            self.assertTrue(self.pg.locator("#raw-b-saida").is_hidden())
+        self.pg.locator("#raw-a-pur").fill("50")
+        self.assertFalse(self.pg.locator("#raw-saida").is_hidden())
+        self.assertFalse(self.pg.locator("#raw-b-saida").is_hidden())
+
+    def test_calculadora_nao_inventa_via_da_ficha(self):
+        self.pg.goto(self.base + "calculadora.html?p=diazepam")
+        self.assertIn("Confirme a apresentação, a via e a dose", self.pg.locator("#calc-ctx").inner_text())
+        self.assertIn("Escolha a dose", self.pg.locator("#destaque").inner_text())
+
+    def test_calculadora_abre_no_topo_sem_ocultar_cabecalho(self):
+        for largura in (390, 1280):
+            with self.subTest(largura=largura):
+                self.pg.set_viewport_size({"width": largura, "height": 800})
+                self.pg.goto(self.base + "index.html")
+                self.pg.locator('header a[href="calculadora.html"]:visible').first.click()
+                self.pg.wait_for_url("**/calculadora.html")
+                self.pg.wait_for_timeout(300)
+                self.assertEqual(0, self.pg.evaluate("window.scrollY"))
+                self.assertGreaterEqual(
+                    self.pg.locator("header").evaluate("el => el.getBoundingClientRect().top"), 0
+                )
+                self.pg.locator("#tab-conv").click()
+                self.assertTrue(self.pg.locator("#conv").is_visible())
+                self.pg.locator("#tab-reconst").click()
+                self.assertTrue(self.pg.locator("#aba-reconst").is_visible())
+
+    def test_bula_preserva_contexto_de_humanos_e_animais(self):
+        trecho = "Em roedores houve tumores. Não se sabe se isso ocorre em humanos. • Contraindicado em pacientes com histórico familiar."
+        self.ctx.route("**/dados/bulas/index.json", lambda rota: rota.fulfill(json=["semaglutida"]))
+        self.ctx.route("**/dados/bulas/semaglutida.json", lambda rota: rota.fulfill(json={
+            "fonte": "DailyMed",
+            "bulas": [{"via": "Oral", "setid": "teste", "titulo": "Teste",
+                       "secoes": {"caixa": {"pt": trecho}}}],
+        }))
+        self.pg.goto(self.base + "fichas/semaglutida.html")
+        bula = self.pg.locator("#bula-oficial")
+        bula.locator(".bula-trecho").first.wait_for()
+        self.assertEqual(trecho, bula.locator(".bula-trecho").first.inner_text())
+        self.assertNotIn("Em humanos", bula.inner_text())
+
+    def test_redirecionamento_de_ficha_nao_cancela_carregamentos(self):
+        falhas = []
+        self.pg.on("requestfailed", lambda req: falhas.append(req.url) if req.url.startswith(self.base) else None)
+        self.pg.goto(self.base + "peptideo.html?p=diazepam")
+        self.pg.wait_for_url("**/fichas/diazepam.html")
+        self.pg.locator("#conteudo .conteudo-ficha").wait_for(state="visible")
+        self.pg.wait_for_timeout(500)
+        self.assertEqual([], falhas)
+
+    def test_paginas_de_ferramentas_nao_baixam_fila_de_revisao(self):
+        for pagina in ("alvos.html", "calculadora.html", "corpo.html",
+                       "duracao.html", "interacoes.html", "meus-protocolos.html",
+                       "buscar.html", "estatisticas.html", "favoritos.html",
+                       "privacidade.html", "sobre.html"):
+            with self.subTest(pagina=pagina):
+                self.pg.goto(self.base + pagina)
+                self.assertEqual(0, self.pg.locator('script[src$="revisao-pendente.js"]').count())
+        self.pg.goto(self.base + "index.html")
+        self.assertEqual(1, self.pg.locator('script[src$="revisao-pendente.js"]').count())
+
+    def test_interacoes_funciona_com_teclado_e_leitor_de_tela(self):
+        self.pg.goto(self.base + "interacoes.html")
+        self.assertIn("Não é um verificador completo de interações medicamentosas", self.pg.locator("main .aviso-det").inner_text())
+        for rotulo, nome in (("Primeira substância", "Semaglutida"), ("Segunda substância", "Tirzepatida")):
+            campo = self.pg.get_by_role("combobox", name=rotulo)
+            campo.fill(nome[:5])
+            campo.press("ArrowDown")
+            self.assertEqual("true", campo.get_attribute("aria-expanded"))
+            opcao_id = campo.get_attribute("aria-activedescendant")
+            opcao = self.pg.locator(f"#{opcao_id}")
+            self.assertIn(nome, opcao.inner_text())
+            self.assertEqual("true", opcao.get_attribute("aria-selected"))
+            self.assertEqual(campo.get_attribute("aria-controls"), opcao.locator("..").get_attribute("id"))
+            campo.press("Enter")
+            self.assertEqual(nome, campo.input_value())
+            self.assertIsNone(campo.get_attribute("aria-activedescendant"))
+        self.assertIn("Semaglutida + Tirzepatida", self.pg.locator("#vres").inner_text())
+        self.assertIn("ausência de alerta não significa", self.pg.locator("#vres").inner_text())
+        self.assertIn("Não verifica todas as interações", self.pg.locator("#vres").inner_text())
+        campo.fill("substância inexistente xyz")
+        campo.press("ArrowDown")
+        self.assertIsNone(campo.get_attribute("aria-activedescendant"))
+
+    def test_busca_por_marca_abre_ficha(self):
+        self.pg.goto(self.base + "index.html")
+        self.pg.locator("#busca").fill("Ozempic")
+        link = self.pg.locator("#lista #semaglutida h3 a")
+        link.wait_for(state="visible")
+        link.click()
+        self.pg.locator("#conteudo .conteudo-ficha").wait_for(state="visible")
+        self.assertIn("Semaglutida", self.pg.locator("#conteudo").inner_text())
+
+    def test_busca_destaca_marca_e_grafia_aproximada(self):
+        self.pg.goto(self.base + "index.html")
+        campo = self.pg.locator("#busca")
+        campo.fill("Ozempic")
+        self.assertIn("nome comercial pesquisado: ozempic", self.pg.locator("#lista #semaglutida").inner_text().lower())
+        self.assertIn("marca: ozempic", self.pg.locator("#sug-catalogo").inner_text().lower())
+        campo.fill("ozempik")
+        self.assertIn("possível nome comercial: ozempic", self.pg.locator("#lista #semaglutida").inner_text().lower())
+        self.assertIn("grafia semelhante", self.pg.locator("#lista #semaglutida").inner_text())
+        campo.fill("semaglutda")
+        self.assertIn("grafia semelhante", self.pg.locator("#lista #semaglutida").inner_text())
+        self.pg.goto(self.base + "buscar.html?q=Ozempic")
+        item = self.pg.locator("#resultados li").filter(has=self.pg.get_by_role("link", name="Semaglutida", exact=True)).first
+        self.assertIn("nome comercial pesquisado: ozempic", item.inner_text().lower())
+
+    def test_conversor_usa_potencia_informada(self):
+        self.pg.goto(self.base + "calculadora.html#conv")
+        self.pg.locator("#conv-pot").fill("20")
+        self.pg.locator("#conv-val").fill("100")
+        self.assertEqual("5 mg", self.pg.locator("#conv-big").inner_text())
+        self.pg.locator("#conv-d-mg").click()
+        self.pg.locator("#conv-val").fill("2.5")
+        self.assertEqual("50 UI", self.pg.locator("#conv-big").inner_text())
+        self.pg.locator("#conv-pot").fill("0")
+        self.assertTrue(self.pg.locator("#conv-saida").is_hidden())
+
+    def test_backup_e_restauracao_com_dados_ficticios(self):
+        dados = {
+            "itens": [{"id": "teste-protocolo", "nome": "Exemplo fictício", "dose": 1, "unid": "mg"}],
+            "medidas": [{"id": "teste-medida", "indicador": "peso", "valor": 70, "unidade": "kg", "data": "2026-01-02"}],
+        }
+        self.pg.evaluate("""dados => {
+            localStorage.setItem('meus_protocolos_v1', JSON.stringify(dados.itens));
+            localStorage.setItem('meus_protocolos_evolucao_v1', JSON.stringify(dados.medidas));
+        }""", dados)
+        self.pg.goto(self.base + "meus-protocolos.html")
+        with self.pg.expect_download() as download:
+            self.pg.locator("#exportar").click()
+        copia = json.loads(pathlib.Path(download.value.path()).read_text(encoding="utf-8"))
+        self.assertEqual("teste-protocolo", copia["itens"][0]["id"])
+        self.assertEqual("teste-medida", copia["medidas"][0]["id"])
+        self.pg.evaluate("""() => {
+            localStorage.removeItem('meus_protocolos_v1');
+            localStorage.removeItem('meus_protocolos_evolucao_v1');
+        }""")
+        self.pg.reload()
+        arquivo = self.pg.locator("#importar")
+        self.assertEqual(0, arquivo.evaluate("(el) => el.tabIndex"))
+        arquivo.focus()
+        self.assertTrue(arquivo.evaluate("(el) => document.activeElement === el"))
+        arquivo.set_input_files({"name": "backup.json", "mimeType": "application/json",
+                                 "buffer": json.dumps(copia).encode("utf-8")})
+        self.pg.wait_for_function("document.querySelector('#msg-imp').textContent.includes('1 protocolo(s) importado(s)')")
+        restaurado = self.pg.evaluate("""() => ({
+            itens: JSON.parse(localStorage.getItem('meus_protocolos_v1')),
+            medidas: JSON.parse(localStorage.getItem('meus_protocolos_evolucao_v1'))
+        })""")
+        self.assertEqual("teste-protocolo", restaurado["itens"][0]["id"])
+        self.assertEqual("teste-medida", restaurado["medidas"][0]["id"])
+
+    def test_backup_protegido_restaura_com_senha_e_rejeita_senha_errada(self):
+        self.pg.evaluate("""() => {
+            localStorage.setItem('meus_protocolos_v1', JSON.stringify([{id:'teste', nome:'Exemplo privado'}]));
+            localStorage.setItem('meus_protocolos_evolucao_v1', JSON.stringify([{id:'medida', indicador:'peso', valor:70, unidade:'kg', data:'2026-01-02'}]));
+        }""")
+        self.pg.goto(self.base + "meus-protocolos.html")
+        self.pg.locator("#exportar-protegida").click()
+        self.pg.locator("#senha-backup").fill("curta")
+        self.pg.locator("#senha-backup-confirmacao").fill("curta")
+        self.pg.locator("#form-senha-backup button[type=submit]").click()
+        self.assertIn("8 caracteres", self.pg.locator("#senha-backup-erro").inner_text())
+        self.pg.locator("#senha-backup").fill("senha de teste segura")
+        self.pg.locator("#senha-backup-confirmacao").fill("senha de teste segura")
+        with self.pg.expect_download() as download:
+            self.pg.locator("#form-senha-backup button[type=submit]").click()
+        conteudo = pathlib.Path(download.value.path()).read_text(encoding="utf-8")
+        self.assertNotIn("Exemplo privado", conteudo)
+        copia = json.loads(conteudo)
+        self.assertEqual("guiapeptideos-backup-criptografado", copia["formato"])
+        self.pg.evaluate("""() => {
+            localStorage.removeItem('meus_protocolos_v1');
+            localStorage.removeItem('meus_protocolos_evolucao_v1');
+        }""")
+        self.pg.reload()
+        arquivo = {"name": "backup.json", "mimeType": "application/json", "buffer": conteudo.encode("utf-8")}
+        for senha in ("errada", "senha de teste segura"):
+            self.pg.locator("#importar").set_input_files(arquivo)
+            self.pg.locator("#senha-backup").fill(senha)
+            self.pg.locator("#form-senha-backup button[type=submit]").click()
+            if senha == "errada":
+                self.pg.wait_for_function("document.querySelector('#msg-imp').textContent.includes('Não foi possível abrir')")
+                self.assertIsNone(self.pg.evaluate("localStorage.getItem('meus_protocolos_v1')"))
+            else:
+                self.pg.wait_for_function("document.querySelector('#msg-imp').textContent.includes('1 protocolo(s) importado(s)')")
+        self.assertEqual("Exemplo privado", self.pg.evaluate("JSON.parse(localStorage.getItem('meus_protocolos_v1'))[0].nome"))
+        self.assertEqual(70, self.pg.evaluate("JSON.parse(localStorage.getItem('meus_protocolos_evolucao_v1'))[0].valor"))
+        copia["dados"] = ("A" if copia["dados"][0] != "A" else "B") + copia["dados"][1:]
+        self.pg.locator("#importar").set_input_files({
+            "name": "backup.json", "mimeType": "application/json", "buffer": json.dumps(copia).encode("utf-8"),
+        })
+        self.pg.locator("#senha-backup").fill("senha de teste segura")
+        self.pg.locator("#form-senha-backup button[type=submit]").click()
+        self.pg.wait_for_function("document.querySelector('#msg-imp').textContent.includes('Não foi possível abrir')")
+        self.assertEqual("Exemplo privado", self.pg.evaluate("JSON.parse(localStorage.getItem('meus_protocolos_v1'))[0].nome"))
+
+    def test_copia_bruta_preserva_dados_corrompidos_sem_alterar_armazenamento(self):
+        self.pg.on("dialog", lambda dialogo: dialogo.dismiss())
+        self.pg.evaluate("""() => {
+            localStorage.setItem('meus_protocolos_v1', '{invalido');
+            localStorage.setItem('meus_protocolos_evolucao_v1', '[dados-incompletos');
+        }""")
+        self.pg.goto(self.base + "meus-protocolos.html")
+        self.pg.locator("#exportar-bruto").locator("..").locator("summary").click()
+        with self.pg.expect_download() as download:
+            self.pg.locator("#exportar-bruto").click()
+        copia = json.loads(pathlib.Path(download.value.path()).read_text(encoding="utf-8"))
+        self.assertEqual("guiapeptideos-resgate-bruto", copia["formato"])
+        self.assertEqual("{invalido", copia["protocolos"])
+        self.assertEqual("[dados-incompletos", copia["medidas"])
+        self.assertEqual("{invalido", self.pg.evaluate("localStorage.getItem('meus_protocolos_v1')"))
+        self.assertIn("sem criptografia", self.pg.locator("#msg-imp").inner_text())
+
+    def test_importacao_rejeita_medida_invalida_e_preserva_registros(self):
+        atuais = [{"id": "existente", "nome": "Exemplo fictício"}]
+        self.pg.evaluate("(dados) => localStorage.setItem('meus_protocolos_v1', JSON.stringify(dados))", atuais)
+        self.pg.goto(self.base + "meus-protocolos.html")
+        for copia in (
+            {"versao": 2, "itens": [{"id": "novo", "nome": "Outro"}], "medidas": [{"id": "m", "valor": 5}]},
+            {"versao": 2, "itens": [], "medidas": [{"id": "m", "indicador": "peso", "valor": None, "unidade": "kg", "data": "2026-01-02"}]},
+            {"versao": 99, "itens": [{"id": "novo", "nome": "Outro"}], "medidas": []},
+        ):
+            self.pg.locator("#importar").set_input_files({
+                "name": "backup.json", "mimeType": "application/json",
+                "buffer": json.dumps(copia).encode("utf-8"),
+            })
+            self.pg.wait_for_function("document.querySelector('#importar').value === ''")
+            self.pg.wait_for_function("document.querySelector('#msg-imp').textContent.includes('Arquivo inválido')")
+            self.assertEqual(atuais, self.pg.evaluate("JSON.parse(localStorage.getItem('meus_protocolos_v1'))"))
+        self.pg.locator("#importar").set_input_files({
+            "name": "backup.json", "mimeType": "application/json", "buffer": b"{invalido",
+        })
+        self.pg.wait_for_function("document.querySelector('#importar').value === ''")
+        self.assertIn("Arquivo inválido", self.pg.locator("#msg-imp").inner_text())
+        self.assertEqual(atuais, self.pg.evaluate("JSON.parse(localStorage.getItem('meus_protocolos_v1'))"))
+
+    def test_importacao_nao_substitui_registros_com_mesmo_id(self):
+        atuais = [{"id": "existente", "nome": "Original"}]
+        self.pg.evaluate("(dados) => localStorage.setItem('meus_protocolos_v1', JSON.stringify(dados))", atuais)
+        self.pg.goto(self.base + "meus-protocolos.html")
+        copia = {"versao": 2, "itens": [{"id": "existente", "nome": "Alterado"}, {"id": "novo", "nome": "Novo"}], "medidas": []}
+        self.pg.locator("#importar").set_input_files({
+            "name": "backup.json", "mimeType": "application/json",
+            "buffer": json.dumps(copia).encode("utf-8"),
+        })
+        self.pg.wait_for_function("document.querySelector('#msg-imp').textContent.includes('1 protocolo(s) importado(s)')")
+        self.assertIn("identificador repetido não substituído", self.pg.locator("#msg-imp").inner_text())
+        dados = self.pg.evaluate("JSON.parse(localStorage.getItem('meus_protocolos_v1'))")
+        self.assertEqual(["Original", "Novo"], [x["nome"] for x in dados])
+
+    def test_dados_locais_corrompidos_nao_sao_sobrescritos_ou_exportados_vazios(self):
+        self.pg.on("dialog", lambda dialogo: dialogo.dismiss())
+        self.pg.evaluate("localStorage.setItem('meus_protocolos_v1', '{invalido')")
+        self.pg.goto(self.base + "meus-protocolos.html")
+        self.pg.locator("#exportar").click()
+        self.assertIn("Não foi possível gerar", self.pg.locator("#msg-imp").inner_text())
+        self.pg.locator("#importar").set_input_files({
+            "name": "backup.json", "mimeType": "application/json",
+            "buffer": json.dumps({"versao": 2, "itens": [{"nome": "Novo"}], "medidas": []}).encode("utf-8"),
+        })
+        self.pg.wait_for_function("document.querySelector('#msg-imp').textContent.includes('Importação cancelada')")
+        self.assertEqual("{invalido", self.pg.evaluate("localStorage.getItem('meus_protocolos_v1')"))
+
+    def test_medicoes_corrompidas_bloqueiam_backup_e_importacao(self):
+        self.pg.on("dialog", lambda dialogo: dialogo.dismiss())
+        self.pg.evaluate("""() => {
+            localStorage.setItem('meus_protocolos_v1', JSON.stringify([{id:'original', nome:'Original'}]));
+            localStorage.setItem('meus_protocolos_evolucao_v1', '{invalido');
+        }""")
+        self.pg.goto(self.base + "meus-protocolos.html")
+        self.pg.locator("#exportar").click()
+        self.assertIn("Não foi possível gerar", self.pg.locator("#msg-imp").inner_text())
+        self.pg.locator("#importar").set_input_files({
+            "name": "backup.json", "mimeType": "application/json",
+            "buffer": json.dumps({"versao": 2, "itens": [{"nome": "Novo"}], "medidas": []}).encode("utf-8"),
+        })
+        self.pg.wait_for_function("document.querySelector('#msg-imp').textContent.includes('Importação cancelada')")
+        self.assertEqual("{invalido", self.pg.evaluate("localStorage.getItem('meus_protocolos_evolucao_v1')"))
+        self.assertEqual("Original", self.pg.evaluate("JSON.parse(localStorage.getItem('meus_protocolos_v1'))[0].nome"))
+
+    def test_ficha_exibe_estado_das_fontes_e_dados_anteriores(self):
+        dados = {"quando": 1795690800000, "ensaios": 10, "recrutando": 1,
+                "artigosAno": 4, "revisoesAno": 1, "bula": None, "alertas": None,
+                "fontesStatus": {
+                    "clinicalTrials": {"status": "parcial", "tentadoEm": "2026-11-26T12:00:00Z",
+                                       "ultimaConsultaCompletaEm": "2026-11-17T12:00:00Z"},
+                    "pubmed": {"status": "ok", "tentadoEm": "2026-11-26T12:00:00Z",
+                               "ultimaConsultaCompletaEm": "2026-11-26T12:00:00Z"},
+                    "fda": {"status": "falha", "tentadoEm": "2026-11-26T12:00:00Z",
+                            "ultimaConsultaCompletaEm": None},
+                }}
+        def responder(rota):
+            resposta = rota.fetch()
+            pagina, substituicoes = re.subn(
+                r'<script type="application/json" id="dados-live-ficha">.*?</script>',
+                lambda _: html_dados_embutidos("semaglutida", dados).strip(),
+                resposta.text(), count=1,
+            )
+            if substituicoes != 1:
+                raise AssertionError("Ficha estática sem dados incorporados; execute o build")
+            rota.fulfill(response=resposta, body=pagina)
+        self.ctx.route("**/fichas/semaglutida.html", responder)
+        self.pg.goto(self.base + "fichas/semaglutida.html")
+        self.pg.wait_for_function("document.querySelector('#resumo-auto').textContent.includes('Consulta parcial')")
+        resumo = self.pg.locator("#resumo-auto").text_content()
+        self.assertIn("Alguns dados podem ser de consultas anteriores", resumo)
+        self.assertIn("17/11/2026", resumo)
+        self.assertIn("Consulta concluída", resumo)
+        risco = self.pg.locator("#riscos-auto").text_content()
+        self.assertIn("Consulta falhou", risco)
+        self.assertIn("Nenhum rótulo FDA está disponível", risco)
+        self.assertNotIn("Nenhum rótulo FDA foi localizado", risco)
+        self.assertIn("Consulta falhou", self.pg.locator("#status-regulatorio").text_content())
+        self.assertIn("Estado da consulta não registrado", self.pg.locator("#status-regulatorio").text_content())
+        self.assertIn("Estado da consulta não registrado", self.pg.evaluate("estadoColeta({}, 'fda')"))
+
+    def test_ficha_estatica_usa_dados_embutidos_e_dinamica_compartilha_snapshot(self):
+        self.ctx.add_init_script("""(() => {
+            const original = window.fetch;
+            window.requisicoesSnapshot = 0;
+            window.fetch = (...args) => {
+                if (typeof args[0] === 'string' && args[0] === 'dados/live-data.json') {
+                    window.requisicoesSnapshot++;
+                    return new Promise(resolve => setTimeout(resolve, 300)).then(() => original(...args));
+                }
+                return original(...args);
+            };
+        })()""")
+        self.pg.goto(self.base + "fichas/semaglutida.html")
+        self.pg.wait_for_function("document.querySelector('#resumo-auto section') !== null")
+        self.pg.wait_for_function("document.querySelector('.live').textContent !== 'Carregando...'")
+        self.assertEqual(0, self.pg.evaluate("window.requisicoesSnapshot"))
+        self.pg.goto(self.base + "peptideo.html?p=janumet")
+        self.pg.wait_for_function("document.querySelector('#resumo-auto section') !== null")
+        self.pg.wait_for_function("document.querySelector('.live').textContent !== 'Carregando...'")
+        self.assertEqual(1, self.pg.evaluate("window.requisicoesSnapshot"))
+
+    def test_fluxos_principais_cabem_em_tela_pequena(self):
+        self.pg.set_viewport_size({"width": 320, "height": 720})
+        for pagina in ("index.html", "calculadora.html", "meus-protocolos.html",
+                       "interacoes.html", "fichas/semaglutida.html"):
+            with self.subTest(pagina=pagina):
+                self.pg.goto(self.base + pagina)
+                self.assertEqual(0, self.pg.evaluate("document.documentElement.scrollWidth - innerWidth"))
+                for papel in ("button", "link", "textbox", "combobox"):
+                    self.assertEqual(0, self.pg.get_by_role(papel, name="", exact=True).count(),
+                                     f"{pagina}: {papel} sem nome acessível")
+
+    def test_politica_de_conteudo_bloqueia_objeto_base_e_formulario_externos(self):
+        self.ctx.route("https://example.invalid/**", lambda rota: rota.abort())
+        self.pg.goto(self.base + "index.html")
+        self.pg.evaluate("""() => {
+            window.violacoesTeste = [];
+            document.addEventListener('securitypolicyviolation', e => window.violacoesTeste.push(e.effectiveDirective));
+            const base = document.createElement('base');
+            base.href = 'https://example.invalid/';
+            document.head.prepend(base);
+            const objeto = document.createElement('object');
+            objeto.data = 'data:text/html,teste';
+            document.body.append(objeto);
+            const form = document.createElement('form');
+            form.action = 'https://example.invalid/';
+            document.body.append(form);
+            form.submit();
+        }""")
+        self.pg.wait_for_function("""() =>
+            ['base-uri', 'object-src', 'form-action'].every(x => window.violacoesTeste.includes(x))""")
+        self.assertTrue(self.pg.evaluate("document.baseURI.startsWith(location.origin)"))
+
+    def test_falha_de_notificacao_nao_marca_lembrete_como_enviado(self):
+        self.ctx.add_init_script("""(() => {
+            window.Notification = class {
+                static permission = "granted";
+                constructor() { throw new Error("falha simulada"); }
+            };
+            navigator.serviceWorker.getRegistration = async () => undefined;
+        })()""")
+        self.pg.evaluate("""() => {
+            const d = new Date();
+            const data = `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
+            const hora = `${String(d.getHours()).padStart(2,'0')}:${String(d.getMinutes()).padStart(2,'0')}`;
+            localStorage.setItem('notif_ativas_v1', '1');
+            localStorage.setItem('meus_protocolos_v1', JSON.stringify([{id:'teste', nome:'Exemplo', status:'ativo',
+                inicio:data, freq:'Diária', hora, diasSemana:[0,1,2,3,4,5,6]}]));
+        }""")
+        self.pg.goto(self.base + "meus-protocolos.html")
+        self.pg.wait_for_function("document.querySelector('#notif-msg')?.textContent.includes('Não foi possível')")
+        self.assertIsNone(self.pg.evaluate("localStorage.getItem('notif_enviadas_v1')"))
+        self.assertIn("não é garantida", self.pg.locator("#notif-painel").inner_text())
+
+    def test_notificacao_bem_sucedida_e_registrada_sem_duplicar(self):
+        self.ctx.add_init_script("""(() => {
+            window.notificacoesTeste = 0;
+            window.Notification = class {
+                static permission = "granted";
+                constructor() { window.notificacoesTeste++; }
+            };
+            navigator.serviceWorker.getRegistration = async () => undefined;
+        })()""")
+        self.pg.evaluate("""() => {
+            const d = new Date();
+            const data = `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
+            const hora = `${String(d.getHours()).padStart(2,'0')}:${String(d.getMinutes()).padStart(2,'0')}`;
+            localStorage.setItem('notif_ativas_v1', '1');
+            localStorage.setItem('meus_protocolos_v1', JSON.stringify([{id:'teste', nome:'Exemplo', status:'ativo',
+                inicio:data, freq:'Diária', hora, diasSemana:[0,1,2,3,4,5,6]}]));
+        }""")
+        self.pg.goto(self.base + "meus-protocolos.html")
+        self.pg.wait_for_function("JSON.parse(localStorage.getItem('notif_enviadas_v1') || '[]').length === 1")
+        self.pg.evaluate("verificarNotificacoes()")
+        self.assertEqual(1, self.pg.evaluate("window.notificacoesTeste"))
+
+    def test_alertas_de_protocolos_nao_afirmam_ausencia_de_aprovacao(self):
+        self.pg.evaluate("""() => localStorage.setItem('meus_protocolos_v1', JSON.stringify([
+            {id:'a', nome:'Antigo', slug:'item-removido', status:'ativo'},
+            {id:'b', nome:'Antigo', slug:'item-removido', status:'ativo'}
+        ]))""")
+        self.pg.goto(self.base + "meus-protocolos.html")
+        painel = self.pg.locator("#alertas-prot")
+        self.assertIn("ausência de alerta não significa segurança", painel.inner_text())
+        self.assertIn("Antigo", painel.inner_text())
+        resultado = self.pg.evaluate("""() => {
+            const p = PEPTIDES.find(x => x.fase !== 'Aprovado');
+            return alertas([{id: 'teste', slug: slug(p.nome), nome: p.nome}]).join('');
+        }""")
+        self.assertIn("Situação regulatória a confirmar", resultado)
+        self.assertNotIn("Itens sem aprovação como medicamento", resultado)
+        self.pg.evaluate("""() => {
+            localStorage.setItem('meus_protocolos_v1', JSON.stringify([{id:'a', nome:'Item não catalogado', status:'ativo'}]));
+            desenhar();
+        }""")
+        self.assertIn("Nenhum alerta identificado", painel.inner_text())
+        self.assertIn("ausência de alerta não significa segurança", painel.inner_text())
+
+    def test_ficha_distingue_ausencia_de_falha_na_fonte(self):
+        self.ctx.route("**/dados/bulas/index.json", lambda rota: rota.fulfill(json=[]))
+        self.ctx.route("**/dados/estudos/index.json", lambda rota: rota.fulfill(status=503, body="erro"))
+        self.ctx.route("**/dados/alvos-bio/index.json", lambda rota: rota.fulfill(json={"invalido": True}))
+        self.pg.goto(self.base + "fichas/semaglutida.html")
+        self.pg.locator("#bula-oficial .fonte-status").wait_for()
+        self.pg.locator("#estudos-dose .fonte-status").wait_for()
+        self.pg.locator("#alvos-bio .fonte-status").wait_for()
+        self.assertIn("Nenhum registro disponível no acervo", self.pg.locator("#bula-oficial").inner_text())
+        for seletor in ("#estudos-dose", "#alvos-bio"):
+            self.assertIn("Não foi possível carregar", self.pg.locator(seletor).inner_text())
+
+    def test_ficha_mostra_situacao_real_da_revisao(self):
+        self.pg.goto(self.base + "fichas/semaglutida.html")
+        self.assertIn("Conteúdo informativo. Consulte as fontes apresentadas nesta ficha", self.pg.locator("#pep-topo .revisao").inner_text())
+        self.assertNotIn("Conteúdo atualizado em", self.pg.locator("#pep-topo").inner_text())
+        self.assertIn("26/11/2026", self.pg.evaluate("datasFonte({data: '2026-11-26'})"))
+        self.assertIn("data da consulta não informada", self.pg.evaluate("datasFonte({})"))
+        marco = self.pg.evaluate("""() => {
+            APROVACOES_AUTO['teste-marco'] = {
+                fdaVerificadoEm: '2026-11-26',
+                estudos: {foco: {inicio1: '2025-01-01'}}
+            };
+            const resultado = marcosOficiais('teste-marco')[0];
+            delete APROVACOES_AUTO['teste-marco'];
+            return resultado;
+        }""")
+        self.assertEqual("ClinicalTrials.gov", marco["fonte"])
+        self.assertNotIn("atualizado", marco)
+
+        self.ctx.route("**/dados/revisoes.js", lambda rota: rota.fulfill(
+            content_type="application/javascript",
+            body='const REVISOES = {"semaglutida": {"por": "Profissional de teste", "data": "2026-11-20"}};'
+        ))
+        self.pg.reload()
+        self.assertIn("Profissional de teste", self.pg.locator("#pep-topo .revisao").inner_text())
+        self.assertIn("20/11/2026", self.pg.locator("#pep-topo .revisao").inner_text())
+        self.ctx.unroute("**/dados/revisoes.js")
+        self.ctx.route("**/dados/revisoes.js", lambda rota: rota.fulfill(status=503, body="erro"))
+        self.pg.reload()
+        self.assertIn("Não foi possível verificar", self.pg.locator("#pep-topo .revisao").inner_text())
+
+    def test_associacao_identifica_as_fontes_de_origem(self):
+        self.pg.goto(self.base + "peptideo.html?p=janumet")
+        self.assertIn("Associação automática: Anvisa e FDA", self.pg.locator("#pep-topo").inner_text())
+        self.assertIn("Explorar alvos e cuidados", self.pg.locator("#associacao").inner_text())
+
+    def test_revisao_anterior_nao_esconde_sinais_pendentes(self):
+        self.ctx.route("**/dados/revisoes.js", lambda rota: rota.fulfill(
+            content_type="application/javascript",
+            body='const REVISOES = {"semaglutida": {"por": "Profissional de teste", "data": "2026-11-20"}};'
+        ))
+        self.ctx.route("**/dados/revisao-pendente.js", lambda rota: rota.fulfill(
+            content_type="application/javascript",
+            body='const REVISAO_PENDENTE = {"semaglutida": [{"data": "2026-11-26", "tipo": "seguranca", "texto": "Sinal de teste"}]};'
+        ))
+        self.pg.goto(self.base + "fichas/semaglutida.html")
+        self.assertIn("Há sinais automáticos pendentes de revisão", self.pg.locator("#pep-topo").inner_text())
+        self.ctx.unroute("**/dados/revisao-pendente.js")
+        self.ctx.route("**/dados/revisao-pendente.js", lambda rota: rota.fulfill(status=503, body="erro"))
+        self.pg.reload()
+        self.assertIn("Não foi possível verificar se há sinais pendentes", self.pg.locator("#pep-topo").inner_text())
+
+    def test_fila_de_revisao_filtra_por_nome_e_tipo(self):
+        self.ctx.route("**/dados/revisao-pendente.js", lambda rota: rota.fulfill(
+            content_type="application/javascript",
+            body='const REVISAO_PENDENTE = {'
+                 '"semaglutida": [{"data": "2026-11-26", "tipo": "seguranca", "texto": "Sinal de teste"}],'
+                 '"tirzepatida": [{"data": "2026-11-26", "tipo": "estudos", "texto": "Estudo de teste"}],'
+                 '"janumet": [{"data": "2026-11-26", "tipo": "seguranca", "texto": "Sinal de teste"}]};'
+        ))
+        self.pg.goto(self.base + "revisao.html")
+        self.assertIn("3 de 3", self.pg.locator("#contagem-revisao").inner_text())
+        self.pg.get_by_label("Tipo de sinal").select_option("seguranca")
+        self.assertIn("2 de 3", self.pg.locator("#contagem-revisao").inner_text())
+        self.assertIn("Semaglutida", self.pg.locator("#lista-revisao").inner_text())
+        self.assertEqual("peptideo.html?p=janumet", self.pg.get_by_role("link", name="Janumet").get_attribute("href"))
+        self.pg.get_by_label("Buscar ficha").fill("tirzep")
+        self.assertIn("Nenhuma ficha encontrada", self.pg.locator("#lista-revisao").inner_text())
+        self.pg.get_by_label("Tipo de sinal").select_option("")
+        self.assertIn("Tirzepatida", self.pg.locator("#lista-revisao").inner_text())
+
+    def test_historico_distingue_consultas_sem_resposta_e_falha_de_carregamento(self):
+        self.ctx.route("**/dados/live-data.json", lambda rota: rota.fulfill(json={
+            "geradoEm": "2026-11-26T19:52:36Z",
+            "execucoes": [{"concluidaEm": "2026-11-26T19:52:36Z", "status": "concluida_com_falhas",
+                            "consultasSemResposta": 55}],
+        }))
+        self.pg.goto(self.base + "revisao.html")
+        self.pg.locator("#log-coletas li").wait_for()
+        self.assertIn("teve consultas sem resposta", self.pg.locator("#status-coleta").inner_text())
+        self.assertIn("55 consultas sem resposta", self.pg.locator("#log-coletas").inner_text())
+        self.assertIn("pode não aparecer aqui", self.pg.locator("main").inner_text())
+
+        self.ctx.unroute("**/dados/live-data.json")
+        self.ctx.route("**/dados/live-data.json", lambda rota: rota.fulfill(status=503, body="erro"))
+        self.pg.reload()
+        self.pg.wait_for_function("document.querySelector('#status-coleta').textContent.includes('Não foi possível carregar')")
+        self.assertEqual("", self.pg.locator("#log-coletas").inner_text())
+        self.assertIn("Não foi possível carregar", self.pg.locator("#qualidade-contagem").inner_text())
+        self.assertTrue(self.pg.locator("#qualidade-fonte").is_disabled())
+
+    def test_painel_de_fontes_filtra_coletas_incompletas_e_antigas(self):
+        agora = datetime.now(timezone.utc)
+        antiga = (agora - timedelta(days=10)).isoformat()
+        recente = (agora - timedelta(days=1)).isoformat()
+        self.ctx.route("**/dados/live-data.json", lambda rota: rota.fulfill(json={
+            "geradoEm": agora.isoformat(),
+            "itens": {
+                "semaglutida": {"fontesStatus": {
+                    "fda": {"status": "parcial", "ultimaConsultaCompletaEm": antiga},
+                    "pubmed": {"status": "ok", "ultimaConsultaCompletaEm": recente},
+                }},
+                "tirzepatida": {"fontesStatus": {"fda": {"status": "falha"}}},
+            },
+        }))
+        self.pg.goto(self.base + "revisao.html")
+        self.pg.locator("#qualidade-fonte").select_option("fda")
+        self.pg.locator("#qualidade-situacao").select_option("incompleta")
+        self.assertIn("2 de 2", self.pg.locator("#qualidade-contagem").inner_text())
+        self.assertIn("Consulta parcial", self.pg.locator("#qualidade-lista").inner_text())
+        self.assertIn("Consulta falhou", self.pg.locator("#qualidade-lista").inner_text())
+        self.pg.locator("#qualidade-situacao").select_option("desatualizada")
+        self.assertIn("1 de 1", self.pg.locator("#qualidade-contagem").inner_text())
+        self.assertIn("Semaglutida", self.pg.locator("#qualidade-lista").inner_text())
+        self.pg.locator("#qualidade-situacao").select_option("desconhecida")
+        self.assertIn("Tirzepatida", self.pg.locator("#qualidade-lista").inner_text())
+        self.pg.locator("#qualidade-busca").fill("não encontrada")
+        self.assertIn("Nenhuma consulta encontrada", self.pg.locator("#qualidade-lista").inner_text())
+
+    def test_link_de_apoio_no_cabecalho_e_rodape(self):
+        for pagina in ("index.html", "corpo.html"):
+            self.pg.goto(self.base + pagina)
+            link = self.pg.locator("#rodape .apoio-link")
+            self.assertEqual("https://livepix.gg/guiapeptideos", link.get_attribute("href"))
+            self.assertEqual("_blank", link.get_attribute("target"))
+            self.assertIn("voluntária", self.pg.locator("#rodape .apoio-guia").inner_text())
+            cabecalho = self.pg.locator("#topo .apoio-topo")
+            self.assertEqual(link.get_attribute("href"), cabecalho.get_attribute("href"))
+            self.assertEqual("_blank", cabecalho.get_attribute("target"))
+            self.assertIn("noopener", cabecalho.get_attribute("rel"))
+
+    def test_acoes_do_cabecalho_nao_cobrem_logo_ou_titulo(self):
+        for largura in (320, 390, 760, 800, 959, 960, 1280):
+            with self.subTest(largura=largura):
+                self.pg.set_viewport_size({"width": largura, "height": 800})
+                self.pg.goto(self.base + "index.html")
+                self.pg.locator("#instalar-app").evaluate("(el) => el.hidden = false")
+                seletores = (
+                    "#instalar-app", ".apoio-topo", "#idioma-sel", "#tema",
+                    ".logo-marca", "#topo h1",
+                )
+                caixas = []
+                for seletor in seletores:
+                    caixa = self.pg.locator(seletor).bounding_box()
+                    self.assertIsNotNone(caixa, seletor)
+                    self.assertGreaterEqual(caixa["x"], 0, seletor)
+                    self.assertLessEqual(caixa["x"] + caixa["width"], largura, seletor)
+                    caixas.append(caixa)
+                for i, a in enumerate(caixas):
+                    for j in range(i + 1, len(caixas)):
+                        b = caixas[j]
+                        sobrepoem = (
+                            a["x"] < b["x"] + b["width"]
+                            and b["x"] < a["x"] + a["width"]
+                            and a["y"] < b["y"] + b["height"]
+                            and b["y"] < a["y"] + a["height"]
+                        )
+                        self.assertFalse(sobrepoem, f"{seletores[i]} e {seletores[j]}")
+
+    def test_convite_de_apoio_uma_vez_por_visita(self):
+        self.pg.evaluate("sessionStorage.removeItem('apoio_exibido_v1')")
+        self.pg.goto(self.base + "index.html")
+        convite = self.pg.locator("#apoio-dialogo")
+        convite.wait_for(state="visible", timeout=6000)
+        self.assertIn("custos", convite.inner_text())
+        self.assertIn("voluntária", convite.inner_text())
+        link = convite.locator("a")
+        self.assertEqual("https://livepix.gg/guiapeptideos", link.get_attribute("href"))
+        self.assertEqual("_blank", link.get_attribute("target"))
+        self.assertIn("noopener", link.get_attribute("rel"))
+        self.ctx.route("https://livepix.gg/**", lambda rota: rota.fulfill(status=200, body="LivePix"))
+        with self.pg.expect_popup() as nova_janela:
+            link.click()
+        destino = nova_janela.value
+        destino.wait_for_load_state()
+        self.assertEqual("https://livepix.gg/guiapeptideos", destino.url)
+        destino.close()
+        self.pg.goto(self.base + "corpo.html")
+        self.pg.wait_for_timeout(3000)
+        self.assertEqual(0, self.pg.locator("#apoio-dialogo").count())
+        nova_aba = self.ctx.new_page()
+        nova_aba.goto(self.base + "index.html")
+        nova_aba.locator("#apoio-dialogo").wait_for(state="visible", timeout=6000)
+        self.assertTrue(nova_aba.locator("#apoio-dialogo button").evaluate("(el) => document.activeElement === el"))
+        nova_aba.keyboard.press("Escape")
+        nova_aba.locator("#apoio-dialogo").wait_for(state="detached")
+        self.assertEqual(0, nova_aba.locator("#apoio-dialogo").count())
+        nova_aba.close()
+
+    def test_convite_aguarda_boas_vindas_e_consentimento(self):
+        self.pg.evaluate("""() => {
+            sessionStorage.removeItem('apoio_exibido_v1');
+            localStorage.removeItem('onb_v1');
+            localStorage.removeItem('consent-ads');
+        }""")
+        self.pg.goto(self.base + "index.html")
+        self.pg.locator("#onb").wait_for(state="visible")
+        self.pg.wait_for_timeout(3000)
+        self.assertEqual(0, self.pg.locator("#apoio-dialogo").count())
+        self.pg.locator("#onb-pular").click()
+        self.assertEqual(0, self.pg.locator("#apoio-dialogo").count())
+        self.pg.locator("#c-nao").click()
+        self.pg.locator("#apoio-dialogo").wait_for(state="visible", timeout=3000)
+        self.pg.locator("#apoio-dialogo button").click()
+        self.assertEqual(0, self.pg.locator("#apoio-dialogo").count())
+
+
+if __name__ == "__main__":
+    unittest.main()

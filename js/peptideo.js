@@ -33,7 +33,7 @@ function htmlAssociacao(p) {
     <p>${tr("Este nome comercial reúne mais de um ativo no mesmo produto. Os efeitos, os efeitos colaterais e os riscos de cada ativo somam-se, e as interações entre eles também importam.")}</p>
     <div class="assoc-grade">${ativos.map(cartao).join("")}</div>
     ${p.outrosAtivos && p.outrosAtivos.length ? `<p><small>${tr("Sem ficha neste guia")}: ${esc(p.outrosAtivos.join(", "))}.</small></p>` : ""}
-    <p class="acoes"><a class="btn" href="interacoes.html">${tr("Checar interações")}</a> <a class="btn" href="https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=${q}" target="_blank" rel="noopener">DailyMed</a> <a class="btn" href="https://consultas.anvisa.gov.br/#/medicamentos/" target="_blank" rel="noopener">Anvisa</a></p>
+    <p class="acoes"><a class="btn" href="interacoes.html">${tr("Explorar alvos e cuidados")}</a> <a class="btn" href="https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=${q}" target="_blank" rel="noopener">DailyMed</a> <a class="btn" href="https://consultas.anvisa.gov.br/#/medicamentos/" target="_blank" rel="noopener">Anvisa</a></p>
     <p><small>${tr("Composição segundo Anvisa e FDA; varia por país e apresentação. Confira a bula.")}</small></p></section>`;
 }
 function htmlMarcas(p) {
@@ -49,20 +49,27 @@ function htmlOficiais(p) {
   const q = encodeURIComponent(termoEn(p.nome).replace(/\s*\(.*\)/, ""));
   const a = (u, t) => `<li><a href="${u}" target="_blank" rel="noopener">${t}</a></li>`;
   return `<section class="boas oficiais"><h2>Conferir nas fontes oficiais</h2>
-    <p>Este texto é educativo e resumido. O quadro de situação acima é atualizado semanalmente a partir de bases públicas, mas a cobertura e o nível de detalhe variam por órgão. Confirme o produto e a indicação diretamente nas fontes:</p>
+    <p>Este texto é educativo e resumido. As consultas automáticas são programadas semanalmente, mas podem falhar ou ser parciais. Confira a data e o estado de cada fonte no quadro acima e confirme o produto e a indicação diretamente nas fontes:</p>
     <ul class="explore">${a(`https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=BasicSearch.process&searchTerm=${q}`, "FDA (EUA): Drugs@FDA")}${a(`https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=${q}`, "DailyMed: bulas dos EUA")}${a(`https://www.ema.europa.eu/en/search?search_api_fulltext=${q}`, "EMA (Europa)")}${a("https://consultas.anvisa.gov.br/#/medicamentos/", "Anvisa (Brasil): consulta de medicamentos")}${a(`https://health-products.canada.ca/api/drug/activeingredient/?ingredientname=${q}&lang=en&type=json`, "Health Canada: Drug Product Database")}${a(`https://clinicaltrials.gov/search?term=${q}`, "ClinicalTrials.gov: estudos em andamento")}${a(`https://pubchem.ncbi.nlm.nih.gov/#query=${q}`, "PubChem: estrutura e dados químicos")}</ul>
     <p><small>As bases consultadas não representam todos os países nem todas as categorias de produtos. Ausência de resultado não comprova ausência de aprovação.</small></p></section>`;
 }
 function htmlRevisaoHumana(p) {
-  const s = slug(p.nome), rev = typeof REVISOES !== "undefined" && REVISOES[s];
-  const linha = rev
+  const s = slug(p.nome), disponivel = typeof REVISOES !== "undefined", rev = disponivel && REVISOES[s];
+  const linha = !disponivel
+    ? `<small class="revisao">Não foi possível verificar a revisão profissional desta ficha.</small>`
+    : rev
     ? `<small class="revisao">✔️ Revisado por ${esc(rev.por)} em ${dataBR(rev.data)}</small>`
+    : `<small class="revisao"><b>Conteúdo informativo.</b> Consulte as fontes apresentadas nesta ficha e converse com um profissional de saúde sobre sua aplicação ao seu caso.</small>`;
+  const sinais = rev && typeof REVISAO_PENDENTE === "undefined"
+    ? `<p><small>Não foi possível verificar se há sinais pendentes de revisão.</small></p>`
+    : rev && (REVISAO_PENDENTE[s] || []).length
+    ? `<p><small>Há sinais automáticos pendentes de revisão; o registro anterior não confirma que eles foram avaliados. <a href="revisao.html">Ver atualizações automáticas</a>.</small></p>`
     : "";
   const auto = typeof AUTO_DADOS !== "undefined" && AUTO_DADOS.includes(s)
     ? `<section class="boas aviso-det"><h2>Dados do ChEMBL</h2><p>Fase, mecanismo e indicações desta ficha vêm do ChEMBL, base de dados pública do EMBL-EBI. Confira a bula e os órgãos reguladores antes de qualquer decisão.</p></section>` : "";
   const dsld = typeof DSLD_DADOS !== "undefined" && DSLD_DADOS.includes(s)
     ? `<section class="boas aviso-det"><h2>${tr("Ficha automática: DSLD (NIH) e Wikipédia")}</h2><p>${tr("Este ativo foi identificado no DSLD, base pública do NIH sobre rótulos de suplementos. O texto de apresentação é adaptado da Wikipédia (licença CC BY-SA 4.0; link nas fontes) e a fase vem do ClinicalTrials.gov. Não há avaliação editorial de benefícios e riscos: confira as fontes e converse com um profissional de saúde.")}</p></section>` : "";
-  return `${linha ? `<p>${linha}</p>` : ""}${auto}${dsld}`;
+  return `<p>${linha}</p>${sinais}${auto}${dsld}`;
 }
 /* Novidades das coletas automáticas em linguagem direta: data, tipo e uma frase curta. Fica depois do conteúdo principal. */
 const ROTULO_SINAL = { aprovacao: "✅ Aprovação", seguranca: "⚠️ Segurança", estudos: "🧪 Estudos", conteudo: "📚 Pesquisa", fase: "🔬 Fase" };
@@ -137,7 +144,7 @@ function abrirBloco(sec) {
 function htmlCitar(p) {
   const raiz = (document.querySelector('meta[name="site-root"]')?.content || location.origin).replace(/\/$/, "");
   const url = `${raiz}/${urlPeptideo(p.nome)}`;
-  const cit = `GUIA DE PEPTÍDEOS, HORMÔNIOS E SUPLEMENTOS. ${p.nome}. Conteúdo atualizado em ${dataBR(DATA_REVISAO)}. Disponível em: ${url}. Acesso em: ${new Date().toLocaleDateString(LOCALE)}.`;
+  const cit = `GUIA DE PEPTÍDEOS, HORMÔNIOS, SUPLEMENTOS E MEDICAMENTOS. ${p.nome}. Disponível em: ${url}. Acesso em: ${new Date().toLocaleDateString(LOCALE)}.`;
   return `<section class="boas citar"><h2>Como citar esta ficha</h2><p><small>${esc(cit)}</small></p><p><small>Este guia é um resumo educativo: em trabalhos acadêmicos, cite também as fontes primárias listadas acima.</small></p></section>`;
 }
 function explorar(p) {
@@ -155,11 +162,26 @@ function explorar(p) {
   l.push([`comparar.html?a=${s}`, tr("⚖️ Comparar com outra substância")], ["consulta.html", "👩‍⚕️ Levar perguntas ao médico"], ["seguranca.html", "🛡️ Segurança e legalidade"], ["aprender.html", "🎓 Trilha de aprendizado"]);
   return l;
 }
-montarLayout();
 const alvo = document.getElementById("conteudo");
 const p = porSlug(window.PEP_SLUG || new URLSearchParams(location.search).get("p") || "");
+function dadosEmbutidosFicha(p) {
+  const elemento = document.getElementById("dados-live-ficha");
+  if (!elemento) return undefined;
+  try {
+    const dados = JSON.parse(elemento.textContent);
+    if (!dados || dados.slug !== slug(p.nome) || !(dados.item === null || typeof dados.item === "object" && !Array.isArray(dados.item))) {
+      throw new Error("Dados da ficha inválidos");
+    }
+    return dados.item;
+  } catch (erro) {
+    console.warn("Não foi possível ler os dados incorporados à ficha; usando o snapshot completo:", erro);
+    return undefined;
+  }
+}
 /* Item com ficha estática aberto pelo endereço dinâmico: segue para a página indexável. */
-if (p && !window.PEP_SLUG && temFichaEstatica(p)) location.replace("fichas/" + slug(p.nome) + ".html" + location.hash);
+const redirecionarFicha = p && !window.PEP_SLUG && temFichaEstatica(p);
+if (redirecionarFicha) location.replace("fichas/" + slug(p.nome) + ".html" + location.hash);
+else montarLayout();
 
 /* As notas automáticas coladas no texto ([Atualização automática ...]) aparecem no bloco "Novidades nas fontes"; no texto corrido elas só atrapalham a leitura. */
 const semNotasAuto = t => String(t).replace(/\s*\[Atualização automática[^\]]*\]/g, "").replace(/\.(\s*\.)+/g, ".").trim();
@@ -190,13 +212,26 @@ function htmlEstudoDose(e) {
     ${nome ? `<details class="estudo-orig"><summary>Ver descrição do estudo e texto original</summary><p>${nome}</p><p><small>${esc(e.tituloPt ? e.titulo : "")}</small></p>${orig}</details>` : ""}
   </article>`;
 }
+function statusFonteFicha(id, titulo, falha = false, erro = null) {
+  const caixa = document.getElementById(id);
+  if (!caixa) return;
+  if (erro) console.warn(`Não foi possível carregar ${titulo}:`, erro);
+  caixa.innerHTML = `<section class="boas fonte-status"><h2>${esc(titulo)}</h2><p>${falha
+    ? "Não foi possível carregar esta informação agora. Tente recarregar a página e consulte a fonte oficial."
+    : "Nenhum registro disponível no acervo do guia para esta ficha. Consulte a fonte oficial."}</p></section>`;
+  decorarBlocos();
+  recolherBlocos();
+  montarMenuFicha();
+}
 async function carregarEstudosDose(p) {
   const s = slug(p.nome);
   try {
     const idx = await getJson("dados/estudos/index.json");
-    if (!idx.includes(s)) return;
+    if (!Array.isArray(idx)) throw new Error("Índice de estudos inválido");
+    if (!idx.includes(s)) { statusFonteFicha("estudos-dose", "Estudos clínicos"); return; }
     const lista = await getJson(`dados/estudos/${s}.json`);
-    if (!lista.length) return;
+    if (!Array.isArray(lista)) throw new Error("Formato de estudos inválido");
+    if (!lista.length) { statusFonteFicha("estudos-dose", "Estudos clínicos"); return; }
     const caixa = document.getElementById("estudos-dose");
     if (!caixa) return;
     caixa.innerHTML = `<section class="boas estudos-dose"><h2>Como os estudos foram conduzidos</h2>
@@ -206,56 +241,50 @@ async function carregarEstudosDose(p) {
     decorarBlocos();
     recolherBlocos();
     montarMenuFicha();
-  } catch { /* sem dados de dose para este item */ }
-}
-const RE_ANIMAL = /(?<![\p{L}])(roedor|rato|ratazana|camundong|coelho|cães|cão|cachorro|macaco|primata|porco|suíno|animai|animal|in vitro|não clínic|pré-clínic|ex vivo|rodent|mice|mouse|rats?\b|rabbit|dogs?\b|monkey|nonclinical|animal)/iu;
-// separa o texto da bula em trechos de humanos e de animais/laboratório
-function dividirAnimais(txt) {
-  const unidades = /•/.test(txt) ? txt.split(/\s*•\s*/) : txt.split(/(?<=[.;])\s+/);
-  const humanos = [], animais = [];
-  unidades.map(u => u.trim()).filter(Boolean).forEach(u => (RE_ANIMAL.test(u) ? animais : humanos).push(u));
-  return { humanos, animais };
+  } catch (erro) { statusFonteFicha("estudos-dose", "Estudos clínicos", true, erro); }
 }
 async function carregarBula(p) {
   const s = slug(p.nome);
   try {
     const idx = await getJson("dados/bulas/index.json");
-    if (!idx.includes(s)) return;
+    if (!Array.isArray(idx)) throw new Error("Índice de bulas inválido");
+    if (!idx.includes(s)) { statusFonteFicha("bula-oficial", "Bula oficial"); return; }
     const d = await getJson(`dados/bulas/${s}.json`);
     const caixa = document.getElementById("bula-oficial");
-    if (!caixa || !d.bulas) return;
+    if (!caixa) return;
+    if (!Array.isArray(d.bulas)) throw new Error("Formato de bula inválido");
     const ROT = { caixa: "⚠️ Alerta de caixa preta", contraindicacoes: "Contraindicações", interacoes: "Interações com outros medicamentos" };
     const grupos = d.bulas.map(b => {
       const blocos = ["caixa", "contraindicacoes", "interacoes"].filter(k => b.secoes[k]).map(k => {
         const x = b.secoes[k], txt = x.pt || x.en;
-        const { humanos, animais } = dividirAnimais(txt);
-        const lista = us => us.length > 1 || /•/.test(txt) ? `<ul>${us.map(t => `<li>${esc(t)}</li>`).join("")}</ul>` : `<p>${esc(us[0])}</p>`;
-        const corpo = (humanos.length ? `<div class="bula-humanos"><h4>👤 Em humanos</h4>${lista(humanos)}</div>` : "")
-          + (animais.length ? `<div class="bula-animais"><h4>🐭 Em animais e laboratório</h4>${lista(animais)}<p><small>Resultados de animais não valem como prova de efeito ou segurança em pessoas.</small></p></div>` : "");
-        return `<details${k === "caixa" ? " open" : ""}><summary>${ROT[k]}</summary>${corpo}${x.cortado ? "<p><small><i>Trecho inicial; a bula completa tem mais.</i></small></p>" : ""}${x.pt ? "" : "<p><small>Em inglês: tradução indisponível.</small></p>"}</details>`;
+        if (typeof txt !== "string" || !txt.trim()) throw new Error("Trecho de bula inválido");
+        return `<details${k === "caixa" ? " open" : ""}><summary>${ROT[k]}</summary><p class="bula-trecho">${esc(txt)}</p>${x.cortado ? "<p><small><i>Trecho inicial; a bula completa tem mais.</i></small></p>" : ""}${x.pt ? "" : "<p><small>Em inglês: tradução indisponível.</small></p>"}</details>`;
       });
       if (!blocos.length) return "";
       return `<div class="bula-via"><h3>💉 Bula para uso ${esc(b.via.toLowerCase())}</h3>${blocos.join("")}
         <p><small>Bula de ${esc(b.titulo)}${b.publicado ? `, publicada em ${esc(b.publicado)}` : ""}. <a href="https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=${esc(b.setid)}" target="_blank" rel="noopener">Ver a bula original</a>.</small></p></div>`;
     }).filter(Boolean);
-    if (!grupos.length) return;
+    if (!grupos.length) { statusFonteFicha("bula-oficial", "Bula oficial"); return; }
     caixa.innerHTML = `<section class="boas bula-oficial"><h2>O que diz a bula oficial</h2>
-      <p><small>A bula depende da via de administração (oral, subcutânea, intravenosa etc.): cada uma tem indicação, dose e cuidados próprios. Por isso as bulas abaixo estão separadas por via.</small></p>
+      <p><small>A bula depende da via de administração (oral, subcutânea, intravenosa etc.): cada uma tem indicação, dose e cuidados próprios. Os trechos mantêm a ordem do texto, inclusive quando mencionam tanto animais quanto pessoas. Resultados em animais não comprovam efeitos ou segurança em pessoas.</small></p>
       ${grupos.join("")}
       <p><small>Fonte: ${esc(d.fonte)}. Tradução automática do inglês, pode conter erros. Bulas dos EUA: as de outros países podem diferir. Não substitui a orientação de um profissional de saúde.</small></p></section>`;
     decorarBlocos();
     recolherBlocos();
     montarMenuFicha();
-  } catch { /* sem bula para este item */ }
+  } catch (erro) { statusFonteFicha("bula-oficial", "Bula oficial", true, erro); }
 }
 async function carregarAlvos(p) {
   const s = slug(p.nome);
   try {
     const idx = await getJson("dados/alvos-bio/index.json");
-    if (!idx.includes(s)) return;
+    if (!Array.isArray(idx)) throw new Error("Índice de alvos inválido");
+    if (!idx.includes(s)) { statusFonteFicha("alvos-bio", "Dados moleculares"); return; }
     const d = await getJson(`dados/alvos-bio/${s}.json`);
     const caixa = document.getElementById("alvos-bio");
-    if (!caixa || !d.alvos || !d.alvos.length) return;
+    if (!caixa) return;
+    if (!Array.isArray(d.alvos)) throw new Error("Formato de alvos inválido");
+    if (!d.alvos.length) { statusFonteFicha("alvos-bio", "Dados moleculares"); return; }
     const itens = d.alvos.map(a => `<li><b>${esc(a.acao ? a.acao + ": " : "")}${esc(a.nomePt || a.nome)}</b>${a.gene ? ` <small>(gene ${esc(a.gene)})</small>` : ""}
       ${a.mecanismoPt ? `<br>${esc(a.mecanismoPt)}` : ""}${a.funcaoPt ? `<details><summary>O que essa proteína faz no corpo</summary><p>${esc(a.funcaoPt)}</p></details>` : ""}</li>`).join("");
     caixa.innerHTML = `<section class="boas alvos-bio"><h2>🧪 Laboratório / molecular: onde atua</h2>
@@ -264,7 +293,7 @@ async function carregarAlvos(p) {
     decorarBlocos();
     recolherBlocos();
     montarMenuFicha();
-  } catch { /* sem alvos para este item */ }
+  } catch (erro) { statusFonteFicha("alvos-bio", "Dados moleculares", true, erro); }
 }
 function htmlResumoRapido(p) {
   return `<section class="boas resumo-rapido"><h2>Resumo rápido</h2><dl>
@@ -284,8 +313,8 @@ function htmlResumoAtualizacao(p, d) {
   return `<section class="boas atualizacao-auto"><h2>${tr("Resumo automático da pesquisa")}</h2>
     <p>${tr("Coleta registrada em")} ${esc(data)}.</p>
     <ul>
-      <li>ClinicalTrials.gov: ${num(d.ensaios)} ${tr("estudos registrados")}; ${num(d.recrutando)} ${tr("recrutando")}; ${tr("última atualização do registro")}: ${esc(d.ultimaAtualizacao || "—")}.<br>${chipsFases(d)}</li>
-      <li>PubMed: ${num(d.artigosAno)} ${tr("artigos nos últimos 12 meses")}; ${num(d.revisoesAno)} ${tr("revisões sistemáticas/meta-análises")}.</li>
+      <li>ClinicalTrials.gov: ${num(d.ensaios)} ${tr("estudos registrados")}; ${num(d.recrutando)} ${tr("recrutando")}; ${tr("última atualização do registro")}: ${esc(d.ultimaAtualizacao || "—")}.<br>${chipsFases(d)}<br>${estadoColeta(d, "clinicalTrials")}</li>
+      <li>PubMed: ${num(d.artigosAno)} ${tr("artigos nos últimos 12 meses")}; ${num(d.revisoesAno)} ${tr("revisões sistemáticas/meta-análises")}.<br>${estadoColeta(d, "pubmed")}</li>
     </ul>
     <p><small>${tr("Busca textual por nome: os números descrevem atividade de pesquisa, não comprovam eficácia, benefício ou segurança.")}</small></p>
     <p><small>${tr("Fontes")}: <a href="https://clinicaltrials.gov/search?term=${termo}" target="_blank" rel="noopener">ClinicalTrials.gov</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/?term=${termo}" target="_blank" rel="noopener">PubMed</a></small></p></section>`;
@@ -296,7 +325,7 @@ function htmlRiscosAtualizados(p, d) {
   const termo = encodeURIComponent(termoEn(p.nome).replace(/\s*\(.*\)/, ""));
   const bula = d.bula
     ? `${tr("Rótulo FDA consultado")}${d.bula.atualizada ? ` (${esc(d.bula.atualizada)})` : ""}: ${tr(d.bula.caixaPreta ? "inclui alerta em caixa preta." : "não inclui alerta em caixa preta; isso não significa ausência de riscos.")}`
-    : tr("Nenhum rótulo FDA foi localizado nesta busca por nome; isso não indica ausência de riscos.");
+    : tr("Nenhum rótulo FDA está disponível neste registro; isso não indica ausência de riscos.");
   const alertas = d.alertas;
   const recalls = !alertas
     ? `<li>${tr("Dados de recall da FDA indisponíveis nesta coleta.")}</li>`
@@ -307,7 +336,7 @@ function htmlRiscosAtualizados(p, d) {
     ? ""
     : `<li>PubMed: ${num(d.segurancaAno)} ${tr("publicações encontradas com termos de segurança nos últimos 12 meses.")}</li>`;
   return `<section class="boas atualizacao-auto aviso-det"><h2>${tr("Atualização automática de riscos e segurança")}</h2>
-    <ul><li>${bula}</li>${recalls}${publicacoes}</ul>
+    <ul><li>${bula}<br>${estadoColeta(d, "fda")}</li>${recalls}${publicacoes}<li>PubMed: ${estadoColeta(d, "pubmed")}</li></ul>
     <p><small>${tr("As buscas por nome podem incluir formulações ou lotes específicos. Ausência de resultados não significa ausência de risco; confira a bula da apresentação específica.")}</small></p>
     <p><small>${tr("Fontes")}: <a href="https://open.fda.gov/data/drug/label/" target="_blank" rel="noopener">FDA</a> · <a href="https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts" target="_blank" rel="noopener">recalls FDA</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/?term=${termo}" target="_blank" rel="noopener">PubMed</a></small></p></section>`;
 }
@@ -359,7 +388,7 @@ if (!p) {
   seoNaoIndexar();
   document.title = "Item não encontrado — Guia de Peptídeos, Hormônios, Suplementos e Medicamentos";
   alvo.innerHTML = `<section class="boas"><h2>${tr("Item não encontrado")}</h2><p><a href="index.html">${tr("Voltar ao catálogo")}</a></p></section>`;
-} else {
+} else if (!redirecionarFicha) {
   const desc = `${p.nome}: ${p.oQueFaz} Fase: ${p.fase}. Conteúdo educativo.`;
   document.title = `${p.nome} — o que é, evidências e riscos | Guia de Peptídeos, Hormônios, Suplementos e Medicamentos`;
   document.querySelector('meta[name="description"]').content = desc;
@@ -382,7 +411,6 @@ if (!p) {
     <article class="pagina-pep" id="pep-topo">
       <h2 class="titulo-pep">${esc(p.nome)}</h2>
       <p><span class="tag tag-tipo" title="${esc(tr(tipoDe(p).def))}">${tipoDe(p).icone} ${esc(tr(tipoDe(p).rotulo))}</span> <span class="tag">${esc(p.categoria)}</span> <span class="tag ${faseClasse(p.fase)}">${esc(p.fase)}</span> ${htmlSelo(p)}</p>
-      <p>${htmlRevisao()}</p>
       ${p.revisaoIA ? `<p><small>🤖 Texto revisado automaticamente por IA em ${esc(dataBR(p.revisaoIA))}, sem revisão humana. Confira nas fontes antes de decidir qualquer coisa.</small></p>` : ""}
       ${htmlRevisaoHumana(p)}
       ${htmlResumoRapido(p)}
@@ -416,7 +444,7 @@ if (!p) {
       <section class="boas"><h2>Alertas de segurança</h2><div class="alertas-box"><small>Carregando...</small></div></section>
       <div class="ad-slot" data-slot="conteudo"></div>
       ${capitulo(6, "Situação oficial", "É aprovado? Onde e para quê?")}
-      <section class="boas"><h2>${tr("Situação nas fontes regulatórias")}</h2><p><b>Status regulatório:</b> ${esc(semNotasAuto(p.status))}</p>${htmlLocais(p, true)}</section>
+      <section class="boas"><h2>${tr("Situação nas fontes regulatórias")}</h2><p><b>Status regulatório:</b> ${esc(semNotasAuto(p.status))}</p><div id="status-regulatorio">${htmlLocais(p, true)}</div></section>
       ${htmlOficiais(p)}
       ${capitulo(7, "Para ir além", "Dúvidas comuns, história, fontes e novidades")}
       <section class="boas"><h2>Perguntas frequentes</h2>${faq.map(([q, a]) => `<details class="faq"><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join("")}</section>
@@ -439,16 +467,18 @@ if (!p) {
     localStorage.setItem("recentes_v1", JSON.stringify(rec.slice(0, 8)));
   } catch { /* armazenamento indisponível */ }
   montarMenuFicha();
-  carregarLive(alvo.querySelector(".live"));
   carregarEstudosDose(p);
   carregarBula(p);
   carregarAlvos(p);
   carregarEstudos(alvo.querySelector(".estudos-box"));
-  snapshot().then(snap => {
-    alvo.querySelector(".alertas-box").innerHTML = htmlAlertas(p);
-    const automatico = snap?.itens?.[slug(p.nome)] || null;
+  const embutido = dadosEmbutidosFicha(p);
+  const dadosFicha = embutido === undefined ? snapshot().then(snap => snap?.itens?.[slug(p.nome)] || null) : Promise.resolve(embutido);
+  dadosFicha.then(automatico => {
+    carregarLive(alvo.querySelector(".live"), automatico);
+    alvo.querySelector(".alertas-box").innerHTML = htmlAlertas(p, automatico);
     document.getElementById("resumo-auto").innerHTML = htmlResumoAtualizacao(p, automatico);
     document.getElementById("riscos-auto").innerHTML = htmlRiscosAtualizados(p, automatico);
+    document.getElementById("status-regulatorio").innerHTML = htmlLocais(p, true, automatico);
     decorarBlocos();
     recolherBlocos();
     montarMenuFicha();

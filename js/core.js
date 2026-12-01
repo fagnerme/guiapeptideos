@@ -72,7 +72,7 @@ function marcosOficiais(nome) {
   const ca = ((a.canada && a.canada.registros) || []).filter(r => /approved|marketed/i.test(r.situacao) && r.data).map(r => r.data).sort()[0];
   if (ca) out.push({ data: ca, atualizado: a.canada.verificadoEm, txt: "Primeiro registro aprovado no Health Canada.", fonte: "Health Canada" });
   const foco = (a.estudos && a.estudos.foco) || {};
-  [1, 2, 3].forEach(n => { if (foco["inicio" + n]) out.push({ data: foco["inicio" + n], atualizado: a.fdaVerificadoEm || a.emaVerificadoEm, txt: `Início do estudo de fase ${n} mais antigo registrado com o ativo (desde 2015).`, fonte: "ClinicalTrials.gov" }); });
+  [1, 2, 3].forEach(n => { if (foco["inicio" + n]) out.push({ data: foco["inicio" + n], txt: `Início do estudo de fase ${n} mais antigo registrado com o ativo (desde 2015).`, fonte: "ClinicalTrials.gov" }); });
   return out;
 }
 /* Estudos por fase, cada número com seu rótulo (evita o "1/2/3" ambíguo) */
@@ -83,7 +83,11 @@ const dataAtualizacao = d => d ? ` · ${tr("atualizado automaticamente em")} ${n
 const datasSinal = x => `${x.fato ? `${tr("data do fato")}: ${dataMarco(x.fato)} · ` : ""}${tr("atualizado automaticamente em")} ${dataMarco(x.data)}`;
 /* Data do fato (aprovação) e data da atualização automática (consulta) são mostradas separadas. */
 function datasFonte(x) {
-  const partes = [x.desde && `${tr("aprovado em")} ${dataMarco(x.desde)}`, x.data && `${tr("atualizado automaticamente em")} ${new Date(x.data).toLocaleDateString(LOCALE)}`].filter(Boolean);
+  const data = x.data && new Date(x.data);
+  const consulta = data && !Number.isNaN(data.getTime())
+    ? (/^\d{4}-\d{2}-\d{2}$/.test(x.data) ? dataMarco(x.data) : data.toLocaleDateString(LOCALE))
+    : null;
+  const partes = [x.desde && `${tr("aprovado em")} ${dataMarco(x.desde)}`, consulta ? `${tr("consulta registrada em")} ${consulta}` : tr("data da consulta não informada")].filter(Boolean);
   return partes.length ? ` (${esc(partes.join(" · "))})` : "";
 }
 
@@ -229,15 +233,26 @@ function distancia(a, b) {
   return ant[b.length];
 }
 /* amplo=false: só nome e nomes comerciais (sugestões); amplo=true: também mecanismo, categoria e status (lista). */
-function casaBusca(p, q, amplo = true) {
+function casaBusca(p, q, amplo = true, tolerarErros = true) {
   const palavras = semAcento(q.toLowerCase()).split(/\s+/).filter(Boolean);
   if (!palavras.length) return true;
   const nome = buscaNome(p), compacto = nome.replace(/[^a-z0-9]/g, ""), pals = nome.split(/[^a-z0-9]+/).filter(x => x.length > 3);
   return palavras.every(w => {
     if (nome.includes(w) || (w.replace(/[^a-z0-9]/g, "").length > 2 && compacto.includes(w.replace(/[^a-z0-9]/g, "")))) return true;
     if (amplo && buscaTexto(p).includes(w)) return true;
-    return w.length > 3 && pals.some(x => distancia(w, x) <= (w.length > 6 ? 2 : 1));
+    return tolerarErros && w.length > 3 && pals.some(x => distancia(w, x) <= (w.length > 6 ? 2 : 1));
   });
+}
+function marcaPesquisada(p, q) {
+  const normalizar = s => semAcento(String(s).toLowerCase()).replace(/[^a-z0-9]/g, "");
+  const termo = normalizar(q);
+  if (termo.length < 3 || normalizar(p.nome).includes(termo)) return null;
+  const marcas = marcasDe(p);
+  const exata = marcas.find(m => normalizar(m).includes(termo));
+  if (exata) return { nome: exata, aproximada: false };
+  if (termo.length < 5 || /\s/.test(q.trim())) return null;
+  const proxima = marcas.find(m => distancia(termo, normalizar(m)) <= (termo.length > 6 ? 2 : 1));
+  return proxima ? { nome: proxima, aproximada: true } : null;
 }
 /* Onde está aprovado: os resultados são limitados às bases e aos nomes consultados. */
 function locaisAprovacao(p) {
@@ -263,7 +278,7 @@ function fontesRegulatorias(p) {
     { orgao: "Health Canada", situacao: canada, data: a.canada?.verificadoEm, desde: ((a.canada?.registros || []).filter(r => /approved|marketed/i.test(r.situacao) && r.data).map(r => r.data).sort()[0]), detalhe: `${(a.canada?.registros || []).map(x => `${x.produto || x.din}${x.situacao ? ` · ${x.situacao}` : ""}`).join("; ")}${a.canada?.parcial ? ` (${tr("verificação parcial")})` : ""}`, url: "https://health-products.canada.ca/dpd-bdpp/index-eng.jsp" },
   ];
 }
-function htmlLocais(p, completo) {
+function htmlLocais(p, completo, dadosColeta) {
   const fontes = fontesRegulatorias(p);
   const aprovados = fontes.filter(x => x.situacao === "autorizado");
   const semAprovacao = fontes.some(x => ["sem_registro", "sem_registro_ativo"].includes(x.situacao));
@@ -289,7 +304,8 @@ function htmlLocais(p, completo) {
     if (temEstudos) chips.push(`<span class="local">${tr("Em estudo")}: ${num(estudos.ensaios)}</span>`);
     return `<span class="locais">${chips.join(" ")}</span>`;
   }
-  const lista = fontes.map(x => `<li><b>${esc(x.orgao)}:</b> ${esc(rotulo[x.situacao] || tr("Consulta parcial; não conclusiva"))}${datasFonte(x)}${x.detalhe ? ` — ${esc([...new Set(String(x.detalhe).split("; "))].join("; ").replace(/\bApproved\b/g, "aprovado"))}` : ""} · <a href="${esc(x.url)}" target="_blank" rel="noopener">${tr("fonte oficial")}</a></li>`).join("");
+  const chavesFontes = ["fda", "ema", "anvisa", "healthCanada"];
+  const lista = fontes.map((x, i) => `<li><b>${esc(x.orgao)}:</b> ${esc(rotulo[x.situacao] || tr("Consulta parcial; não conclusiva"))}${datasFonte(x)}${x.detalhe ? ` — ${esc([...new Set(String(x.detalhe).split("; "))].join("; ").replace(/\bApproved\b/g, "aprovado"))}` : ""} · <a href="${esc(x.url)}" target="_blank" rel="noopener">${tr("fonte oficial")}</a>${dadosColeta !== undefined ? `<br>${estadoColeta(dadosColeta, chavesFontes[i])}` : ""}</li>`).join("");
   const estudosHtml = temEstudos
     ? `<p>${tr("ClinicalTrials.gov")}: ${num(estudos.ensaios)} ${tr("estudos registrados")}; ${num(estudos.recrutando)} ${tr("recrutando")}.</p><p>${chipsFases(estudos)} <a href="https://clinicaltrials.gov/search?term=${encodeURIComponent(termoEn(p.nome))}" target="_blank" rel="noopener">${tr("consultar estudos")}</a></p>`
     : "";
@@ -330,12 +346,12 @@ function verificar(p, tipo) {
 const linkFonte = f => `<a href="${PUBMED}${encodeURIComponent(f)}" target="_blank" rel="noopener" title="Buscar esta referência no PubMed">${esc(f)}</a>`;
 
 /* Alertas de segurança: recalls de medicamentos na base openFDA (janela de 3 anos), da coleta automática. */
-function alertasDe(p) {
-  const d = _snapshotSync?.itens?.[slug(p.nome)];
+function alertasDe(p, dadosFicha) {
+  const d = dadosFicha === undefined ? _snapshotSync?.itens?.[slug(p.nome)] : dadosFicha;
   return d?.alertas || null;
 }
-function htmlAlertas(p) {
-  const a = alertasDe(p);
+function htmlAlertas(p, dadosFicha) {
+  const a = alertasDe(p, dadosFicha);
   if (!a) return "<small>Sem dados de alertas disponíveis (rode a coleta automática).</small>";
   if (!a.total) return "<p>Nenhum recall encontrado na FDA nos últimos 3 anos para este nome.</p>";
   return `<p><b>${a.total} recall(s)</b> na FDA nos últimos 3 anos. Mais recentes:</p>
@@ -468,8 +484,32 @@ function dataProgramada(x, iso) {
 function doseDiariaProgramada(x) {
   return x.freq === "2× ao dia" ? 2 : x.freq === "Diária" ? Math.max(1, Math.min(24, Number(x.aplicacoesDia) || 1)) : 1;
 }
-function lerProtocolos() { try { return (JSON.parse(localStorage.getItem(CH_MEUS)) || []).map(normalizarProtocolo); } catch { return []; } }
-function gravarProtocolos(l) { try { localStorage.setItem(CH_MEUS, JSON.stringify(l)); return true; } catch { alert("Não foi possível salvar neste navegador (armazenamento cheio ou bloqueado)."); return false; } }
+const armazenamentoAvisado = new Set();
+function lerListaLocal(chave) {
+  const bruto = localStorage.getItem(chave);
+  if (bruto === null) return [];
+  const dados = JSON.parse(bruto);
+  if (!Array.isArray(dados) || dados.some(x => !x || typeof x !== "object" || Array.isArray(x))) {
+    throw new Error(`Dados inválidos em ${chave}`);
+  }
+  return dados;
+}
+function avisarDadosLocais(chave, erro) {
+  console.error("Não foi possível ler os dados locais:", chave, erro);
+  if (armazenamentoAvisado.has(chave)) return;
+  armazenamentoAvisado.add(chave);
+  alert("Não foi possível ler dados salvos neste navegador. Para evitar perda, a gravação foi bloqueada; não apague os dados antes de guardar uma cópia.");
+}
+function lerProtocolos() {
+  try { return lerListaLocal(CH_MEUS).map(normalizarProtocolo); }
+  catch (erro) { avisarDadosLocais(CH_MEUS, erro); return []; }
+}
+function gravarProtocolos(l) {
+  try { lerListaLocal(CH_MEUS); }
+  catch (erro) { avisarDadosLocais(CH_MEUS, erro); return false; }
+  try { localStorage.setItem(CH_MEUS, JSON.stringify(l)); return true; }
+  catch { alert("Não foi possível salvar neste navegador (armazenamento cheio ou bloqueado)."); return false; }
+}
 function migrarProtocolosAntigos() {
   if (localStorage.getItem("meus_protocolos_migrado")) return;
   try {
@@ -522,10 +562,12 @@ function chaveTipo(p) {
 const tipoDe = p => TIPOS[chaveTipo(p)];
 const ORIGENS = {
   auto: { icone: "🏛️", rotulo: "Base de dados: ChEMBL (EMBL-EBI)", classe: "origem-auto", dica: "Fase, mecanismo e indicações vêm do ChEMBL, base de dados pública do EMBL-EBI." },
+  associacao: { icone: "🏛️", rotulo: "Associação automática: Anvisa e FDA", classe: "origem-auto", dica: "Associação identificada em dados da Anvisa e FDA; a composição varia por país e apresentação." },
   dsld: { icone: "🏛️", rotulo: "Base de dados: DSLD (NIH) + Wikipédia", classe: "origem-auto", dica: "Ativo identificado no DSLD (NIH); texto de apresentação adaptado da Wikipédia (CC BY-SA 4.0); fase pelo ClinicalTrials.gov." },
   ia:   { icone: "📝", rotulo: "Texto educativo", classe: "origem-ia", dica: "Resumo educativo baseado em fontes públicas; confira nas fontes primárias." }
 };
 function origemDe(p) {
+  if (p._med === "associacao") return ORIGENS.associacao;
   if (p._med) return ORIGENS.auto;
   const s = slug(p.nome);
   if (typeof AUTO_DADOS !== "undefined" && AUTO_DADOS.includes(s)) return ORIGENS.auto;
@@ -534,7 +576,6 @@ function origemDe(p) {
 }
 const htmlSelo = p => { const s = seloDe(p), o = origemDe(p); const f = p.faseAutomatica === "estudos" ? ` <span class="selo origem-auto" title="Fase do catálogo: ${esc(p.faseCatalogo)}. Atualizada automaticamente por estudos do ClinicalTrials.gov em que o ativo é a intervenção. Estar em estudo não significa que seja seguro ou indicado.">🔬 Fase atualizada automaticamente</span>` : ""; return `<span class="selo ${s.classe}" title="Critério: fase de desenvolvimento + nível de evidência">${s.icone} ${s.rotulo}</span> <span class="selo ${o.classe}" title="${o.dica}">${o.icone} ${o.rotulo}</span>${f}`; };
 const dataBR = iso => new Date(iso + "T12:00:00").toLocaleDateString(LOCALE);
-const htmlRevisao = () => `<small class="revisao">Conteúdo atualizado em ${dataBR(DATA_REVISAO)}</small>`;
 /* Etapas de desenvolvimento (a etapa atual vem do campo "fase") */
 function htmlEtapas(p) {
   if (p.fase === "Descontinuado") return `<p class="etapas-nota">Desenvolvimento descontinuado ou sem benefício comprovado.</p>`;
@@ -741,6 +782,38 @@ function iniciarOnboarding(forcar) {
   document.addEventListener("keydown", tecla);
   desenhar();
 }
+
+function iniciarConviteApoio() {
+  if (sessionStorage.getItem("apoio_exibido_v1")) return;
+  setTimeout(() => {
+    const mostrar = () => {
+      if (document.hidden || document.querySelector("#onb, .consent, dialog[open]")) return;
+      observador.disconnect();
+      document.removeEventListener("visibilitychange", mostrar);
+      const dialogo = document.createElement("dialog");
+      dialogo.id = "apoio-dialogo";
+      dialogo.setAttribute("aria-labelledby", "apoio-titulo");
+      dialogo.setAttribute("aria-describedby", "apoio-descricao");
+      dialogo.innerHTML = `<div class="apoio-convite">
+        <h2 id="apoio-titulo">Ajude a manter o guia gratuito</h2>
+        <p id="apoio-descricao">Manter e atualizar o guia tem custos. Se o conteúdo ajuda você, sua contribuição voluntária pode ajudar a manter este projeto educativo acessível para todos.</p>
+        <p>Qualquer apoio faz diferença. O acesso continua gratuito, mesmo se você não puder contribuir.</p>
+        <div class="apoio-acoes"><a class="btn btn-prim" href="https://livepix.gg/guiapeptideos" target="_blank" rel="noopener noreferrer">Apoiar pelo LivePix <small>(abre em nova aba)</small></a>
+        <button type="button" class="btn btn-sec" autofocus>Agora não</button></div>
+      </div>`;
+      document.body.appendChild(dialogo);
+      dialogo.querySelector("button").addEventListener("click", () => dialogo.close());
+      dialogo.querySelector("a").addEventListener("click", () => dialogo.close());
+      dialogo.addEventListener("close", () => dialogo.remove());
+      dialogo.showModal();
+      sessionStorage.setItem("apoio_exibido_v1", "1");
+    };
+    const observador = new MutationObserver(mostrar);
+    observador.observe(document.body, { childList: true, subtree: true, attributes: true, attributeFilter: ["open"] });
+    document.addEventListener("visibilitychange", mostrar);
+    mostrar();
+  }, 2500);
+}
 /* Busca do topo com sugestões ao digitar (nome ou categoria); Enter abre a busca completa. */
 function sugestoesBusca() {
   const form = document.querySelector(".busca-global"), inp = form && form.querySelector("input");
@@ -853,7 +926,7 @@ function montarLayout(titulo) {
   }
   const topo = document.getElementById("topo");
   if (topo) {
-    topo.innerHTML = `<div class="topo-acoes"><button type="button" id="instalar-app" class="btn btn-pwa" title="Instalar no celular e usar offline">📲 Instalar app</button><button id="tema" type="button" aria-label="Alternar tema">🌓</button></div>
+    topo.innerHTML = `<div class="topo-acoes"><button type="button" id="instalar-app" class="btn btn-pwa" title="Instalar no celular e usar offline">📲 Instalar app</button><a class="btn apoio-topo" href="https://livepix.gg/guiapeptideos" target="_blank" rel="noopener noreferrer" aria-label="Apoiar o guia pelo LivePix (abre em nova aba)">Apoiar</a><button id="tema" type="button" aria-label="Alternar tema">🌓</button></div>
       <a href="index.html" class="logo-marca" aria-label="Guia de Peptídeos: início"><img src="icons/logo.svg" alt="" width="64" height="64" decoding="async"></a>
       <h1><a href="index.html" class="home">${esc(titulo || "Guia de Peptídeos, Hormônios, Suplementos e Medicamentos")}</a></h1>
       <p class="aviso"><span class="aviso-1">⚠️ Conteúdo exclusivamente educativo.</span> <span class="aviso-2">Não é indicação de uso, prescrição nem recomendação médica. Procure sempre um profissional de saúde.</span></p>
@@ -889,8 +962,9 @@ function montarLayout(titulo) {
     document.body.prepend(a);
   }
   const rod = document.getElementById("rodape");
-  if (rod) rod.innerHTML = `<p class="mais-links">${NAV_MAIS.map(([h, n]) => `<a href="${h}">${n}</a>`).join(" · ")}</p><a href="privacidade.html">Privacidade e aviso médico</a> · <span>Conteúdo educativo, não é aconselhamento médico.</span> · <a href="sobre.html">Sobre e metodologia</a><p class="credito-desenvolvedor">Desenvolvido por Fagner Felipe Creto Alves</p><p class="direitos-autorais">© ${new Date().getFullYear()} Fagner Felipe Creto Alves. Projeto educativo e não comercial. Uso acadêmico permitido com citação da fonte; uso comercial depende de autorização do autor. <a href="privacidade.html#direitos-autorais">Saiba mais</a></p>`;
+  if (rod) rod.innerHTML = `<p class="mais-links">${NAV_MAIS.map(([h, n]) => `<a href="${h}">${n}</a>`).join(" · ")}</p><div class="apoio-guia"><p>O conteúdo é gratuito. Se quiser, você pode apoiar o guia com uma contribuição voluntária.</p><a class="btn apoio-link" href="https://livepix.gg/guiapeptideos" target="_blank" rel="noopener noreferrer">Apoiar pelo LivePix <small>(abre em nova aba)</small></a></div><a href="privacidade.html">Privacidade e aviso médico</a> · <span>Conteúdo educativo, não é aconselhamento médico.</span> · <a href="sobre.html">Sobre e metodologia</a><p class="credito-desenvolvedor">Desenvolvido por Fagner Felipe Creto Alves</p><p class="direitos-autorais">© ${new Date().getFullYear()} Fagner Felipe Creto Alves. Projeto educativo. Uso acadêmico permitido com citação da fonte; uso comercial depende de autorização do autor. <a href="privacidade.html#direitos-autorais">Saiba mais</a></p>`;
   if (!/como-usar|privacidade/.test(location.pathname)) setTimeout(() => iniciarOnboarding(false), 600);
+  iniciarConviteApoio();
 }
 /* ---- Dados ao vivo (ClinicalTrials.gov, PubMed, openFDA) ---- */
 const TERMO_EN = {
@@ -1005,30 +1079,55 @@ async function buscarLive(nome) {
   };
 }
 
-let _snapshot, _snapshotSync = null;
+let _snapshot, _snapshotPendente, _snapshotSync = null;
 async function snapshot() {
   if (_snapshot === undefined) {
-    try { _snapshot = await getJson("dados/live-data.json"); } catch { _snapshot = null; }
-    _snapshotSync = _snapshot;
+    if (!_snapshotPendente) {
+      _snapshotPendente = getJson("dados/live-data.json").then(dados => {
+        _snapshot = dados;
+        _snapshotSync = dados;
+      }).catch(erro => {
+        console.warn("Não foi possível carregar o snapshot de dados:", erro);
+        _snapshot = null;
+        _snapshotSync = null;
+      });
+    }
+    await _snapshotPendente;
   }
   return _snapshot;
 }
 const TTL_SNAPSHOT = 14 * 24 * 60 * 60 * 1000;
 
-async function obterLive(nome) {
+async function obterLive(nome, dadosFicha) {
   const chave = "live:" + nome;
   try {
     const c = JSON.parse(localStorage.getItem(chave));
     if (c && Date.now() - c.quando < TTL_LIVE) return c;
   } catch {}
   // Prioriza o arquivo gerado pelo script agendado (evita limites de requisição no navegador)
-  const snap = (await snapshot())?.itens?.[slug(nome)];
+  const snap = dadosFicha === undefined ? (await snapshot())?.itens?.[slug(nome)] : dadosFicha;
   if (snap && Date.now() - snap.quando < TTL_SNAPSHOT) return snap;
   const dados = await buscarLive(nome);
   if (dados.ensaios !== null && !isNaN(dados.artigos) && !isNaN(dados.artigosAno)) localStorage.setItem(chave, JSON.stringify(dados));
   return dados;
 }
 const num = n => (n === null || n === undefined || Number.isNaN(n)) ? "—" : n.toLocaleString(LOCALE);
+
+function estadoColeta(d, fonte) {
+  const estado = d?.fontesStatus?.[fonte];
+  if (!estado || !["ok", "parcial", "falha"].includes(estado.status)) {
+    return `<small>Estado da consulta não registrado; confira diretamente na fonte.</small>`;
+  }
+  const data = valor => {
+    if (!valor) return "";
+    const dt = new Date(valor);
+    return Number.isNaN(dt.getTime()) ? "" : dt.toLocaleString(LOCALE);
+  };
+  const tentativa = data(estado.tentadoEm), completa = data(estado.ultimaConsultaCompletaEm);
+  const rotulo = { ok: "Consulta concluída", parcial: "Consulta parcial", falha: "Consulta falhou" }[estado.status];
+  const aviso = estado.status === "ok" ? "" : " Alguns dados podem ser de consultas anteriores ou estar indisponíveis.";
+  return `<small><b>${rotulo}</b>${tentativa ? ` · tentativa: ${esc(tentativa)}` : ""}${completa ? ` · última consulta completa: ${esc(completa)}` : " · última consulta completa não informada"}.${aviso}</small>`;
+}
 
 function htmlLive(p, d) {
   let aviso = "";
@@ -1040,21 +1139,21 @@ function htmlLive(p, d) {
   return `<div class="live-box">
     <b>📡 Dados ao vivo</b> <small>(consultado em ${new Date(d.quando).toLocaleString(LOCALE)})</small>
     <ul>
-      <li>ClinicalTrials.gov: ${num(d.ensaios)} estudos registrados; ${num(d.recrutando)} recrutando; última atualização: ${esc(d.ultimaAtualizacao || "—")}.<br>${chipsFases(d)}</li>
-      <li>PubMed: ${num(d.artigos)} artigos (${num(d.artigosAno)} nos últimos 12 meses)</li>
-      <li>FDA: ${d.fdaOk ? (d.fdaRegistros > 0 ? `${num(d.fdaRegistros)} registro(s) de medicamento encontrados` : "nenhum medicamento registrado encontrado") : "indisponível"}</li>
+      <li>ClinicalTrials.gov: ${num(d.ensaios)} estudos registrados; ${num(d.recrutando)} recrutando; última atualização: ${esc(d.ultimaAtualizacao || "—")}.<br>${chipsFases(d)}<br>${estadoColeta(d, "clinicalTrials")}</li>
+      <li>PubMed: ${num(d.artigos)} artigos (${num(d.artigosAno)} nos últimos 12 meses)<br>${estadoColeta(d, "pubmed")}</li>
+      <li>FDA: ${d.fdaOk ? (d.fdaRegistros > 0 ? `${num(d.fdaRegistros)} registro(s) de medicamento encontrados` : "nenhum medicamento registrado encontrado") : "indisponível"}<br>${estadoColeta(d, "fda")}</li>
     </ul>${aviso}
     <small>Contagens por busca textual no termo "${esc(termoEn(p.nome))}"; podem incluir estudos que apenas citam a substância.</small>
   </div>`;
 }
 
-async function carregarLive(el) {
+async function carregarLive(el, dadosFicha) {
   const box = el.matches(".live") ? el : el.querySelector(".live");
   if (!box || box.dataset.ok) return;
   const p = PEPTIDES.find(x => x.nome === box.dataset.nome);
   box.dataset.ok = "1";
   try {
-    box.innerHTML = htmlLive(p, await obterLive(p.nome));
+    box.innerHTML = htmlLive(p, await obterLive(p.nome, dadosFicha));
   } catch {
     delete box.dataset.ok;
     box.innerHTML = "<small>Não foi possível consultar os dados ao vivo agora (offline ou limite de requisições).</small>";

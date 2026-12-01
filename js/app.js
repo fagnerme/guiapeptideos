@@ -86,7 +86,10 @@ function render(alvoSlug = "") {
   const exibidos = itens.slice(0, limiteVisivel);
   const facil = facilChk.checked;
   document.getElementById("contagem").textContent = `${exibidos.length} ${tr("itens exibidos")} · ${itens.length} de ${PEPTIDES.length} ${tr("substâncias")}`;
-  lista.innerHTML = exibidos.length ? exibidos.map(p => `
+  lista.innerHTML = exibidos.length ? exibidos.map(p => {
+    const marca = q ? marcaPesquisada(p, q) : null;
+    const aproximado = q && !casaBusca(p, q, true, false);
+    return `
     <article class="card" id="${slug(p.nome)}">
       <div class="card-cabecalho">
         <h3><a href="${urlPeptideo(p.nome)}">${esc(p.nome)}</a></h3>
@@ -94,6 +97,8 @@ function render(alvoSlug = "") {
       </div>
       <div class="card-tags"><span class="tag tag-tipo" title="${esc(tr(tipoDe(p).def))}">${tipoDe(p).icone} ${esc(tr(tipoDe(p).rotulo))}</span> <span class="tag">${esc(p.categoria)}</span> ${p.fase !== "Aprovado" ? `<span class="tag ${faseClasse(p.fase)}">${esc(p.fase)}</span>` : ""}</div>
       <p class="card-selo">${htmlSelo(p)}</p>
+      ${marca ? `<p class="card-marcas"><small>${tr(marca.aproximada ? "Possível nome comercial" : "Nome comercial pesquisado")}: <b>${esc(marca.nome)}</b>. ${tr("Confira o produto e a apresentação.")}</small></p>` : ""}
+      ${aproximado ? `<p><small>${tr("Resultado por grafia semelhante; confirme o nome antes de abrir.")}</small></p>` : ""}
       ${marcasDe(p).length ? `<p class="card-marcas"><small>${tr("Nomes comerciais")}: ${esc(marcasDe(p).slice(0, 4).join(", "))}${marcasDe(p).length > 4 ? "…" : ""}</small></p>` : ""}
       ${p.combo ? `<p class="card-marcas"><small>💊+💊 <b>${tr("Associação")}</b>: ${esc(p.combo.map(s => porSlug(s)?.nome).filter(Boolean).concat(p.outrosAtivos).join(" + "))}</small></p>` : ""}
       ${p._assoc ? `<p class="card-marcas"><small>💊+💊 ${tr("Em associações")}: ${esc(p._assoc.slice(0, 3).join(", "))}${p._assoc.length > 3 ? "…" : ""}</small></p>` : ""}
@@ -104,7 +109,8 @@ function render(alvoSlug = "") {
         ${htmlLocais(p, true)}
       </details>
       <p class="acoes"><a class="btn btn-prim" href="${urlPeptideo(p.nome)}">Ver detalhes →</a> <label class="btn cmp-sel"><input type="checkbox" class="cmp" data-slug="${slug(p.nome)}"${selComparar.has(slug(p.nome)) ? " checked" : ""}> ⚖️ ${tr("Comparar")}</label>${p.fase === "Aprovado" && !p._med ? ' <a class="btn" href="calculadora.html">🧮 Calculadora</a>' : ""}</p>
-    </article>`).join("") : `<p>${tr("Nenhum resultado.")}</p><p><small>${tr("Tente outro termo ou limpe os filtros.")}</small></p><p><button type="button" class="btn btn-prim" id="limpar-filtros">${tr("Limpar filtros")}</button></p>`;
+    </article>`;
+  }).join("") : `<p>${tr("Nenhum resultado.")}</p><p><small>${tr("Tente outro termo ou limpe os filtros.")}</small></p><p><button type="button" class="btn btn-prim" id="limpar-filtros">${tr("Limpar filtros")}</button></p>`;
   paginacao.hidden = exibidos.length >= itens.length;
   carregarMais.textContent = tr("Carregar mais");
   atualizarFiltrosAtivos();
@@ -184,7 +190,11 @@ function montarSugestoes() {
       .filter(x => casaBusca(x.p, busca.value, false))
       .sort((a, b) => (b.n.startsWith(ws[0]) ? 1 : 0) - (a.n.startsWith(ws[0]) ? 1 : 0) || a.n.length - b.n.length);
     if (!achados.length) return fechar();
-    sug.innerHTML = achados.slice(0, 8).map(x => `<li role="option"><a href="${urlPeptideo(x.p.nome)}"><b>${esc(x.p.nome)}</b> <small>${esc(tr(x.p.categoria))} · ${esc(tr(x.p.fase))}</small></a></li>`).join("")
+    sug.innerHTML = achados.slice(0, 8).map(x => {
+      const marca = marcaPesquisada(x.p, busca.value);
+      const aproximado = !casaBusca(x.p, busca.value, false, false);
+      return `<li role="option"><a href="${urlPeptideo(x.p.nome)}"><b>${esc(x.p.nome)}</b> <small>${esc(tr(x.p.categoria))} · ${esc(tr(x.p.fase))}${marca ? ` · ${tr(marca.aproximada ? "possível marca" : "marca")}: ${esc(marca.nome)}` : aproximado ? ` · ${tr("grafia semelhante")}` : ""}</small></a></li>`;
+    }).join("")
       + `<li role="option" class="sug-todos"><a href="#lista" data-lista="1">${esc(tr("Ver os resultados na lista"))} (${achados.length})</a></li>`;
     sug.hidden = false;
     ativo = -1;

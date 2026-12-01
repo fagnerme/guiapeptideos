@@ -65,6 +65,24 @@ e = lambda t: html.escape(str(t or ""), quote=True)
 en = lambda t: html.escape(str("—" if t is None else t), quote=True)
 chips_fases = lambda d: '<span class="fases">' + "".join(f'<span class="fase-chip"><b>{en(d.get("fase" + str(n)))}</b> na fase {n}</span>' for n in (1, 2, 3)) + "</span>"
 
+def html_dados_embutidos(slug_item, dados):
+    conteudo = json.dumps({"slug": slug_item, "item": dados}, ensure_ascii=False, separators=(",", ":")).replace("<", "\\u003c")
+    return f'<script type="application/json" id="dados-live-ficha">{conteudo}</script>\n'
+
+def estado_coleta(dados, fonte):
+    fontes = dados.get("fontesStatus")
+    estado = fontes.get(fonte) if isinstance(fontes, dict) else None
+    rotulos = {"ok": "Consulta concluída", "parcial": "Consulta parcial", "falha": "Consulta falhou"}
+    if not isinstance(estado, dict) or estado.get("status") not in rotulos:
+        return "<small>Estado da consulta não registrado; confira diretamente na fonte.</small>"
+    tentativa = formatar_data_fonte(estado.get("tentadoEm"))
+    completa = formatar_data_fonte(estado.get("ultimaConsultaCompletaEm"))
+    aviso = "" if estado["status"] == "ok" else " Alguns dados podem ser de consultas anteriores ou estar indisponíveis."
+    return (f'<small><b>{rotulos[estado["status"]]}</b>'
+            f'{(" · tentativa: " + e(tentativa)) if tentativa else ""}'
+            f'{(" · última consulta completa: " + e(completa)) if completa else " · última consulta completa não informada"}.'
+            f'{aviso}</small>')
+
 def html_resumo_auto(dados, termo):
     if not dados:
         return ""
@@ -76,9 +94,9 @@ def html_resumo_auto(dados, termo):
         f'<p>Coleta registrada em {e(data)}.</p><ul>'
         f'<li>ClinicalTrials.gov: {en(dados.get("ensaios"))} estudo(s) registrado(s); '
         f'{en(dados.get("recrutando"))} recrutando; atualização mais recente do registro: '
-        f'{e(dados.get("ultimaAtualizacao") or "—")}.<br>{chips_fases(dados)}</li>'
+        f'{e(dados.get("ultimaAtualizacao") or "—")}.<br>{chips_fases(dados)}<br>{estado_coleta(dados, "clinicalTrials")}</li>'
         f'<li>PubMed: {en(dados.get("artigosAno"))} artigo(s) nos últimos 12 meses e '
-        f'{en(dados.get("revisoesAno"))} revisão(ões) sistemática(s)/meta-análise(s).</li></ul>'
+        f'{en(dados.get("revisoesAno"))} revisão(ões) sistemática(s)/meta-análise(s).<br>{estado_coleta(dados, "pubmed")}</li></ul>'
         '<p><small>Busca textual por nome: os números descrevem atividade de pesquisa e não demonstram eficácia, benefício ou segurança.</small></p>'
         f'<p><small>Fontes: <a href="https://clinicaltrials.gov/search?term={termo_url}" target="_blank" rel="noopener">ClinicalTrials.gov</a> · '
         f'<a href="https://pubmed.ncbi.nlm.nih.gov/?term={termo_url}" target="_blank" rel="noopener">PubMed</a></small></p></section>'
@@ -136,9 +154,10 @@ def html_status_auto(dados, termo):
     else:
         fontes.append(("Health Canada", "consulta ainda não verificada", "", "https://health-products.canada.ca/dpd-bdpp/index-eng.jsp", None))
 
+    chaves_fontes = {"FDA (EUA)": "fda", "EMA (União Europeia)": "ema", "Anvisa (Brasil)": "anvisa", "Health Canada": "healthCanada"}
     linhas = "".join(
         f'<li><b>{e(orgao)}:</b> {e(estado)}{(" (verificado em " + e(formatar_data_fonte(data)) + ")") if data else ""}{": " + e(produtos) if produtos else ""} · '
-        f'<a href="{e(url)}" target="_blank" rel="noopener">fonte oficial</a></li>'
+        f'<a href="{e(url)}" target="_blank" rel="noopener">fonte oficial</a><br>{estado_coleta(dados, chaves_fontes[orgao])}</li>'
         for orgao, estado, produtos, url, data in fontes
     )
     estudos = ""
@@ -146,7 +165,7 @@ def html_status_auto(dados, termo):
         estudos = (
             f'<p>ClinicalTrials.gov: {en(dados.get("ensaios"))} estudo(s) com correspondência textual; '
             f'{en(dados.get("recrutando"))} recrutando.</p><p>{chips_fases(dados)} '
-            f'<a href="https://clinicaltrials.gov/search?term={quote(termo)}" target="_blank" rel="noopener">Consultar estudos</a>.</p>'
+            f'<a href="https://clinicaltrials.gov/search?term={quote(termo)}" target="_blank" rel="noopener">Consultar estudos</a>.<br>{estado_coleta(dados, "clinicalTrials")}</p>'
         )
     return (
         '<section class="boas status-fontes"><h2>Situação nas fontes regulatórias</h2>'
@@ -164,9 +183,9 @@ def html_riscos_auto(dados, termo):
     itens = []
     if bula:
         caixa = "inclui alerta em caixa preta" if bula.get("caixaPreta") else "não inclui alerta em caixa preta"
-        itens.append(f'<li>Rótulo FDA consultado (atualizado em {e(bula.get("atualizada") or "data não informada")}): {caixa}.</li>')
+        itens.append(f'<li>Rótulo FDA consultado (atualizado em {e(bula.get("atualizada") or "data não informada")}): {caixa}.<br>{estado_coleta(dados, "fda")}</li>')
     else:
-        itens.append('<li>Nenhum rótulo FDA foi localizado nesta busca por nome; isso não indica ausência de riscos.</li>')
+        itens.append(f'<li>Nenhum rótulo FDA está disponível neste registro; isso não indica ausência de riscos.<br>{estado_coleta(dados, "fda")}</li>')
     if isinstance(alertas, dict):
         total = alertas.get("total", 0)
         itens.append(f'<li>openFDA: {en(total)} recall(s) correspondentes nos últimos 3 anos.</li>')
@@ -179,6 +198,7 @@ def html_riscos_auto(dados, termo):
         itens.append('<li>Dados de recall da FDA indisponíveis nesta coleta.</li>')
     if dados.get("segurancaAno") is not None:
         itens.append(f'<li>PubMed: {en(dados.get("segurancaAno"))} publicação(ões) encontradas com termos de segurança nos últimos 12 meses.</li>')
+    itens.append(f'<li>PubMed: {estado_coleta(dados, "pubmed")}</li>')
     termo_url = quote(termo)
     return (
         '<section class="boas atualizacao-auto aviso-det"><h2>Atualização automática de riscos e segurança</h2>'
@@ -262,7 +282,7 @@ def gerar(site):
                + "".join(f'<script type="application/ld+json" data-seo="1">{json.dumps(o, ensure_ascii=False)}</script>\n' for o in ld) + "</head>\n")
         corpo_pag = resto.replace('<div id="conteudo"></div>', estatico, 1)
         corpo_pag = corpo_pag.replace("<body>", "", 1)
-        pag = cab + f'<body>\n<script>window.PEP_SLUG="{s}";</script>\n' + corpo_pag
+        pag = cab + f'<body>\n<script>window.PEP_SLUG="{s}";</script>\n' + html_dados_embutidos(s, atualizado) + corpo_pag
         (raiz / "fichas" / f"{s}.html").write_text(pag, encoding="utf-8")
     print(f"{len(ordenados)} fichas estaticas geradas")
     comps = gerar_comparacoes(site, ordenados, familias)

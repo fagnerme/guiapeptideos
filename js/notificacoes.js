@@ -39,22 +39,32 @@ const lerEnviadas = () => { try { return JSON.parse(localStorage.getItem(CH_NOTI
 async function mostrarNotificacao(titulo, opcoes) {
   const op = { icon: "icons/icon-192.png", badge: "icons/icon-192.png", lang: "pt-BR", data: { url: "meus-protocolos.html" }, ...opcoes };
   try {
-    const reg = await navigator.serviceWorker?.ready;
-    if (reg) return reg.showNotification(titulo, op);
-  } catch { /* cai para a notificação direta */ }
-  new Notification(titulo, op);
+    const reg = await navigator.serviceWorker?.getRegistration();
+    if (reg?.active) return await reg.showNotification(titulo, op);
+  } catch (erro) { console.warn("Notificação pelo service worker indisponível; tentando diretamente:", erro); }
+  return new Notification(titulo, op);
 }
-function verificarNotificacoes() {
-  if (!notifAtiva()) return;
-  const agora = Date.now(), enviadas = lerEnviadas(), novas = [];
-  agendaProxima(1).forEach(ev => {
-    if (ev.quando > agora || agora - ev.quando > 30 * 60e3 || enviadas.includes(ev.chave)) return;
-    const feitas = (ev.x.tomadas || []).filter(d => d === ev.iso).length;
-    if (ev.indice < feitas) return;
-    novas.push(ev.chave);
-    mostrarNotificacao("💉 Hora da aplicação", { body: textoAplicacao(ev), tag: ev.chave });
-  });
-  if (novas.length) localStorage.setItem(CH_NOTIF_ENVIADAS, JSON.stringify([...enviadas, ...novas].slice(-300)));
+function erroNotificacao(erro) {
+  console.error("Não foi possível enviar ou agendar notificações:", erro);
+  const msg = document.getElementById("notif-msg");
+  if (msg) msg.textContent = "Não foi possível enviar ou agendar a notificação. Confira as permissões e use outra forma de lembrete.";
+}
+let verificandoNotificacoes = false;
+async function verificarNotificacoes() {
+  if (!notifAtiva() || verificandoNotificacoes) return;
+  verificandoNotificacoes = true;
+  try {
+    const agora = Date.now(), enviadas = lerEnviadas();
+    for (const ev of agendaProxima(1)) {
+      if (ev.quando > agora || agora - ev.quando > 30 * 60e3 || enviadas.includes(ev.chave)) continue;
+      const feitas = (ev.x.tomadas || []).filter(d => d === ev.iso).length;
+      if (ev.indice < feitas) continue;
+      await mostrarNotificacao("💉 Hora da aplicação", { body: textoAplicacao(ev), tag: ev.chave });
+      enviadas.push(ev.chave);
+      localStorage.setItem(CH_NOTIF_ENVIADAS, JSON.stringify(enviadas.slice(-300)));
+    }
+  } catch (erro) { erroNotificacao(erro); }
+  finally { verificandoNotificacoes = false; }
 }
 /* Onde houver suporte, deixa as próximas 48 h agendadas no sistema, para avisar com o app fechado. */
 async function cancelarAgendadas() {
@@ -69,9 +79,9 @@ async function agendarFuturas() {
   try {
     const reg = await navigator.serviceWorker.ready;
     await cancelarAgendadas();
-    agendaProxima(2).filter(ev => ev.quando > Date.now()).forEach(ev =>
-      reg.showNotification("💉 Hora da aplicação", { body: textoAplicacao(ev), tag: ev.chave, icon: "icons/icon-192.png", lang: "pt-BR", data: { url: "meus-protocolos.html" }, showTrigger: new TimestampTrigger(ev.quando) }));
-  } catch { /* sem suporte real: segue só com a verificação em página aberta */ }
+    await Promise.all(agendaProxima(2).filter(ev => ev.quando > Date.now()).map(ev =>
+      reg.showNotification("💉 Hora da aplicação", { body: textoAplicacao(ev), tag: ev.chave, icon: "icons/icon-192.png", lang: "pt-BR", data: { url: "meus-protocolos.html" }, showTrigger: new TimestampTrigger(ev.quando) })));
+  } catch (erro) { erroNotificacao(erro); }
 }
 
 function baixarAgendaICS() {
@@ -102,8 +112,8 @@ function montarPainelNotificacoes() {
     const semHora = lerProtocolos().filter(x => x.status === "ativo" && x.freq !== "Se necessário" && !horariosDoDia({ ...x, inicio: "2000-01-01", fim: "", diasSemana: [0, 1, 2, 3, 4, 5, 6] }, "2030-01-01").length).length;
     const estado = !notifSuportada ? "Este navegador não oferece notificações." : Notification.permission === "denied" ? "Bloqueadas no navegador. Libere nas configurações do site para usar." : notifAtiva() ? "Ativadas neste aparelho." : "Desativadas.";
     sec.innerHTML = `<h3>🔔 Notificações de aplicação</h3>
-      <p>${estado} O aviso sai no horário cadastrado de cada protocolo ativo (períodos como “Manhã” usam um horário aproximado).${semHora ? ` ${semHora} protocolo(s) sem horário não geram aviso.` : ""}</p>
-      <p><small>Com o app instalado e aberto, ou em segundo plano recente, o aviso chega no horário. Com o app totalmente fechado, só alguns navegadores (Chrome no Android) entregam; no iPhone e nos demais, use a agenda do calendário abaixo. É um lembrete pessoal, não uma prescrição.</small></p>
+      <p>${estado} Os avisos usam o horário cadastrado de cada protocolo ativo (períodos como “Manhã” usam um horário aproximado).${semHora ? ` ${semHora} protocolo(s) sem horário não geram aviso.` : ""}</p>
+      <p><small>A entrega depende das permissões, do navegador e do aparelho e não é garantida, mesmo com o site aberto. Com o app fechado, o suporte é limitado. A agenda abaixo precisa ser importada em um calendário e os alertas conferidos nele. Use também outra forma de lembrete confiável. Isto não é prescrição nem confirma uma aplicação.</small></p>
       <p><button type="button" class="btn" id="notif-alternar" ${notifSuportada && Notification.permission !== "denied" ? "" : "disabled"}>${notifAtiva() ? "Desativar notificações" : "Ativar notificações"}</button>
       <button type="button" class="btn btn-sec" id="notif-teste" ${notifAtiva() ? "" : "disabled"}>Enviar teste</button>
       <button type="button" class="btn btn-sec" id="notif-ics">📅 Baixar agenda (.ics)</button></p>
@@ -113,7 +123,12 @@ function montarPainelNotificacoes() {
       const r = Notification.permission === "granted" ? "granted" : await Notification.requestPermission();
       if (r === "granted") { localStorage.setItem(CH_NOTIF, "1"); verificarNotificacoes(); agendarFuturas(); desenhar("Notificações ativadas."); } else desenhar("Permissão não concedida.");
     };
-    sec.querySelector("#notif-teste").onclick = () => mostrarNotificacao("💉 Teste de notificação", { body: "Se você viu isto, os avisos estão funcionando.", tag: "teste" });
+    sec.querySelector("#notif-teste").onclick = async () => {
+      try {
+        await mostrarNotificacao("💉 Teste de notificação", { body: "Este teste não garante a entrega dos próximos lembretes.", tag: "teste" });
+        sec.querySelector("#notif-msg").textContent = "Teste solicitado. A entrega de lembretes futuros não é garantida.";
+      } catch (erro) { erroNotificacao(erro); }
+    };
     sec.querySelector("#notif-ics").onclick = () => { const n = baixarAgendaICS(); desenhar(n ? `Agenda com ${n} aplicações dos próximos 60 dias baixada. Abra o arquivo para importar no calendário.` : "Nenhuma aplicação com horário nos próximos 60 dias."); };
   };
   desenhar();

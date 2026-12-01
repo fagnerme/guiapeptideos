@@ -3,14 +3,15 @@
 Site estático (HTML, CSS e JavaScript, sem framework) publicado no GitHub Pages: <https://fagnerme.github.io/guiapeptideos>.
 Conteúdo exclusivamente educativo: não é recomendação médica nem sugere doses.
 
-© 2026 Fagner Felipe Creto Alves. Projeto educativo e não comercial. Uso acadêmico permitido com citação do autor e da fonte; uso comercial do conteúdo, do código, do logotipo, dos dados ou da API exige autorização prévia do autor. Dados de terceiros mantêm os termos das fontes originais.
+© 2026 Fagner Felipe Creto Alves. Projeto educativo de acesso gratuito, que pode receber apoio voluntário e receitas de publicidade ou afiliados. Uso acadêmico permitido com citação do autor e da fonte; uso comercial do conteúdo, do código, do logotipo, dos dados ou da API exige autorização prévia do autor. Dados de terceiros mantêm os termos das fontes originais.
 
 ## Recursos
 - Catálogo com ~800 itens (peptídeos, hormônios, vitaminas, minerais, suplementos, medicamentos e biológicos), fichas, comparador e busca.
 - Espelho de órgãos reguladores, com coleta semanal automática e histórico em "Atualizações automáticas".
 - API alfa pública e somente leitura (uso educativo e acadêmico com citação; uso comercial mediante autorização do autor): [documentação](api/index.html), [catálogo JSON](api/v1/catalog.json), [OpenAPI](api/v1/openapi.json).
 - Calculadoras em abas (reconstituição, UI ↔ mg e matéria-prima; link direto com `calculadora.html#conv` ou `#raw`, e a página lembra a última aba usada) e **Meus protocolos** (calendário, estoque, meia-vida).
-- App instalável (PWA) com uso offline. Lembretes de aplicação: notificações com o app aberto e agenda `.ics`.
+- App instalável (PWA) com catálogo offline após o carregamento inicial; outras páginas precisam ter sido acessadas e armazenadas no cache. Lembretes dependem do navegador e do aparelho e não têm entrega garantida; a agenda `.ics` precisa ser importada e conferida em um calendário.
+- Protocolos e medições ficam neste navegador. A exportação comum não é criptografada; a opção com senha usa criptografia local e não pode ser recuperada sem a senha. Guarde os arquivos e a senha em local protegido. Dados locais ilegíveis bloqueiam a gravação e o backup normal; a cópia bruta de emergência preserva o conteúdo sem criptografia, não é restaurada pelo importador normal e não garante recuperação.
 - Dados do usuário ficam só no aparelho (`localStorage`).
 
 ## Estrutura
@@ -32,8 +33,17 @@ Conteúdo exclusivamente educativo: não é recomendação médica nem sugere do
 4. Envie ao GitHub (Pull antes, por causa dos commits do bot em `dados/` e `sw.js`) e use Ctrl+F5 para ver a versão nova.
 
 Coleta manual das fontes: `python tools\atualizar.py`, depois `python tools\build.py`.
+Na automação, falhas sinalizadas pelas etapas de coleta ou geração impedem o commit dos dados; consulte o log da execução antes de tentar novamente.
+Após o rebase, a automação também verifica se a versão do cache corresponde ao conteúdo; caso não corresponda, não publica e uma nova execução deve refazer o build. A mesma verificação pode ser executada localmente com `python tools\versao_cache.py`.
 Os tokens de API (openFDA, NCBI) devem ficar em segredos do GitHub, nunca no código.
 O endpoint da API é um snapshot estático sem SLA. Confira datas e estado de coleta; resultados sem correspondência não provam ausência de aprovação. Termos de reutilização dos dados de terceiros variam por fonte.
+As fichas, inclusive sem JavaScript, indicam quando o estado da consulta é parcial, falhou ou não foi registrado. A data da última consulta completa pode ser anterior aos dados mais recentes exibidos.
+Em `revisao.html`, o painel de qualidade filtra consultas parciais, com falha, sem registro ou com última consulta completa há mais de oito dias; ele reflete apenas o snapshot publicado.
+
+## Revisão profissional
+Os sinais em `revisao.html` são avisos automáticos, não diagnósticos nem classificação de urgência. Uma revisão anterior não comprova que sinais pendentes foram avaliados. Só registre a revisão depois de realizada por profissional de saúde, com identificação autorizada para publicação.
+
+Após executar o build para atualizar o catálogo, use `python tools\revisar.py slug --por "Nome, registro profissional"` para registrar a ficha revisada e retirar seus sinais pendentes. `--status` mostra a fila; `--limpar-sinais` retira sinais sem registrar revisão. A seleção de todo o catálogo exige `--todos --confirmar-todos` e só deve ser usada se todas as fichas tiverem sido realmente revisadas. O script valida os identificadores contra o catálogo do último build, mas não verifica as credenciais do profissional.
 
 ## Para fazer
 - Push real para lembretes com o app fechado (servidor Web Push).

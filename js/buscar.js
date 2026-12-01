@@ -35,7 +35,10 @@ if (q.length < 2) {
   document.getElementById("resumo").textContent = `${total} resultado(s) para “${q}”`;
   const vazio = `<p>${tr("Nenhum resultado. Tente outro termo (por exemplo, o nome da substância ou da condição).")}</p><p><small>${tr("Dicas: confira a grafia, use só uma palavra ou busque pelo nome comercial.")}</small></p><p><a class="btn" href="index.html">${tr("Ver o catálogo completo")}</a></p>`;
   const html = total ? [
-    secao(tr("Substâncias"), r.peptideos.slice(0, 60).map(p => `<li><a href="${urlPeptideo(p.nome)}">${esc(p.nome)}</a> <span class="tag ${faseClasse(p.fase)}">${esc(p.fase)}</span>${marcasDe(p).length ? `<br><small>${tr("Nomes comerciais")}: ${esc(marcasDe(p).slice(0, 6).join(", "))}</small>` : ""}${p.combo ? `<br><small>💊+💊 <b>${tr("Associação")}</b>: ${esc(p.combo.map(s => porSlug(s)?.nome).filter(Boolean).concat(p.outrosAtivos).join(" + "))}</small>` : ""}<br><small>${esc(p.oQueFaz)}</small></li>`)),
+    secao(tr("Substâncias"), r.peptideos.slice(0, 60).map(p => {
+      const marca = marcaPesquisada(p, q);
+      return `<li><a href="${urlPeptideo(p.nome)}">${esc(p.nome)}</a> <span class="tag ${faseClasse(p.fase)}">${esc(p.fase)}</span>${marca ? `<br><small>${tr(marca.aproximada ? "Possível nome comercial" : "Nome comercial pesquisado")}: <b>${esc(marca.nome)}</b>. ${tr("Confira o produto e a apresentação.")}</small>` : ""}${marcasDe(p).length ? `<br><small>${tr("Nomes comerciais")}: ${esc(marcasDe(p).slice(0, 6).join(", "))}</small>` : ""}${p.combo ? `<br><small>💊+💊 <b>${tr("Associação")}</b>: ${esc(p.combo.map(s => porSlug(s)?.nome).filter(Boolean).concat(p.outrosAtivos).join(" + "))}</small>` : ""}<br><small>${esc(p.oQueFaz)}</small></li>`;
+    })),
     secao("Glossário", r.glossario.map(g => `<li><a href="termo.html?t=${slug(g.termo)}"><b>${esc(g.termo)}</b></a><br><small>${esc(trecho(g.def, r.ws))}</small></li>`)),
     secao("Lições", r.licoes.map(l => `<li><a href="aprender.html">${esc(l.titulo)}</a><br><small>${esc(trecho(semTags(l.html), r.ws))}</small></li>`)),
     secao("Alegações", r.alegacoes.map(a => `<li><a href="alegacoes.html#${a.id}">${esc(a.texto)}</a> — <small>${esc(VEREDITOS[a.veredito].rotulo)}</small></li>`)),

@@ -29,6 +29,7 @@
 <main>
   <h2>Meus protocolos</h2>
   <p>Organize seus protocolos, marque cada aplicação e acompanhe o calendário e o estoque. Os dados ficam <b>só neste aparelho</b> (nada é enviado). Este guia <b>não sugere doses</b>: registre apenas o que foi orientado por profissional de saúde.</p>
+  <p class="aviso-det"><b>Guarde uma cópia de segurança.</b> Limpar os dados do navegador ou trocar de aparelho pode apagar seus registros. <a href="#secao-acoes">Exportar ou restaurar cópia</a>. O arquivo contém informações pessoais: guarde-o em local protegido.</p>
   <details class="boas nao-imprimir como-usar-box" open><summary><b>📖 Como usar (3 passos)</b></summary>
     <ol class="passos"><li>Cadastre o protocolo e a programação conforme a orientação recebida.</li><li>Use o calendário para registrar ou corrigir cada aplicação.</li><li>Acompanhe o resumo semanal e a evolução mensal; exporte uma cópia de segurança.</li></ol></details>
   <div class="calc-acoes nao-imprimir"><button type="button" class="btn btn-prim" id="novo">➕ Novo protocolo</button> <a class="btn" href="calculadora.html">🧮 Calculadora</a> <a class="btn" href="consulta.html">🩺 Levar ao médico</a></div>
@@ -255,13 +256,20 @@
   </dialog>
   <section class="boas nao-imprimir" id="secao-acoes">
     <h3>Cópia de segurança e compartilhamento</h3>
-    <p><small>Os dados ficam só neste navegador. Exporte uma cópia para guardar ou transferir. Importar adiciona registros que ainda não existem; para restaurar após apagar, importe o arquivo completo.</small></p>
+    <p><small>Os dados ficam só neste navegador. Exporte uma cópia para guardar ou transferir. Importar adiciona registros que ainda não existem e não substitui os que têm o mesmo identificador; registros antigos sem identificador podem ser importados novamente. O arquivo contém dados pessoais: não o compartilhe sem necessidade.</small></p>
     <div class="calc-acoes">
       <button type="button" class="btn" id="exportar">⬇️ Exportar cópia</button>
-      <label class="btn">⬆️ Importar / restaurar cópia <input type="file" id="importar" accept="application/json,.json" hidden></label>
+      <button type="button" class="btn" id="exportar-protegida">🔒 Exportar com senha</button>
+      <label class="btn importar-backup">⬆️ Importar / restaurar cópia <input type="file" id="importar" class="so-leitor" accept="application/json,.json"></label>
       <button type="button" class="btn" id="copiar-res">📋 Copiar resumo</button>
       <button type="button" class="btn" id="imprimir">🖨️ Imprimir / PDF</button>
     </div>
+    <p><small>A cópia com senha é criptografada neste aparelho. Sem a senha, não será possível recuperá-la. A cópia comum não é criptografada.</small></p>
+    <details>
+      <summary>Dados locais ilegíveis: salvar cópia bruta de emergência</summary>
+      <p><small>Esta cópia preserva os dados exatamente como estão, inclusive se estiverem corrompidos. Ela não é criptografada, pode conter informações sensíveis e não é uma cópia restaurável pelo importador normal. A recuperação não é garantida.</small></p>
+      <button type="button" class="btn" id="exportar-bruto">⬇️ Salvar cópia bruta</button>
+    </details>
     <h4>Excluir dados salvos neste aparelho</h4>
     <p><small>Você pode apagar protocolos ou tudo. A exclusão de protocolos também remove as aplicações registradas neles. Antes de qualquer exclusão, será necessário baixar uma cópia completa.</small></p>
     <div class="calc-acoes">
@@ -271,6 +279,23 @@
     </div>
     <p id="msg-imp" role="status" aria-live="polite"></p>
   </section>
+  <dialog id="dialogo-senha-backup" class="prot-dose-dialog" aria-labelledby="senha-backup-titulo">
+    <form id="form-senha-backup">
+      <h3 id="senha-backup-titulo"></h3>
+      <p><small>Use uma senha longa e única (mínimo de 8 caracteres). A senha não é salva pelo site; se for esquecida, a cópia protegida não poderá ser aberta.</small></p>
+      <label for="senha-backup">Senha
+        <input id="senha-backup" type="password" autocomplete="off" required>
+      </label>
+      <label id="senha-backup-confirmacao-wrap" for="senha-backup-confirmacao">Confirmar senha
+        <input id="senha-backup-confirmacao" type="password" autocomplete="off">
+      </label>
+      <p id="senha-backup-erro" role="alert"></p>
+      <div class="calc-acoes">
+        <button type="button" class="btn btn-sec" id="senha-backup-cancelar">Cancelar</button>
+        <button type="submit" class="btn btn-prim">Continuar</button>
+      </div>
+    </form>
+  </dialog>
   <dialog id="dialogo-exclusao" class="prot-dose-dialog" aria-labelledby="dialogo-exclusao-titulo">
     <form id="form-exclusao">
       <h3 id="dialogo-exclusao-titulo">Confirmar exclusão</h3>
@@ -289,7 +314,7 @@
       </div>
     </form>
   </dialog>
-  <div class="aviso">⚠️ Registro pessoal, não prescrição. Os lembretes saem com o app ou o site aberto; com o app fechado, só onde o navegador permite (veja Notificações de aplicação) ou pela agenda .ics. Em caso de efeito adverso, procure atendimento médico (SAMU 192). Veja também <a href="interacoes.html">Interações e cuidados</a>.</div>
+  <div class="aviso">⚠️ Registro pessoal, não prescrição. Lembretes dependem do navegador e do aparelho e podem falhar; use também outra forma de lembrete e confira a agenda .ics após importá-la. Em caso de efeito adverso, procure atendimento médico (SAMU 192). Veja também <a href="interacoes.html">Interações e cuidados</a>.</div>
   <div class="ad-slot" data-slot="meio"></div>
 </main>
 <footer id="rodape"></footer>
@@ -300,7 +325,7 @@
 <script defer src="dados/data-interacoes.js"></script>
 <script defer src="dados/data-farmaco.js"></script>
 <script defer src="dados/aprovacoes.js"></script>
-<script defer src="dados/revisao-pendente.js"></script><script defer src="js/core.js"></script>
+<script defer src="dados/medicamentos.js"></script><script defer src="js/core.js"></script>
 <script defer src="js/i18n.js"></script>
 <script defer src="js/protocolos.js"></script>
 <script defer src="js/notificacoes.js"></script>

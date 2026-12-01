@@ -94,15 +94,16 @@
     <p id="conv-vazio" class="conv-nota">Preencha os passos acima para ver o resultado.</p>
     <p class="conv-nota">⚠️ A potência muda conforme o produto e o fabricante: o rótulo ou a bula sempre prevalecem sobre as referências da lista. Para vitaminas, 1 UI não equivale ao mesmo número de mg em todas as formas.</p></section>
   <section class="boas nao-imprimir calc-painel" id="raw" role="tabpanel" aria-labelledby="tab-raw" hidden><h3>Calculadora de matéria-prima (RAW): % e mg</h3>
+    <details class="raw-mais"><summary>Pureza nas duas contas: padrão 100% (suposição)</summary>
+      <div class="conv-form"><label>Pureza (%) <small>O padrão de 100% é uma suposição, não uma verificação de pureza. Confira o laudo.</small> <input type="number" id="raw-a-pur" min="0" max="100" step="any" inputmode="decimal" value="100"></label></div></details>
+    <p id="raw-pureza-aviso" class="conv-nota" role="status" hidden>Informe uma pureza maior que 0 e até 100% para calcular.</p>
     <div class="raw-card"><b>🧪 Quanto de ativo fica no meu produto?</b>
       <div class="conv-form">
         <label>Tamanho do frasco (mL ou g) <input type="number" id="raw-a-total" min="0" step="any" inputmode="decimal" placeholder="Ex.: 30"></label>
         <label>Pó que coloquei <span class="raw-qtd"><input type="number" id="raw-a-po" min="0" step="any" inputmode="decimal" placeholder="Ex.: 1" aria-label="Quantidade de pó"><select id="raw-a-un" aria-label="Unidade do pó"><option value="1000">g</option><option value="1">mg</option></select></span></label>
       </div>
       <div id="raw-saida" class="conv-saida" aria-live="polite" hidden><span class="conv-big" id="raw-big"></span><span id="raw-conta" class="conv-conta"></span></div>
-      <p id="raw-vazio" class="conv-nota">Preencha o tamanho do frasco e quanto pó colocou.</p>
-      <details class="raw-mais"><summary>Sei a pureza do pó (opcional)</summary>
-        <div class="conv-form"><label>Pureza (%) <small>vem no laudo; sem laudo, deixe 100</small> <input type="number" id="raw-a-pur" min="0" max="100" step="any" inputmode="decimal" value="100"></label></div></details></div>
+      <p id="raw-vazio" class="conv-nota">Preencha o tamanho do frasco e quanto pó colocou.</p></div>
     <div class="raw-card"><b>🎯 Quero uma % específica: quanto pó coloco?</b>
       <div class="conv-form">
         <label>Tamanho do frasco (mL ou g) <input type="number" id="raw-b-total" min="0" step="any" inputmode="decimal" placeholder="Ex.: 30"></label>
@@ -118,7 +119,7 @@
 <script defer src="dados/data.js"></script>
 <script defer src="dados/data-extra.js"></script>
 <script defer src="dados/aprovacoes.js"></script>
-<script defer src="dados/revisao-pendente.js"></script><script defer src="js/core.js"></script>
+<script defer src="dados/medicamentos.js"></script><script defer src="js/core.js"></script>
 <script defer src="js/i18n.js"></script>
 <script defer src="js/calculadora.js"></script>
 <script defer src="js/ads.js"></script>

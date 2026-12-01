@@ -2,7 +2,7 @@
 medicamentosas e alerta de caixa preta, traduz para portugues e grava em dados/bulas/<slug>.json.
 Uso: python tools\\coletar_bulas.py [--so SLUG ...] [--limite N]"""
 import json, pathlib, re, sys, time
-import urllib.parse, urllib.request
+import urllib.error, urllib.parse, urllib.request
 import xml.etree.ElementTree as ET
 from concurrent.futures import ThreadPoolExecutor
 
@@ -25,9 +25,11 @@ def baixar(url):
             req = urllib.request.Request(url, headers={"User-Agent": "guia-peptideos (educativo)"})
             with urllib.request.urlopen(req, timeout=45) as r:
                 return r.read()
-        except Exception:
+        except (urllib.error.URLError, OSError) as erro:
+            if tent == 2:
+                raise
+            print(f"Falha ao consultar DailyMed, nova tentativa: {erro}", flush=True)
             time.sleep(1 + tent)
-    return None
 
 
 def limpar(txt):
@@ -67,9 +69,10 @@ def secoes_do_xml(xml):
 
 def candidatos(termo):
     d = baixar(API + "spls.json?pagesize=8&drug_name=" + urllib.parse.quote(termo))
-    if not d:
-        return []
-    lista = json.loads(d).get("data", [])
+    resposta = json.loads(d)
+    if not isinstance(resposta, dict) or not isinstance(resposta.get("data"), list):
+        raise ValueError("Resposta DailyMed sem lista de bulas")
+    lista = resposta["data"]
     return sorted(lista, key=lambda x: bool(REEMB.search(x.get("title", ""))))
 
 
@@ -101,13 +104,8 @@ def coletar_item(nome, termo):
     achados = []
     for c in candidatos(termo)[:8]:
         xml = baixar(API + "spls/%s.xml" % c["setid"])
-        if not xml:
-            continue
-        try:
-            _, sec = secoes_do_xml(xml)
-            vias = vias_do_xml(xml)
-        except ET.ParseError:
-            continue
+        _, sec = secoes_do_xml(xml)
+        vias = vias_do_xml(xml)
         if sec and vias:
             achados.append((bool(REEMB.search(c.get("title", ""))), len(vias), c, sec, vias))
     achados.sort(key=lambda a: (a[0], a[1]))
@@ -165,13 +163,14 @@ def main():
         except Exception as ex:
             return A.slug(c[0]), ex
 
-    feitos = 0
+    feitos = falhas = 0
     with ThreadPoolExecutor(max_workers=4) as ex:
         for s, r in ex.map(trabalho, cat):
             feitos += 1
             f = PASTA / (s + ".json")
             if isinstance(r, Exception):
                 print("erro", s, r)
+                falhas += 1
             elif r:
                 f.write_text(json.dumps(r, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
                 idx.add(s)
@@ -179,6 +178,8 @@ def main():
                 sem.add(s)
             if feitos % 25 == 0:
                 print(feitos, "/", len(cat), flush=True)
+    if falhas:
+        raise RuntimeError(f"Falha na coleta de {falhas} bula(s); índices não atualizados.")
     idx_path.write_text(json.dumps(sorted(idx), separators=(",", ":")), encoding="utf-8")
     sem_path.write_text(json.dumps(sorted(sem), separators=(",", ":")), encoding="utf-8")
     E.salvar_cache()
