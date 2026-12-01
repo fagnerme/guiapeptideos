@@ -1689,6 +1689,12 @@ const REVISAO_PENDENTE = {
  ],
  "hidrocortisona-cortisol": [
   {
+   "data": "2026-12-01",
+   "tipo": "conteudo",
+   "texto": "Bula da FDA atualizada (2026-11-23 → 2026-11-25). Reveja riscos e status.",
+   "fato": "2026-11-25"
+  },
+  {
    "data": "2026-11-30",
    "tipo": "estudos",
    "texto": "Dados do ClinicalTrials.gov mudaram: estudos 1611 → 1612; fase 1/2/3 134/265/163 → 134/265/163; recrutando 172 → 173; registro mais recente 2026-11-30.",
@@ -1777,6 +1783,12 @@ const REVISAO_PENDENTE = {
   }
  ],
  "levotiroxina-t4": [
+  {
+   "data": "2026-12-01",
+   "tipo": "conteudo",
+   "texto": "Bula da FDA atualizada (2026-11-23 → 2026-11-26). Reveja riscos e status.",
+   "fato": "2026-11-26"
+  },
   {
    "data": "2026-11-30",
    "tipo": "estudos",
@@ -2780,6 +2792,12 @@ const REVISAO_PENDENTE = {
  ],
  "magnesio": [
   {
+   "data": "2026-12-01",
+   "tipo": "conteudo",
+   "texto": "Bula da FDA atualizada (2026-11-24 → 2026-11-25). Reveja riscos e status.",
+   "fato": "2026-11-25"
+  },
+  {
    "data": "2026-11-30",
    "tipo": "estudos",
    "texto": "Dados do ClinicalTrials.gov mudaram: estudos 2162 → 2165; fase 1/2/3 211/397/311 → 211/397/311; recrutando 185 → 181; registro mais recente 2026-11-30.",
@@ -2858,6 +2876,12 @@ const REVISAO_PENDENTE = {
   }
  ],
  "zinco": [
+  {
+   "data": "2026-12-01",
+   "tipo": "conteudo",
+   "texto": "Bula da FDA atualizada (2026-11-24 → 2026-11-25). Reveja riscos e status.",
+   "fato": "2026-11-25"
+  },
   {
    "data": "2026-11-30",
    "tipo": "estudos",
@@ -3111,6 +3135,12 @@ const REVISAO_PENDENTE = {
   }
  ],
  "tiamina-vitamina-b1": [
+  {
+   "data": "2026-12-01",
+   "tipo": "conteudo",
+   "texto": "Bula da FDA atualizada (2026-11-23 → 2026-11-24). Reveja riscos e status.",
+   "fato": "2026-11-24"
+  },
   {
    "data": "2026-11-26",
    "tipo": "conteudo",
@@ -5345,6 +5375,12 @@ const REVISAO_PENDENTE = {
  ],
  "prednisona": [
   {
+   "data": "2026-12-01",
+   "tipo": "conteudo",
+   "texto": "Bula da FDA atualizada (2026-11-23 → 2026-11-24). Reveja riscos e status.",
+   "fato": "2026-11-24"
+  },
+  {
    "data": "2026-11-30",
    "tipo": "estudos",
    "texto": "Dados do ClinicalTrials.gov mudaram: estudos 2518 → 2520; fase 1/2/3 398/1160/632 → 398/1161/633; recrutando 317 → 314; registro mais recente 2026-11-30.",
@@ -6040,6 +6076,12 @@ const REVISAO_PENDENTE = {
  ],
  "cabergolina": [
   {
+   "data": "2026-12-01",
+   "tipo": "conteudo",
+   "texto": "Bula da FDA atualizada (2026-03-19 → 2026-11-17). Reveja riscos e status.",
+   "fato": "2026-11-17"
+  },
+  {
    "data": "2026-11-30",
    "tipo": "conteudo",
    "texto": "Bula da FDA atualizada (2026-11-17 → 2026-03-19). Reveja riscos e status.",
@@ -6340,6 +6382,12 @@ const REVISAO_PENDENTE = {
  ],
  "raloxifeno": [
   {
+   "data": "2026-12-01",
+   "tipo": "conteudo",
+   "texto": "Bula da FDA atualizada (2026-11-04 → 2026-11-23). Reveja riscos e status.",
+   "fato": "2026-11-23"
+  },
+  {
    "data": "2026-11-16",
    "tipo": "aprovacao",
    "texto": "Registro de aprovação no Drugs@FDA mudou."
@@ -6366,6 +6414,12 @@ const REVISAO_PENDENTE = {
   }
  ],
  "finasterida": [
+  {
+   "data": "2026-12-01",
+   "tipo": "conteudo",
+   "texto": "Bula da FDA atualizada (2026-11-20 → 2026-11-24). Reveja riscos e status.",
+   "fato": "2026-11-24"
+  },
   {
    "data": "2026-11-26",
    "tipo": "conteudo",
@@ -6543,6 +6597,17 @@ const REVISAO_PENDENTE = {
   }
  ],
  "drospirenona": [
+  {
+   "data": "2026-12-01",
+   "tipo": "conteudo",
+   "texto": "Bula da FDA atualizada (2026-08-27 → 2026-11-24). Reveja riscos e status.",
+   "fato": "2026-11-24"
+  },
+  {
+   "data": "2026-12-01",
+   "tipo": "seguranca",
+   "texto": "A bula da FDA passou a ter alerta em caixa preta (boxed warning)."
+  },
   {
    "data": "2026-11-23",
    "tipo": "estudos",
@@ -6978,6 +7043,12 @@ const REVISAO_PENDENTE = {
   }
  ],
  "calcio": [
+  {
+   "data": "2026-12-01",
+   "tipo": "conteudo",
+   "texto": "Bula da FDA atualizada (2026-11-24 → 2026-11-25). Reveja riscos e status.",
+   "fato": "2026-11-25"
+  },
   {
    "data": "2026-11-30",
    "tipo": "estudos",
@@ -7687,6 +7758,11 @@ const REVISAO_PENDENTE = {
  ],
  "hmb-beta-hidroxi-beta-metilbutirato": [
   {
+   "data": "2026-12-01",
+   "tipo": "conteudo",
+   "texto": "1 nova(s) revisão(ões) sistemática(s)/meta-análise(s) no PubMed. Reveja evidência e benefícios."
+  },
+  {
    "data": "2026-11-18",
    "tipo": "estudos",
    "texto": "Dados do ClinicalTrials.gov mudaram: estudos 45 → 45; fase 1/2/3 3/6/2 → 3/6/2; recrutando 5 → 5; registro mais recente 2026-11-18.",
@@ -7765,6 +7841,17 @@ const REVISAO_PENDENTE = {
   }
  ],
  "cafeina": [
+  {
+   "data": "2026-12-01",
+   "tipo": "conteudo",
+   "texto": "Bula da FDA atualizada (2026-11-10 → 2026-11-24). Reveja riscos e status.",
+   "fato": "2026-11-24"
+  },
+  {
+   "data": "2026-12-01",
+   "tipo": "seguranca",
+   "texto": "A bula da FDA passou a ter alerta em caixa preta (boxed warning)."
+  },
   {
    "data": "2026-11-30",
    "tipo": "estudos",
@@ -8946,6 +9033,11 @@ const REVISAO_PENDENTE = {
  ],
  "acido-oleico": [
   {
+   "data": "2026-12-01",
+   "tipo": "conteudo",
+   "texto": "1 nova(s) revisão(ões) sistemática(s)/meta-análise(s) no PubMed. Reveja evidência e benefícios."
+  },
+  {
    "data": "2026-11-26",
    "tipo": "seguranca",
    "texto": "Aumento de publicações sobre segurança/efeitos adversos no PubMed (237 → 242 no último ano). Reveja riscos."
@@ -9524,6 +9616,22 @@ const REVISAO_PENDENTE = {
   }
  ],
  "sodio": [
+  {
+   "data": "2026-12-01",
+   "tipo": "seguranca",
+   "texto": "2 novo(s) recall(s) na FDA (janela de 3 anos)."
+  },
+  {
+   "data": "2026-12-01",
+   "tipo": "conteudo",
+   "texto": "Bula da FDA atualizada (2026-11-24 → 2026-11-26). Reveja riscos e status.",
+   "fato": "2026-11-26"
+  },
+  {
+   "data": "2026-12-01",
+   "tipo": "seguranca",
+   "texto": "Aumento de publicações sobre segurança/efeitos adversos no PubMed (5834 → 5840 no último ano). Reveja riscos."
+  },
   {
    "data": "2026-11-30",
    "tipo": "estudos",
@@ -10926,6 +11034,11 @@ const REVISAO_PENDENTE = {
   }
  ],
  "albumin": [
+  {
+   "data": "2026-12-01",
+   "tipo": "seguranca",
+   "texto": "Aumento de publicações sobre segurança/efeitos adversos no PubMed (3268 → 3273 no último ano). Reveja riscos."
+  },
   {
    "data": "2026-11-30",
    "tipo": "estudos",

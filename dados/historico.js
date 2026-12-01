@@ -1,6 +1,244 @@
 /* Gerado por tools/atualizar.py: mudanças detectadas entre coletas. */
 const HISTORICO_AUTO = [
  {
+  "data": "2026-12-01",
+  "slug": "insulina",
+  "nome": "Insulina",
+  "tipo": "conteudo",
+  "texto": "1 nova(s) revisão(ões) sistemática(s)/meta-análise(s) no PubMed. Reveja evidência e benefícios."
+ },
+ {
+  "data": "2026-12-01",
+  "slug": "glutationa",
+  "nome": "Glutationa",
+  "tipo": "conteudo",
+  "texto": "1 nova(s) revisão(ões) sistemática(s)/meta-análise(s) no PubMed. Reveja evidência e benefícios."
+ },
+ {
+  "data": "2026-12-01",
+  "slug": "estradiol",
+  "nome": "Estradiol",
+  "tipo": "aprovacao",
+  "texto": "Registro de aprovação no Drugs@FDA mudou."
+ },
+ {
+  "data": "2026-12-01",
+  "slug": "hidrocortisona-cortisol",
+  "nome": "Hidrocortisona (cortisol)",
+  "tipo": "conteudo",
+  "texto": "Bula da FDA atualizada (2026-11-23 → 2026-11-25). Reveja riscos e status.",
+  "fato": "2026-11-25"
+ },
+ {
+  "data": "2026-12-01",
+  "slug": "levotiroxina-t4",
+  "nome": "Levotiroxina (T4)",
+  "tipo": "conteudo",
+  "texto": "Bula da FDA atualizada (2026-11-23 → 2026-11-26). Reveja riscos e status.",
+  "fato": "2026-11-26"
+ },
+ {
+  "data": "2026-12-01",
+  "slug": "vitamina-b12-cobalamina",
+  "nome": "Vitamina B12 (cobalamina)",
+  "tipo": "seguranca",
+  "texto": "1 novo(s) recall(s) na FDA (janela de 3 anos)."
+ },
+ {
+  "data": "2026-12-01",
+  "slug": "magnesio",
+  "nome": "Magnésio",
+  "tipo": "conteudo",
+  "texto": "Bula da FDA atualizada (2026-11-24 → 2026-11-25). Reveja riscos e status.",
+  "fato": "2026-11-25"
+ },
+ {
+  "data": "2026-12-01",
+  "slug": "zinco",
+  "nome": "Zinco",
+  "tipo": "conteudo",
+  "texto": "Bula da FDA atualizada (2026-11-24 → 2026-11-25). Reveja riscos e status.",
+  "fato": "2026-11-25"
+ },
+ {
+  "data": "2026-12-01",
+  "slug": "tiamina-vitamina-b1",
+  "nome": "Tiamina (vitamina B1)",
+  "tipo": "conteudo",
+  "texto": "Bula da FDA atualizada (2026-11-23 → 2026-11-24). Reveja riscos e status.",
+  "fato": "2026-11-24"
+ },
+ {
+  "data": "2026-12-01",
+  "slug": "prednisona",
+  "nome": "Prednisona",
+  "tipo": "conteudo",
+  "texto": "Bula da FDA atualizada (2026-11-23 → 2026-11-24). Reveja riscos e status.",
+  "fato": "2026-11-24"
+ },
+ {
+  "data": "2026-12-01",
+  "slug": "cabergolina",
+  "nome": "Cabergolina",
+  "tipo": "conteudo",
+  "texto": "Bula da FDA atualizada (2026-03-19 → 2026-11-17). Reveja riscos e status.",
+  "fato": "2026-11-17"
+ },
+ {
+  "data": "2026-12-01",
+  "slug": "anastrozol",
+  "nome": "Anastrozol",
+  "tipo": "conteudo",
+  "texto": "Bula da FDA atualizada (2026-10-29 → 2026-11-10). Reveja riscos e status.",
+  "fato": "2026-11-10"
+ },
+ {
+  "data": "2026-12-01",
+  "slug": "raloxifeno",
+  "nome": "Raloxifeno",
+  "tipo": "conteudo",
+  "texto": "Bula da FDA atualizada (2026-11-04 → 2026-11-23). Reveja riscos e status.",
+  "fato": "2026-11-23"
+ },
+ {
+  "data": "2026-12-01",
+  "slug": "finasterida",
+  "nome": "Finasterida",
+  "tipo": "conteudo",
+  "texto": "Bula da FDA atualizada (2026-11-20 → 2026-11-24). Reveja riscos e status.",
+  "fato": "2026-11-24"
+ },
+ {
+  "data": "2026-12-01",
+  "slug": "drospirenona",
+  "nome": "Drospirenona",
+  "tipo": "conteudo",
+  "texto": "Bula da FDA atualizada (2026-08-27 → 2026-11-24). Reveja riscos e status.",
+  "fato": "2026-11-24"
+ },
+ {
+  "data": "2026-12-01",
+  "slug": "drospirenona",
+  "nome": "Drospirenona",
+  "tipo": "seguranca",
+  "texto": "A bula da FDA passou a ter alerta em caixa preta (boxed warning)."
+ },
+ {
+  "data": "2026-12-01",
+  "slug": "colina",
+  "nome": "Colina",
+  "tipo": "conteudo",
+  "texto": "1 nova(s) revisão(ões) sistemática(s)/meta-análise(s) no PubMed. Reveja evidência e benefícios."
+ },
+ {
+  "data": "2026-12-01",
+  "slug": "calcio",
+  "nome": "Cálcio",
+  "tipo": "aprovacao",
+  "texto": "Registro de aprovação no Drugs@FDA mudou."
+ },
+ {
+  "data": "2026-12-01",
+  "slug": "calcio",
+  "nome": "Cálcio",
+  "tipo": "conteudo",
+  "texto": "Bula da FDA atualizada (2026-11-24 → 2026-11-25). Reveja riscos e status.",
+  "fato": "2026-11-25"
+ },
+ {
+  "data": "2026-12-01",
+  "slug": "potassio",
+  "nome": "Potássio",
+  "tipo": "aprovacao",
+  "texto": "Registro de aprovação no Drugs@FDA mudou."
+ },
+ {
+  "data": "2026-12-01",
+  "slug": "hmb-beta-hidroxi-beta-metilbutirato",
+  "nome": "HMB (beta-hidroxi-beta-metilbutirato)",
+  "tipo": "conteudo",
+  "texto": "1 nova(s) revisão(ões) sistemática(s)/meta-análise(s) no PubMed. Reveja evidência e benefícios."
+ },
+ {
+  "data": "2026-12-01",
+  "slug": "cafeina",
+  "nome": "Cafeína",
+  "tipo": "conteudo",
+  "texto": "Bula da FDA atualizada (2026-11-10 → 2026-11-24). Reveja riscos e status.",
+  "fato": "2026-11-24"
+ },
+ {
+  "data": "2026-12-01",
+  "slug": "cafeina",
+  "nome": "Cafeína",
+  "tipo": "seguranca",
+  "texto": "A bula da FDA passou a ter alerta em caixa preta (boxed warning)."
+ },
+ {
+  "data": "2026-12-01",
+  "slug": "acido-oleico",
+  "nome": "Ácido oleico",
+  "tipo": "conteudo",
+  "texto": "1 nova(s) revisão(ões) sistemática(s)/meta-análise(s) no PubMed. Reveja evidência e benefícios."
+ },
+ {
+  "data": "2026-12-01",
+  "slug": "inositol",
+  "nome": "Inositol",
+  "tipo": "conteudo",
+  "texto": "1 nova(s) revisão(ões) sistemática(s)/meta-análise(s) no PubMed. Reveja evidência e benefícios."
+ },
+ {
+  "data": "2026-12-01",
+  "slug": "sodio",
+  "nome": "Sódio",
+  "tipo": "aprovacao",
+  "texto": "Registro de aprovação no Drugs@FDA mudou."
+ },
+ {
+  "data": "2026-12-01",
+  "slug": "sodio",
+  "nome": "Sódio",
+  "tipo": "seguranca",
+  "texto": "2 novo(s) recall(s) na FDA (janela de 3 anos)."
+ },
+ {
+  "data": "2026-12-01",
+  "slug": "sodio",
+  "nome": "Sódio",
+  "tipo": "conteudo",
+  "texto": "Bula da FDA atualizada (2026-11-24 → 2026-11-26). Reveja riscos e status.",
+  "fato": "2026-11-26"
+ },
+ {
+  "data": "2026-12-01",
+  "slug": "sodio",
+  "nome": "Sódio",
+  "tipo": "seguranca",
+  "texto": "A bula da FDA passou a ter alerta em caixa preta (boxed warning)."
+ },
+ {
+  "data": "2026-12-01",
+  "slug": "sodio",
+  "nome": "Sódio",
+  "tipo": "seguranca",
+  "texto": "Aumento de publicações sobre segurança/efeitos adversos no PubMed (5834 → 5840 no último ano). Reveja riscos."
+ },
+ {
+  "data": "2026-12-01",
+  "slug": "albumin",
+  "nome": "Albumin",
+  "tipo": "conteudo",
+  "texto": "2 nova(s) revisão(ões) sistemática(s)/meta-análise(s) no PubMed. Reveja evidência e benefícios."
+ },
+ {
+  "data": "2026-12-01",
+  "slug": "albumin",
+  "nome": "Albumin",
+  "tipo": "seguranca",
+  "texto": "Aumento de publicações sobre segurança/efeitos adversos no PubMed (3268 → 3273 no último ano). Reveja riscos."
+ },
+ {
   "data": "2026-11-30",
   "slug": "semaglutida",
   "nome": "Semaglutida",
@@ -2083,239 +2321,5 @@ const HISTORICO_AUTO = [
   "nome": "Tirzepatida",
   "tipo": "conteudo",
   "texto": "1 nova(s) revisão(ões) sistemática(s)/meta-análise(s) no PubMed. Reveja evidência e benefícios."
- },
- {
-  "data": "2026-11-26",
-  "slug": "liraglutida",
-  "nome": "Liraglutida",
-  "tipo": "conteudo",
-  "texto": "4 nova(s) revisão(ões) sistemática(s)/meta-análise(s) no PubMed. Reveja evidência e benefícios."
- },
- {
-  "data": "2026-11-26",
-  "slug": "insulina",
-  "nome": "Insulina",
-  "tipo": "seguranca",
-  "texto": "Aumento de publicações sobre segurança/efeitos adversos no PubMed (4816 → 4836 no último ano). Reveja riscos."
- },
- {
-  "data": "2026-11-26",
-  "slug": "glutationa",
-  "nome": "Glutationa",
-  "tipo": "seguranca",
-  "texto": "Aumento de publicações sobre segurança/efeitos adversos no PubMed (3724 → 3749 no último ano). Reveja riscos."
- },
- {
-  "data": "2026-11-26",
-  "slug": "testosterona",
-  "nome": "Testosterona",
-  "tipo": "seguranca",
-  "texto": "Aumento de publicações sobre segurança/efeitos adversos no PubMed (1184 → 1191 no último ano). Reveja riscos."
- },
- {
-  "data": "2026-11-26",
-  "slug": "estradiol",
-  "nome": "Estradiol",
-  "tipo": "conteudo",
-  "texto": "Bula da FDA atualizada (2026-11-10 → 2026-11-23). Reveja riscos e status.",
-  "fato": "2026-11-23"
- },
- {
-  "data": "2026-11-26",
-  "slug": "levotiroxina-t4",
-  "nome": "Levotiroxina (T4)",
-  "tipo": "conteudo",
-  "texto": "Bula da FDA atualizada (2026-11-12 → 2026-11-18). Reveja riscos e status.",
-  "fato": "2026-11-18"
- },
- {
-  "data": "2026-11-26",
-  "slug": "glucagon",
-  "nome": "Glucagon",
-  "tipo": "conteudo",
-  "texto": "4 nova(s) revisão(ões) sistemática(s)/meta-análise(s) no PubMed. Reveja evidência e benefícios."
- },
- {
-  "data": "2026-11-26",
-  "slug": "glucagon",
-  "nome": "Glucagon",
-  "tipo": "seguranca",
-  "texto": "Aumento de publicações sobre segurança/efeitos adversos no PubMed (2296 → 2303 no último ano). Reveja riscos."
- },
- {
-  "data": "2026-11-26",
-  "slug": "vitamina-c-acido-ascorbico",
-  "nome": "Vitamina C (ácido ascórbico)",
-  "tipo": "conteudo",
-  "texto": "1 nova(s) revisão(ões) sistemática(s)/meta-análise(s) no PubMed. Reveja evidência e benefícios."
- },
- {
-  "data": "2026-11-26",
-  "slug": "vitamina-b6-piridoxina",
-  "nome": "Vitamina B6 (piridoxina)",
-  "tipo": "conteudo",
-  "texto": "1 nova(s) revisão(ões) sistemática(s)/meta-análise(s) no PubMed. Reveja evidência e benefícios."
- },
- {
-  "data": "2026-11-26",
-  "slug": "folato-vitamina-b9",
-  "nome": "Folato (vitamina B9)",
-  "tipo": "seguranca",
-  "texto": "Aumento de publicações sobre segurança/efeitos adversos no PubMed (390 → 395 no último ano). Reveja riscos."
- },
- {
-  "data": "2026-11-26",
-  "slug": "vitamina-e-tocoferol",
-  "nome": "Vitamina E (tocoferol)",
-  "tipo": "seguranca",
-  "texto": "Aumento de publicações sobre segurança/efeitos adversos no PubMed (77 → 83 no último ano). Reveja riscos."
- },
- {
-  "data": "2026-11-26",
-  "slug": "creatina",
-  "nome": "Creatina",
-  "tipo": "conteudo",
-  "texto": "2 nova(s) revisão(ões) sistemática(s)/meta-análise(s) no PubMed. Reveja evidência e benefícios."
- },
- {
-  "data": "2026-11-26",
-  "slug": "creatina",
-  "nome": "Creatina",
-  "tipo": "seguranca",
-  "texto": "Aumento de publicações sobre segurança/efeitos adversos no PubMed (672 → 677 no último ano). Reveja riscos."
- },
- {
-  "data": "2026-11-26",
-  "slug": "quercetina",
-  "nome": "Quercetina",
-  "tipo": "seguranca",
-  "texto": "Aumento de publicações sobre segurança/efeitos adversos no PubMed (902 → 911 no último ano). Reveja riscos."
- },
- {
-  "data": "2026-11-26",
-  "slug": "magnesio",
-  "nome": "Magnésio",
-  "tipo": "conteudo",
-  "texto": "1 nova(s) revisão(ões) sistemática(s)/meta-análise(s) no PubMed. Reveja evidência e benefícios."
- },
- {
-  "data": "2026-11-26",
-  "slug": "zinco",
-  "nome": "Zinco",
-  "tipo": "conteudo",
-  "texto": "Bula da FDA atualizada (2026-11-18 → 2026-11-23). Reveja riscos e status.",
-  "fato": "2026-11-23"
- },
- {
-  "data": "2026-11-26",
-  "slug": "zinco",
-  "nome": "Zinco",
-  "tipo": "conteudo",
-  "texto": "1 nova(s) revisão(ões) sistemática(s)/meta-análise(s) no PubMed. Reveja evidência e benefícios."
- },
- {
-  "data": "2026-11-26",
-  "slug": "ferro",
-  "nome": "Ferro",
-  "tipo": "conteudo",
-  "texto": "1 nova(s) revisão(ões) sistemática(s)/meta-análise(s) no PubMed. Reveja evidência e benefícios."
- },
- {
-  "data": "2026-11-26",
-  "slug": "ferro",
-  "nome": "Ferro",
-  "tipo": "seguranca",
-  "texto": "Aumento de publicações sobre segurança/efeitos adversos no PubMed (3986 → 4009 no último ano). Reveja riscos."
- },
- {
-  "data": "2026-11-26",
-  "slug": "tiamina-vitamina-b1",
-  "nome": "Tiamina (vitamina B1)",
-  "tipo": "conteudo",
-  "texto": "Bula da FDA atualizada (2026-11-13 → 2026-11-23). Reveja riscos e status.",
-  "fato": "2026-11-23"
- },
- {
-  "data": "2026-11-26",
-  "slug": "bivalirudina",
-  "nome": "Bivalirudina",
-  "tipo": "conteudo",
-  "texto": "Bula da FDA atualizada (2026-08-20 → 2026-11-23). Reveja riscos e status.",
-  "fato": "2026-11-23"
- },
- {
-  "data": "2026-11-26",
-  "slug": "prednisona",
-  "nome": "Prednisona",
-  "tipo": "conteudo",
-  "texto": "Bula da FDA atualizada (2026-11-13 → 2026-11-20). Reveja riscos e status.",
-  "fato": "2026-11-20"
- },
- {
-  "data": "2026-11-26",
-  "slug": "serotonina-5-ht",
-  "nome": "Serotonina (5-HT)",
-  "tipo": "seguranca",
-  "texto": "Aumento de publicações sobre segurança/efeitos adversos no PubMed (1052 → 1059 no último ano). Reveja riscos."
- },
- {
-  "data": "2026-11-26",
-  "slug": "finasterida",
-  "nome": "Finasterida",
-  "tipo": "conteudo",
-  "texto": "Bula da FDA atualizada (2026-10-14 → 2026-11-20). Reveja riscos e status.",
-  "fato": "2026-11-20"
- },
- {
-  "data": "2026-11-26",
-  "slug": "espironolactona",
-  "nome": "Espironolactona",
-  "tipo": "conteudo",
-  "texto": "Bula da FDA atualizada (2026-11-16 → 2026-11-20). Reveja riscos e status.",
-  "fato": "2026-11-20"
- },
- {
-  "data": "2026-11-26",
-  "slug": "metformina",
-  "nome": "Metformina",
-  "tipo": "conteudo",
-  "texto": "Bula da FDA atualizada (2026-11-17 → 2026-11-18). Reveja riscos e status.",
-  "fato": "2026-11-18"
- },
- {
-  "data": "2026-11-26",
-  "slug": "colina",
-  "nome": "Colina",
-  "tipo": "conteudo",
-  "texto": "1 nova(s) revisão(ões) sistemática(s)/meta-análise(s) no PubMed. Reveja evidência e benefícios."
- },
- {
-  "data": "2026-11-26",
-  "slug": "mio-inositol",
-  "nome": "Mio-inositol",
-  "tipo": "conteudo",
-  "texto": "1 nova(s) revisão(ões) sistemática(s)/meta-análise(s) no PubMed. Reveja evidência e benefícios."
- },
- {
-  "data": "2026-11-26",
-  "slug": "calcio",
-  "nome": "Cálcio",
-  "tipo": "conteudo",
-  "texto": "Bula da FDA atualizada (2026-11-17 → 2026-11-20). Reveja riscos e status.",
-  "fato": "2026-11-20"
- },
- {
-  "data": "2026-11-26",
-  "slug": "calcio",
-  "nome": "Cálcio",
-  "tipo": "conteudo",
-  "texto": "1 nova(s) revisão(ões) sistemática(s)/meta-análise(s) no PubMed. Reveja evidência e benefícios."
- },
- {
-  "data": "2026-11-26",
-  "slug": "calcio",
-  "nome": "Cálcio",
-  "tipo": "seguranca",
-  "texto": "Aumento de publicações sobre segurança/efeitos adversos no PubMed (4257 → 4282 no último ano). Reveja riscos."
  }
 ];
