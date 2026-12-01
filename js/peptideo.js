@@ -163,7 +163,8 @@ function explorar(p) {
   return l;
 }
 const alvo = document.getElementById("conteudo");
-const p = porSlug(window.PEP_SLUG || new URLSearchParams(location.search).get("p") || "");
+const slugEstatica = location.pathname.match(/\/fichas\/([^/]+)\.html$/)?.[1] || "";
+const p = porSlug(new URLSearchParams(location.search).get("p") || slugEstatica);
 function dadosEmbutidosFicha(p) {
   const elemento = document.getElementById("dados-live-ficha");
   if (!elemento) return undefined;
@@ -179,7 +180,7 @@ function dadosEmbutidosFicha(p) {
   }
 }
 /* Item com ficha estática aberto pelo endereço dinâmico: segue para a página indexável. */
-const redirecionarFicha = p && !window.PEP_SLUG && temFichaEstatica(p);
+const redirecionarFicha = p && !slugEstatica && temFichaEstatica(p);
 if (redirecionarFicha) location.replace("fichas/" + slug(p.nome) + ".html" + location.hash);
 else montarLayout();
 
@@ -268,7 +269,7 @@ async function carregarBula(p) {
     caixa.innerHTML = `<section class="boas bula-oficial"><h2>O que diz a bula oficial</h2>
       <p><small>A bula depende da via de administração (oral, subcutânea, intravenosa etc.): cada uma tem indicação, dose e cuidados próprios. Os trechos mantêm a ordem do texto, inclusive quando mencionam tanto animais quanto pessoas. Resultados em animais não comprovam efeitos ou segurança em pessoas.</small></p>
       ${grupos.join("")}
-      <p><small>Fonte: ${esc(d.fonte)}. Tradução automática do inglês, pode conter erros. Bulas dos EUA: as de outros países podem diferir. Não substitui a orientação de um profissional de saúde.</small></p></section>`;
+      <p><small>Fonte: ${esc(d.fonte)} · coleta registrada em ${Number.isFinite(Date.parse(d.coletadaEm || "")) ? esc(new Date(d.coletadaEm).toLocaleString(LOCALE)) : "data não registrada"}. Tradução automática do inglês, pode conter erros. Bulas dos EUA: as de outros países podem diferir. Não substitui a orientação de um profissional de saúde.</small></p></section>`;
     decorarBlocos();
     recolherBlocos();
     montarMenuFicha();

@@ -1,5 +1,5 @@
 // Rede primeiro (conteúdo sempre atual); se estiver offline, usa o cache.
-const VERSAO = "guiapeptideos-431ea303fe38fe837c40";
+const VERSAO = "guiapeptideos-b91ef20e5eacb4efd769";
 const BASE = ["index.html", "offline.html", "style.css", "manifest.webmanifest", "dados/data.js", "dados/data-extra.js", "dados/data-mecanismos.js", "dados/revisoes.js", "dados/aprovacoes.js", "dados/revisao-pendente.js", "dados/medicamentos.js", "js/core.js", "js/i18n.js", "js/app.js", "js/ads.js", "icons/icon-192.png", "icons/logo.svg"];
 
 self.addEventListener("install", e => {
@@ -8,9 +8,27 @@ self.addEventListener("install", e => {
 self.addEventListener("activate", e => {
   e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k.startsWith("guiapeptideos-") && k !== VERSAO).map(k => caches.delete(k)))).then(() => self.clients.claim()));
 });
+self.addEventListener("push", e => {
+  let aviso = {};
+  try { aviso = e.data?.json() || {}; } catch { aviso = {}; }
+  const titulo = typeof aviso.title === "string" && aviso.title ? aviso.title : "Lembrete agendado";
+  const corpo = typeof aviso.body === "string" && aviso.body ? aviso.body : "Abra o app para consultar a agenda.";
+  e.waitUntil(self.registration.showNotification(titulo, {
+    body: corpo,
+    icon: "icons/icon-192.png",
+    badge: "icons/icon-192.png",
+    lang: "pt-BR",
+    data: { url: typeof aviso.url === "string" ? aviso.url : "meus-protocolos.html" },
+  }));
+});
 self.addEventListener("notificationclick", e => {
   e.notification.close();
-  const alvo = new URL(e.notification.data?.url || "meus-protocolos.html", self.registration.scope).href;
+  const base = new URL(self.registration.scope);
+  let destino = new URL(e.notification.data?.url || "meus-protocolos.html", base);
+  if (destino.origin !== base.origin || !destino.pathname.startsWith(base.pathname)) {
+    destino = new URL("meus-protocolos.html", base);
+  }
+  const alvo = destino.href;
   e.waitUntil(self.clients.matchAll({ type: "window", includeUncontrolled: true }).then(lista => {
     const aberta = lista.find(c => c.url.startsWith(alvo.split("#")[0]));
     return aberta ? aberta.focus() : self.clients.openWindow(alvo);

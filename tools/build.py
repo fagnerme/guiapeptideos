@@ -95,12 +95,22 @@ for f in PAGINAS_HTML:
         f.write_text(t, encoding="utf-8")
 print("defer e caminhos js/dados aplicados")
 
+# Aplica uma CSP comum a páginas manuais e geradas; a política exige scripts locais ou origens explicitamente permitidas.
+from security_policy import aplicar_csp
+for f in PAGINAS_HTML:
+    t = f.read_text(encoding="utf-8")
+    protegido = aplicar_csp(t)
+    if protegido != t:
+        f.write_text(protegido, encoding="utf-8")
+print("CSP aplicada em", len(PAGINAS_HTML), "páginas")
+
 
 # Regenera a lista de arquivos do service worker e atualiza o cache quando o conteúdo muda.
 from versao_cache import versao_cache
 arqs = ["index.html", "offline.html", "style.css", "manifest.webmanifest", "dados/data.js", "dados/data-extra.js",
         "dados/data-mecanismos.js", "dados/revisoes.js", "dados/aprovacoes.js", "dados/revisao-pendente.js",
-        "dados/medicamentos.js", "js/core.js", "js/i18n.js", "js/app.js", "js/ads.js", "icons/icon-192.png", "icons/logo.svg"]
+        "dados/medicamentos.js", "js/core.js", "js/i18n.js", "js/app.js", "js/ads.js",
+        "icons/icon-192.png", "icons/logo.svg"]
 sw = (raiz / "sw.js").read_text(encoding="utf-8-sig")
 sw = re.sub(r'const BASE = \[.*?\];', lambda m: "const BASE = " + __import__("json").dumps(arqs) + ";", sw, flags=re.S)
 versao = versao_cache(raiz, sw)

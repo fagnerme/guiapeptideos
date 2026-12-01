@@ -2,6 +2,7 @@ import pathlib
 import tempfile
 import unittest
 import urllib.error
+from datetime import datetime
 from concurrent.futures import ThreadPoolExecutor
 from email.message import Message
 from unittest.mock import MagicMock, call, patch
@@ -10,6 +11,22 @@ from tools import coletar_bulas as coletor
 
 
 class ColetorBulas(unittest.TestCase):
+    def test_coleta_registra_quando_a_bula_foi_baixada(self):
+        xml = b'''<document xmlns="urn:hl7-org:v3">
+          <component><structuredBody>
+            <component><section><code code="34070-3"/><title>Contraindications</title><text>Contraindications include a sufficiently long sample text.</text></section></component>
+            <routeCode displayName="ORAL"/>
+          </structuredBody></component>
+        </document>'''
+        with patch.object(coletor, "candidatos", return_value=[
+            {"setid": "setid-teste", "title": "Bula teste", "published_date": "2026-01-01"}
+        ]), patch.object(coletor, "baixar", return_value=xml), \
+             patch.object(coletor, "para_pt_longo", side_effect=lambda texto: texto):
+            dados = coletor.coletar_item("Exemplo", "example")
+        self.assertEqual("DailyMed (NIH/NLM)", dados["fonte"])
+        self.assertIsNotNone(datetime.fromisoformat(dados["coletadaEm"]))
+        self.assertEqual(1, len(dados["bulas"]))
+
     def test_limite_429_respeita_retry_after_e_bloqueia_outras_requisicoes(self):
         cabecalhos = Message()
         cabecalhos["Retry-After"] = "75"

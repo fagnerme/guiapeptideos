@@ -45,7 +45,7 @@ class Integracoes(unittest.TestCase):
 
     def setUp(self):
         self.ctx = self.navegador.new_context(
-            viewport={"width": 390, "height": 800}, service_workers="block"
+            viewport={"width": 390, "height": 800}, service_workers="block", bypass_csp=True
         )
         self.pg = self.ctx.new_page()
         self.pg.goto(self.base + "404.html")
@@ -129,6 +129,7 @@ class Integracoes(unittest.TestCase):
         self.ctx.route("**/dados/bulas/index.json", lambda rota: rota.fulfill(json=["semaglutida"]))
         self.ctx.route("**/dados/bulas/semaglutida.json", lambda rota: rota.fulfill(json={
             "fonte": "DailyMed",
+            "coletadaEm": "2026-01-15T12:00:00+00:00",
             "bulas": [{"via": "Oral", "setid": "teste", "titulo": "Teste",
                        "secoes": {"caixa": {"pt": trecho}}}],
         }))
@@ -137,6 +138,8 @@ class Integracoes(unittest.TestCase):
         bula.locator(".bula-trecho").first.wait_for()
         self.assertEqual(trecho, bula.locator(".bula-trecho").first.inner_text())
         self.assertNotIn("Em humanos", bula.inner_text())
+        self.assertIn("coleta registrada em", bula.inner_text())
+        self.assertIn("2026", bula.inner_text())
 
     def test_redirecionamento_de_ficha_nao_cancela_carregamentos(self):
         falhas = []
@@ -448,6 +451,9 @@ class Integracoes(unittest.TestCase):
                                      f"{pagina}: {papel} sem nome acessível")
 
     def test_politica_de_conteudo_bloqueia_objeto_base_e_formulario_externos(self):
+        self.ctx.close()
+        self.ctx = self.navegador.new_context(viewport={"width": 390, "height": 800}, service_workers="block")
+        self.pg = self.ctx.new_page()
         self.ctx.route("https://example.invalid/**", lambda rota: rota.abort())
         self.pg.goto(self.base + "index.html")
         self.pg.evaluate("""() => {
@@ -463,10 +469,19 @@ class Integracoes(unittest.TestCase):
             form.action = 'https://example.invalid/';
             document.body.append(form);
             form.submit();
+            const inline = document.createElement('script');
+            inline.textContent = 'window.inlineScriptExecutado = true';
+            document.body.append(inline);
+            const img = document.createElement('img');
+            img.setAttribute('onerror', 'window.eventoInlineExecutado = true');
+            img.dispatchEvent(new Event('error'));
+            document.body.append(img);
         }""")
         self.pg.wait_for_function("""() =>
-            ['base-uri', 'object-src', 'form-action'].every(x => window.violacoesTeste.includes(x))""")
+            ['base-uri', 'object-src', 'form-action', 'script-src-elem', 'script-src-attr']
+              .every(x => window.violacoesTeste.includes(x))""")
         self.assertTrue(self.pg.evaluate("document.baseURI.startsWith(location.origin)"))
+        self.assertFalse(self.pg.evaluate("window.inlineScriptExecutado || window.eventoInlineExecutado"))
 
     def test_falha_de_notificacao_nao_marca_lembrete_como_enviado(self):
         self.ctx.add_init_script("""(() => {
@@ -510,6 +525,111 @@ class Integracoes(unittest.TestCase):
         self.pg.wait_for_function("JSON.parse(localStorage.getItem('notif_enviadas_v1') || '[]').length === 1")
         self.pg.evaluate("verificarNotificacoes()")
         self.assertEqual(1, self.pg.evaluate("window.notificacoesTeste"))
+
+    def test_push_envia_somente_inscricao_e_horarios(self):
+        origem = f"http://127.0.0.1:{self.servidor.server_port}"
+        chave_publica = "BCVxsr7N_eNgVRqvHtD0zTZsEc6-VV-JvLexhqUzORcxaOzi6-AYWXvTBHm4bjyPjs7Vd8pZGH6SRpkNtoIAiw4"
+        solicitacoes = []
+        cancelamentos = []
+
+        def configurar_pagina(route):
+            resposta = route.fetch()
+            pagina = resposta.text().replace(
+                '<meta name="push-api" content="">',
+                '<meta name="push-api" content="https://push.example.test">',
+                1,
+            )
+            route.fulfill(response=resposta, body=pagina)
+
+        def responder_worker(route):
+            requisicao = route.request
+            cors = {
+                "Access-Control-Allow-Origin": origem,
+                "Access-Control-Allow-Methods": "GET, POST, DELETE, OPTIONS",
+                "Access-Control-Allow-Headers": "Content-Type",
+            }
+            if requisicao.method == "OPTIONS":
+                route.fulfill(status=204, headers=cors)
+            elif requisicao.method == "GET":
+                route.fulfill(status=200, headers={**cors, "Content-Type": "application/json"},
+                              body=json.dumps({"publicKey": chave_publica}))
+            elif requisicao.method == "POST":
+                solicitacoes.append(json.loads(requisicao.post_data))
+                expira = int((datetime.now(timezone.utc) + timedelta(days=30)).timestamp() * 1000)
+                route.fulfill(status=200, headers={**cors, "Content-Type": "application/json"},
+                              body=json.dumps({"ok": True, "expiresAt": expira}))
+            elif requisicao.method == "DELETE":
+                cancelamentos.append(json.loads(requisicao.post_data))
+                route.fulfill(status=200, headers={**cors, "Content-Type": "application/json"},
+                              body=json.dumps({"ok": True}))
+            else:
+                route.fulfill(status=404, headers=cors, body="{}")
+
+        self.ctx.add_init_script("""(() => {
+            window.Notification = class {
+                static permission = "granted";
+                static requestPermission = async () => "granted";
+            };
+            window.PushManager = class {};
+            const novaInscricao = {
+                options: { applicationServerKey: null },
+                toJSON: () => ({ endpoint: "https://fcm.googleapis.com/fcm/send/token-teste",
+                    keys: { p256dh: "chave-teste", auth: "segredo-teste" } }),
+                unsubscribe: async () => true
+            };
+            let inscricao = null;
+            const registro = { pushManager: {
+                getSubscription: async () => inscricao,
+                subscribe: async opcoes => {
+                    novaInscricao.options.applicationServerKey = opcoes.applicationServerKey;
+                    inscricao = novaInscricao;
+                    return inscricao;
+                }
+            }};
+            Object.defineProperty(navigator, "serviceWorker", { configurable: true, value: {
+                register: async () => registro,
+                ready: Promise.resolve(registro),
+                getRegistration: async () => registro
+            }});
+        })()""")
+        self.ctx.route("**/meus-protocolos.html", configurar_pagina)
+        self.ctx.route("https://push.example.test/**", responder_worker)
+        erros_console = []
+        self.pg.on("pageerror", lambda erro: erros_console.append(str(erro)))
+        self.pg.on("console", lambda mensagem: erros_console.append(mensagem.text) if mensagem.type == "error" else None)
+        self.pg.evaluate("""() => {
+            const d = new Date();
+            const data = `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
+            localStorage.setItem('meus_protocolos_v1', JSON.stringify([{
+                id: 'privado', nome: 'Nome privado de substância', dose: '999', unid: 'mg',
+                obs: 'Observação privada', status: 'ativo', inicio: data, freq: 'Diária',
+                hora: '23:59', diasSemana: [0,1,2,3,4,5,6]
+            }]));
+        }""")
+        self.pg.goto(self.base + "meus-protocolos.html")
+        botao_push = self.pg.locator("#notif-push")
+        self.assertFalse(botao_push.is_disabled(), self.pg.locator("#notif-painel").inner_text())
+        botao_push.click()
+        self.pg.wait_for_timeout(1000)
+        self.assertEqual(
+            "1",
+            self.pg.evaluate("localStorage.getItem('push_cloud_ativa_v1')"),
+            f"{self.pg.locator('#notif-msg').inner_text()} | {erros_console}",
+        )
+        self.assertEqual(1, len(solicitacoes))
+        corpo = solicitacoes[0]
+        self.assertEqual({"subscription", "times"}, set(corpo))
+        self.assertEqual({"endpoint", "keys"}, set(corpo["subscription"]))
+        self.assertTrue(corpo["times"])
+        self.assertTrue(all(isinstance(horario, int) for horario in corpo["times"]))
+        serialized = json.dumps(corpo, ensure_ascii=False)
+        self.assertNotIn("Nome privado de substância", serialized)
+        self.assertNotIn("999", serialized)
+        self.assertNotIn("Observação privada", serialized)
+        self.pg.locator("#notif-push").click()
+        self.pg.wait_for_function("localStorage.getItem('push_cloud_ativa_v1') === '0'")
+        self.assertEqual(1, len(cancelamentos))
+        self.assertEqual({"subscription"}, set(cancelamentos[0]))
 
     def test_alertas_de_protocolos_nao_afirmam_ausencia_de_aprovacao(self):
         self.pg.evaluate("""() => localStorage.setItem('meus_protocolos_v1', JSON.stringify([

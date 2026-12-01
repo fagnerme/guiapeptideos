@@ -507,7 +507,11 @@ function lerProtocolos() {
 function gravarProtocolos(l) {
   try { lerListaLocal(CH_MEUS); }
   catch (erro) { avisarDadosLocais(CH_MEUS, erro); return false; }
-  try { localStorage.setItem(CH_MEUS, JSON.stringify(l)); return true; }
+  try {
+    localStorage.setItem(CH_MEUS, JSON.stringify(l));
+    window.dispatchEvent(new Event("guiapeptideos:protocolos-salvos"));
+    return true;
+  }
   catch { alert("Não foi possível salvar neste navegador (armazenamento cheio ou bloqueado)."); return false; }
 }
 function migrarProtocolosAntigos() {
@@ -955,6 +959,31 @@ function montarLayout(titulo) {
     }
   }
   const main = document.querySelector("main");
+  if (main) {
+    let avisoConexao = document.getElementById("aviso-conexao");
+    const atualizarConexao = () => {
+      if (navigator.onLine) {
+        avisoConexao?.remove();
+        avisoConexao = null;
+        return;
+      }
+      if (avisoConexao) return;
+      avisoConexao = document.createElement("p");
+      avisoConexao.id = "aviso-conexao";
+      avisoConexao.className = "aviso-conexao";
+      avisoConexao.setAttribute("role", "status");
+      avisoConexao.setAttribute("aria-live", "polite");
+      avisoConexao.append("Sem conexão detectada. O catálogo e páginas já abertas podem funcionar offline; dados de fontes externas podem estar desatualizados. ");
+      const link = document.createElement("a");
+      link.href = "index.html";
+      link.textContent = "Abrir catálogo";
+      avisoConexao.append(link);
+      main.before(avisoConexao);
+    };
+    window.addEventListener("online", atualizarConexao);
+    window.addEventListener("offline", atualizarConexao);
+    atualizarConexao();
+  }
   if (main && !main.id) main.id = "principal";
   if (main && !document.querySelector(".pular")) {
     const a = document.createElement("a");

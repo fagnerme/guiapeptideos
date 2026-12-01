@@ -18,7 +18,7 @@ PAGINAS = [
     "sobre.html", "alvos.html", "classes.html", "quiz.html", "interacoes.html", "grafo.html", "corpo.html",
     "revisao.html", "estatisticas.html", "novidades.html", "sinais.html", "linha-do-tempo.html", "mecanismos.html",
     "duracao.html", "leituras.html", "consulta.html", "favoritos.html", "aprender.html", "como-usar.html",
-    "privacidade.html", "alertas.html", "alegacoes.html", "mudancas.html", "quiz-familias.html", "404.html",
+    "privacidade.html", "alertas.html", "alegacoes.html", "mudancas.html", "quiz-familias.html", "404.html", "offline.html",
     "peptideo.html?p=semaglutida", "peptideo.html?p=diazepam", "buscar.html?q=mounjaro", "index.html?q=valium", "termo.html?t=agonista", "alvo.html?a=glp1r",
     "fichas/semaglutida.html", "comparar/semaglutida-vs-tirzepatida.html",
 ]
@@ -52,6 +52,11 @@ def main():
         for rel in paginas:
             pg = ctx.new_page()
             erros = []
+            pg.add_init_script("""(() => {
+                window.__violacoesCSP = [];
+                document.addEventListener('securitypolicyviolation', e =>
+                    window.__violacoesCSP.push(`${e.effectiveDirective}: ${e.blockedURI}`));
+            })()""")
             pg.on("pageerror", lambda e: erros.append(f"erro JS: {str(e)[:120]}"))
             pg.on("console", lambda m: erros.append(f"console: {m.text[:120]}") if m.type == "error" and (base in m.text or m.location.get("url", "").startswith(base) and not re.search(r"Access to fetch|Failed to load resource", m.text)) else None)
             pg.on("requestfailed", lambda r: erros.append(f"falhou: {r.url[:100]}") if r.url.startswith(base) else None)
@@ -62,13 +67,22 @@ def main():
                 info = pg.evaluate("""() => ({
                     h1: document.querySelectorAll('h1').length,
                     naoEncontrado: !!document.querySelector('main')?.innerText.includes('Item não encontrado'),
-                    sobraX: document.documentElement.scrollWidth - innerWidth })""")
+                    sobraX: document.documentElement.scrollWidth - innerWidth,
+                    violacoesCSP: window.__violacoesCSP || [] })""")
                 if info["h1"] < 1:
                     erros.append("sem título principal (h1)")
                 if info["naoEncontrado"] and not rel.startswith("404"):
                     erros.append('mostra "Item não encontrado"')
                 if info["sobraX"] > 0:
                     erros.append(f"rolagem lateral de {info['sobraX']}px no celular")
+                erros.extend(f"violação CSP: {x}" for x in info["violacoesCSP"])
+                for role in ("button", "link", "textbox", "searchbox", "combobox", "checkbox", "radio"):
+                    vazios = pg.get_by_role(role, name="", exact=True).count()
+                    if vazios:
+                        erros.append(f"{vazios} {role}(s) sem nome acessível")
+                sem_alt = pg.locator("img:not([alt])").count()
+                if sem_alt:
+                    erros.append(f"{sem_alt} imagem(ns) sem atributo alt")
             except Exception as e:
                 erros.append(f"não abriu: {str(e)[:100]}")
             pg.close()

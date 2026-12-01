@@ -6,6 +6,9 @@ from datetime import datetime, timezone
 from urllib.parse import quote
 
 raiz = pathlib.Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+from security_policy import aplicar_csp
+
 CACHE = raiz / "tools" / "_pep.json"
 NOME_SITE = "Guia de Peptídeos, Hormônios, Suplementos e Medicamentos"
 SCRIPTS = ["dados/data.js", "dados/data-extra.js", "dados/data-timeline.js", "dados/data-mecanismos.js", "dados/data-alegacoes.js", "dados/data-mudancas.js",
@@ -279,11 +282,11 @@ def gerar(site):
                f'<meta property="og:type" content="article">\n<meta property="og:site_name" content="{e(NOME_SITE)}">\n<meta property="og:locale" content="pt_BR">\n'
                f'<meta property="og:title" content="{e(titulo)}">\n<meta property="og:description" content="{e(desc)}">\n<meta property="og:url" content="{url}">\n'
                f'<meta property="og:image" content="{card}">\n<meta name="twitter:card" content="summary_large_image">\n<meta name="twitter:image" content="{card}">\n'
-               + "".join(f'<script type="application/ld+json" data-seo="1">{json.dumps(o, ensure_ascii=False)}</script>\n' for o in ld) + "</head>\n")
+               + "".join(f'<script type="application/ld+json" data-seo="1">{json.dumps(o, ensure_ascii=False).replace("<", "\\u003c")}</script>\n' for o in ld) + "</head>\n")
         corpo_pag = resto.replace('<div id="conteudo"></div>', estatico, 1)
         corpo_pag = corpo_pag.replace("<body>", "", 1)
-        pag = cab + f'<body>\n<script>window.PEP_SLUG="{s}";</script>\n' + html_dados_embutidos(s, atualizado) + corpo_pag
-        (raiz / "fichas" / f"{s}.html").write_text(pag, encoding="utf-8")
+        pag = cab + "<body>\n" + html_dados_embutidos(s, atualizado) + corpo_pag
+        (raiz / "fichas" / f"{s}.html").write_text(aplicar_csp(pag), encoding="utf-8")
     print(f"{len(ordenados)} fichas estaticas geradas")
     comps = gerar_comparacoes(site, ordenados, familias)
     return [slug(p["nome"]) for p in ordenados], comps
@@ -335,7 +338,7 @@ def gerar_comparacoes(site, itens, familias):
                        f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>\n</head>\n')
                 pag = resto.replace('<div id="conteudo"></div>', corpo, 1).replace("<body>", "", 1)
                 pag = re.sub(r'<script(?: defer)? src="(?:js/)?peptideo\.js"></script>', '', pag)
-                (raiz / arq).write_text(cab + "<body>\n" + pag, encoding="utf-8")
+                (raiz / arq).write_text(aplicar_csp(cab + "<body>\n" + pag), encoding="utf-8")
                 feitos.append(arq)
     print(f"{len(feitos)} paginas de comparacao geradas")
     return feitos

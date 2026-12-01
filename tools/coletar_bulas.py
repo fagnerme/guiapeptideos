@@ -5,7 +5,7 @@ import json, pathlib, re, sys, threading, time
 import urllib.error, urllib.parse, urllib.request
 import xml.etree.ElementTree as ET
 from concurrent.futures import ThreadPoolExecutor
-from datetime import timezone
+from datetime import datetime, timezone
 from email.utils import parsedate_to_datetime
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
@@ -150,7 +150,11 @@ def coletar_item(nome, termo):
         bulas.append(b)
     if not bulas:
         return None
-    return {"fonte": "DailyMed (NIH/NLM)", "bulas": bulas}
+    return {
+        "fonte": "DailyMed (NIH/NLM)",
+        "coletadaEm": datetime.now(timezone.utc).isoformat(timespec="seconds"),
+        "bulas": bulas,
+    }
 
 
 def medicamentos_promovidos(ja, limite):

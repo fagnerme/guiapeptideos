@@ -1,0 +1,24 @@
+name = "guiapeptideos-push"
+main = "src/index.js"
+compatibility_date = "2025-01-01"
+workers_dev = true
+
+[vars]
+ALLOWED_ORIGIN = "https://fagnerme.github.io"
+VAPID_PUBLIC_KEY = ""
+VAPID_SUBJECT = "https://fagnerme.github.io/guiapeptideos/"
+
+[[ratelimits]]
+name = "PUSH_RATE_LIMIT"
+namespace_id = "9307741"
+
+[ratelimits.simple]
+limit = 20
+period = 60
+
+[[kv_namespaces]]
+binding = "PUSH_STORE"
+id = "SUBSTITUA_PELO_ID_DO_NAMESPACE"
+
+[triggers]
+crons = ["* * * * *"]

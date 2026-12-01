@@ -10,9 +10,9 @@ Conteúdo exclusivamente educativo: não é recomendação médica nem sugere do
 - Espelho de órgãos reguladores, com coleta semanal automática e histórico em "Atualizações automáticas".
 - API alfa pública e somente leitura (uso educativo e acadêmico com citação; uso comercial mediante autorização do autor): [documentação](api/index.html), [catálogo JSON](api/v1/catalog.json), [OpenAPI](api/v1/openapi.json).
 - Calculadoras em abas (reconstituição, UI ↔ mg e matéria-prima; link direto com `calculadora.html#conv` ou `#raw`, e a página lembra a última aba usada) e **Meus protocolos** (calendário, estoque, meia-vida).
-- App instalável (PWA) com catálogo offline após o carregamento inicial; outras páginas precisam ter sido acessadas e armazenadas no cache. Lembretes dependem do navegador e do aparelho e não têm entrega garantida; a agenda `.ics` precisa ser importada e conferida em um calendário.
+- App instalável (PWA) com catálogo offline após o carregamento inicial; outras páginas precisam ter sido acessadas e armazenadas no cache. O app avisa quando o navegador detecta falta de conexão; dados locais podem estar desatualizados, e serviços externos não funcionam offline. Lembretes dependem do navegador e do aparelho e não têm entrega garantida; a agenda `.ics` precisa ser importada e conferida em um calendário.
 - Protocolos e medições ficam neste navegador. A exportação comum não é criptografada; a opção com senha usa criptografia local e não pode ser recuperada sem a senha. Guarde os arquivos e a senha em local protegido. Dados locais ilegíveis bloqueiam a gravação e o backup normal; a cópia bruta de emergência preserva o conteúdo sem criptografia, não é restaurada pelo importador normal e não garante recuperação.
-- Dados do usuário ficam só no aparelho (`localStorage`).
+- Protocolos, medições e demais registros ficam no aparelho (`localStorage`). Só ao ativar push opcional são enviados ao Cloudflare a inscrição do navegador e horários futuros, sem nomes de substâncias nem doses; os dados remotos expiram em até 30 dias da última sincronização.
 
 ## Estrutura
 | Pasta | Conteúdo |
@@ -21,7 +21,8 @@ Conteúdo exclusivamente educativo: não é recomendação médica nem sugere do
 | `dados/` | Catálogo e complementos (`data.js`, `data-extra.js`, `data-detalhes.js` etc.), coleta (`live-data.json`, `revisao-pendente.js`, `historico.js`) |
 | `fichas/` | Uma página HTML por item (gerada) |
 | `comparar/`, `cards/` | Páginas de comparação e cartões (gerados) |
-| `tools/` | Scripts Python de coleta e geração, incluindo a exportação da API v1 |
+| `tools/` | Scripts Python de coleta, geração, CSP e auditorias, incluindo a exportação da API v1 |
+| `worker/` | Worker opcional de Web Push, configuração Wrangler e instruções de provisionamento |
 | `.github/workflows/atualizar.yml` | Coleta semanal automática (actions fixadas por SHA; o Dependabot sugere atualizações) |
 | `.github/skills/` | Skills do Copilot (revisão de workflows, acessibilidade, testes no navegador etc.), instaladas do awesome-copilot |
 | `sw.js` | Service worker (rede primeiro, cache offline). Reescrito pelo build |
@@ -33,7 +34,7 @@ Conteúdo exclusivamente educativo: não é recomendação médica nem sugere do
 4. Envie ao GitHub (Pull antes, por causa dos commits do bot em `dados/` e `sw.js`) e use Ctrl+F5 para ver a versão nova.
 
 Coleta manual das fontes: `python tools\atualizar.py`, depois `python tools\build.py`.
-Na automação, falhas sinalizadas pelas etapas de coleta ou geração impedem o commit dos dados; consulte o log da execução antes de tentar novamente.
+Na automação, falhas sinalizadas pelas etapas de coleta ou geração impedem o commit dos dados; consulte o log da execução antes de tentar novamente. O workflow de teste verifica CSP, erros de navegador, nomes acessíveis em controles, `alt` nas imagens e limites de JavaScript/LCP das páginas principais.
 Após o rebase, a automação também verifica se a versão do cache corresponde ao conteúdo; caso não corresponda, não publica e uma nova execução deve refazer o build. A mesma verificação pode ser executada localmente com `python tools\versao_cache.py`.
 Os tokens de API (openFDA, NCBI) devem ficar em segredos do GitHub, nunca no código.
 O endpoint da API é um snapshot estático sem SLA. Confira datas e estado de coleta; resultados sem correspondência não provam ausência de aprovação. Termos de reutilização dos dados de terceiros variam por fonte.
@@ -46,9 +47,9 @@ Os sinais em `revisao.html` são avisos automáticos, não diagnósticos nem cla
 Após executar o build para atualizar o catálogo, use `python tools\revisar.py slug --por "Nome, registro profissional"` para registrar a ficha revisada e retirar seus sinais pendentes. `--status` mostra a fila; `--limpar-sinais` retira sinais sem registrar revisão. A seleção de todo o catálogo exige `--todos --confirmar-todos` e só deve ser usada se todas as fichas tiverem sido realmente revisadas. O script valida os identificadores contra o catálogo do último build, mas não verifica as credenciais do profissional.
 
 ## Para fazer
-- Push real para lembretes com o app fechado (servidor Web Push).
+- Provisionar e publicar o Worker opcional em `worker/`, gerar as chaves VAPID e configurar a URL em `meus-protocolos.html`; ele ainda não foi implantado. Ver [instruções do Worker](worker/README.md).
 - Revisão por IA não faz parte da coleta automática; `tools/revisar_ia.py` não é executado pelo workflow.
-- Política de segurança de conteúdo (CSP) completa: hoje só `object-src`, `base-uri` e `form-action` estão restritos nas páginas; `script-src` exige testar o AdSense e o Tradutor do Google.
+- A CSP é aplicada como meta tag com lista restrita de origens para scripts, conexões e quadros. O GitHub Pages não permite configurar cabeçalhos HTTP pelo repositório; diretivas como `frame-ancestors` e relatórios de violação exigem um host/proxy que aceite esses cabeçalhos.
 - Preencher os IDs de bloco do AdSense em `js/ads.js`.
 - Revisar textos dos itens adicionados manualmente, conferindo as fontes.
 

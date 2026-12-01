@@ -31,6 +31,10 @@ jobs:
         run: python -m unittest tools.test_integracoes
       - name: Validar uso offline e atualização do cache
         run: python -m unittest tools.test_pwa
+      - name: Validar Worker de lembretes push
+        run: python -m unittest tools.test_worker
+      - name: Validar política de segurança de conteúdo
+        run: python -m unittest tools.test_security_policy
       - name: Validar versão do cache publicado
         run: python tools/versao_cache.py
       - name: Validar registro de revisões
@@ -39,3 +43,5 @@ jobs:
         run: python -m unittest tools.test_gerar_fichas
       - name: Abrir páginas no navegador (erros de JS, título, "Item não encontrado", rolagem lateral)
         run: python tools/testar_site.py
+      - name: Verificar acessibilidade e orçamentos de desempenho
+        run: python -m unittest tools.test_qualidade

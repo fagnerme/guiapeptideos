@@ -100,7 +100,7 @@ class PWA(unittest.TestCase):
 
     def setUp(self):
         self.servidor.sufixo = self.servidor.falhar = ""
-        self.ctx = self.navegador.new_context(viewport={"width": 390, "height": 800})
+        self.ctx = self.navegador.new_context(viewport={"width": 390, "height": 800}, bypass_csp=True)
         self.ctx.add_init_script("""
             localStorage.setItem('onb_v1', '1');
             localStorage.setItem('consent-ads', 'nao');
@@ -117,6 +117,8 @@ class PWA(unittest.TestCase):
     def test_catalogo_e_pagina_nao_visitada_offline(self):
         self.ctx.set_offline(True)
         self.pg.goto(self.base + "index.html")
+        self.pg.locator("#aviso-conexao").wait_for(state="visible")
+        self.assertIn("dados de fontes externas podem estar desatualizados", self.pg.locator("#aviso-conexao").inner_text())
         self.pg.locator("#busca").fill("Ozempic")
         self.pg.locator("#lista #semaglutida").wait_for(state="visible")
         self.pg.goto(self.base + "pagina-nao-visitada.html")
@@ -131,6 +133,14 @@ class PWA(unittest.TestCase):
             catch { return true; }
         }""")
         self.assertTrue(falhou)
+
+    def test_aviso_offline_some_ao_restaurar_conexao(self):
+        self.ctx.set_offline(True)
+        self.pg.evaluate("window.dispatchEvent(new Event('offline'))")
+        self.pg.locator("#aviso-conexao").wait_for(state="visible")
+        self.ctx.set_offline(False)
+        self.pg.evaluate("window.dispatchEvent(new Event('online'))")
+        self.pg.locator("#aviso-conexao").wait_for(state="detached")
 
     def test_ficha_visitada_preserva_dados_incorporados_offline(self):
         self.pg.goto(self.base + "fichas/semaglutida.html")

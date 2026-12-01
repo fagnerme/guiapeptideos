@@ -1,8 +1,11 @@
 """Gera as páginas HTML simples do site (corpo + scripts). Uso: python tools/gerar_paginas.py
 O conteúdo dinâmico fica em <nome>.js; aqui só ficam o esqueleto e os textos fixos."""
 import pathlib
+import sys
 
 raiz = pathlib.Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+from security_policy import aplicar_csp
 HEAD = """<!DOCTYPE html>
 <html lang="pt-BR">
 <head>
@@ -298,5 +301,6 @@ PAGINAS = {
 }
 
 for nome, (tit, desc, corpo, extra, js) in PAGINAS.items():
-    (raiz / f"{nome}.html").write_text(HEAD.format(titulo=tit, desc=desc, corpo=corpo, scripts=scripts(extra, js)), encoding="utf-8")
+    pagina = HEAD.format(titulo=tit, desc=desc, corpo=corpo, scripts=scripts(extra, js))
+    (raiz / f"{nome}.html").write_text(aplicar_csp(pagina), encoding="utf-8")
 print(len(PAGINAS), "páginas geradas")
