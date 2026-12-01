@@ -1,10 +1,12 @@
 """Coleta, na bula oficial do DailyMed (NIH, dominio publico), os trechos de contraindicacoes, interacoes
 medicamentosas e alerta de caixa preta, traduz para portugues e grava em dados/bulas/<slug>.json.
 Uso: python tools\\coletar_bulas.py [--so SLUG ...] [--limite N]"""
-import json, pathlib, re, sys, time
+import json, pathlib, re, sys, threading, time
 import urllib.error, urllib.parse, urllib.request
 import xml.etree.ElementTree as ET
 from concurrent.futures import ThreadPoolExecutor
+from datetime import timezone
+from email.utils import parsedate_to_datetime
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import atualizar as A
@@ -17,19 +19,46 @@ NS = {"h": "urn:hl7-org:v3"}
 SECOES = {"interacoes": "34073-7", "contraindicacoes": "34070-3", "caixa": "34066-1"}
 LIMITE = 1400
 REEMB = re.compile(r"\b(repackag|a-s medication|bryant ranch|proficient rx|direct[_ ]rx|nucare|quality care|preferred pharm|henry schein|medsource|rebel distributors|physicians total|remedyrepack|asclemed|enovachem)", re.I)
+TRAVA_DAILYMED = threading.Lock()
+LIMITE_EXCEDIDO = threading.Event()
+
+
+def espera_limite(erro, tentativa):
+    espera = 30 * (2 ** tentativa)
+    valor = erro.headers.get("Retry-After") if erro.headers else None
+    if valor:
+        try:
+            segundos = int(valor)
+        except ValueError:
+            try:
+                data = parsedate_to_datetime(valor)
+                if data.tzinfo is None:
+                    data = data.replace(tzinfo=timezone.utc)
+                segundos = data.timestamp() - time.time()
+            except (TypeError, ValueError, OverflowError):
+                segundos = 0
+        espera = max(espera, segundos)
+    return espera
 
 
 def baixar(url):
-    for tent in range(3):
-        try:
-            req = urllib.request.Request(url, headers={"User-Agent": "guia-peptideos (educativo)"})
-            with urllib.request.urlopen(req, timeout=45) as r:
-                return r.read()
-        except (urllib.error.URLError, OSError) as erro:
-            if tent == 2:
-                raise
-            print(f"Falha ao consultar DailyMed, nova tentativa: {erro}", flush=True)
-            time.sleep(1 + tent)
+    with TRAVA_DAILYMED:
+        if LIMITE_EXCEDIDO.is_set():
+            raise RuntimeError("Coleta DailyMed interrompida após limite persistente.")
+        for tent in range(3):
+            time.sleep(1)
+            try:
+                req = urllib.request.Request(url, headers={"User-Agent": "guia-peptideos (educativo)"})
+                with urllib.request.urlopen(req, timeout=45) as r:
+                    return r.read()
+            except (urllib.error.URLError, OSError) as erro:
+                if tent == 2:
+                    if isinstance(erro, urllib.error.HTTPError) and erro.code == 429:
+                        LIMITE_EXCEDIDO.set()
+                    raise
+                espera = espera_limite(erro, tent) if isinstance(erro, urllib.error.HTTPError) and erro.code == 429 else 1 + tent
+                print(f"Falha ao consultar DailyMed, nova tentativa em {espera:.0f}s: {erro}", flush=True)
+                time.sleep(espera)
 
 
 def limpar(txt):
@@ -136,6 +165,7 @@ def medicamentos_promovidos(ja, limite):
 
 
 def main():
+    LIMITE_EXCEDIDO.clear()
     args = sys.argv[1:]
     so = set(args[args.index("--so") + 1:]) if "--so" in args else set()
     limite = int(args[args.index("--limite") + 1]) if "--limite" in args else 0
@@ -170,6 +200,8 @@ def main():
             f = PASTA / (s + ".json")
             if isinstance(r, Exception):
                 print("erro", s, r)
+                if LIMITE_EXCEDIDO.is_set():
+                    raise RuntimeError("Limite DailyMed persistente; coleta interrompida e índices não atualizados.") from r
                 falhas += 1
             elif r:
                 f.write_text(json.dumps(r, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
