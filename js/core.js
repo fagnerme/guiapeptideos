@@ -16,30 +16,136 @@ const porSlug = s => {
   return _mapaSlug.get(s);
 };
 const faseClasse = f => "fase-" + semAcento(f.toLowerCase()).replace(/[^a-z0-9]+/g, "");
-/* Ficha estática (indexável): todo item do catálogo e os medicamentos com 5+ nomes comerciais. Os demais abrem em peptideo.html?p=. A mesma regra está em tools/gerar_fichas.py. */
+/* Ficha estática: itens do catálogo, formas agrupadas e medicamentos com 5+ nomes comerciais. A mesma regra está em tools/gerar_fichas.py. */
 const MIN_MARCAS_FICHA = 5;
-const temFichaEstatica = p => !p._med || ((p._med === "farmaco" || p._med === "biologico") && p.fase !== "Descontinuado" && marcasDe(p).length >= MIN_MARCAS_FICHA);
+const temFichaEstatica = p => Boolean(p._forma && p._grupoAtivo) || !p._med || ((p._med === "farmaco" || p._med === "biologico") && p.fase !== "Descontinuado" && marcasDe(p).length >= MIN_MARCAS_FICHA);
 const urlPeptideo = nome => { const s = slug(nome), p = porSlug(s); return p && temFichaEstatica(p) ? "fichas/" + s + ".html" : "peptideo.html?p=" + s; };
+const nomeExibicao = p => p._nomeExibicao || p.nome;
+const idForma = f => "forma-" + slug(f.id || f.nome);
+function chavesForma(f) {
+  return [...new Set([...(f.chavesFonte || []), f.slug, f.original, f.nome].filter(Boolean).map(slug))];
+}
+function dadosFarmacoForma(f) {
+  if (typeof FARMACO_FORMAS === "undefined") return null;
+  for (const chave of chavesForma(f)) {
+    if (Object.prototype.hasOwnProperty.call(FARMACO_FORMAS, chave)) return FARMACO_FORMAS[chave];
+  }
+  return null;
+}
+function explicacaoForma(f) {
+  const dado = f.farmacocinetica || dadosFarmacoForma(f);
+  if (dado?.explicacao) return dado.explicacao;
+  if (semAcento((f.tipo || "").toLowerCase()).includes("ester")) {
+    return "É uma modificação química do princípio ativo. O perfil de absorção e liberação depende da formulação e da via; não se pode inferir duração, meia-vida ou equivalência apenas pelo nome do éster.";
+  }
+  const tipo = f.tipo || "forma relacionada";
+  const ativo = f.grupoNome || f.grupoAtivo || "princípio ativo relacionado";
+  return `Esta forma (${tipo}) está agrupada com ${ativo} na base consultada. Pode diferir em composição, via ou apresentação; duração e situação regulatória não são inferidas sem fonte específica para esta forma.`;
+}
+function htmlFarmacoForma(f) {
+  const dado = f.farmacocinetica || dadosFarmacoForma(f);
+  const explicacao = explicacaoForma(f);
+  const sobre = explicacao ? `<p class="forma-explicacao"><small><b>Sobre esta forma:</b> ${esc(explicacao)}</small></p>` : "";
+  if (!dado) return `${sobre}<p class="forma-farmacocinetica"><small><b>Duração / meia-vida:</b> Sem dado confiável específico para esta forma. Não inferimos a duração apenas pelo princípio ativo ou pelo éster; confira a bula da apresentação.</small></p>`;
+  return `${sobre}<p class="forma-farmacocinetica"><small><b>Duração / meia-vida:</b> ${esc(dado.texto)}${dado.url ? ` <a href="${esc(dado.url)}" target="_blank" rel="noopener">Fonte: ${esc(dado.fonte || "bula oficial")}</a>` : ""}</small></p>`;
+}
+function htmlRegulatorioForma(f) {
+  const fontes = f.regulatorio || fontesRegulatorias(f);
+  const aprovadas = fontes.filter(x => x.situacao === "autorizado");
+  const negativas = fontes.filter(x => ["sem_registro", "sem_registro_ativo", "retirado"].includes(x.situacao));
+  const parciais = fontes.filter(x => x.situacao === "consulta_parcial");
+  const pendentes = fontes.filter(x => x.situacao === "nao_verificado");
+  const principal = f.grupoAtivo ? porSlug(f.grupoAtivo) : null;
+  const fontesAtivo = f.regulatorioAtivo || (principal ? fontesRegulatorias(principal) : []);
+  const aprovadasAtivo = fontesAtivo.filter(x => x.situacao === "autorizado");
+  const resumoForma = aprovadas.length
+    ? `Autorização localizada para esta forma: ${aprovadas.map(x => x.orgao).join(", ")}`
+    : negativas.length
+      ? `Nenhuma autorização ativa localizada nas consultas concluídas (${negativas.map(x => x.orgao).join(", ")})${parciais.length ? `; ${parciais.length} consulta(s) parcial(is)` : ""}${pendentes.length ? `; ${pendentes.length} autoridade(s) ainda não verificada(s)` : ""}`
+      : parciais.length
+        ? "Consulta parcial; situação regulatória desta forma não conclusiva"
+        : "Situação regulatória desta forma ainda não verificada";
+  const resumo = !aprovadas.length && aprovadasAtivo.length
+    ? `Ativo-base: autorização localizada em ${aprovadasAtivo.map(x => x.orgao).join(", ")}; autorização desta forma não confirmada`
+    : resumoForma;
+  const rotulos = {
+    autorizado: "Autorização localizada",
+    sem_registro: "Nenhum registro localizado na busca",
+    sem_registro_ativo: "Nenhum registro ativo localizado",
+    consulta_parcial: "Consulta parcial; não conclusiva",
+    retirado: "Autorização retirada",
+    nao_verificado: "Ainda não verificado",
+  };
+  const lista = itens => itens.map(x => `<li><b><a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.orgao)}</a>:</b> ${esc(rotulos[x.situacao] || "Consulta parcial; não conclusiva")}${x.data ? ` · consulta em ${esc(String(x.data).slice(0, 10))}` : ""}${x.desde ? ` · desde ${esc(String(x.desde).slice(0, 10))}` : ""}${x.detalhe ? ` — ${esc(x.detalhe)}` : ""}</li>`).join("");
+  const contextoAtivo = fontesAtivo.some(x => x.situacao !== "nao_verificado")
+    ? `<p><b>Princípio ativo (${esc(principal?.nome || f.grupoAtivo)}), como contexto — não comprova autorização desta apresentação:</b></p><ul>${lista(fontesAtivo)}</ul>`
+    : "";
+  return `<details class="forma-regulatoria"><summary>${esc(resumo)}</summary><p><b>Esta forma:</b></p><ul>${lista(fontes)}</ul>${contextoAtivo}<small>Os resultados são específicos às fontes e aos nomes consultados. O status do princípio ativo não é automaticamente atribuído à forma; ausência de resultado não prova ausência de autorização em outros países.</small></details>`;
+}
+function htmlFormasBusca(p) {
+  const formas = p._formas || [];
+  if (!formas.length) return "";
+  const itens = formas.map(f => {
+    const filho = f.slug && porSlug(f.slug);
+    const href = filho ? urlPeptideo(filho.nome) : `${urlPeptideo(p.nome)}#${idForma(f)}`;
+    const detalhes = [
+      f.tipo,
+      f.vias && f.vias.length ? `vias: ${f.vias.join(", ")}` : "",
+      f.marcas && f.marcas.length ? `marcas: ${f.marcas.slice(0, 5).join(", ")}` : "",
+      f.ano ? `primeira aprovação registrada: ${f.ano}` : ""
+    ].filter(Boolean).join(" · ");
+    return `<li><a href="${esc(href)}">${esc(f.nome)}</a>${detalhes ? ` <small>${esc(detalhes)}</small>` : ""}${htmlFarmacoForma(f)}${htmlRegulatorioForma(f)}</li>`;
+  }).join("");
+  return `<details class="formas-busca"><summary>Formas relacionadas (${formas.length})</summary><ul>${itens}</ul><small>Vias, marcas e ano vêm do ChEMBL e não confirmam autorização por apresentação. Duração e situação regulatória são mostradas apenas quando há dados específicos; não são herdadas do princípio ativo.</small></details>`;
+}
 
 /* Medicamentos (dados/medicamentos.js, quando a página o carrega) entram no mesmo catálogo, com busca, filtros e ficha iguais. */
 (function integrarMedicamentos() {
   if (typeof MEDICAMENTOS === "undefined" || typeof PEPTIDES === "undefined") return;
+  const novos = new Map();
   MEDICAMENTOS.itens.forEach(i => {
     if (i.f) return;
     const grupo = i.a ? MEDICAMENTOS.atc1[i.a[0]] : "Medicamento";
     const classe = i.a ? [MEDICAMENTOS.atc1[i.a[0]], MEDICAMENTOS.atc2[i.a.slice(0, 3)]].filter(Boolean).join(" › ") : "classe não informada na base";
     const vias = i.v.length ? ` Vias registradas: ${i.v.join(", ")}.` : "";
-    PEPTIDES.push({
-      nome: i.n, categoria: grupo || "Medicamento", fase: i.r ? "Descontinuado" : "Aprovado", _med: i.b ? "biologico" : "farmaco", marcas: i.m,
-      status: `Aprovado em pelo menos um país segundo o ChEMBL${i.y ? ` (primeira aprovação registrada: ${i.y})` : ""}; o status varia por país, então confira a Anvisa, a FDA ou a EMA.${i.r ? " Retirado do mercado em pelo menos um país." : ""}`,
-      mecanismo: `Classe terapêutica (ATC): ${classe}. O mecanismo detalhado não foi organizado nesta ficha; consulte a bula.`,
-      evidencia: "Medicamento aprovado. Ficha automática, sem avaliação editorial da qualidade das evidências.",
-      riscos: (i.cx ? "O ChEMBL registra alerta de caixa preta (boxed warning) para este medicamento; leia a bula. " : "") + "Os riscos não foram organizados automaticamente; consulte a bula e um profissional de saúde.",
-      protocolo: "Esta ficha não traz doses. Use somente com prescrição e siga a bula.",
-      fontes: [`ChEMBL ${i.c} (https://www.ebi.ac.uk/chembl/compound_report_card/${i.c}/)`, "Anvisa (dados abertos)", "DailyMed"],
-      oQueFaz: `Medicamento (${i.e}) da classe ${classe}.${vias}`,
-      beneficios: "Ficha automática, sem texto editorial sobre benefícios; veja a bula oficial."
+    novos.set(slug(i.n), {
+      item: i,
+      pep: {
+        nome: i.n, categoria: grupo || "Medicamento", fase: i.r ? "Descontinuado" : "Aprovado", _med: i.b ? "biologico" : "farmaco", marcas: i.m,
+        status: `Aprovado em pelo menos um país segundo o ChEMBL${i.y ? ` (primeira aprovação registrada: ${i.y})` : ""}; o status varia por país, então confira a Anvisa, a FDA ou a EMA.${i.r ? " Retirado do mercado em pelo menos um país." : ""}`,
+        mecanismo: `Classe terapêutica (ATC): ${classe}. O mecanismo detalhado não foi organizado nesta ficha; consulte a bula.`,
+        evidencia: "Medicamento aprovado. Ficha automática, sem avaliação editorial da qualidade das evidências.",
+        riscos: (i.cx ? "O ChEMBL registra alerta de caixa preta (boxed warning) para este medicamento; leia a bula. " : "") + "Os riscos não foram organizados automaticamente; consulte a bula e um profissional de saúde.",
+        protocolo: "Esta ficha não traz doses. Use somente com prescrição e siga a bula.",
+        fontes: [`ChEMBL ${i.c} (https://www.ebi.ac.uk/chembl/compound_report_card/${i.c}/)`, "Anvisa (dados abertos)", "DailyMed"],
+        oQueFaz: `Medicamento (${i.pn || i.e}) da classe ${classe}.${vias}`,
+        beneficios: "Ficha automática, sem texto editorial sobre benefícios; veja a bula oficial."
+      }
     });
+  });
+  const principalDe = s => porSlug(s) || novos.get(s)?.pep;
+  MEDICAMENTOS.itens.forEach(i => {
+    const registro = novos.get(slug(i.n));
+    const principal = i.g ? principalDe(i.g) : null;
+    const forma = principal ? {
+      id: i.c, slug: !i.f && slug(i.n) !== i.g ? slug(i.n) : "", grupoAtivo: i.g, grupoNome: i.pa, nome: i.pn || i.n, tipo: i.ft || "forma relacionada",
+      original: i.e, chavesFonte: [...new Set([i.n, i.e, i.pn].filter(Boolean).map(slug).filter(s => s !== i.g))],
+      vias: i.v || [], marcas: i.m || [], ano: i.y, alerta: !!i.cx, chembl: i.c
+    } : null;
+    if (principal && forma) {
+      principal._formas = principal._formas || [];
+      principal._formas.push(forma);
+    }
+    if (i.f || !registro || (principal && slug(i.n) === i.g)) return;
+    const medicamento = registro.pep;
+    if (forma) {
+      medicamento._nomeExibicao = forma.nome;
+      medicamento._grupoAtivo = i.g;
+      medicamento._grupoNome = i.pa;
+      medicamento._forma = forma;
+      medicamento.oQueFaz = explicacaoForma(forma) || medicamento.oQueFaz;
+    }
+    PEPTIDES.push(medicamento);
   });
   /* Associações: marca com 2+ princípios ativos, ligada à ficha de cada ativo. */
   const ativoDe = {};
@@ -218,10 +324,11 @@ const marcasDe = p => p._mc || (p._mc = (() => {
 const buscaNome = p => p._bn || (p._bn = (() => {
   const n = semAcento(p.nome.toLowerCase());
   const sin = Object.entries(SINONIMOS).filter(([k]) => n.startsWith(k)).map(([, v]) => v).join(" ");
-  const marcas = marcasDe(p).join(" ") + " " + (p.combo || []).join(" ").replace(/-/g, " ") + " " + (p.outrosAtivos || []).join(" ");
+  const formas = (p._formas || []).flatMap(f => [f.nome, f.original, ...(f.marcas || [])]).join(" ");
+  const marcas = marcasDe(p).join(" ") + " " + (p.combo || []).join(" ").replace(/-/g, " ") + " " + (p.outrosAtivos || []).join(" ") + " " + formas;
   return n + " " + sin + " " + semAcento(marcas.toLowerCase());
 })());
-const buscaTexto = p => p._bt || (p._bt = semAcento((p.nome + " " + p.mecanismo + " " + p.categoria + " " + p.status).toLowerCase()));
+const buscaTexto = p => p._bt || (p._bt = semAcento((p.nome + " " + p.mecanismo + " " + p.categoria + " " + p.status + " " + (p._formas || []).map(f => `${f.nome} ${f.original}`).join(" ")).toLowerCase()));
 function distancia(a, b) {
   if (Math.abs(a.length - b.length) > 2) return 9;
   let ant = Array.from({ length: b.length + 1 }, (_, j) => j);
@@ -247,7 +354,7 @@ function marcaPesquisada(p, q) {
   const normalizar = s => semAcento(String(s).toLowerCase()).replace(/[^a-z0-9]/g, "");
   const termo = normalizar(q);
   if (termo.length < 3 || normalizar(p.nome).includes(termo)) return null;
-  const marcas = marcasDe(p);
+  const marcas = marcasDe(p).concat((p._formas || []).flatMap(f => f.marcas || []));
   const exata = marcas.find(m => normalizar(m).includes(termo));
   if (exata) return { nome: exata, aproximada: false };
   if (termo.length < 5 || /\s/.test(q.trim())) return null;
@@ -255,27 +362,34 @@ function marcaPesquisada(p, q) {
   return proxima ? { nome: proxima, aproximada: true } : null;
 }
 /* Onde está aprovado: os resultados são limitados às bases e aos nomes consultados. */
+function dadosAprovacao(p) {
+  const chaves = [...new Set([...(p.chavesFonte || []), p.slug, p.original, p.nome].filter(Boolean).map(slug))];
+  if (typeof APROVACOES_AUTO === "undefined") return {};
+  return chaves.map(chave => APROVACOES_AUTO[chave]).find(Boolean) || {};
+}
 function locaisAprovacao(p) {
-  const s = slug(p.nome), a = (typeof APROVACOES_AUTO !== "undefined" && APROVACOES_AUTO[s]) || {};
+  const a = dadosAprovacao(p);
   const r = [];
-  if (a.fda) r.push({ pais: "EUA", orgao: "FDA", marcas: a.fda.marcas, auto: true, url: "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=BasicSearch.process&searchterm=" + encodeURIComponent(termoEn(p.nome)) });
+  if (a.fda) r.push({ pais: "EUA", orgao: "FDA", marcas: a.fda.marcas, auto: true, url: a.fda.url || "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=BasicSearch.process&searchterm=" + encodeURIComponent(termoEn(p.nome)) });
   if (a.ema) r.push({ pais: "União Europeia", orgao: "EMA", marcas: a.ema.marcas, auto: true, retirado: a.ema.situacao !== "autorizado", url: a.ema.url });
   if (autorizadoAnvisa(a)) r.push({ pais: "Brasil", orgao: "Anvisa", marcas: (a.anvisa.registros || []).map(x => x.nome), auto: true, url: "https://consultas.anvisa.gov.br/#/medicamentos/" });
   if (autorizadoCanada(a)) r.push({ pais: "Canadá", orgao: "Health Canada", marcas: (a.canada.registros || []).map(x => x.produto).filter(Boolean), auto: true, url: "https://health-products.canada.ca/dpd-bdpp/index-eng.jsp" });
   return r;
 }
 function fontesRegulatorias(p) {
-  const a = (typeof APROVACOES_AUTO !== "undefined" && APROVACOES_AUTO[slug(p.nome)]) || {};
+  const a = dadosAprovacao(p);
   const fda = a.fda ? "autorizado" : a.fdaVerificadoEm ? "sem_registro" : "nao_verificado";
   const ema = a.ema?.situacao === "autorizado" ? "autorizado"
-    : a.ema ? "sem_registro_ativo" : a.emaVerificadoEm ? "sem_registro" : "nao_verificado";
+    : a.ema?.situacao === "retirado" ? "retirado"
+      : a.ema ? "sem_registro_ativo" : a.emaVerificadoEm ? "sem_registro" : "nao_verificado";
   const anvisa = a.anvisa?.situacao || (a.anvisa?.verificadoEm ? "sem_registro" : "nao_verificado");
   const canada = a.canada?.situacao || (a.canada?.verificadoEm ? "sem_registro" : "nao_verificado");
+  const nomeConsulta = p.original || p.nome;
   return [
-    { orgao: "FDA (EUA)", situacao: fda, data: a.fdaVerificadoEm, desde: a.fda?.desde, detalhe: a.fda?.marcas?.join(", "), url: "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=BasicSearch.process&searchterm=" + encodeURIComponent(termoEn(p.nome)) },
+    { orgao: "FDA (EUA)", situacao: fda, data: a.fdaVerificadoEm || a.fda?.verificadoEm, desde: a.fda?.desde, detalhe: a.fda?.marcas?.join(", "), url: a.fda?.url || "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=BasicSearch.process&searchterm=" + encodeURIComponent(termoEn(nomeConsulta)) },
     { orgao: "EMA (União Europeia)", situacao: ema, data: a.emaVerificadoEm, desde: a.ema?.desde, detalhe: a.ema?.marcas?.join(", "), url: a.ema?.url || "https://www.ema.europa.eu/en/medicines" },
     { orgao: "Anvisa (Brasil)", situacao: anvisa, data: a.anvisa?.verificadoEm, detalhe: (a.anvisa?.registros || []).map(x => `${x.nome}${x.registro ? ` · registro ${x.registro}` : ""}`).join("; "), url: "https://consultas.anvisa.gov.br/#/medicamentos/" },
-    { orgao: "Health Canada", situacao: canada, data: a.canada?.verificadoEm, desde: ((a.canada?.registros || []).filter(r => /approved|marketed/i.test(r.situacao) && r.data).map(r => r.data).sort()[0]), detalhe: `${(a.canada?.registros || []).map(x => `${x.produto || x.din}${x.situacao ? ` · ${x.situacao}` : ""}`).join("; ")}${a.canada?.parcial ? ` (${tr("verificação parcial")})` : ""}`, url: "https://health-products.canada.ca/dpd-bdpp/index-eng.jsp" },
+    { orgao: "Health Canada", situacao: canada, data: a.canada?.verificadoEm, desde: ((a.canada?.registros || []).filter(r => /approved|marketed/i.test(r.situacao) && r.data).map(r => r.data).sort()[0]), detalhe: `${(a.canada?.registros || []).map(x => `${x.produto || x.din}${x.situacao ? ` · ${x.situacao}` : ""}`).join("; ")}${a.canada?.parcial ? " (verificação parcial)" : ""}`, url: "https://health-products.canada.ca/dpd-bdpp/index-eng.jsp" },
   ];
 }
 function htmlLocais(p, completo, dadosColeta) {
@@ -283,7 +397,7 @@ function htmlLocais(p, completo, dadosColeta) {
   const aprovados = fontes.filter(x => x.situacao === "autorizado");
   const semAprovacao = fontes.some(x => ["sem_registro", "sem_registro_ativo"].includes(x.situacao));
   const parcial = fontes.some(x => x.situacao === "consulta_parcial");
-  const estudos = (typeof APROVACOES_AUTO !== "undefined" && APROVACOES_AUTO[slug(p.nome)]?.estudos) || {};
+  const estudos = dadosAprovacao(p).estudos || {};
   const temEstudos = Number.isFinite(estudos.ensaios) && estudos.ensaios > 0;
   const rotulo = {
     autorizado: tr("Autorização localizada"),

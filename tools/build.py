@@ -109,7 +109,7 @@ print("CSP aplicada em", len(PAGINAS_HTML), "páginas")
 from versao_cache import versao_cache
 arqs = ["index.html", "offline.html", "style.css", "manifest.webmanifest", "dados/data.js", "dados/data-extra.js",
         "dados/data-mecanismos.js", "dados/revisoes.js", "dados/aprovacoes.js", "dados/revisao-pendente.js",
-        "dados/medicamentos.js", "js/core.js", "js/i18n.js", "js/app.js", "js/ads.js",
+        "dados/medicamentos.js", "dados/data-farmaco-formas.js", "js/core.js", "js/i18n.js", "js/app.js", "js/ads.js",
         "icons/icon-192.png", "icons/logo.svg"]
 sw = (raiz / "sw.js").read_text(encoding="utf-8-sig")
 sw = re.sub(r'const BASE = \[.*?\];', lambda m: "const BASE = " + __import__("json").dumps(arqs) + ";", sw, flags=re.S)

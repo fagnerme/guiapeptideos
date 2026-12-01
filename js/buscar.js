@@ -13,9 +13,15 @@ function buscar(texto) {
   const ws = norm(texto).split(/\s+/).filter(Boolean);
   const so = s => s.replace(/[^a-z0-9]/g, "");
   const bate = campos => { const n = norm(campos.join(" ")), c = so(n); return ws.every(w => n.includes(w) || (so(w).length > 2 && c.includes(so(w)))); };
+  const hits = PEPTIDES.filter(p => bate([p.nome, nomeExibicao(p), p.categoria, p.fase, p.status, p.mecanismo, p.oQueFaz, p.beneficios, p.riscos]) || casaBusca(p, texto, false));
+  const grupos = new Map();
+  hits.forEach(p => {
+    const principal = p._grupoAtivo ? porSlug(p._grupoAtivo) || p : p;
+    grupos.set(slug(principal.nome), principal);
+  });
   return {
     ws,
-    peptideos: PEPTIDES.filter(p => bate([p.nome, p.categoria, p.fase, p.status, p.mecanismo, p.oQueFaz, p.beneficios, p.riscos]) || casaBusca(p, texto, false)),
+    peptideos: [...grupos.values()],
     glossario: GLOSSARIO.filter(g => bate([g.termo, g.def])),
     licoes: LICOES.filter(l => bate([l.titulo, semTags(l.html)])),
     alegacoes: ALEGACOES.filter(a => bate([a.texto, a.explicacao])),
@@ -37,7 +43,7 @@ if (q.length < 2) {
   const html = total ? [
     secao(tr("Substâncias"), r.peptideos.slice(0, 60).map(p => {
       const marca = marcaPesquisada(p, q);
-      return `<li><a href="${urlPeptideo(p.nome)}">${esc(p.nome)}</a> <span class="tag ${faseClasse(p.fase)}">${esc(p.fase)}</span>${marca ? `<br><small>${tr(marca.aproximada ? "Possível nome comercial" : "Nome comercial pesquisado")}: <b>${esc(marca.nome)}</b>. ${tr("Confira o produto e a apresentação.")}</small>` : ""}${marcasDe(p).length ? `<br><small>${tr("Nomes comerciais")}: ${esc(marcasDe(p).slice(0, 6).join(", "))}</small>` : ""}${p.combo ? `<br><small>💊+💊 <b>${tr("Associação")}</b>: ${esc(p.combo.map(s => porSlug(s)?.nome).filter(Boolean).concat(p.outrosAtivos).join(" + "))}</small>` : ""}<br><small>${esc(p.oQueFaz)}</small></li>`;
+      return `<li><a href="${urlPeptideo(p.nome)}">${esc(nomeExibicao(p))}</a> <span class="tag ${faseClasse(p.fase)}">${esc(p.fase)}</span>${marca ? `<br><small>${tr(marca.aproximada ? "Possível nome comercial" : "Nome comercial pesquisado")}: <b>${esc(marca.nome)}</b>. ${tr("Confira o produto e a apresentação.")}</small>` : ""}${marcasDe(p).length ? `<br><small>${tr("Nomes comerciais")}: ${esc(marcasDe(p).slice(0, 6).join(", "))}</small>` : ""}${p.combo ? `<br><small>💊+💊 <b>${tr("Associação")}</b>: ${esc(p.combo.map(s => porSlug(s)?.nome).filter(Boolean).concat(p.outrosAtivos).join(" + "))}</small>` : ""}<br><small>${esc(p.oQueFaz)}</small>${htmlFormasBusca(p)}</li>`;
     })),
     secao("Glossário", r.glossario.map(g => `<li><a href="termo.html?t=${slug(g.termo)}"><b>${esc(g.termo)}</b></a><br><small>${esc(trecho(g.def, r.ws))}</small></li>`)),
     secao("Lições", r.licoes.map(l => `<li><a href="aprender.html">${esc(l.titulo)}</a><br><small>${esc(trecho(semTags(l.html), r.ws))}</small></li>`)),

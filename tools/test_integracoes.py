@@ -9,7 +9,7 @@ import unittest
 from datetime import datetime, timedelta, timezone
 
 from playwright.sync_api import Error, sync_playwright
-from tools.gerar_fichas import html_dados_embutidos
+from tools.gerar_fichas import html_dados_embutidos, html_formas_relacionadas
 
 
 RAIZ = pathlib.Path(__file__).resolve().parent.parent
@@ -207,6 +207,142 @@ class Integracoes(unittest.TestCase):
         self.pg.goto(self.base + "buscar.html?q=Ozempic")
         item = self.pg.locator("#resultados li").filter(has=self.pg.get_by_role("link", name="Semaglutida", exact=True)).first
         self.assertIn("nome comercial pesquisado: ozempic", item.inner_text().lower())
+
+    def test_busca_agrupa_formas_relacionadas_e_mostra_suas_diferencas(self):
+        self.pg.goto(self.base + "buscar.html?q=testosterona")
+        resultado = self.pg.locator("#resultados > section.boas:first-of-type .res-busca > li").filter(
+            has=self.pg.get_by_role("link", name="Testosterona", exact=True)
+        )
+        self.assertEqual(1, resultado.count())
+        resultado.locator(".formas-busca > summary").click()
+        texto = resultado.inner_text().lower()
+        self.assertIn("cipionato de testosterona", texto)
+        self.assertIn("enantato de testosterona", texto)
+        self.assertIn("undecanoato de testosterona", texto)
+        self.assertIn("vias:", texto)
+        self.assertIn("marcas:", texto)
+        self.assertIn("8 dias", texto)
+        self.assertIn("2 a 4 semanas", texto)
+        self.assertIn("10 semanas", texto)
+        self.assertIn("autorização desta forma não confirmada", texto)
+        status = self.pg.evaluate("""() => {
+            const principal = porSlug('testosterona');
+            const formaCipionato = principal._formas.find(f => f.original === 'Testosterone Cypionate');
+            const formaPropionato = principal._formas.find(f => f.original === 'Testosterone Propionate');
+            const estadoPai = fontesRegulatorias(principal).find(f => f.orgao === 'FDA (EUA)').situacao;
+            const estadoCipionato = fontesRegulatorias(formaCipionato).find(f => f.orgao === 'FDA (EUA)').situacao;
+            const resumoCipionato = htmlRegulatorioForma(formaCipionato);
+            const estadoForma = fontesRegulatorias(formaPropionato).find(f => f.orgao === 'FDA (EUA)').situacao;
+            const anterior = APROVACOES_AUTO['testosterone-propionate'];
+            APROVACOES_AUTO['testosterone-propionate'] = {
+                fda: {desde: '2026-01-01', marcas: ['Produto de teste']},
+                fdaVerificadoEm: '2026-01-02'
+            };
+            const estadoFormaVerificada = fontesRegulatorias(formaPropionato).find(f => f.orgao === 'FDA (EUA)').situacao;
+            if (anterior) APROVACOES_AUTO['testosterone-propionate'] = anterior;
+            else delete APROVACOES_AUTO['testosterone-propionate'];
+            return {estadoPai, estadoCipionato, resumoCipionato, estadoForma, estadoFormaVerificada};
+        }""")
+        self.assertEqual("autorizado", status["estadoPai"])
+        self.assertEqual("nao_verificado", status["estadoCipionato"])
+        self.assertIn("Ativo-base: autorização localizada em FDA (EUA)", status["resumoCipionato"])
+        self.assertIn("autorização desta forma não confirmada", status["resumoCipionato"])
+        self.assertEqual("nao_verificado", status["estadoForma"])
+        self.assertEqual("autorizado", status["estadoFormaVerificada"])
+
+        self.pg.goto(self.base + "buscar.html?q=estradiol")
+        resultado_estradiol = self.pg.locator("#resultados > section.boas:first-of-type .res-busca > li").filter(
+            has=self.pg.get_by_role("link", name="Estradiol", exact=True)
+        )
+        self.assertEqual(1, resultado_estradiol.count())
+        resultado_estradiol.locator(".formas-busca > summary").click()
+        self.assertIn("cipionato de estradiol", resultado_estradiol.inner_text().lower())
+
+        self.pg.goto(self.base + "buscar.html?q=nandrolona")
+        resultado_nandrolona = self.pg.locator("#resultados > section.boas:first-of-type .res-busca > li").filter(
+            has=self.pg.get_by_role("link", name="Nandrolona", exact=True)
+        )
+        self.assertEqual(1, resultado_nandrolona.count())
+        resultado_nandrolona.locator(".formas-busca > summary").click()
+        texto_nandrolona = resultado_nandrolona.inner_text().lower()
+        self.assertIn("fenpropionato de nandrolona", texto_nandrolona)
+        self.assertIn("sem dado confiável específico para esta forma", texto_nandrolona)
+        self.assertIn("situação regulatória desta forma ainda não verificada", texto_nandrolona)
+
+        self.pg.goto(self.base + "buscar.html?q=abiraterona")
+        resultado_abiraterona = self.pg.locator("#resultados > section.boas:first-of-type .res-busca > li").filter(
+            has=self.pg.get_by_role("link", name="Abiraterona", exact=True)
+        )
+        self.assertEqual(1, resultado_abiraterona.count())
+        resultado_abiraterona.locator(".formas-busca > summary").click()
+        texto_abiraterona = resultado_abiraterona.inner_text()
+        self.assertIn("acetato de abiraterona", texto_abiraterona.lower())
+        self.assertIn("Sobre esta forma:", texto_abiraterona)
+        self.assertIn("agrupada com Abiraterona", texto_abiraterona)
+
+        self.pg.goto(self.base + "fichas/testosterona.html")
+        ficha_testosterona = self.pg.locator("#formas-relacionadas").inner_text()
+        self.assertIn("Cipionato de Testosterona", ficha_testosterona)
+        self.assertIn("Meia-vida aproximada de 8 dias", ficha_testosterona)
+        self.assertIn("autorização desta forma não confirmada", ficha_testosterona.lower())
+        self.assertIn("ativo-base: autorização localizada em fda (eua)", ficha_testosterona.lower())
+        for nome, slug_forma in (
+            ("Cipionato de Testosterona", "testosterone-cypionate"),
+            ("Enantato de Testosterona", "testosterone-enanthate"),
+            ("Propionato de Testosterona", "testosterone-propionate"),
+            ("Undecanoato de Testosterona", "testosterone-undecanoate"),
+        ):
+            link_forma = self.pg.locator("#formas-relacionadas li").filter(
+                has_text=nome
+            ).get_by_role("link", name=nome, exact=True)
+            self.assertTrue(link_forma.get_attribute("href").endswith(f"fichas/{slug_forma}.html"))
+        self.pg.goto(self.base + "fichas/testosterone-cypionate.html")
+        self.assertIn("Cipionato de Testosterona", self.pg.locator(".titulo-pep").inner_text())
+        self.assertIn("Ver todas as formas", self.pg.locator(".formas-relacionadas").inner_text())
+        ficha_cipionato = self.pg.locator(".formas-relacionadas").inner_text()
+        self.assertIn("Éster da testosterona em solução oleosa intramuscular", ficha_cipionato)
+        self.assertIn("Meia-vida aproximada de 8 dias", ficha_cipionato)
+        self.assertIn("autorização desta forma não confirmada", ficha_cipionato.lower())
+        self.pg.goto(self.base + "fichas/testosterone-enanthate.html")
+        ficha_enantato = self.pg.locator(".formas-relacionadas").inner_text()
+        self.assertIn("Éster da testosterona em depósito oleoso intramuscular", ficha_enantato)
+        self.assertIn("absorção lenta", ficha_enantato)
+        self.assertIn("não informa meia-vida específica para o éster", ficha_enantato)
+        self.pg.goto(self.base + "fichas/testosterone-propionate.html")
+        ficha_propionato = self.pg.locator(".formas-relacionadas").inner_text()
+        self.assertIn("não se pode inferir duração, meia-vida ou equivalência", ficha_propionato)
+        self.assertIn("Sem dado confiável específico para esta forma", ficha_propionato)
+        self.assertIn("autorização desta forma não confirmada", ficha_propionato.lower())
+        self.pg.goto(self.base + "fichas/testosterone-undecanoate.html")
+        self.assertIn("Undecanoato de Testosterona", self.pg.locator(".titulo-pep").inner_text())
+        ficha_undecanoato = self.pg.locator(".formas-relacionadas").inner_text()
+        self.assertIn("formulações orais e intramusculares", ficha_undecanoato)
+        self.assertIn("10 semanas", ficha_undecanoato)
+
+    def test_geracao_estatica_inclui_duracao_e_situacao_regulatoria_da_forma(self):
+        forma = {
+            "id": "CHEMBL123",
+            "nome": "Forma de teste",
+            "grupoNome": "Ativo de teste",
+            "regulatorio": [
+                {"orgao": "FDA (EUA)", "situacao": "autorizado", "url": "https://example.test/fda"},
+                {"orgao": "EMA (União Europeia)", "situacao": "nao_verificado", "url": "https://example.test/ema"},
+            ],
+            "regulatorioAtivo": [
+                {"orgao": "Anvisa (Brasil)", "situacao": "autorizado", "url": "https://example.test/anvisa"},
+            ],
+            "farmacocinetica": {
+                "texto": "Nota farmacocinética específica de teste.",
+                "fonte": "Bula oficial de teste",
+                "url": "https://example.test/label",
+            },
+        }
+        html_forma = html_formas_relacionadas({"nome": "Ativo de teste", "_formas": [forma]}, {"ativo-de-teste"})
+        self.assertIn("Nota farmacocinética específica de teste", html_forma)
+        self.assertIn("Autorização localizada para esta forma: FDA (EUA)", html_forma)
+        self.assertIn("Ainda não verificado", html_forma)
+        self.assertIn("não comprova autorização desta apresentação", html_forma)
+        self.assertIn("Princípio ativo (Ativo de teste), como contexto", html_forma)
 
     def test_conversor_usa_potencia_informada(self):
         self.pg.goto(self.base + "calculadora.html#conv")

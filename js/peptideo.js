@@ -42,8 +42,31 @@ function htmlMarcas(p) {
   const assoc = (p._assoc || []).length
     ? `<p class="assoc-em"><b>💊+💊 ${tr("Aparece em associações")}:</b> ${p._assoc.map(n => `<a class="tag tag-assoc" href="${urlPeptideo(n)}">${esc(n)}</a>`).join(" ")}</p><p><small>${tr("Nesses produtos o ativo vem junto com outros; os riscos somam-se.")}</small></p>` : "";
   return `<section class="boas marcas-ficha" id="nomes-comerciais"><h2>${tr("Nomes comerciais")}</h2>${marcas.length
-    ? `<p><b>${esc(p.nome)}</b> é o princípio ativo de: ${marcas.map(m => `<span class="tag">${esc(m)}</span>`).join(" ")}</p><p><small>${tr("Nomes do Brasil, EUA, Europa e outros países, segundo ChEMBL e dados abertos da Anvisa. Variam por país e fabricante; confira o produto na bula.")}</small></p>`
+    ? `<p><b>${esc(nomeExibicao(p))}</b> é o princípio ativo de: ${marcas.map(m => `<span class="tag">${esc(m)}</span>`).join(" ")}</p><p><small>${tr("Nomes do Brasil, EUA, Europa e outros países, segundo ChEMBL e dados abertos da Anvisa. Variam por país e fabricante; confira o produto na bula.")}</small></p>`
     : `<p><small>${tr("Nenhum nome comercial registrado nas fontes consultadas (ChEMBL e Anvisa).")}</small></p>`}${assoc}</section>`;
+}
+function htmlFormasRelacionadas(p) {
+  const linha = (f, pai) => {
+    const filho = f.slug && porSlug(f.slug);
+    const href = filho && filho !== p ? urlPeptideo(filho.nome) : `${urlPeptideo(pai.nome)}#${idForma(f)}`;
+    const dados = [
+      f.tipo,
+      f.vias && f.vias.length ? `Vias registradas: ${f.vias.join(", ")}` : "",
+      f.marcas && f.marcas.length ? `Marcas registradas: ${f.marcas.slice(0, 8).join(", ")}` : "",
+      f.ano ? `Primeira aprovação registrada: ${f.ano}` : "",
+      f.alerta ? "Alerta de caixa preta registrado no ChEMBL" : ""
+    ].filter(Boolean);
+    return `<li id="${idForma(f)}"><a href="${esc(href)}"><b>${esc(f.nome)}</b></a>${dados.length ? `<p>${esc(dados.join(" · "))}</p>` : ""}${f.original ? `<small>Nome na fonte: ${esc(f.original)}. ` : "<small>"}${f.chembl ? `ChEMBL <a href="https://www.ebi.ac.uk/chembl/compound_report_card/${encodeURIComponent(f.chembl)}/" target="_blank" rel="noopener">${esc(f.chembl)}</a>.` : ""}</small>${htmlFarmacoForma(f)}${htmlRegulatorioForma(f)}</li>`;
+  };
+  if (p._formas && p._formas.length) {
+    return `<section class="boas formas-relacionadas" id="formas-relacionadas"><h2>Formas relacionadas do mesmo princípio ativo</h2><p>As formas abaixo permanecem identificadas separadamente porque podem diferir em composição, via e apresentação.</p><ul>${p._formas.map(f => linha(f, p)).join("")}</ul><p><small>Dados de molécula, vias, marcas, alertas e ano vêm do ChEMBL. Duração/meia-vida e situação regulatória só são exibidas quando há dados específicos para a forma; não são herdadas do princípio ativo. Confira a bula do produto e os registros do órgão responsável.</small></p></section>`;
+  }
+  if (p._forma && p._grupoAtivo) {
+    const principal = porSlug(p._grupoAtivo);
+    if (!principal) return "";
+    return `<section class="boas formas-relacionadas" id="${idForma(p._forma)}"><h2>Forma relacionada</h2><ul>${linha(p._forma, principal)}</ul><p><a href="${esc(urlPeptideo(principal.nome))}#${idForma(p._forma)}">Ver todas as formas de ${esc(p._grupoNome || principal.nome)}</a></p></section>`;
+  }
+  return "";
 }
 function htmlOficiais(p) {
   const q = encodeURIComponent(termoEn(p.nome).replace(/\s*\(.*\)/, ""));
@@ -144,7 +167,7 @@ function abrirBloco(sec) {
 function htmlCitar(p) {
   const raiz = (document.querySelector('meta[name="site-root"]')?.content || location.origin).replace(/\/$/, "");
   const url = `${raiz}/${urlPeptideo(p.nome)}`;
-  const cit = `GUIA DE PEPTÍDEOS, HORMÔNIOS, SUPLEMENTOS E MEDICAMENTOS. ${p.nome}. Disponível em: ${url}. Acesso em: ${new Date().toLocaleDateString(LOCALE)}.`;
+  const cit = `GUIA DE PEPTÍDEOS, HORMÔNIOS, SUPLEMENTOS E MEDICAMENTOS. ${nomeExibicao(p)}. Disponível em: ${url}. Acesso em: ${new Date().toLocaleDateString(LOCALE)}.`;
   return `<section class="boas citar"><h2>Como citar esta ficha</h2><p><small>${esc(cit)}</small></p><p><small>Este guia é um resumo educativo: em trabalhos acadêmicos, cite também as fontes primárias listadas acima.</small></p></section>`;
 }
 function explorar(p) {
@@ -390,14 +413,15 @@ if (!p) {
   document.title = "Item não encontrado — Guia de Peptídeos, Hormônios, Suplementos e Medicamentos";
   alvo.innerHTML = `<section class="boas"><h2>${tr("Item não encontrado")}</h2><p><a href="index.html">${tr("Voltar ao catálogo")}</a></p></section>`;
 } else if (!redirecionarFicha) {
-  const desc = `${p.nome}: ${p.oQueFaz} Fase: ${p.fase}. Conteúdo educativo.`;
-  document.title = `${p.nome} — o que é, evidências e riscos | Guia de Peptídeos, Hormônios, Suplementos e Medicamentos`;
+  const nome = nomeExibicao(p);
+  const desc = `${nome}: ${p.oQueFaz} Fase: ${p.fase}. Conteúdo educativo.`;
+  document.title = `${nome} — o que é, evidências e riscos | Guia de Peptídeos, Hormônios, Suplementos e Medicamentos`;
   document.querySelector('meta[name="description"]').content = desc;
   const faq = faqDe(p);
   seoAtualizar(urlPeptideo(p.nome), [
-    { "@type": "MedicalWebPage", name: p.nome, description: desc, inLanguage: "pt-BR", isPartOf: { "@type": "WebSite", name: "Guia de Pept\u00eddeos, Horm\u00f4nios e Suplementos" }, about: { "@type": "Drug", name: p.nome } },
+    { "@type": "MedicalWebPage", name: nome, description: desc, inLanguage: "pt-BR", isPartOf: { "@type": "WebSite", name: "Guia de Pept\u00eddeos, Horm\u00f4nios e Suplementos" }, about: { "@type": "Drug", name: nome } },
     { "@type": "FAQPage", mainEntity: faq.map(([q, a]) => ({ "@type": "Question", name: q, acceptedAnswer: { "@type": "Answer", text: a } })) },
-    { "@type": "BreadcrumbList", itemListElement: [{ "@type": "ListItem", position: 1, name: "In\u00edcio", item: (document.querySelector('meta[name="site-root"]')?.content || location.origin) + "/index.html" }, { "@type": "ListItem", position: 2, name: p.nome }] }
+    { "@type": "BreadcrumbList", itemListElement: [{ "@type": "ListItem", position: 1, name: "In\u00edcio", item: (document.querySelector('meta[name="site-root"]')?.content || location.origin) + "/index.html" }, { "@type": "ListItem", position: 2, name: nome }] }
   ]);
 
   const lista = PEPTIDES.slice().sort((a, b) => a.nome.localeCompare(b.nome, "pt"));
@@ -408,9 +432,9 @@ if (!p) {
   alvo.innerHTML = `
     <div class="layout-ficha"><aside class="menu-ficha" aria-label="${tr("Seções desta ficha")}"><details id="menu-ficha-det" open><summary>☰ ${tr("Seções")}</summary><nav id="menu-ficha-corpo"></nav></details></aside>
     <div class="conteudo-ficha">
-    <nav class="migalhas"><a href="index.html">Catálogo</a> › ${esc(p.categoria)} › ${esc(p.nome)}</nav>
+    <nav class="migalhas"><a href="index.html">Catálogo</a> › ${esc(p.categoria)} › ${esc(nome)}</nav>
     <article class="pagina-pep" id="pep-topo">
-      <h2 class="titulo-pep">${esc(p.nome)}</h2>
+      <h2 class="titulo-pep">${esc(nome)}</h2>
       <p><span class="tag tag-tipo" title="${esc(tr(tipoDe(p).def))}">${tipoDe(p).icone} ${esc(tr(tipoDe(p).rotulo))}</span> <span class="tag">${esc(p.categoria)}</span> <span class="tag ${faseClasse(p.fase)}">${esc(p.fase)}</span> ${htmlSelo(p)}</p>
       ${p.revisaoIA ? `<p><small>🤖 Texto revisado automaticamente por IA em ${esc(dataBR(p.revisaoIA))}, sem revisão humana. Confira nas fontes antes de decidir qualquer coisa.</small></p>` : ""}
       ${htmlRevisaoHumana(p)}
@@ -420,6 +444,7 @@ if (!p) {
       <section class="boas facil-box"><h2>Em palavras simples</h2><p>${esc(explicaFacil(p))}</p></section>
       ${secao("O que faz", p.oQueFaz)}
       ${htmlMarcas(p)}
+      ${htmlFormasRelacionadas(p)}
       ${htmlDetalhes(p)}
       ${capitulo(2, "Como age no corpo", "Onde atua e como o corpo lida com isso?")}
       ${secao("Mecanismo de ação", p.mecanismo, "tecnico", "mecanismo")}
@@ -455,7 +480,7 @@ if (!p) {
       <section class="boas"><h2>Estudos recentes</h2><div class="estudos-box" data-nome="${esc(p.nome)}"><small>Carregando...</small></div></section>
       <section class="boas"><h2>Dados ao vivo</h2><div class="live" data-nome="${esc(p.nome)}"><small>Carregando...</small></div></section>
     </article>
-    <section class="boas"><h2>Explore mais sobre ${esc(p.nome)}</h2><ul class="explore">${explorar(p).map(([h, tx]) => `<li><a href="${h}">${tx}</a></li>`).join("")}</ul></section>
+    <section class="boas"><h2>Explore mais sobre ${esc(nome)}</h2><ul class="explore">${explorar(p).map(([h, tx]) => `<li><a href="${h}">${tx}</a></li>`).join("")}</ul></section>
     ${relac.length ? `<section class="boas"><h2>Veja também (${esc(p.categoria)})</h2><p>${relac.map(r => `<a href="${urlPeptideo(r.nome)}">${esc(r.nome)}</a>`).join(" · ")}</p></section>` : ""}
     <p class="prox-ant">${ant ? `<a href="${urlPeptideo(ant.nome)}">← ${esc(ant.nome)}</a>` : "<span></span>"}${prox ? `<a href="${urlPeptideo(prox.nome)}">${esc(prox.nome)} →</a>` : ""}</p>
     </div></div>`;
@@ -486,7 +511,7 @@ if (!p) {
   });
   document.getElementById("compartilhar").addEventListener("click", async e => {
     const url = new URL(urlPeptideo(p.nome), document.baseURI).href;
-    if (navigator.share) { try { await navigator.share({ title: p.nome + " — Guia de Peptídeos, Hormônios, Suplementos e Medicamentos", url }); return; } catch { return; } }
+    if (navigator.share) { try { await navigator.share({ title: nomeExibicao(p) + " — Guia de Peptídeos, Hormônios, Suplementos e Medicamentos", url }); return; } catch { return; } }
     try { await navigator.clipboard.writeText(url); e.currentTarget.textContent = "✅ Link copiado"; } catch { prompt("Copie o link:", url); }
   });
   const art = alvo.querySelector(".pagina-pep");

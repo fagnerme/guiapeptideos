@@ -3,6 +3,7 @@ Fontes abertas: ChEMBL (nomes comerciais internacionais, ATC, vias, alertas) e d
 Saidas:
   dados/medicamentos.js    indice leve (const MEDICAMENTOS), integrado ao catalogo em index, buscar e peptideo
   js/core.js               bloco MARCAS_AUTO (marcas das substancias que ja tem ficha no catalogo)
+Formas reconhecidas são ligadas ao ativo-base somente por correspondência exata após normalização conservadora.
 Uso: python tools/coletar_medicamentos.py [--sem-anvisa]"""
 import csv, io, json, re, sys, time, unicodedata, urllib.error, urllib.request
 from pathlib import Path
@@ -40,6 +41,32 @@ SAIS = re.compile(r"\b(cloridrato|cloreto|sulfato|fosfato|acetato|maleato|besila
                   r"valerato|propionato|dipropionato|decanoato|cipionato|enantato|sodico|sodica|potassico|calcico|magnesico|monoidratado|anidro|di-?hidratado|"
                   r"hydrochloride|sulfate|phosphate|acetate|maleate|besylate|mesylate|tartrate|succinate|citrate|hydrobromide|bromide|nitrate|fumarate|sodium|potassium|calcium|"
                   r"pamoate|pamoato|embonate|tosylate|lactate|gluconate|oxalate|malate|bitartrate|dihydrate|trihydrate|hemihydrate|disodium|dimesylate|diacetate|hcl|de)\b")
+FORMAS_RELACIONADAS = {
+    "cypionate": ("Cipionato", "éster"), "enanthate": ("Enantato", "éster"),
+    "propionate": ("Propionato", "éster"), "dipropionate": ("Dipropionato", "éster"),
+    "undecanoate": ("Undecanoato", "éster"), "decanoate": ("Decanoato", "éster"),
+    "valerate": ("Valerato", "éster"), "palmitate": ("Palmitato", "éster"),
+    "stearate": ("Estearato", "éster"), "oleate": ("Oleato", "éster"),
+    "phenpropionate": ("Fenpropionato", "éster"),
+    "acetate": ("Acetato", "forma acetato"),
+    "hydrochloride": ("Cloridrato", "sal"), "hydrobromide": ("Bromidrato", "sal"),
+    "sulfate": ("Sulfato", "sal"), "phosphate": ("Fosfato", "sal"),
+    "maleate": ("Maleato", "sal"), "besylate": ("Besilato", "sal"),
+    "mesylate": ("Mesilato", "sal"), "tartrate": ("Tartarato", "sal"),
+    "succinate": ("Succinato", "sal"), "citrate": ("Citrato", "sal"),
+    "nitrate": ("Nitrato", "sal"), "fumarate": ("Fumarato", "sal"),
+    "bromide": ("Brometo", "sal"), "chloride": ("Cloreto", "sal"),
+    "pamoate": ("Pamoato", "sal"), "tosylate": ("Tosilato", "sal"),
+    "lactate": ("Lactato", "sal"), "gluconate": ("Gluconato", "sal"),
+    "oxalate": ("Oxalato", "sal"), "malate": ("Malato", "sal"),
+    "bitartrate": ("Bitartrato", "sal"), "sodium": ("Forma sódica", "sal"),
+    "potassium": ("Forma potássica", "sal"), "calcium": ("Forma cálcica", "sal"),
+    "magnesium": ("Forma magnésica", "sal"), "monohydrate": ("Forma monoidratada", "hidrato"),
+    "diaspartate": ("Diaspartato", "sal"), "tannate": ("Tanato", "sal"),
+    "dihydrate": ("Forma di-hidratada", "hidrato"), "trihydrate": ("Forma tri-hidratada", "hidrato"),
+    "hemihydrate": ("Forma hemi-hidratada", "hidrato"), "anhydrous": ("Forma anidra", "hidrato"),
+    "hcl": ("Cloridrato", "sal")
+}
 
 
 # nomes usados no Brasil que diferem do nome em inglês/espanhol do ChEMBL
@@ -69,6 +96,81 @@ def canonico(k):
     """Aproxima grafias português/inglês/espanhol do mesmo INN (triptorrelina = triptorelin, prednisona = prednisone) só para casar nomes."""
     k = re.sub(r"(.)\1+", r"\1", k)
     return re.sub(r"(ina|ine)$", "in", re.sub(r"(ida|ide)$", "id", re.sub(r"(ona|one)$", "on", re.sub(r"(ato|ate)$", "at", k))))
+
+
+def chave_exata(n):
+    """Normaliza grafias comuns sem remover sais ou outras palavras do nome."""
+    s = sem_acento(n.lower())
+    s = re.sub(r"\(.*?\)", " ", s)
+    return canonico(re.sub(r"[^a-z0-9]+", "", s))
+
+
+def extrair_forma(nome):
+    normalizado = sem_acento(nome.lower())
+    for sufixo in sorted(FORMAS_RELACIONADAS, key=len, reverse=True):
+        if not normalizado.endswith(" " + sufixo):
+            continue
+        base = nome[:-(len(sufixo) + 1)].strip()
+        return sufixo, base
+    return None
+
+
+def dados_forma(sufixo, ativo):
+    rotulo, tipo = FORMAS_RELACIONADAS[sufixo]
+    return {"g": ativo["id"], "pn": f"{rotulo} de {ativo['nome']}", "ft": tipo, "pa": ativo["nome"]}
+
+
+def forma_relacionada(nome, catalogo_nomes, itens=None, item_atual=None):
+    """Liga uma forma conhecida apenas quando a base restante coincide com um ativo existente."""
+    extraida = extrair_forma(nome)
+    if not extraida:
+        return None
+    sufixo, base = extraida
+    chave_base = chave_exata(base)
+    ativo = catalogo_nomes.get(chave_base)
+    if not ativo and itens:
+        candidatos = {}
+        for item in itens:
+            if item is item_atual or item.get("f") or extrair_forma(item.get("e", "")):
+                continue
+            if chave_base in {chave_exata(item.get("e", "")), chave_exata(item.get("n", ""))}:
+                candidatos[item.get("c") or slug(item.get("n", ""))] = item
+        if len(candidatos) == 1:
+            pai = next(iter(candidatos.values()))
+            ativo = {"id": slug(pai["n"]), "nome": pai["n"]}
+    return dados_forma(sufixo, ativo) if ativo else None
+
+
+def relacionar_formas(itens, catalogo_nomes):
+    indice, formas = {}, {}
+    for item in itens:
+        chave_item = item.get("c") or slug(item.get("n", ""))
+        formas[chave_item] = bool(extrair_forma(item.get("e", "")))
+        for nome in (item.get("e", ""), item.get("n", "")):
+            chave_nome = chave_exata(nome)
+            if chave_nome:
+                indice.setdefault(chave_nome, {})[chave_item] = item
+
+    ligados = 0
+    for item in itens:
+        extraida = extrair_forma(item.get("e", ""))
+        if not extraida:
+            continue
+        sufixo, base = extraida
+        chave_base = chave_exata(base)
+        ativo = catalogo_nomes.get(chave_base)
+        if not ativo:
+            candidatos = {
+                codigo: pai for codigo, pai in indice.get(chave_base, {}).items()
+                if pai is not item and not pai.get("f") and not formas[codigo]
+            }
+            if len(candidatos) == 1:
+                pai = next(iter(candidatos.values()))
+                ativo = {"id": slug(pai["n"]), "nome": pai["n"]}
+        if ativo:
+            item.update(dados_forma(sufixo, ativo))
+            ligados += 1
+    return ligados
 
 
 def sem_sal(n):
@@ -160,12 +262,19 @@ def catalogo():
     return {chave(i["name"]): i["id"] for i in itens}
 
 
+def catalogo_nomes():
+    d = json.loads((RAIZ / "api" / "v1" / "catalog.json").read_text("utf-8"))
+    itens = next(v for v in d.values() if isinstance(v, list) and v and isinstance(v[0], dict) and "id" in v[0])
+    return {chave_exata(i["name"]): {"id": i["id"], "nome": i["name"]} for i in itens}
+
+
 def titulo(n):
     return " ".join(p.capitalize() if p.isupper() else p for p in n.split())
 
 
 def main():
     cat = catalogo()
+    cat_nomes = catalogo_nomes()
     mols = chembl()
     anv, combos_br = ({}, []) if "--sem-anvisa" in sys.argv else marcas_anvisa()
     itens, vistos, marcas_cat = [], set(), {}
@@ -201,12 +310,13 @@ def main():
             it["f"] = slug_cat
             marcas_cat[slug_cat] = todas[:30]
         itens.append(it)
+    relacionar_formas(itens, cat_nomes)
     itens.sort(key=lambda i: slug(i["n"]))
     # associacoes: marca com 2+ principios ativos, ligada as fichas de cada ativo
     alvo_de = {}
     for i in itens:
         for k in {chave(i["e"]), chave(i["n"])} - {""}:
-            alvo_de.setdefault(k, i.get("f") or slug(i["n"]))
+            alvo_de.setdefault(k, i.get("g") or i.get("f") or slug(i["n"]))
     existentes = {slug(i["n"]) for i in itens}
     combos, vistos_c = [], set()
     for marca, ings in combos_br + ([] if "--sem-fda" in sys.argv else fda_combos()):

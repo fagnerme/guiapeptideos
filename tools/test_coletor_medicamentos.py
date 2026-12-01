@@ -31,6 +31,33 @@ class ColetorMedicamentos(unittest.TestCase):
             with self.assertRaises(ValueError):
                 coletor.fda_combos()
 
+    def test_formas_relacionadas_exigem_ativo_base_exato_no_catalogo(self):
+        catalogo = {
+            coletor.chave_exata("Testosterona"): {"id": "testosterona", "nome": "Testosterona"},
+            coletor.chave_exata("Estradiol"): {"id": "estradiol", "nome": "Estradiol"},
+        }
+
+        testosterona = coletor.forma_relacionada("Testosterone Cypionate", catalogo)
+        estradiol = coletor.forma_relacionada("Estradiol Cypionate", catalogo)
+
+        self.assertEqual("testosterona", testosterona["g"])
+        self.assertEqual("Cipionato de Testosterona", testosterona["pn"])
+        self.assertEqual("éster", testosterona["ft"])
+        self.assertEqual("estradiol", estradiol["g"])
+        self.assertIsNone(coletor.forma_relacionada("Unmapped Cypionate", catalogo))
+        self.assertIsNone(coletor.forma_relacionada("Testosterone", catalogo))
+
+    def test_forma_pode_usar_pai_chembl_exato_sem_ficha_curada(self):
+        pai = {"n": "Nandrolona", "e": "Nandrolone", "c": "CHEMBL-PARENT"}
+        forma = {"n": "Nandrolone Phenpropionate", "e": "Nandrolone Phenpropionate", "c": "CHEMBL-FORM"}
+
+        relacao = coletor.forma_relacionada(forma["e"], {}, [pai, forma], forma)
+        ambigua = coletor.forma_relacionada(forma["e"], {}, [pai, dict(pai, c="CHEMBL-OTHER"), forma], forma)
+
+        self.assertEqual("nandrolona", relacao["g"])
+        self.assertEqual("Fenpropionato de Nandrolona", relacao["pn"])
+        self.assertIsNone(ambigua)
+
 
 if __name__ == "__main__":
     unittest.main()
