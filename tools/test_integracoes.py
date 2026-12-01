@@ -868,7 +868,7 @@ class Integracoes(unittest.TestCase):
         self.pg.locator("#c-nao").click()
         self.pg.locator("#apoio-dialogo").wait_for(state="visible", timeout=3000)
         self.pg.locator("#apoio-dialogo button").click()
-        self.assertEqual(0, self.pg.locator("#apoio-dialogo").count())
+        self.pg.locator("#apoio-dialogo").wait_for(state="detached")
 
 
 if __name__ == "__main__":
