@@ -1,9 +1,10 @@
 """Coleta os alvos biologicos de cada item: ChEMBL (mecanismo e alvo) + UniProt (funcao da proteina, CC BY 4.0),
 traduz a funcao para portugues e grava em dados/alvos-bio/<slug>.json.
-Uso: python tools\\coletar_alvos.py [--so SLUG ...] [--limite N]"""
-import json, pathlib, re, sys, threading, time
-import urllib.parse, urllib.request
-from concurrent.futures import ThreadPoolExecutor
+Uso: python tools\\coletar_alvos.py [--so SLUG ...] [--limite N] [--incremental]"""
+import json, os, pathlib, re, sys, tempfile, threading, time
+import urllib.error, urllib.parse, urllib.request
+from concurrent.futures import ThreadPoolExecutor, as_completed
+from datetime import datetime, timezone
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import atualizar as A
@@ -21,15 +22,28 @@ _trava = threading.Lock()
 _uniprot = {}
 
 
+def gravar_json(arquivo, dados):
+    temporario = None
+    try:
+        with tempfile.NamedTemporaryFile(mode="w", encoding="utf-8", dir=arquivo.parent, prefix=".tmp-alvos-", delete=False) as f:
+            temporario = pathlib.Path(f.name)
+            json.dump(dados, f, ensure_ascii=False, separators=(",", ":"))
+        os.replace(temporario, arquivo)
+    finally:
+        if temporario and temporario.exists():
+            temporario.unlink()
+
+
 def pedir(url):
-    for tent in range(3):
+    for tent in range(2):
         try:
             req = urllib.request.Request(url, headers={"Accept": "application/json", "User-Agent": "guia-peptideos (educativo)"})
-            with urllib.request.urlopen(req, timeout=45) as r:
+            with urllib.request.urlopen(req, timeout=10) as r:
                 return json.load(r)
-        except Exception:
-            time.sleep(1 + tent)
-    return {}
+        except (urllib.error.URLError, OSError, ValueError) as erro:
+            if tent == 1:
+                raise RuntimeError(f"Falha ao consultar {urllib.parse.urlparse(url).hostname}: {erro}") from erro
+            time.sleep(1)
 
 
 def molecula(nome, termo):
@@ -114,11 +128,22 @@ def main():
     cat = A.catalogo()
     if so:
         cat = [c for c in cat if A.slug(c[0]) in so]
-    if limite:
-        cat = cat[:limite]
     PASTA.mkdir(exist_ok=True)
     idx_path = PASTA / "index.json"
     idx = set(json.loads(idx_path.read_text(encoding="utf-8"))) if idx_path.exists() else set()
+    estado_path = PASTA / "consultas.json"
+    estado = json.loads(estado_path.read_text(encoding="utf-8")) if estado_path.exists() else {"itens": {}}
+    if not isinstance(estado, dict) or not isinstance(estado.get("itens"), dict):
+        raise ValueError("Estado das consultas de alvos inválido")
+    if "--incremental" in args and not so:
+        cat.sort(key=lambda c: estado["itens"].get(A.slug(c[0]), {}).get("tentadoEm", ""))
+        if limite:
+            falhados = [c for c in cat if estado["itens"].get(A.slug(c[0]), {}).get("situacao") == "falha"]
+            outros = [c for c in cat if estado["itens"].get(A.slug(c[0]), {}).get("situacao") != "falha"]
+            repeticoes = min(len(falhados), max(1, limite // 4))
+            cat = falhados[:repeticoes] + outros + falhados[repeticoes:]
+    if limite:
+        cat = cat[:limite]
 
     def trabalho(c):
         try:
@@ -126,20 +151,33 @@ def main():
         except Exception as ex:
             return A.slug(c[0]), ex
 
-    feitos = 0
+    feitos = falhas = 0
     with ThreadPoolExecutor(max_workers=4) as ex:
-        for s, r in ex.map(trabalho, cat):
+        futuros = [ex.submit(trabalho, c) for c in cat]
+        for futuro in as_completed(futuros):
+            s, r = futuro.result()
             feitos += 1
             if isinstance(r, Exception):
-                print("erro", s, r)
+                falhas += 1
+                situacao = "falha"
+                print("erro", s, r, flush=True)
             elif r:
-                (PASTA / (s + ".json")).write_text(json.dumps(r, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+                situacao = "encontrado"
+                gravar_json(PASTA / (s + ".json"), r)
                 idx.add(s)
-            if feitos % 50 == 0:
+            else:
+                situacao = "sem_resultado"
+            estado["itens"][s] = {"situacao": situacao, "tentadoEm": datetime.now(timezone.utc).isoformat()}
+            gravar_json(idx_path, sorted(idx))
+            gravar_json(estado_path, estado)
+            if feitos % 10 == 0:
                 print(feitos, "/", len(cat), flush=True)
-    idx_path.write_text(json.dumps(sorted(idx), separators=(",", ":")), encoding="utf-8")
+    gravar_json(idx_path, sorted(idx))
+    gravar_json(estado_path, estado)
     E.salvar_cache()
-    print("itens com alvos:", len(idx))
+    print(f"Consultados: {feitos}; falhas: {falhas}; itens com alvos: {len(idx)}", flush=True)
+    if falhas:
+        print(f"::warning::Falha ao consultar {falhas} item(ns); dados anteriores foram preservados.", flush=True)
 
 
 if __name__ == "__main__":

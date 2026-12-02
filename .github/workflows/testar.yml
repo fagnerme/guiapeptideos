@@ -25,8 +25,8 @@ jobs:
       - run: pip install playwright && playwright install --with-deps chromium
       - name: Validar contrato da API
         run: python -m unittest tools.test_api
-      - name: Validar falhas das coletas de medicamentos e bulas
-        run: python -m unittest tools.test_coletor_medicamentos tools.test_coletor_bulas
+      - name: Validar coletas e tratamento de falhas
+        run: python -m unittest tools.test_coletor_medicamentos tools.test_coletor_bulas tools.test_coletor_formas_regulatorias tools.test_coletar_alvos
       - name: Validar integração dos medicamentos e calculadora
         run: python -m unittest tools.test_integracoes
       - name: Validar uso offline e atualização do cache

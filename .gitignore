@@ -2,5 +2,6 @@ __pycache__/
 *.pyc
 tools/_bk_*/
 tools/_pep.json
+dados/alvos-bio/.tmp-alvos-*
 .DS_Store
 Thumbs.db
