@@ -1,10 +1,44 @@
 """Verifica a transparência das fontes nas fichas estáticas."""
 import unittest
+import pathlib
+import tempfile
+from unittest.mock import patch
 
-from tools.gerar_fichas import html_dados_embutidos, html_resumo_auto, html_riscos_auto, html_status_auto
+from tools import gerar_fichas
+from tools.gerar_fichas import html_contexto_ativo, html_dados_embutidos, html_resumo_auto, html_riscos_auto, html_status_auto, registro_historico_forma
 
 
 class FontesEstaticas(unittest.TestCase):
+    def test_cache_de_catalogo_nao_esconde_mudanca_regulatoria(self):
+        with tempfile.TemporaryDirectory() as pasta:
+            raiz = pathlib.Path(pasta)
+            (raiz / "dados").mkdir()
+            arquivo = raiz / "dados" / "aprovacoes-formas.js"
+            arquivo.write_text("primeira versão", encoding="utf-8")
+            with patch.object(gerar_fichas, "raiz", raiz), \
+                 patch.object(gerar_fichas, "CACHE", raiz / "cache.json"), \
+                 patch.object(gerar_fichas, "despejar", side_effect=[{"P": []}, None, None]):
+                gerar_fichas.carregar()
+                self.assertEqual([], gerar_fichas.carregar()["P"])
+                arquivo.write_text("versão atualizada", encoding="utf-8")
+                with self.assertRaisesRegex(SystemExit, "desatualizado"):
+                    gerar_fichas.carregar()
+
+    def test_registro_historico_nao_confirma_autorizacao_atual(self):
+        texto = registro_historico_forma({"_forma": {"ano": 1978}, "fase": "Descontinuado"})
+        self.assertIn("1978 como ano da primeira aprovação", texto)
+        self.assertIn("retirada em pelo menos um país", texto)
+        self.assertIn("não informa, por si só, a autorização atual", texto)
+
+    def test_contexto_do_ativo_e_separado_da_forma(self):
+        forma = {"nome": "Teste forma", "_grupoAtivo": "teste"}
+        principal = {"nome": "Teste", "riscos": "Risco do ativo-base."}
+        contexto = html_contexto_ativo(forma, principal)
+        self.assertIn("não uma avaliação específica", contexto)
+        self.assertIn("Risco do ativo-base.", contexto)
+        self.assertIn("fichas/teste.html", contexto)
+        self.assertEqual("", html_contexto_ativo(forma, dict(principal, _med="farmaco")))
+
     def test_dados_embutidos_nao_podem_fechar_o_elemento_script(self):
         html = html_dados_embutidos("teste", {"nome": "</script><script>malicioso</script>"})
         self.assertEqual(1, html.count("</script>"))

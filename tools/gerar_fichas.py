@@ -1,7 +1,7 @@
 """Gera uma pagina HTML estatica por item (fichas/<slug>.html) com o conteudo no proprio HTML (indexavel sem JavaScript).
 Uso: python tools/gerar_fichas.py https://seusite.com  (chamado tambem por build.py)
 Os dados vem do proprio site: um Edge headless executa os dados/data-*.js e despeja o catalogo em JSON (tools/_pep.json)."""
-import re, sys, json, html, shutil, subprocess, tempfile, unicodedata, pathlib, os
+import re, sys, json, html, hashlib, shutil, subprocess, tempfile, unicodedata, pathlib, os
 from datetime import datetime, timezone
 from urllib.parse import quote
 
@@ -12,7 +12,7 @@ from security_policy import aplicar_csp
 CACHE = raiz / "tools" / "_pep.json"
 NOME_SITE = "Guia de Peptídeos, Hormônios, Suplementos e Medicamentos"
 SCRIPTS = ["dados/data.js", "dados/data-extra.js", "dados/data-timeline.js", "dados/data-mecanismos.js", "dados/data-alegacoes.js", "dados/data-mudancas.js",
-           "dados/historico.js", "dados/aprovacoes.js", "dados/data-vias.js", "dados/data-alvos.js", "dados/data-farmaco.js", "dados/data-farmaco-formas.js", "dados/data-interacoes.js",
+           "dados/historico.js", "dados/aprovacoes.js", "dados/aprovacoes-formas.js", "dados/data-vias.js", "dados/data-alvos.js", "dados/data-farmaco.js", "dados/data-farmaco-formas.js", "dados/data-interacoes.js",
            "dados/data-detalhes.js", "dados/medicamentos.js", "js/core.js"]
 MIN_MARCAS_FICHA = 5  # mesma regra de temFichaEstatica em js/core.js
 
@@ -43,7 +43,8 @@ def despejar():
     tags = "".join(f'<script src="{s}"></script>' for s in SCRIPTS)
     pagina = raiz / "_dump.html"
     pagina.write_text('<!DOCTYPE html><html><head><meta charset="UTF-8"></head><body><pre id="o"></pre>' + tags +
-                      '<script>const prepararForma=f=>{const p=f.grupoAtivo?porSlug(f.grupoAtivo):null;return Object.assign({},f,{grupoNome:p?.nome||f.grupoAtivo,regulatorio:fontesRegulatorias(f),regulatorioAtivo:p?fontesRegulatorias(p):[],farmacocinetica:dadosFarmacoForma(f),explicacao:explicacaoForma(f)});};'
+                      '<script>if(typeof APROVACOES_FORMAS==="undefined"||!APROVACOES_FORMAS.formas)throw new Error("Dados regulatórios das formas indisponíveis");'
+                      'const prepararForma=f=>{const p=f.grupoAtivo?porSlug(f.grupoAtivo):null;return Object.assign({},f,{grupoNome:p?.nome||f.grupoAtivo,regulatorio:fontesRegulatorias(f),regulatorioAtivo:p?fontesRegulatorias(p):[],farmacocinetica:dadosFarmacoForma(f),explicacao:explicacaoForma(f)});};'
                       'const prepararItem=p=>{const item=Object.assign({},p,{_marcas:marcasDe(p),_formas:(p._formas||[]).map(prepararForma),_forma:p._forma?prepararForma(p._forma):null});if(item._forma?.explicacao)item.oQueFaz=item._forma.explicacao;return item;};'
                       'document.getElementById("o").textContent="@@"+JSON.stringify({P:PEPTIDES.map(prepararItem),M:MECANISMOS,T:TERMO_EN})+"@@"</script></body></html>', encoding="utf-8")
     try:
@@ -59,13 +60,18 @@ def despejar():
     return json.loads(html.unescape(m.group(1))) if m else None
 
 def carregar():
+    hash_formas = hashlib.sha256((raiz / "dados" / "aprovacoes-formas.js").read_bytes()).hexdigest()
     dados = despejar()
     if dados:
+        dados["hashAprovacoesFormas"] = hash_formas
         CACHE.write_text(json.dumps(dados, ensure_ascii=False), encoding="utf-8")
         return dados
     if CACHE.exists():
-        print("AVISO: usando cache tools/_pep.json (Edge indisponivel)")
-        return json.loads(CACHE.read_text(encoding="utf-8"))
+        dados = json.loads(CACHE.read_text(encoding="utf-8"))
+        if dados.get("hashAprovacoesFormas") == hash_formas:
+            print("AVISO: usando cache tools/_pep.json (Edge indisponivel)")
+            return dados
+        raise SystemExit("Cache do catálogo desatualizado para os dados regulatórios das formas; é necessário um navegador para regenerá-lo.")
     raise SystemExit("Sem navegador e sem cache: nao foi possivel ler o catalogo")
 
 e = lambda t: html.escape(str(t or ""), quote=True)
@@ -108,27 +114,32 @@ def html_regulatorio_forma(forma):
         "sem_registro": "Nenhum registro localizado na busca",
         "sem_registro_ativo": "Nenhum registro ativo localizado",
         "consulta_parcial": "Consulta parcial; não conclusiva",
+        "falha": "Consulta falhou; situação atual não verificada",
         "retirado": "Autorização retirada",
         "nao_verificado": "Ainda não verificado",
     }
 
-    def resumo(fontes, escopo):
+    def resumo(fontes):
         aprovadas = [x for x in fontes if x.get("situacao") == "autorizado"]
         negativas = [x for x in fontes if x.get("situacao") in ("sem_registro", "sem_registro_ativo", "retirado")]
         parciais = [x for x in fontes if x.get("situacao") == "consulta_parcial"]
+        falhas = [x for x in fontes if x.get("situacao") == "falha"]
         pendentes = [x for x in fontes if x.get("situacao") == "nao_verificado"]
         if aprovadas:
-            return f"Autorização localizada para {escopo}: " + ", ".join(x.get("orgao", "") for x in aprovadas)
+            return ("Autorização localizada para produto com esta forma: " + ", ".join(x.get("orgao", "") for x in aprovadas)
+                    + ("; há consulta(s) com falha" if falhas else ""))
         if negativas:
             texto = "Nenhuma autorização ativa localizada nas consultas concluídas (" + ", ".join(x.get("orgao", "") for x in negativas) + ")"
             if parciais:
                 texto += f"; {len(parciais)} consulta(s) parcial(is)"
+            if falhas:
+                texto += f"; {len(falhas)} consulta(s) com falha"
             if pendentes:
                 texto += f"; {len(pendentes)} autoridade(s) ainda não verificada(s)"
             return texto
-        if parciais:
-            return f"Consulta parcial; situação regulatória de {escopo} não conclusiva"
-        return f"Situação regulatória de {escopo} ainda não verificada"
+        if parciais or falhas:
+            return "Consulta parcial; situação regulatória desta forma não conclusiva"
+        return "Situação regulatória desta forma ainda não verificada"
 
     def lista(fontes):
         itens = []
@@ -138,18 +149,20 @@ def html_regulatorio_forma(forma):
             if url:
                 orgao = f'<a href="{e(url)}" target="_blank" rel="noopener">{orgao}</a>'
             situacao = e(rotulos.get(fonte.get("situacao"), "Consulta parcial; não conclusiva"))
-            data = f' · consulta em {e(str(fonte["data"])[:10])}' if fonte.get("data") else ""
-            desde = f' · desde {e(str(fonte["desde"])[:10])}' if fonte.get("desde") else ""
+            data = f' · {"tentativa" if fonte.get("situacao") == "falha" else "consulta"} em {e(str(fonte["data"])[:10])}' if fonte.get("data") else ""
+            desde = f' · primeira aprovação localizada em {e(str(fonte["desde"])[:10])}' if fonte.get("desde") else ""
             detalhe = f' — {e(fonte["detalhe"])}' if fonte.get("detalhe") else ""
             itens.append(f"<li><b>{orgao}:</b> {situacao}{data}{desde}{detalhe}</li>")
         return "".join(itens)
 
-    resumo_forma = resumo(fontes, "esta forma")
+    resumo_forma = resumo(fontes)
     aprovadas_ativo = [x for x in fontes_ativo if x.get("situacao") == "autorizado"]
     aprovadas_forma = [x for x in fontes if x.get("situacao") == "autorizado"]
     titulo = resumo_forma if aprovadas_forma else (
-        "✅ Ativo-base: autorização localizada em " + ", ".join(x.get("orgao", "") for x in aprovadas_ativo)
-        + "; autorização desta forma não confirmada" if aprovadas_ativo else resumo_forma
+        "Ativo-base: autorização localizada em " + ", ".join(x.get("orgao", "") for x in aprovadas_ativo)
+        + "; autorização desta forma não confirmada"
+        + ("; há consulta(s) com falha" if any(x.get("situacao") == "falha" for x in fontes) else "")
+        if aprovadas_ativo else resumo_forma
     )
     contexto_ativo = ""
     if any(x.get("situacao") != "nao_verificado" for x in fontes_ativo):
@@ -157,8 +170,8 @@ def html_regulatorio_forma(forma):
         contexto_ativo = (f'<p><b>Princípio ativo ({nome_ativo}), como contexto — não comprova autorização desta apresentação:</b></p>'
                           f'<ul>{lista(fontes_ativo)}</ul>')
     return (f'<details class="forma-regulatoria"><summary>{e(titulo)}</summary><p><b>Esta forma:</b></p><ul>{lista(fontes)}</ul>{contexto_ativo}'
-            '<small>Os resultados são específicos às fontes e aos nomes consultados. O status do princípio ativo não é automaticamente atribuído à forma; '
-            'ausência de resultado não prova ausência de autorização em outros países.</small></details>')
+            '<small>Os resultados são específicos às fontes e aos nomes consultados. Um produto localizado não confirma todas as apresentações, vias ou indicações. '
+            'O status do princípio ativo não é automaticamente atribuído à forma; ausência de resultado não prova ausência de autorização em outros países ou sob outros nomes.</small></details>')
 
 def html_formas_relacionadas(p, slugs_estaticos):
     def linha(forma, slug_principal):
@@ -197,6 +210,39 @@ def html_formas_relacionadas(p, slugs_estaticos):
         return (f'<section class="boas formas-relacionadas" id="forma-{e(slug(forma.get("id") or forma.get("nome") or ""))}"><h2>Forma relacionada</h2>'
                 f'<ul>{item}</ul><p><a href="fichas/{e(principal)}.html#forma-{e(slug(forma.get("id") or forma.get("nome") or ""))}">Ver todas as formas de {e(p.get("_grupoNome") or principal)}</a></p></section>')
     return ""
+
+def html_contexto_ativo(p, principal):
+    if not p.get("_grupoAtivo") or not principal or principal.get("_med"):
+        return ""
+    campos = [(titulo, principal.get(chave)) for titulo, chave in
+              (("O que é", "oQueFaz"), ("O que se sabe", "beneficios"), ("Riscos", "riscos"))]
+    campos = [(titulo, texto) for titulo, texto in campos if texto]
+    if not campos:
+        return ""
+    nome = principal.get("_nomeExibicao") or principal["nome"]
+    nome_forma = p.get("_nomeExibicao") or p["nome"]
+    itens = "".join(f"<dt><b>{e(titulo)}</b></dt><dd>{e(texto)}</dd>" for titulo, texto in campos)
+    return (f'<section class="boas contexto-ativo"><h2>Informações do princípio ativo</h2>'
+            f'<p>As informações abaixo são da ficha de {e(nome)}, não uma avaliação específica de {e(nome_forma)}. '
+            'Indicação, riscos e duração podem depender da apresentação; confira a bula desta forma.</p>'
+            f'<dl>{itens}</dl><p><a href="fichas/{e(slug(principal["nome"]))}.html">Ver ficha e fontes de {e(nome)} →</a></p></section>')
+
+def html_visao_geral(p):
+    forma = p.get("_forma")
+    situacao = html_regulatorio_forma(forma) if forma else e(p.get("status") or "Situação não informada nesta ficha; consulte as fontes.")
+    return (f'<section class="boas resumo-rapido" id="visao-geral"><h2>Visão geral</h2><dl>'
+            f'<dt>O que é</dt><dd>{e(p.get("oQueFaz") or "Descrição não disponível nesta ficha.")}</dd>'
+            f'<dt>O que se sabe</dt><dd>{e(p.get("beneficios") or "Os benefícios não foram organizados nesta ficha; consulte as fontes.")}</dd>'
+            f'<dt>Situação regulatória</dt><dd>{situacao}</dd>'
+            f'<dt>Atenção</dt><dd>{e(p.get("riscos") or "Os riscos não foram organizados nesta ficha; consulte a bula e um profissional de saúde.")}</dd>'
+            '</dl></section>')
+
+def registro_historico_forma(p):
+    ano = (p.get("_forma") or {}).get("ano")
+    historico = (f"O ChEMBL registra {ano} como ano da primeira aprovação desta forma."
+                 if ano else "O ChEMBL registra esta forma no catálogo de medicamentos.")
+    retirada = " O ChEMBL também registra retirada em pelo menos um país." if p.get("fase") == "Descontinuado" else ""
+    return f"{historico}{retirada} Esse dado histórico não informa, por si só, a autorização atual em cada país, produto ou indicação."
 
 def estado_coleta(dados, fonte):
     fontes = dados.get("fontesStatus")
@@ -359,13 +405,17 @@ def gerar(site):
             vistos_slug.add(slug(p["nome"]))
             ordenados.append(p)
     slugs_estaticos = {slug(p["nome"]) for p in ordenados}
+    itens_por_slug = {}
+    for item in itens:
+        itens_por_slug.setdefault(slug(item["nome"]), item)
     for i, p in enumerate(ordenados):
         s = slug(p["nome"])
         termo_busca = termos_en.get(p["nome"]) or p["nome"]
         url = f"{site}/fichas/{s}.html"
         marcas = p.get("_marcas") or []
         nome = p.get("_nomeExibicao") or p["nome"]
-        desc = f'{nome}: {p.get("oQueFaz", "")} Fase: {p.get("fase", "")}.{" Nomes comerciais: " + ", ".join(marcas[:6]) + "." if marcas else ""} Conteúdo educativo.'.strip()
+        fase_desc = "" if p.get("_forma") else f' Fase: {p.get("fase", "")}.'
+        desc = f'{nome}: {p.get("oQueFaz", "")}{fase_desc}{" Nomes comerciais: " + ", ".join(marcas[:6]) + "." if marcas else ""} Conteúdo educativo.'.strip()
         titulo = f'{nome} — o que é, evidências e riscos | {NOME_SITE}'
         card = f"{site}/cards/{s}.png" if (raiz / "cards" / f"{s}.png").exists() else f"{site}/icons/og-logo.png"
         ld = [
@@ -396,10 +446,11 @@ def gerar(site):
                        f'<a href="fichas/{slug(prox["nome"])}.html">{e(prox.get("_nomeExibicao") or prox["nome"])} →</a>' if prox else ""])
         estatico = (f'<div id="conteudo"><nav class="migalhas"><a href="index.html">Catálogo</a> › {e(p.get("categoria"))} › {e(nome)}</nav>'
                     f'<article class="pagina-pep"><h1 class="titulo-pep">{e(nome)}</h1>'
-                    f'<p><span class="tag">{e(p.get("categoria"))}</span> <span class="tag">{e(p.get("fase"))}</span></p>'
-                    f'<p><b>Status do catálogo:</b> {e(p.get("status"))}</p>'
+                    f'<p><span class="tag">{e(p.get("categoria"))}</span> <span class="tag">{e("Forma relacionada" if p.get("_forma") else p.get("fase"))}</span></p>'
+                    f'<p><b>{"Registro histórico (ChEMBL)" if p.get("_forma") else "Status do catálogo"}:</b> {e(registro_historico_forma(p) if p.get("_forma") else p.get("status"))}</p>'
                     + (f'<p><b>Nomes comerciais:</b> {e(", ".join(marcas))}</p>' if marcas else "")
-                    + f'{html_status_auto(atualizado, termo_busca)}{formas}{corpo}'
+                    + html_visao_geral(p)
+                    + f'{html_status_auto(atualizado, termo_busca) if not p.get("_forma") else ""}{formas}{html_contexto_ativo(p, itens_por_slug.get(p.get("_grupoAtivo")))}{corpo}'
                     f'<section class="boas"><h2>Fontes</h2><ul>{fontes}</ul></section>'
                     f'<p><small>Conteúdo educativo, não é orientação médica. Veja a <a href="sobre.html">metodologia e a política editorial</a>.</small></p>'
                     f'</article><p class="prox-ant">{nav}</p></div>')
@@ -414,6 +465,8 @@ def gerar(site):
                + "".join(f'<script type="application/ld+json" data-seo="1">{json.dumps(o, ensure_ascii=False).replace("<", "\\u003c")}</script>\n' for o in ld) + "</head>\n")
         corpo_pag = resto.replace('<div id="conteudo"></div>', estatico, 1)
         corpo_pag = corpo_pag.replace("<body>", "", 1)
+        if not p.get("_forma") and not p.get("_formas"):
+            corpo_pag = corpo_pag.replace('<script defer src="dados/aprovacoes-formas.js"></script>\n', "")
         pag = cab + "<body>\n" + html_dados_embutidos(s, atualizado) + corpo_pag
         (raiz / "fichas" / f"{s}.html").write_text(aplicar_csp(pag), encoding="utf-8")
     print(f"{len(ordenados)} fichas estaticas geradas")
@@ -429,6 +482,7 @@ def gerar_comparacoes(site, itens, familias):
     modelo = (raiz / "peptideo.html").read_text(encoding="utf-8")
     resto = modelo[modelo.index('<header id="topo">'):]
     resto = re.sub(r'\n?<!--seo-->.*?<!--/seo-->', "", resto, flags=re.S)
+    resto = resto.replace('<script defer src="dados/aprovacoes-formas.js"></script>\n', "")
     vistos, feitos = set(), []
     campos = [("Categoria", "categoria"), ("Fase", "fase"), ("Status regulatório", "status"), ("O que faz", "oQueFaz"),
               ("Mecanismo", "mecanismo"), ("Evidência", "evidencia"), ("Riscos", "riscos")]

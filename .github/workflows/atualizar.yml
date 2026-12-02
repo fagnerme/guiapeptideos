@@ -66,6 +66,11 @@ jobs:
       - name: Medicamentos e nomes comerciais (ChEMBL e Anvisa)
         if: steps.guarda.outputs.pular != 'true'
         run: python tools/coletar_medicamentos.py
+      - name: Situação regulatória das formas relacionadas
+        if: steps.guarda.outputs.pular != 'true'
+        env:
+          OPENFDA_API_KEY: ${{ secrets.OPENFDA_API_KEY }}
+        run: python tools/coletar_formas_regulatorias.py
       - name: Coletar bulas oficiais (DailyMed)
         if: steps.guarda.outputs.pular != 'true'
         run: python tools/coletar_bulas.py

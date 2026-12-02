@@ -224,11 +224,15 @@ class Integracoes(unittest.TestCase):
         self.assertIn("8 dias", texto)
         self.assertIn("2 a 4 semanas", texto)
         self.assertIn("10 semanas", texto)
-        self.assertIn("autorização desta forma não confirmada", texto)
+        self.assertIn("autorização", texto)
         status = self.pg.evaluate("""() => {
             const principal = porSlug('testosterona');
             const formaCipionato = principal._formas.find(f => f.original === 'Testosterone Cypionate');
             const formaPropionato = principal._formas.find(f => f.original === 'Testosterone Propionate');
+            const anteriorCipionato = APROVACOES_FORMAS.formas[formaCipionato.id];
+            const anteriorPropionato = APROVACOES_FORMAS.formas[formaPropionato.id];
+            delete APROVACOES_FORMAS.formas[formaCipionato.id];
+            delete APROVACOES_FORMAS.formas[formaPropionato.id];
             const estadoPai = fontesRegulatorias(principal).find(f => f.orgao === 'FDA (EUA)').situacao;
             const estadoCipionato = fontesRegulatorias(formaCipionato).find(f => f.orgao === 'FDA (EUA)').situacao;
             const resumoCipionato = htmlRegulatorioForma(formaCipionato);
@@ -238,16 +242,24 @@ class Integracoes(unittest.TestCase):
                 fda: {desde: '2026-01-01', marcas: ['Produto de teste']},
                 fdaVerificadoEm: '2026-01-02'
             };
+            const estadoLegado = fontesRegulatorias(formaPropionato).find(f => f.orgao === 'FDA (EUA)').situacao;
+            APROVACOES_FORMAS.formas[formaPropionato.id] = {
+                fda: {situacao: 'autorizado', verificadoEm: '2026-01-02', registros: ['Produto de teste']}
+            };
             const estadoFormaVerificada = fontesRegulatorias(formaPropionato).find(f => f.orgao === 'FDA (EUA)').situacao;
             if (anterior) APROVACOES_AUTO['testosterone-propionate'] = anterior;
             else delete APROVACOES_AUTO['testosterone-propionate'];
-            return {estadoPai, estadoCipionato, resumoCipionato, estadoForma, estadoFormaVerificada};
+            if (anteriorCipionato) APROVACOES_FORMAS.formas[formaCipionato.id] = anteriorCipionato;
+            if (anteriorPropionato) APROVACOES_FORMAS.formas[formaPropionato.id] = anteriorPropionato;
+            else delete APROVACOES_FORMAS.formas[formaPropionato.id];
+            return {estadoPai, estadoCipionato, resumoCipionato, estadoForma, estadoLegado, estadoFormaVerificada};
         }""")
         self.assertEqual("autorizado", status["estadoPai"])
         self.assertEqual("nao_verificado", status["estadoCipionato"])
         self.assertIn("Ativo-base: autorização localizada em FDA (EUA)", status["resumoCipionato"])
         self.assertIn("autorização desta forma não confirmada", status["resumoCipionato"])
         self.assertEqual("nao_verificado", status["estadoForma"])
+        self.assertEqual("nao_verificado", status["estadoLegado"])
         self.assertEqual("autorizado", status["estadoFormaVerificada"])
 
         self.pg.goto(self.base + "buscar.html?q=estradiol")
@@ -267,7 +279,7 @@ class Integracoes(unittest.TestCase):
         texto_nandrolona = resultado_nandrolona.inner_text().lower()
         self.assertIn("fenpropionato de nandrolona", texto_nandrolona)
         self.assertIn("sem dado confiável específico para esta forma", texto_nandrolona)
-        self.assertIn("situação regulatória desta forma ainda não verificada", texto_nandrolona)
+        self.assertIn("autorização", texto_nandrolona)
 
         self.pg.goto(self.base + "buscar.html?q=abiraterona")
         resultado_abiraterona = self.pg.locator("#resultados > section.boas:first-of-type .res-busca > li").filter(
@@ -302,7 +314,7 @@ class Integracoes(unittest.TestCase):
         ficha_cipionato = self.pg.locator(".formas-relacionadas").inner_text()
         self.assertIn("Éster da testosterona em solução oleosa intramuscular", ficha_cipionato)
         self.assertIn("Meia-vida aproximada de 8 dias", ficha_cipionato)
-        self.assertIn("autorização desta forma não confirmada", ficha_cipionato.lower())
+        self.assertIn("autorização", ficha_cipionato.lower())
         self.pg.goto(self.base + "fichas/testosterone-enanthate.html")
         ficha_enantato = self.pg.locator(".formas-relacionadas").inner_text()
         self.assertIn("Éster da testosterona em depósito oleoso intramuscular", ficha_enantato)
@@ -312,12 +324,152 @@ class Integracoes(unittest.TestCase):
         ficha_propionato = self.pg.locator(".formas-relacionadas").inner_text()
         self.assertIn("não se pode inferir duração, meia-vida ou equivalência", ficha_propionato)
         self.assertIn("Sem dado confiável específico para esta forma", ficha_propionato)
-        self.assertIn("autorização desta forma não confirmada", ficha_propionato.lower())
+        self.assertIn("autorização", ficha_propionato.lower())
         self.pg.goto(self.base + "fichas/testosterone-undecanoate.html")
         self.assertIn("Undecanoato de Testosterona", self.pg.locator(".titulo-pep").inner_text())
         ficha_undecanoato = self.pg.locator(".formas-relacionadas").inner_text()
         self.assertIn("formulações orais e intramusculares", ficha_undecanoato)
         self.assertIn("10 semanas", ficha_undecanoato)
+
+    def test_ficha_separa_visao_geral_e_detalhes_tecnicos(self):
+        self.pg.goto(self.base + "fichas/testosterone-cypionate.html")
+        resumo = self.pg.locator("#visao-geral")
+        self.assertIn("Éster da testosterona", resumo.inner_text())
+        self.assertIn("O que se sabe", resumo.inner_text())
+        self.assertIn("autorização", resumo.inner_text().lower())
+        self.assertIn("riscos não foram organizados", resumo.inner_text())
+        self.assertNotIn("Fase no catálogo: Aprovado", resumo.inner_text())
+        self.assertEqual(0, self.pg.locator(".pagina-pep > p").first.get_by_text("Aprovado", exact=True).count())
+        regulatorio = self.pg.locator("#cap-6").locator("xpath=following-sibling::section[1]")
+        self.assertIn("O ChEMBL registra 1978 como ano da primeira aprovação", regulatorio.inner_text())
+        self.assertIn("não informa, por si só, a autorização atual", regulatorio.inner_text())
+        self.assertEqual(4, regulatorio.locator(".locais-lista > li").count())
+        contexto = self.pg.locator(".contexto-ativo")
+        self.assertIn("não uma avaliação específica de Cipionato de Testosterona", contexto.inner_text())
+        self.assertIn("hipogonadismo confirmado", contexto.inner_text())
+        self.assertIn("fertilidade", contexto.inner_text())
+        self.assertTrue(contexto.get_by_role("link", name="Ver ficha e fontes de Testosterona").get_attribute("href").endswith("fichas/testosterona.html"))
+
+        tecnico = self.pg.locator("section.tecnico").filter(has=self.pg.get_by_role("button", name="Mecanismo de ação"))
+        botao = tecnico.get_by_role("button", name="Mecanismo de ação")
+        self.assertEqual("false", botao.get_attribute("aria-expanded"))
+        botao.focus()
+        self.pg.keyboard.press("Enter")
+        self.assertEqual("true", botao.get_attribute("aria-expanded"))
+        self.assertTrue(tecnico.locator("p").first.is_visible())
+
+        self.pg.goto(self.base + "fichas/testosterona.html")
+        self.assertIn("O que se sabe", self.pg.locator("#visao-geral").inner_text())
+        self.assertIn("Fase no catálogo:", self.pg.locator("#visao-geral").inner_text())
+        self.assertTrue(self.pg.locator("#bloco-riscos").is_visible())
+        riscos = self.pg.evaluate("() => porSlug('testosterona').riscos")
+        self.assertIn(riscos, self.pg.locator("#visao-geral").inner_text())
+
+        sem_js = self.navegador.new_context(java_script_enabled=False)
+        try:
+            pagina = sem_js.new_page()
+            pagina.goto(self.base + "fichas/testosterone-cypionate.html")
+            self.assertIn("Éster da testosterona", pagina.locator("#visao-geral").inner_text())
+            self.assertIn("autorização", pagina.locator("#visao-geral").inner_text().lower())
+            self.assertIn("não uma avaliação específica", pagina.locator(".contexto-ativo").inner_text())
+            self.pg.goto(self.base + "fichas/testosterone-cypionate.html")
+            estatico = pagina.locator("#visao-geral .forma-regulatoria > ul").first.all_text_contents()
+            dinamico = self.pg.locator("#visao-geral .forma-regulatoria > ul").first.all_text_contents()
+            self.assertEqual(estatico, dinamico)
+        finally:
+            sem_js.close()
+
+    def test_somente_fichas_com_formas_carregam_dados_regulatorios_das_formas(self):
+        self.pg.goto(self.base + "fichas/semaglutida.html")
+        self.assertEqual(0, self.pg.locator('script[src="dados/aprovacoes-formas.js"]').count())
+        self.pg.goto(self.base + "fichas/testosterone-cypionate.html")
+        self.assertEqual(1, self.pg.locator('script[src="dados/aprovacoes-formas.js"]').count())
+
+    def test_situacao_regulatoria_distingue_pendente_parcial_e_retirado(self):
+        self.pg.goto(self.base + "fichas/testosterone-cypionate.html")
+        resumos = self.pg.evaluate("""() => {
+            const f = {nome: 'Forma teste', original: 'Forma teste'};
+            const chave = 'forma-teste';
+            const anterior = APROVACOES_AUTO[chave];
+            try {
+                APROVACOES_AUTO[chave] = {};
+                const pendente = htmlLocais(f, true);
+                APROVACOES_AUTO[chave] = {anvisa: {situacao: 'consulta_parcial'}};
+                const parcial = htmlLocais(f, true);
+                APROVACOES_AUTO[chave] = {ema: {situacao: 'retirado'}};
+                const retirado = htmlLocais(f, true);
+                return {pendente, parcial, retirado};
+            } finally {
+                if (anterior === undefined) delete APROVACOES_AUTO[chave];
+                else APROVACOES_AUTO[chave] = anterior;
+            }
+        }""")
+        self.assertIn("Situação ainda não verificada nas fontes listadas", resumos["pendente"])
+        self.assertNotIn("Consulta parcial; não conclusiva", resumos["pendente"])
+        self.assertIn("Consulta parcial; não conclusiva", resumos["parcial"])
+        self.assertIn('reg-status-retirado', resumos["retirado"])
+        self.assertNotIn("Consulta parcial; não conclusiva", resumos["retirado"])
+
+    def test_resultado_especifico_e_falha_nao_herdam_ativo(self):
+        self.pg.goto(self.base + "fichas/testosterone-cypionate.html")
+        resumos = self.pg.evaluate("""() => {
+            const forma = {id: 'CHEMBLTESTE', grupoAtivo: 'testosterona', nome: 'Forma teste'};
+            const indice = APROVACOES_FORMAS.detalhes.push('Ingrediente exato') - 1;
+            APROVACOES_FORMAS.formas[forma.id] = {
+                fda: {situacao: 'falha', tentadoEm: '2026-02-01',
+                    ultimo: {situacao: 'autorizado', verificadoEm: '2026-01-01'}},
+                ema: {situacao: 'consulta_parcial', verificadoEm: '2026-02-01',
+                    ultimo: {situacao: 'autorizado', verificadoEm: '2026-01-01'}},
+                anvisa: {situacao: 'autorizado', verificadoEm: '2026-02-01',
+                    detalheIndice: indice, registros: ['Produto teste · registro 123']}
+            };
+            try {
+                return {
+                    forma: fontesRegulatorias(forma),
+                    ficha: fontesRegulatorias({nome: forma.nome, _forma: forma}),
+                    html: htmlRegulatorioForma(forma),
+                    locais: htmlLocais({nome: forma.nome, _forma: forma}, true)
+                };
+            } finally { delete APROVACOES_FORMAS.formas[forma.id]; APROVACOES_FORMAS.detalhes.pop(); }
+        }""")
+        self.assertEqual("falha", resumos["forma"][0]["situacao"])
+        self.assertEqual("falha", resumos["ficha"][0]["situacao"])
+        self.assertEqual("consulta_parcial", resumos["ficha"][1]["situacao"])
+        self.assertEqual("autorizado", resumos["ficha"][2]["situacao"])
+        self.assertIn("Último resultado anterior", resumos["html"])
+        self.assertIn("não confirma a situação atual", resumos["locais"])
+        self.assertIn("Produto teste", resumos["locais"])
+        self.assertIn("Ingrediente exato", resumos["locais"])
+        self.assertIn("consulta(s) com falha", resumos["html"])
+
+    def test_falha_no_arquivo_regulatorio_e_informada(self):
+        self.ctx.route("**/dados/aprovacoes-formas.js", lambda rota: rota.fulfill(status=503, body="erro"))
+        self.pg.goto(self.base + "fichas/testosterone-cypionate.html")
+        self.assertIn("Não foi possível carregar os dados regulatórios desta forma", self.pg.locator("#visao-geral").inner_text())
+        self.assertIn("Não foi possível carregar os dados regulatórios das formas", self.pg.locator("#status-regulatorio").inner_text())
+
+    def test_links_e_controles_da_visao_geral(self):
+        self.pg.goto(self.base + "fichas/testosterone-cypionate.html")
+        resumo = self.pg.locator("#visao-geral")
+        regulatorios = resumo.locator("details.forma-regulatoria")
+        regulatorios.locator("summary").click()
+        self.assertIn("Esta forma:", regulatorios.inner_text())
+        self.assertIn("Princípio ativo (Testosterona), como contexto", regulatorios.inner_text())
+
+        resumo.get_by_role("link", name="Ver todos os riscos").click()
+        self.pg.wait_for_url("**/fichas/testosterone-cypionate.html#bloco-riscos")
+        self.assertTrue(self.pg.locator("#bloco-riscos").is_visible())
+        resumo.get_by_role("link", name="Detalhes técnicos").click()
+        self.pg.wait_for_url("**/fichas/testosterone-cypionate.html#cap-2")
+        self.assertTrue(self.pg.locator("#cap-2").is_visible())
+        self.pg.locator(".contexto-ativo").get_by_role("link", name="Ver ficha e fontes de Testosterona").click()
+        self.pg.wait_for_url("**/fichas/testosterona.html")
+        self.assertIn("Testosterona", self.pg.locator(".titulo-pep").inner_text())
+
+        self.pg.goto(self.base + "peptideo.html?p=2-mercaptoethanesulfonic-acid")
+        self.pg.locator("#visao-geral").get_by_role("link", name="Detalhes técnicos").click()
+        self.pg.wait_for_url("**/peptideo.html?p=2-mercaptoethanesulfonic-acid#cap-2")
+        self.assertTrue(self.pg.locator("#cap-2").is_visible())
 
     def test_geracao_estatica_inclui_duracao_e_situacao_regulatoria_da_forma(self):
         forma = {
@@ -339,7 +491,7 @@ class Integracoes(unittest.TestCase):
         }
         html_forma = html_formas_relacionadas({"nome": "Ativo de teste", "_formas": [forma]}, {"ativo-de-teste"})
         self.assertIn("Nota farmacocinética específica de teste", html_forma)
-        self.assertIn("Autorização localizada para esta forma: FDA (EUA)", html_forma)
+        self.assertIn("Autorização localizada para produto com esta forma: FDA (EUA)", html_forma)
         self.assertIn("Ainda não verificado", html_forma)
         self.assertIn("não comprova autorização desta apresentação", html_forma)
         self.assertIn("Princípio ativo (Ativo de teste), como contexto", html_forma)

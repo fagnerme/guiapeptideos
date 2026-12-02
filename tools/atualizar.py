@@ -90,11 +90,11 @@ def normalizar_ingrediente(valor):
     s = "".join(c for c in s if unicodedata.category(c) != "Mn")
     return " ".join(re.sub(r"[^a-z0-9]+", " ", s).split())
 
-def coletar_anvisa(cat):
+def coletar_anvisa(cat, exato=False):
     aliases = {}
     for nome, _, termo in cat:
         s = slug(nome)
-        candidatos = {nome, re.sub(r"\s*\([^)]*\)", "", nome), termo}
+        candidatos = {nome, termo} if exato else {nome, re.sub(r"\s*\([^)]*\)", "", nome), termo}
         for candidato in candidatos:
             normalizado = normalizar_ingrediente(candidato)
             if normalizado:

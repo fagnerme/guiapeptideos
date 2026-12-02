@@ -152,6 +152,17 @@ class PWA(unittest.TestCase):
         self.pg.wait_for_function("document.querySelector('#resumo-auto section') !== null")
         self.assertEqual(resumo, self.pg.locator("#resumo-auto").text_content())
 
+    def test_ficha_de_forma_visitada_preserva_consulta_offline(self):
+        self.pg.goto(self.base + "fichas/testosterone-cypionate.html")
+        self.pg.locator(".locais-lista > li").first.wait_for()
+        online = self.pg.locator(".locais-lista").first.text_content()
+        self.assertTrue(self.pg.evaluate("typeof APROVACOES_FORMAS !== 'undefined'"))
+        self.ctx.set_offline(True)
+        self.pg.reload()
+        self.pg.locator(".locais-lista > li").first.wait_for()
+        self.assertTrue(self.pg.evaluate("typeof APROVACOES_FORMAS !== 'undefined'"))
+        self.assertEqual(online, self.pg.locator(".locais-lista").first.text_content())
+
     def test_atualizacao_incompleta_preserva_cache_e_outros_apps(self):
         self.pg.evaluate("caches.open('guia-outro-app')")
         anterior = self.pg.evaluate("caches.keys().then(xs => xs.find(x => x.startsWith('guiapeptideos-')))")

@@ -1,5 +1,5 @@
 // Rede primeiro (conteúdo sempre atual); se estiver offline, usa o cache.
-const VERSAO = "guiapeptideos-883fbe0f8796fb361e05";
+const VERSAO = "guiapeptideos-c5ca84022e152c05e9b6";
 const BASE = ["index.html", "offline.html", "style.css", "manifest.webmanifest", "dados/data.js", "dados/data-extra.js", "dados/data-mecanismos.js", "dados/revisoes.js", "dados/aprovacoes.js", "dados/revisao-pendente.js", "dados/medicamentos.js", "dados/data-farmaco-formas.js", "js/core.js", "js/i18n.js", "js/app.js", "js/ads.js", "icons/icon-192.png", "icons/logo.svg"];
 
 self.addEventListener("install", e => {
@@ -40,7 +40,7 @@ self.addEventListener("fetch", e => {
   if (req.mode !== "navigate") {
     e.respondWith(caches.open(VERSAO).then(async c => {
       const caminho = new URL(req.url).pathname;
-      if (/\/(live-data\.json|historico\.js|revisao-pendente\.js|aprovacoes\.js)$/.test(caminho)) {
+      if (/\/(live-data\.json|historico\.js|revisao-pendente\.js|aprovacoes\.js|aprovacoes-formas\.js)$/.test(caminho)) {
         try {
           const res = await fetch(req, { cache: "no-cache" });
           if (res.ok) await c.put(req, res.clone());

@@ -20,6 +20,7 @@ ORCAMENTOS_JS = {
     "index.html": 3_800_000,
     "calculadora.html": 3_300_000,
     "fichas/semaglutida.html": 5_000_000,
+    "fichas/testosterone-cypionate.html": 5_000_000,
 }
 
 

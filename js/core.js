@@ -54,33 +54,37 @@ function htmlRegulatorioForma(f) {
   const aprovadas = fontes.filter(x => x.situacao === "autorizado");
   const negativas = fontes.filter(x => ["sem_registro", "sem_registro_ativo", "retirado"].includes(x.situacao));
   const parciais = fontes.filter(x => x.situacao === "consulta_parcial");
+  const falhas = fontes.filter(x => x.situacao === "falha");
   const pendentes = fontes.filter(x => x.situacao === "nao_verificado");
   const principal = f.grupoAtivo ? porSlug(f.grupoAtivo) : null;
   const fontesAtivo = f.regulatorioAtivo || (principal ? fontesRegulatorias(principal) : []);
   const aprovadasAtivo = fontesAtivo.filter(x => x.situacao === "autorizado");
   const resumoForma = aprovadas.length
-    ? `Autorização localizada para esta forma: ${aprovadas.map(x => x.orgao).join(", ")}`
+    ? `Autorização localizada para produto com esta forma: ${aprovadas.map(x => x.orgao).join(", ")}${falhas.length ? "; há consulta(s) com falha" : ""}`
     : negativas.length
-      ? `Nenhuma autorização ativa localizada nas consultas concluídas (${negativas.map(x => x.orgao).join(", ")})${parciais.length ? `; ${parciais.length} consulta(s) parcial(is)` : ""}${pendentes.length ? `; ${pendentes.length} autoridade(s) ainda não verificada(s)` : ""}`
-      : parciais.length
+      ? `Nenhuma autorização ativa localizada nas consultas concluídas (${negativas.map(x => x.orgao).join(", ")})${parciais.length ? `; ${parciais.length} consulta(s) parcial(is)` : ""}${falhas.length ? `; ${falhas.length} consulta(s) com falha` : ""}${pendentes.length ? `; ${pendentes.length} autoridade(s) ainda não verificada(s)` : ""}`
+      : parciais.length || falhas.length
         ? "Consulta parcial; situação regulatória desta forma não conclusiva"
         : "Situação regulatória desta forma ainda não verificada";
-  const resumo = !aprovadas.length && aprovadasAtivo.length
-    ? `Ativo-base: autorização localizada em ${aprovadasAtivo.map(x => x.orgao).join(", ")}; autorização desta forma não confirmada`
+  const resumo = fontes.some(x => x.erroCarregamento)
+    ? "Não foi possível carregar os dados regulatórios desta forma"
+    : !aprovadas.length && aprovadasAtivo.length
+    ? `Ativo-base: autorização localizada em ${aprovadasAtivo.map(x => x.orgao).join(", ")}; autorização desta forma não confirmada${falhas.length ? "; há consulta(s) com falha" : ""}`
     : resumoForma;
   const rotulos = {
     autorizado: "Autorização localizada",
     sem_registro: "Nenhum registro localizado na busca",
     sem_registro_ativo: "Nenhum registro ativo localizado",
     consulta_parcial: "Consulta parcial; não conclusiva",
+    falha: "Consulta falhou; situação atual não verificada",
     retirado: "Autorização retirada",
     nao_verificado: "Ainda não verificado",
   };
-  const lista = itens => itens.map(x => `<li><b><a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.orgao)}</a>:</b> ${esc(rotulos[x.situacao] || "Consulta parcial; não conclusiva")}${x.data ? ` · consulta em ${esc(String(x.data).slice(0, 10))}` : ""}${x.desde ? ` · desde ${esc(String(x.desde).slice(0, 10))}` : ""}${x.detalhe ? ` — ${esc(x.detalhe)}` : ""}</li>`).join("");
+  const lista = itens => itens.map(x => `<li><b><a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.orgao)}</a>:</b> ${esc(rotulos[x.situacao] || "Consulta parcial; não conclusiva")}${x.data ? ` · ${x.situacao === "falha" ? "tentativa" : "consulta"} em ${esc(String(x.data).slice(0, 10))}` : ""}${x.desde ? ` · primeira aprovação localizada em ${esc(String(x.desde).slice(0, 10))}` : ""}${x.detalhe ? ` — ${esc(x.detalhe)}` : ""}</li>`).join("");
   const contextoAtivo = fontesAtivo.some(x => x.situacao !== "nao_verificado")
     ? `<p><b>Princípio ativo (${esc(principal?.nome || f.grupoAtivo)}), como contexto — não comprova autorização desta apresentação:</b></p><ul>${lista(fontesAtivo)}</ul>`
     : "";
-  return `<details class="forma-regulatoria"><summary>${esc(resumo)}</summary><p><b>Esta forma:</b></p><ul>${lista(fontes)}</ul>${contextoAtivo}<small>Os resultados são específicos às fontes e aos nomes consultados. O status do princípio ativo não é automaticamente atribuído à forma; ausência de resultado não prova ausência de autorização em outros países.</small></details>`;
+  return `<details class="forma-regulatoria"><summary>${esc(resumo)}</summary><p><b>Esta forma:</b></p><ul>${lista(fontes)}</ul>${contextoAtivo}<small>Os resultados são específicos às fontes e aos nomes consultados. Um produto localizado não confirma todas as apresentações, vias ou indicações. O status do princípio ativo não é automaticamente atribuído à forma; ausência de resultado não prova ausência de autorização em outros países ou sob outros nomes.</small></details>`;
 }
 function htmlFormasBusca(p) {
   const formas = p._formas || [];
@@ -106,20 +110,20 @@ function htmlFormasBusca(p) {
   MEDICAMENTOS.itens.forEach(i => {
     if (i.f) return;
     const grupo = i.a ? MEDICAMENTOS.atc1[i.a[0]] : "Medicamento";
-    const classe = i.a ? [MEDICAMENTOS.atc1[i.a[0]], MEDICAMENTOS.atc2[i.a.slice(0, 3)]].filter(Boolean).join(" › ") : "classe não informada na base";
+    const classe = i.a ? [MEDICAMENTOS.atc1[i.a[0]], MEDICAMENTOS.atc2[i.a.slice(0, 3)]].filter(Boolean).join(" › ") : "";
     const vias = i.v.length ? ` Vias registradas: ${i.v.join(", ")}.` : "";
     novos.set(slug(i.n), {
       item: i,
       pep: {
         nome: i.n, categoria: grupo || "Medicamento", fase: i.r ? "Descontinuado" : "Aprovado", _med: i.b ? "biologico" : "farmaco", marcas: i.m,
         status: `Aprovado em pelo menos um país segundo o ChEMBL${i.y ? ` (primeira aprovação registrada: ${i.y})` : ""}; o status varia por país, então confira a Anvisa, a FDA ou a EMA.${i.r ? " Retirado do mercado em pelo menos um país." : ""}`,
-        mecanismo: `Classe terapêutica (ATC): ${classe}. O mecanismo detalhado não foi organizado nesta ficha; consulte a bula.`,
-        evidencia: "Medicamento aprovado. Ficha automática, sem avaliação editorial da qualidade das evidências.",
+        mecanismo: `${classe ? `Classe terapêutica (ATC): ${classe}. ` : "Classe terapêutica não informada na base. "}O mecanismo detalhado não foi organizado nesta ficha; consulte a bula.`,
+        evidencia: "Ficha automática, sem avaliação editorial da qualidade das evidências. Consulte as fontes para a apresentação e indicação específicas.",
         riscos: (i.cx ? "O ChEMBL registra alerta de caixa preta (boxed warning) para este medicamento; leia a bula. " : "") + "Os riscos não foram organizados automaticamente; consulte a bula e um profissional de saúde.",
         protocolo: "Esta ficha não traz doses. Use somente com prescrição e siga a bula.",
         fontes: [`ChEMBL ${i.c} (https://www.ebi.ac.uk/chembl/compound_report_card/${i.c}/)`, "Anvisa (dados abertos)", "DailyMed"],
-        oQueFaz: `Medicamento (${i.pn || i.e}) da classe ${classe}.${vias}`,
-        beneficios: "Ficha automática, sem texto editorial sobre benefícios; veja a bula oficial."
+        oQueFaz: `Medicamento (${i.pn || i.e}).${classe ? ` Classe terapêutica: ${classe}.` : " Classe terapêutica não informada na base."}${vias}`,
+        beneficios: "As indicações e os benefícios específicos não foram organizados nesta ficha automática. Consulte a bula da apresentação."
       }
     });
   });
@@ -193,7 +197,7 @@ function datasFonte(x) {
   const consulta = data && !Number.isNaN(data.getTime())
     ? (/^\d{4}-\d{2}-\d{2}$/.test(x.data) ? dataMarco(x.data) : data.toLocaleDateString(LOCALE))
     : null;
-  const partes = [x.desde && `${tr("aprovado em")} ${dataMarco(x.desde)}`, consulta ? `${tr("consulta registrada em")} ${consulta}` : tr("data da consulta não informada")].filter(Boolean);
+  const partes = [x.desde && `${tr("aprovado em")} ${dataMarco(x.desde)}`, consulta ? `${tr(x.situacao === "falha" ? "tentativa em" : "consulta registrada em")} ${consulta}` : tr("data da consulta não informada")].filter(Boolean);
   return partes.length ? ` (${esc(partes.join(" · "))})` : "";
 }
 
@@ -377,26 +381,56 @@ function locaisAprovacao(p) {
   return r;
 }
 function fontesRegulatorias(p) {
-  const a = dadosAprovacao(p);
+  const forma = p._forma || (p.grupoAtivo ? p : null);
+  const a = forma ? {} : dadosAprovacao(p);
   const fda = a.fda ? "autorizado" : a.fdaVerificadoEm ? "sem_registro" : "nao_verificado";
   const ema = a.ema?.situacao === "autorizado" ? "autorizado"
     : a.ema?.situacao === "retirado" ? "retirado"
       : a.ema ? "sem_registro_ativo" : a.emaVerificadoEm ? "sem_registro" : "nao_verificado";
   const anvisa = a.anvisa?.situacao || (a.anvisa?.verificadoEm ? "sem_registro" : "nao_verificado");
   const canada = a.canada?.situacao || (a.canada?.verificadoEm ? "sem_registro" : "nao_verificado");
-  const nomeConsulta = p.original || p.nome;
-  return [
+  const nomeConsulta = forma?.original || p.original || p.nome;
+  const fontes = [
     { orgao: "FDA (EUA)", situacao: fda, data: a.fdaVerificadoEm || a.fda?.verificadoEm, desde: a.fda?.desde, detalhe: a.fda?.marcas?.join(", "), url: a.fda?.url || "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=BasicSearch.process&searchterm=" + encodeURIComponent(termoEn(nomeConsulta)) },
     { orgao: "EMA (União Europeia)", situacao: ema, data: a.emaVerificadoEm, desde: a.ema?.desde, detalhe: a.ema?.marcas?.join(", "), url: a.ema?.url || "https://www.ema.europa.eu/en/medicines" },
     { orgao: "Anvisa (Brasil)", situacao: anvisa, data: a.anvisa?.verificadoEm, detalhe: (a.anvisa?.registros || []).map(x => `${x.nome}${x.registro ? ` · registro ${x.registro}` : ""}`).join("; "), url: "https://consultas.anvisa.gov.br/#/medicamentos/" },
     { orgao: "Health Canada", situacao: canada, data: a.canada?.verificadoEm, desde: ((a.canada?.registros || []).filter(r => /approved|marketed/i.test(r.situacao) && r.data).map(r => r.data).sort()[0]), detalhe: `${(a.canada?.registros || []).map(x => `${x.produto || x.din}${x.situacao ? ` · ${x.situacao}` : ""}`).join("; ")}${a.canada?.parcial ? " (verificação parcial)" : ""}`, url: "https://health-products.canada.ca/dpd-bdpp/index-eng.jsp" },
   ];
+  const carregamentoEsperado = forma && document.querySelector('script[src$="dados/aprovacoes-formas.js"]');
+  if (carregamentoEsperado && (typeof APROVACOES_FORMAS === "undefined" || !APROVACOES_FORMAS.formas || typeof APROVACOES_FORMAS.formas !== "object")) {
+    return fontes.map(fonte => ({...fonte, erroCarregamento: true, detalhe: "Não foi possível carregar os dados regulatórios das formas; tente novamente."}));
+  }
+  const registro = forma?.id && forma.grupoAtivo && typeof APROVACOES_FORMAS !== "undefined"
+    ? APROVACOES_FORMAS.formas?.[forma.id] : null;
+  if (!registro) return fontes;
+  const chaves = ["fda", "ema", "anvisa", "canada"];
+  return fontes.map((fonte, i) => {
+    const dado = registro[chaves[i]];
+    if (!dado) return fonte;
+    const ultimo = dado.ultimo;
+    const detalheAnterior = ultimo
+      ? `Último resultado anterior: ${ultimo.situacao}, em ${String(ultimo.verificadoEm || "data não informada").slice(0, 10)}; não confirma a situação atual.`
+      : "";
+    return {
+      ...fonte, situacao: dado.situacao, data: dado.verificadoEm || dado.tentadoEm,
+      desde: dado.desde, url: dado.url || fonte.url,
+      detalhe: [dado.detalhe || APROVACOES_FORMAS.detalhes?.[dado.detalheIndice], ...(dado.registros || []), detalheAnterior].filter(Boolean).join("; ")
+    };
+  });
+}
+function registroHistoricoForma(p) {
+  const ano = p._forma?.ano;
+  const historico = ano
+    ? `O ChEMBL registra ${ano} como ano da primeira aprovação desta forma.`
+    : "O ChEMBL registra esta forma no catálogo de medicamentos.";
+  const retirada = p.fase === "Descontinuado" ? " O ChEMBL também registra retirada em pelo menos um país." : "";
+  return `${historico}${retirada} Esse dado histórico não informa, por si só, a autorização atual em cada país, produto ou indicação.`;
 }
 function htmlLocais(p, completo, dadosColeta) {
   const fontes = fontesRegulatorias(p);
   const aprovados = fontes.filter(x => x.situacao === "autorizado");
   const semAprovacao = fontes.some(x => ["sem_registro", "sem_registro_ativo"].includes(x.situacao));
-  const parcial = fontes.some(x => x.situacao === "consulta_parcial");
+  const parcial = fontes.some(x => ["consulta_parcial", "falha"].includes(x.situacao));
   const estudos = dadosAprovacao(p).estudos || {};
   const temEstudos = Number.isFinite(estudos.ensaios) && estudos.ensaios > 0;
   const rotulo = {
@@ -404,6 +438,7 @@ function htmlLocais(p, completo, dadosColeta) {
     sem_registro: tr("Nenhum registro localizado na busca"),
     sem_registro_ativo: tr("Nenhum registro ativo localizado"),
     consulta_parcial: tr("Consulta parcial; não conclusiva"),
+    falha: tr("Consulta falhou; situação atual não verificada"),
     retirado: tr("Sem autorização ativa"),
     nao_verificado: tr("Ainda não verificado"),
   };
@@ -419,15 +454,21 @@ function htmlLocais(p, completo, dadosColeta) {
     return `<span class="locais">${chips.join(" ")}</span>`;
   }
   const chavesFontes = ["fda", "ema", "anvisa", "healthCanada"];
-  const lista = fontes.map((x, i) => `<li><b>${esc(x.orgao)}:</b> ${esc(rotulo[x.situacao] || tr("Consulta parcial; não conclusiva"))}${datasFonte(x)}${x.detalhe ? ` — ${esc([...new Set(String(x.detalhe).split("; "))].join("; ").replace(/\bApproved\b/g, "aprovado"))}` : ""} · <a href="${esc(x.url)}" target="_blank" rel="noopener">${tr("fonte oficial")}</a>${dadosColeta !== undefined ? `<br>${estadoColeta(dadosColeta, chavesFontes[i])}` : ""}</li>`).join("");
+  const lista = fontes.map((x, i) => `<li class="reg-status-${esc(Object.prototype.hasOwnProperty.call(rotulo, x.situacao) ? x.situacao : "desconhecido")}"><b>${esc(x.orgao)}:</b> ${esc(rotulo[x.situacao] || tr("Consulta parcial; não conclusiva"))}${datasFonte(x)}${x.detalhe ? ` — ${esc([...new Set(String(x.detalhe).split("; "))].join("; ").replace(/\bApproved\b/g, "aprovado"))}` : ""} · <a href="${esc(x.url)}" target="_blank" rel="noopener">${tr("fonte oficial")}</a>${dadosColeta !== undefined && !p._forma && !p.grupoAtivo ? `<br>${estadoColeta(dadosColeta, chavesFontes[i])}` : ""}</li>`).join("");
   const estudosHtml = temEstudos
     ? `<p>${tr("ClinicalTrials.gov")}: ${num(estudos.ensaios)} ${tr("estudos registrados")}; ${num(estudos.recrutando)} ${tr("recrutando")}.</p><p>${chipsFases(estudos)} <a href="https://clinicaltrials.gov/search?term=${encodeURIComponent(termoEn(p.nome))}" target="_blank" rel="noopener">${tr("consultar estudos")}</a></p>`
     : "";
-  const resumo = aprovados.length
+  const resumo = fontes.some(x => x.erroCarregamento)
+    ? `<p>${tr("Não foi possível carregar os dados regulatórios das formas; tente novamente.")}</p>`
+    : aprovados.length
     ? `<p>${tr("Autorização localizada em")}: ${esc(aprovados.map(x => x.orgao).join(", "))}. ${tr("A autorização depende do produto e da indicação registrados.")}</p>`
     : semAprovacao
       ? `<p>${tr("Ausência de resultados não prova ausência de aprovação em outros países, indicações ou bases.")}</p>`
-      : `<p>${tr("Consulta parcial; não conclusiva")} — ${tr("confirme diretamente nas fontes oficiais.")}</p>`;
+      : fontes.every(x => x.situacao === "nao_verificado")
+        ? `<p>${tr("Situação ainda não verificada nas fontes listadas; confira diretamente nos órgãos responsáveis.")}</p>`
+        : parcial
+          ? `<p>${tr("Consulta parcial; não conclusiva")} — ${tr("confirme diretamente nas fontes oficiais.")}</p>`
+          : `<p>${tr("Sem autorização ativa confirmada nas fontes consultadas; confira os detalhes por órgão.")}</p>`;
   return `${resumo}<ul class="locais-lista">${lista}</ul>${estudosHtml}<small>${tr("As consultas usam correspondência de nome/ingrediente e não cobrem todas as autoridades regulatórias do mundo. Anvisa e Health Canada consultam bases de medicamentos, não todos os suplementos. Confira o produto e a indicação diretamente no órgão responsável.")}</small>`;
 }
 /* Perguntas frequentes geradas a partir dos campos da ficha (sem doses). */
@@ -437,7 +478,9 @@ function faqDe(p) {
   const definicao = tr(`${p.nome} é uma substância da categoria ${categoria}.`);
   return [
     [tr(`O que é ${p.nome}?`), `${definicao} ${tr(p.oQueFaz)}`],
-    [`${p.nome} é aprovado?`, `Na fase atual do catálogo (${p.fase}): ${p.status}.${loc.length ? " Aprovação confirmada em: " + loc.join(", ") + "." : ""} Aprovação vale só para indicações específicas, com prescrição.`],
+    [`${p.nome} é aprovado?`, p._forma
+      ? `A situação desta forma deve ser verificada por órgão e apresentação na seção de fontes regulatórias. ${registroHistoricoForma(p)} O registro do princípio ativo não confirma a autorização desta apresentação.`
+      : `Na fase atual do catálogo (${p.fase}): ${p.status}.${loc.length ? " Aprovação confirmada em: " + loc.join(", ") + "." : ""} Aprovação vale só para indicações específicas, com prescrição.`],
     [`Quais são os riscos de ${p.nome}?`, `${p.riscos} Esta não é uma lista completa; a bula e um profissional de saúde são as fontes para o seu caso.`],
     [`Qual é o nível de evidência sobre ${p.nome}?`, p.evidencia],
     [`Existe dose recomendada de ${p.nome}?`, `${p.protocolo} Este guia não fornece doses: apenas um profissional de saúde pode avaliar se e como usar.`],
@@ -756,6 +799,7 @@ const FASE_FACIL = [
   ["descontinuado", "os testes foram interrompidos"],
 ];
 function explicaFacil(p) {
+  if (p._forma) return `${p.oQueFaz} A situação regulatória desta forma deve ser conferida na seção de fontes regulatórias. Converse com um profissional de saúde.`;
   const f = semAcento(p.fase.toLowerCase());
   const par = FASE_FACIL.find(([k]) => f.startsWith(k));
   return `${p.oQueFaz} Em que pé está: ${par ? par[1] : p.fase}. Isso não quer dizer que seja seguro ou indicado para você; converse com um profissional de saúde.`;

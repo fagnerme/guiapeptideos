@@ -68,6 +68,17 @@ function htmlFormasRelacionadas(p) {
   }
   return "";
 }
+function htmlContextoAtivo(p) {
+  const principal = p._grupoAtivo && porSlug(p._grupoAtivo);
+  if (!principal || principal._med) return "";
+  const campos = [["O que é", principal.oQueFaz], ["O que se sabe", principal.beneficios], ["Riscos", principal.riscos]]
+    .filter(([, texto]) => texto);
+  if (!campos.length) return "";
+  return `<section class="boas contexto-ativo"><h2>Informações do princípio ativo</h2>
+    <p>As informações abaixo são da ficha de ${esc(nomeExibicao(principal))}, não uma avaliação específica de ${esc(nomeExibicao(p))}. Indicação, riscos e duração podem depender da apresentação; confira a bula desta forma.</p>
+    <dl>${campos.map(([titulo, texto]) => `<dt><b>${esc(titulo)}</b></dt><dd>${esc(semNotasAuto(texto))}</dd>`).join("")}</dl>
+    <p><a href="${esc(urlPeptideo(principal.nome))}">Ver ficha e fontes de ${esc(nomeExibicao(principal))} →</a></p></section>`;
+}
 function htmlOficiais(p) {
   const q = encodeURIComponent(termoEn(p.nome).replace(/\s*\(.*\)/, ""));
   const a = (u, t) => `<li><a href="${u}" target="_blank" rel="noopener">${t}</a></li>`;
@@ -118,7 +129,7 @@ function htmlSinais(p) {
 }
 /* Ícone e cor por tipo de bloco, para a ficha ser escaneável sem ler tudo. */
 const BLOCOS_ESTILO = [
-  [/resumo r[aá]pido/i, "⚡", "simples"],
+  [/resumo r[aá]pido|vis[aã]o geral/i, "⚡", "simples"],
   [/como os estudos foram conduzidos/i, "💉", "ciencia"],
   [/riscos|alertas de seguran|interações|cuidados/i, "⚠️", "risco"],
   [/benef[ií]cios/i, "✅", "beneficio"],
@@ -144,7 +155,7 @@ function decorarBlocos() {
   });
 }
 /* Blocos técnicos começam fechados: o título vira um botão que abre e fecha o conteúdo. */
-const BLOCOS_RECOLHIDOS = /^(fontes|como citar|alertas de seguran[çc]a|estudos recentes|dados ao vivo|conferir nas fontes oficiais|atualiza[çc][ãa]o autom[áa]tica de riscos)/i;
+const BLOCOS_RECOLHIDOS = /^(mecanismo de a[çc][ãa]o|age em|laborat[oó]rio \/ molecular|fontes|como citar|alertas de seguran[çc]a|estudos recentes|dados ao vivo|conferir nas fontes oficiais|atualiza[çc][ãa]o autom[áa]tica de riscos)/i;
 function recolherBlocos() {
   alvo.querySelectorAll(".conteudo-ficha section.boas").forEach(sec => {
     const h = sec.querySelector(":scope > h2");
@@ -209,13 +220,6 @@ else montarLayout();
 
 /* As notas automáticas coladas no texto ([Atualização automática ...]) aparecem no bloco "Novidades nas fontes"; no texto corrido elas só atrapalham a leitura. */
 const semNotasAuto = t => String(t).replace(/\s*\[Atualização automática[^\]]*\]/g, "").replace(/\.(\s*\.)+/g, ".").trim();
-/* Resumo no topo da ficha: o essencial em três linhas antes dos blocos longos. */
-const primeirasFrases = (t, n, max) => {
-  const fr = semNotasAuto(t).split(/(?<=[.!?])\s+/).filter(Boolean);
-  let out = fr.slice(0, n).join(" ");
-  if (out.length > max) out = out.slice(0, max).replace(/\s+\S*$/, "") + "…";
-  return out;
-};
 /* Doses, via e duração usadas nos ensaios (ClinicalTrials.gov), carregadas só na ficha: dados/estudos/<slug>.json. */
 function htmlEstudoDose(e) {
   const linha = (rot, v) => v && v.length ? `<div><dt>${rot}</dt><dd>${Array.isArray(v) ? v.map(esc).join(" · ") : esc(v)}</dd></div>` : "";
@@ -320,11 +324,19 @@ async function carregarAlvos(p) {
   } catch (erro) { statusFonteFicha("alvos-bio", "Dados moleculares", true, erro); }
 }
 function htmlResumoRapido(p) {
-  return `<section class="boas resumo-rapido"><h2>Resumo rápido</h2><dl>
-    <dt>O que é</dt><dd>${esc(primeirasFrases(p.oQueFaz, 1, 200))}</dd>
-    <dt>Situação</dt><dd>${htmlLocais(p, false)} <small>${tr("Fase")}: ${esc(p.fase)}</small></dd>
-    <dt>Atenção</dt><dd>${esc(primeirasFrases(p.riscos, 2, 240))}</dd></dl>
-    <p><small><a href="#bloco-riscos">${tr("Ver todos os riscos")} →</a></small></p></section>`;
+  const principal = p._grupoAtivo && porSlug(p._grupoAtivo);
+  const situacao = p._forma
+    ? htmlRegulatorioForma(p._forma)
+    : `${htmlLocais(p, false)} <small>Fase no catálogo: ${esc(p.fase)}</small>`;
+  const contexto = principal
+    ? `<p><small>O <a href="${esc(urlPeptideo(principal.nome))}">princípio ativo ${esc(nomeExibicao(principal))}</a> traz informações gerais. Elas não substituem dados específicos desta apresentação.</small></p>`
+    : "";
+  return `<section class="boas resumo-rapido" id="visao-geral"><h2>Visão geral</h2><dl>
+    <dt>O que é</dt><dd>${esc(semNotasAuto(p.oQueFaz || "Descrição não disponível nesta ficha."))}</dd>
+    <dt>O que se sabe</dt><dd>${esc(semNotasAuto(p.beneficios || "Os benefícios não foram organizados nesta ficha; consulte as fontes."))}</dd>
+    <dt>Situação regulatória</dt><dd>${situacao}</dd>
+    <dt>Atenção</dt><dd>${esc(semNotasAuto(p.riscos || "Os riscos não foram organizados nesta ficha; consulte a bula e um profissional de saúde."))}</dd></dl>
+    ${contexto}<p><small><a href="${esc(urlPeptideo(p.nome))}#bloco-riscos">${tr("Ver todos os riscos")} →</a> · <a href="${esc(urlPeptideo(p.nome))}#cap-2">Detalhes técnicos →</a></small></p></section>`;
 }
 function secao(titulo, texto, classe = "", tipo = "") {
   return `<section class="boas ${classe}"><h2>${titulo}</h2><p>${comGlossario(semNotasAuto(texto))}</p>${tipo ? `<p>${verificar(p, tipo)}</p>` : ""}</section>`;
@@ -414,7 +426,7 @@ if (!p) {
   alvo.innerHTML = `<section class="boas"><h2>${tr("Item não encontrado")}</h2><p><a href="index.html">${tr("Voltar ao catálogo")}</a></p></section>`;
 } else if (!redirecionarFicha) {
   const nome = nomeExibicao(p);
-  const desc = `${nome}: ${p.oQueFaz} Fase: ${p.fase}. Conteúdo educativo.`;
+  const desc = `${nome}: ${p.oQueFaz}${p._forma ? "" : ` Fase: ${p.fase}.`} Conteúdo educativo.`;
   document.title = `${nome} — o que é, evidências e riscos | Guia de Peptídeos, Hormônios, Suplementos e Medicamentos`;
   document.querySelector('meta[name="description"]').content = desc;
   const faq = faqDe(p);
@@ -435,7 +447,7 @@ if (!p) {
     <nav class="migalhas"><a href="index.html">Catálogo</a> › ${esc(p.categoria)} › ${esc(nome)}</nav>
     <article class="pagina-pep" id="pep-topo">
       <h2 class="titulo-pep">${esc(nome)}</h2>
-      <p><span class="tag tag-tipo" title="${esc(tr(tipoDe(p).def))}">${tipoDe(p).icone} ${esc(tr(tipoDe(p).rotulo))}</span> <span class="tag">${esc(p.categoria)}</span> <span class="tag ${faseClasse(p.fase)}">${esc(p.fase)}</span> ${htmlSelo(p)}</p>
+      <p><span class="tag tag-tipo" title="${esc(tr(tipoDe(p).def))}">${tipoDe(p).icone} ${esc(tr(tipoDe(p).rotulo))}</span> <span class="tag">${esc(p.categoria)}</span> ${p._forma ? '<span class="tag">Forma relacionada</span>' : `<span class="tag ${faseClasse(p.fase)}">${esc(p.fase)}</span> ${htmlSelo(p)}`}</p>
       ${p.revisaoIA ? `<p><small>🤖 Texto revisado automaticamente por IA em ${esc(dataBR(p.revisaoIA))}, sem revisão humana. Confira nas fontes antes de decidir qualquer coisa.</small></p>` : ""}
       ${htmlRevisaoHumana(p)}
       ${htmlResumoRapido(p)}
@@ -445,8 +457,9 @@ if (!p) {
       ${secao("O que faz", p.oQueFaz)}
       ${htmlMarcas(p)}
       ${htmlFormasRelacionadas(p)}
+      ${htmlContextoAtivo(p)}
       ${htmlDetalhes(p)}
-      ${capitulo(2, "Como age no corpo", "Onde atua e como o corpo lida com isso?")}
+      ${capitulo(2, "Detalhes técnicos", "Como age e como o corpo lida com esta substância?")}
       ${secao("Mecanismo de ação", p.mecanismo, "tecnico", "mecanismo")}
       <div id="alvos-bio"></div>
       ${htmlAgeEm(p)}
@@ -470,7 +483,7 @@ if (!p) {
       <section class="boas"><h2>Alertas de segurança</h2><div class="alertas-box"><small>Carregando...</small></div></section>
       <div class="ad-slot" data-slot="conteudo"></div>
       ${capitulo(6, "Situação oficial", "É aprovado? Onde e para quê?")}
-      <section class="boas"><h2>${tr("Situação nas fontes regulatórias")}</h2><p><b>Status regulatório:</b> ${esc(semNotasAuto(p.status))}</p><div id="status-regulatorio">${htmlLocais(p, true)}</div></section>
+      <section class="boas"><h2>${tr("Situação nas fontes regulatórias")}</h2><p><b>${p._forma ? "Registro histórico (ChEMBL)" : "Status regulatório"}:</b> ${esc(p._forma ? registroHistoricoForma(p) : semNotasAuto(p.status))}</p><div id="status-regulatorio">${htmlLocais(p._forma || p, true)}</div></section>
       ${htmlOficiais(p)}
       ${capitulo(7, "Para ir além", "Dúvidas comuns, história, fontes e novidades")}
       <section class="boas"><h2>Perguntas frequentes</h2>${faq.map(([q, a]) => `<details class="faq"><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join("")}</section>
@@ -504,7 +517,7 @@ if (!p) {
     alvo.querySelector(".alertas-box").innerHTML = htmlAlertas(p, automatico);
     document.getElementById("resumo-auto").innerHTML = htmlResumoAtualizacao(p, automatico);
     document.getElementById("riscos-auto").innerHTML = htmlRiscosAtualizados(p, automatico);
-    document.getElementById("status-regulatorio").innerHTML = htmlLocais(p, true, automatico);
+    document.getElementById("status-regulatorio").innerHTML = htmlLocais(p._forma || p, true, automatico);
     decorarBlocos();
     recolherBlocos();
     montarMenuFicha();
