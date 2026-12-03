@@ -1,0 +1,67 @@
+{
+  "consultado_em": "2026-12-03T18:12:43.381799+00:00",
+  "estudos": [
+    {
+      "nct": "NCT03013543",
+      "titulo": "Setmelanotide Phase 2 Treatment Trial in Participants With Rare Genetic Disorders of Obesity",
+      "atualizado_em": "2023-08-18",
+      "linhas": [
+        "O registro foi encontrado, mas faltam dados estruturados suficientes para apresentar resultados com contexto. Consulte a fonte."
+      ]
+    },
+    {
+      "nct": "NCT04963231",
+      "titulo": "DAYBREAK: A Study of Setmelanotide in Participants With Specific Gene Variants in the Melanocortin-4 Receptor (MC4R) Pathway",
+      "atualizado_em": "2025-07-02",
+      "linhas": [
+        "Condições registradas: Genetic Obesity",
+        "Participantes inscritos: 164. Sexo: ALL; idade mínima: 6 Years; idade máxima: 65 Years.",
+        "Desfecho primário: Stage 1: Number of Participants by Genotype Who Demonstrated a Significant Clinically Meaningful Response to Setmelanotide at the End of Stage 1. Período: Baseline to Week 16. Medida: COUNT_OF_PARTICIPANTS; unidade: Participants.",
+        "Descrição do desfecho: BMI was calculated using participant's weight and height assessments, using the following formula: BMI = Kilogram (kg)/ square meter (m\\^2).\n\nA significant clinically meaningful response was defined as achieving a ≥5% reduction in BMI from Baseline.\n\nData are provided for overall and according to participants with specified primary gene. Baseline was defined as the last available measurement taken prior to the start of treatment Stage 1 administration.",
+        "População analisada: Participants in the Safety Analysis Set with available data were analyzed.",
+        "Grupo Stage 1: Setmelanotide (Open-Label): Participants received once daily SC injection of setmelanotide from Day 1 to Week 16 in an open-label treatment stage (Stage 1). Participants ≥12 years of age started on setmelanotide 2.0 mg once daily for approximately 2 weeks, then increased to 3.0 mg once daily. Participants \\<12 years of age started on setmelanotide 1.0 mg once daily for approximately 1 week, then increased to 2.0 mg once daily for approximately 1 week, then increased to 3.0 mg once daily.",
+        "Desfecho primário: Stage 1: Number of Participants by Genotype Who Demonstrated a Significant Clinically Meaningful Response to Setmelanotide at the End of Stage 1; período: Baseline to Week 16; medida: COUNT_OF_PARTICIPANTS; unidade: Participants. Overall: Stage 1: Setmelanotide (Open-Label): 49 | Gene: NRP1: Stage 1: Setmelanotide (Open-Label): 0 | Gene: NRP2: Stage 1: Setmelanotide (Open-Label): 0 | Gene: PLXNA1: Stage 1: Setmelanotide (Open-Label): 2 | Gene: PLXNA2: Stage 1: Setmelanotide (Open-Label): 3 | Gene: PLXNA3: Stage 1: Setmelanotide (Open-Label): 2 | Gene: PLXNA4: Stage 1: Setmelanotide (Open-Label): 5 | Gene: SEMA3A: Stage 1: Setmelanotide (Open-Label): 2 | Gene: SEMA3B: Stage 1: Setmelanotide (Open-Label): 1 | Gene: SEMA3C: Stage 1: Setmelanotide (Open-Label): 0 | Gene: SEMA3D: Stage 1: Setmelanotide (Open-Label): 0 | Gene: SEMA3E: Stage 1: Setmelanotide (Open-Label): 3 | Gene: SEMA3F: Stage 1: Setmelanotide (Open-Label): 2 | Gene: SEMA3G: Stage 1: Setmelanotide (Open-Label): 8 | Gene: PHIP: Stage 1: Setmelanotide (Open-Label): 9 | Gene: SIM1: Stage 1: Setmelanotide (Open-Label): 5 | Gene: MAGEL2: Stage 1: Setmelanotide (Open-Label): 3 | Gene: CREBBP: Stage 1: Setmelanotide (Open-Label): 0 | Gene: DNMT3A: Stage 1: Setmelanotide (Open-Label): 0 | Gene: HTR2C: Stage 1: Setmelanotide (Open-Label): 0 | Gene: KSR2: Stage 1: Setmelanotide (Open-Label): 1 | Gene: MRAP2: Stage 1: Setmelanotide (Open-Label): 0 | Gene: RPGRIP1L: Stage 1: Setmelanotide (Open-Label): 1 | Gene: TBX3: Stage 1: Setmelanotide (Open-Label): 2 | Gene: TRPC5: Stage 1: Setmelanotide (Open-Label): 0",
+        "Denominadores registrados (Overall, Participants): Stage 1: Setmelanotide (Open-Label): 164",
+        "Denominadores registrados (Gene: NRP1, Participants): Stage 1: Setmelanotide (Open-Label): 2",
+        "Denominadores registrados (Gene: NRP2, Participants): Stage 1: Setmelanotide (Open-Label): 3",
+        "Denominadores registrados (Gene: PLXNA1, Participants): Stage 1: Setmelanotide (Open-Label): 8",
+        "Denominadores registrados (Gene: PLXNA2, Participants): Stage 1: Setmelanotide (Open-Label): 9",
+        "Denominadores registrados (Gene: PLXNA3, Participants): Stage 1: Setmelanotide (Open-Label): 3",
+        "Denominadores registrados (Gene: PLXNA4, Participants): Stage 1: Setmelanotide (Open-Label): 20",
+        "Denominadores registrados (Gene: SEMA3A, Participants): Stage 1: Setmelanotide (Open-Label): 3",
+        "Denominadores registrados (Gene: SEMA3B, Participants): Stage 1: Setmelanotide (Open-Label): 3",
+        "Denominadores registrados (Gene: SEMA3C, Participants): Stage 1: Setmelanotide (Open-Label): 1",
+        "Denominadores registrados (Gene: SEMA3D, Participants): Stage 1: Setmelanotide (Open-Label): 4",
+        "Denominadores registrados (Gene: SEMA3E, Participants): Stage 1: Setmelanotide (Open-Label): 6",
+        "Denominadores registrados (Gene: SEMA3F, Participants): Stage 1: Setmelanotide (Open-Label): 4",
+        "Denominadores registrados (Gene: SEMA3G, Participants): Stage 1: Setmelanotide (Open-Label): 24",
+        "Denominadores registrados (Gene: PHIP, Participants): Stage 1: Setmelanotide (Open-Label): 16",
+        "Denominadores registrados (Gene: SIM1, Participants): Stage 1: Setmelanotide (Open-Label): 20",
+        "Denominadores registrados (Gene: MAGEL2, Participants): Stage 1: Setmelanotide (Open-Label): 10",
+        "Denominadores registrados (Gene: CREBBP, Participants): Stage 1: Setmelanotide (Open-Label): 1",
+        "Denominadores registrados (Gene: DNMT3A, Participants): Stage 1: Setmelanotide (Open-Label): 1",
+        "Denominadores registrados (Gene: HTR2C, Participants): Stage 1: Setmelanotide (Open-Label): 3",
+        "Denominadores registrados (Gene: KSR2, Participants): Stage 1: Setmelanotide (Open-Label): 11",
+        "Denominadores registrados (Gene: MRAP2, Participants): Stage 1: Setmelanotide (Open-Label): 1",
+        "Denominadores registrados (Gene: RPGRIP1L, Participants): Stage 1: Setmelanotide (Open-Label): 3",
+        "Denominadores registrados (Gene: TBX3, Participants): Stage 1: Setmelanotide (Open-Label): 5",
+        "Denominadores registrados (Gene: TRPC5, Participants): Stage 1: Setmelanotide (Open-Label): 3"
+      ]
+    },
+    {
+      "nct": "NCT03746522",
+      "titulo": "Setmelanotide (RM-493), Melanocortin-4 Receptor (MC4R) Agonist, in Bardet-Biedl Syndrome (BBS) and Alström Syndrome (AS) Participants With Moderate to Severe Obesity",
+      "atualizado_em": "2023-12-01",
+      "linhas": [
+        "Condições registradas: Bardet Biedl Syndrome (BBS); Alström Syndrome (AS)",
+        "Participantes inscritos: 52. Sexo: ALL; idade mínima: 6 Years; idade máxima: não informada.",
+        "Desfecho primário: Percentage of Participants (≥12 Years of Age at Baseline) Who Reached ≥10% Weight Loss Threshold After 1 Year (Period 2): Pivotal Cohort. Período: 52 weeks. Medida: NUMBER; unidade: percentage of participants.",
+        "Descrição do desfecho: The percentage of participants (≥12 years of age at baseline) who achieved a ≥10% reduction from baseline in body weight at Period 2 or after 52 weeks of treatment with setmelanotide were analyzed. There was a 14-week placebo-controlled period at the beginning of the trial. After completion of the placebo-controlled period, all participants from the placebo group switched to setmelanotide treatment. The placebo group was integrated into the 52-week analysis so that the participants who received placebo, had 52 weeks of setmelanotide treatment after the first dose of \"active\" treatment. Placebo participants were also included in this analysis.",
+        "População analisada: Participants in the Full Analysis Set (defined as randomized participants who received at least 1 dose of study drug and had active treatment baseline \\[ATB\\] data) with available data were analyzed. Participants in the pivotal cohort who received setmelanotide (and were ≥12 years of age) were included in the analysis.",
+        "Grupo Pivotal Cohort: Participants received once daily SC injection of setmelanotide/placebo for 14 weeks in a double-blind placebo-controlled treatment period (Period 1). After the initial 14-week double-blind treatment period, all participants immediately transitioned to open-label setmelanotide once daily SC injection for 38 weeks (Period 2).",
+        "Desfecho primário: Percentage of Participants (≥12 Years of Age at Baseline) Who Reached ≥10% Weight Loss Threshold After 1 Year (Period 2): Pivotal Cohort; período: 52 weeks; medida: NUMBER; unidade: percentage of participants. Pivotal Cohort: 32.3",
+        "Denominadores registrados (grupo, Participants): Pivotal Cohort: 31"
+      ]
+    }
+  ]
+}

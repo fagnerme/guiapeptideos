@@ -1,0 +1,35 @@
+{
+  "consultado_em": "2026-12-03T18:12:40.713410+00:00",
+  "estudos": [
+    {
+      "nct": "NCT01373450",
+      "titulo": "Evaluation of the Glucoregulatory Effects of Glucagon-like Peptide-1 Receptor (GLP-1 Receptor) Activation in Participants With Type 2 Diabetes Mellitus (MK-0000-222)",
+      "atualizado_em": "2015-09-02",
+      "linhas": [
+        "Condições registradas: Type 2 Diabetes Mellitus",
+        "Participantes inscritos: 12. Sexo: MALE; idade mínima: 18 Years; idade máxima: 64 Years.",
+        "Desfecho primário: Change From Baseline in Time-weighted Average of Glucose Measured by Area Under the Curve (AUC) After a Single Dose of Oxyntomodulin (OXM). Período: Baseline and during GGI at time points 0, 20, 40, 60, 80, 100, 120, 140, 160 and 165 minutes. Medida: LEAST_SQUARES_MEAN; unidade: mg/dL.",
+        "Descrição do desfecho: Participants received on Day (-1) an overnight intravenous (IV) infusion of insulin titrated to achieve baseline fasting plasma glucose on Day 1 of between 90 and 130 mg/dL. Participants also received on Day (-1) a single dose of liraglutide (Lg) or placebo for Lg, after which insulin infusion was discontinued. Following overnight fast, participants received on Day 1 OXM or placebo for OXM, accompanied by up to 160 minutes of graded glucose infusion (GGI). During GGI glucose (20% D/W) was gradually infused at rates of 2,4,6 and 10 mg/kg/min, with each rate lasting approximately 40 minutes. Glucose levels were measured from blood collected at baseline and during GGI at the following minutes: 0, 20, 40, 60, 80, 100, 120, 140, 160 and 165 in order to calculate the time-weighted average change from baseline in glucose AUC from 0-160 minutes.",
+        "População analisada: Participants treated with Oxyntomodulin or placebo. Six participants were treated for two periods with placebo, resulting in placebo n = 18. Participants treated with Liraglutide were not analyzed for this outcome measure.",
+        "Grupo Oxyntomodulin: Oxyntomodulin 3.0 pmol/kg/min IV infusion",
+        "Grupo Placebo: Placebo for Oxyntomodulin IV infusion and Placebo for Liraglutide subcutaneous",
+        "Desfecho primário: Change From Baseline in Time-weighted Average of Glucose Measured by Area Under the Curve (AUC) After a Single Dose of Oxyntomodulin (OXM); período: Baseline and during GGI at time points 0, 20, 40, 60, 80, 100, 120, 140, 160 and 165 minutes; medida: LEAST_SQUARES_MEAN; unidade: mg/dL. Oxyntomodulin: 106.3; Placebo: 122.6",
+        "Denominadores registrados (grupo, Participants): Oxyntomodulin: 12; Placebo: 18",
+        "Desfecho primário: Change From Baseline in Maximum Ambient Glucose Concentration (Gmax) After a Single Dose of OXM. Período: Baseline and up to 160 minutes after start of GGI. Medida: LEAST_SQUARES_MEAN; unidade: mg/dL.",
+        "Descrição do desfecho: Participants received on Day (-1) an overnight IV infusion of insulin titrated to achieve baseline fasting plasma glucose on Day 1 of between 90 and 130 mg/dL. Participants also received on Day (-1) a single dose of Lg or placebo for Lg, after which insulin infusion was discontinued. Following overnight fast, participants received on Day 1 OXM or placebo for OXM, accompanied by up to 160 minutes of GGI. During GGI glucose (20% D/W) was gradually infused at rates of 2,4,6 and 10 mg/kg/min, with each rate lasting approximately 40 minutes. Glucose levels were measured from blood collected at baseline and during GGI to determine the maximum ambient glucose concentration above baseline.",
+        "População analisada: Participants treated with Oxyntomodulin or placebo. Six participants were treated for two periods with placebo, resulting in placebo n = 18. Participants treated with Liraglutide were not analyzed for this outcome measure.",
+        "Grupo Oxyntomodulin: Oxyntomodulin 3.0 pmol/kg/min IV infusion",
+        "Grupo Placebo: Placebo for Oxyntomodulin IV infusion and Placebo for Liraglutide subcutaneous",
+        "Desfecho primário: Change From Baseline in Maximum Ambient Glucose Concentration (Gmax) After a Single Dose of OXM; período: Baseline and up to 160 minutes after start of GGI; medida: LEAST_SQUARES_MEAN; unidade: mg/dL. Oxyntomodulin: 211.0; Placebo: 272.9",
+        "Denominadores registrados (grupo, Participants): Oxyntomodulin: 12; Placebo: 18",
+        "Desfecho primário: Change From Baseline in Beta Cell Sensitivity to Glucose (Φ) After a Single Dose of OXM. Período: Baseline and up to160 minutes after start of GGI. Medida: LEAST_SQUARES_MEAN; unidade: ISR (ng/mL) / Glucose (mg/dL).",
+        "Descrição do desfecho: Beta cell sensitivity measures the ability to mount an insulin secretory response relative to the level of ambient plasma glucose. Participants received on Day (-1) an overnight IV infusion of insulin titrated to achieve baseline fasting plasma glucose on Day 1 of between 90 and 130 mg/dL. Participants also received on Day (-1) a single dose of Lg or placebo for Lg, after which insulin infusion was discontinued. Following overnight fast, participants received on Day 1 a single dose of OXM or placebo for OXM, accompanied by up to 160 minutes of GGI. During GGI glucose (20% D/W) was gradually infused at rates of 2,4,6 and 10 mg/kg/min, with each rate lasting 40 minutes. Glucose (G), insulin and C-peptide levels were measured from blood collected at baseline and during GGI, with the decay in C-peptide concentration used to indirectly estimate the Insulin Secretion Rate (ISR). Beta Cell Sensitivity (Φ) was determined from the regression of the ISR on ambient plasma glucose (G).",
+        "População analisada: Participants treated with Oxyntomodulin or placebo. Six participants were treated for two periods with placebo, resulting in placebo n = 18. Participants treated with Liraglutide were not analyzed for this outcome measure.",
+        "Grupo Oxyntomodulin: Oxyntomodulin 3.0 pmol/kg/min IV infusion",
+        "Grupo Placebo: Placebo for Oxyntomodulin IV infusion and Placebo for Liraglutide subcutaneous",
+        "Desfecho primário: Change From Baseline in Beta Cell Sensitivity to Glucose (Φ) After a Single Dose of OXM; período: Baseline and up to160 minutes after start of GGI; medida: LEAST_SQUARES_MEAN; unidade: ISR (ng/mL) / Glucose (mg/dL). Oxyntomodulin: 0.019; Placebo: 0.006",
+        "Denominadores registrados (grupo, Participants): Oxyntomodulin: 12; Placebo: 18"
+      ]
+    }
+  ]
+}

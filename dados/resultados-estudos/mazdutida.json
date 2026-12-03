@@ -1,0 +1,23 @@
+{
+  "consultado_em": "2026-12-03T18:12:39.180408+00:00",
+  "estudos": [
+    {
+      "nct": "NCT06124807",
+      "titulo": "A Study of LY3305677 Compared With Placebo in Adult Participants With Obesity or Overweight",
+      "atualizado_em": "2026-04-21",
+      "linhas": [
+        "Condições registradas: Obesity; Overweight and Obesity",
+        "Participantes inscritos: 179. Sexo: ALL; idade mínima: 18 Years; idade máxima: 75 Years.",
+        "Desfecho primário: Percent Change From Baseline in Body Weight at Week 32. Período: Baseline, Week 32. Medida: LEAST_SQUARES_MEAN; unidade: percent change.",
+        "Descrição do desfecho: Least squares means were calculated using an MMRM model for post-baseline measures: Variable = Baseline\\*Time + Strata\\*Time + Treatment\\*Time, where Treatment and Strata are factors. Variance-Covariance structure (Percent Change from Baseline) = Unstructured. Strata is defined by joint levels of Sex and Baseline BMI (\\<=30, \\>30 kg/m\\^2).",
+        "População analisada: All randomized participants who were evaluable for this outcome.",
+        "Grupo Placebo: Participants received Mazdutide matched placebo subcutaneously once weekly from Weeks 0 to 48.",
+        "Grupo 3/6 mg Mazdutide: Participants received once-weekly subcutaneous Mazdutide with dose escalation until the target dose (3 or 6 mg) was achieved, starting at 1.5 mg from Weeks 0-3, followed by 3 mg from Weeks 4-31, then 6 mg from Weeks 32-48.",
+        "Grupo 10 mg Mazdutide: Participants received once-weekly subcutaneous Mazdutide with dose escalation until the target dose (10 mg) was achieved, starting at 1.5 mg from Weeks 0-3, followed by 3 mg from Weeks 4-7, 6 mg from Weeks 8-11, 8 mg from Weeks 12-15, and then 10 mg from Weeks 16-48.",
+        "Grupo 16 mg Mazdutide: Participants received once-weekly subcutaneous Mazdutide with dose escalation until the target dose (16 mg) was achieved, starting at 1.5 mg from Weeks 0-3, followed by 3 mg from Weeks 4-7, 6 mg from Weeks 8-11, 9 mg from Weeks 12-15, 12 mg from Weeks 16-19, and then 16 mg from Weeks 20-48.",
+        "Desfecho primário: Percent Change From Baseline in Body Weight at Week 32; período: Baseline, Week 32; medida: LEAST_SQUARES_MEAN; unidade: percent change. Placebo: -0.85; 3/6 mg Mazdutide: -7.33; 10 mg Mazdutide: -15.6; 16 mg Mazdutide: -18.1",
+        "Denominadores registrados (grupo, Participants): Placebo: 48; 3/6 mg Mazdutide: 32; 10 mg Mazdutide: 48; 16 mg Mazdutide: 51"
+      ]
+    }
+  ]
+}

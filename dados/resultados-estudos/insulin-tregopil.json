@@ -1,0 +1,23 @@
+{
+  "consultado_em": "2026-12-03T18:12:37.778786+00:00",
+  "estudos": [
+    {
+      "nct": "NCT03430856",
+      "titulo": "Comparison of Insulin Tregopil (IN-105) With Insulin Aspart in Type 2 Diabetes Mellitus Patients",
+      "atualizado_em": "2020-05-15",
+      "linhas": [
+        "Condições registradas: Type2 Diabetes Mellitus",
+        "Participantes inscritos: 143. Sexo: ALL; idade mínima: 18 Years; idade máxima: 70 Years.",
+        "Desfecho primário: Change From Baseline in HbA1c at 24 Weeks (Part 1). Período: Week 0, Week 24. Medida: MEAN; unidade: Percentage of glycosylated hemoglobin.",
+        "Descrição do desfecho: The primary endpoint is change from baseline in HbA1c after 24 weeks of randomized treatment.",
+        "População analisada: The analysis of this efficacy endpoint was based on the full analysis set (FAS). FAS included all randomized subjects in Part 1. The statistical evaluation of the FAS was to follow the intention-to-treat (ITT) principle and subjects contributed to the evaluation 'as randomized'.",
+        "Grupo Insulin Tregopil (IN-105) - 45mg: Strength of each tablet is 15mg\n\nInsulin Tregopil: Drug: Insulin Tregopil (IN-105) Mode of Administration: To be administered orally 10 ± 2 minutes prior to each major meal (breakfast, lunch and dinner) starting at the Randomization visit.",
+        "Grupo Insulin Tregopil (IN-105) - 30mg: Strength of each tablet is 15mg\n\nInsulin Tregopil: Drug: Insulin Tregopil (IN-105) Mode of Administration: To be administered orally 10 ± 2 minutes prior to each major meal (breakfast, lunch and dinner) starting at the Randomization visit.",
+        "Grupo Insulin Aspart: Pre-filled pen: 100 U/L\n\nInsulin Aspart: Drug: Insulin Aspart Mode of Administration: To be administered within 5 minutes prior to each major meal (breakfast, lunch and dinner) starting at the Randomization visit",
+        "Desfecho primário: Change From Baseline in HbA1c at 24 Weeks (Part 1); período: Week 0, Week 24; medida: MEAN; unidade: Percentage of glycosylated hemoglobin. Baseline (Week 0): Insulin Tregopil (IN-105) - 45mg: 8.23; Insulin Tregopil (IN-105) - 30mg: 8.10; Insulin Aspart: 8.07 | Week 24: Insulin Tregopil (IN-105) - 45mg: 8.38; Insulin Tregopil (IN-105) - 30mg: 8.21; Insulin Aspart: 7.29",
+        "Denominadores registrados (Baseline (Week 0), Participants): Insulin Tregopil (IN-105) - 45mg: 31; Insulin Tregopil (IN-105) - 30mg: 30; Insulin Aspart: 30",
+        "Denominadores registrados (Week 24, Participants): Insulin Tregopil (IN-105) - 45mg: 31; Insulin Tregopil (IN-105) - 30mg: 30; Insulin Aspart: 30"
+      ]
+    }
+  ]
+}

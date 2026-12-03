@@ -1,0 +1,65 @@
+{
+  "consultado_em": "2026-12-03T18:12:41.589851+00:00",
+  "estudos": [
+    {
+      "nct": "NCT00924703",
+      "titulo": "Long-Term Extension of Previous rAvPAL-PEG Protocols in Subjects With PKU (PAL-003)",
+      "atualizado_em": "2021-10-12",
+      "linhas": [
+        "Condições registradas: Phenylketonuria",
+        "Participantes inscritos: 68. Sexo: ALL; idade mínima: 16 Years; idade máxima: 55 Years.",
+        "Desfecho primário: Change From Baseline in the Blood Phenylalanine (Phe) Concentration. Período: At Baseline and Change from Baseline to Week 48, Week 96, Week 144, Week 216, and Week 240. Medida: MEAN; unidade: μmol/L.",
+        "Descrição do desfecho: Blood Phe Concentration (Change from Baseline) and Daily Dose in PAL-003 Subjects by Disposition (PAL-003 Population)",
+        "População analisada: Efficacy population consisted of all subjects who received at least one dose of study drug and have post-treatment blood Phe concentration measurements.",
+        "Grupo rAvPAL-PEG: rAvPAL-PEG 0.001 to a maximum dose of 5.0 mg/kg/week or 375 mg/week by subcutaneous injection",
+        "Desfecho primário: Change From Baseline in the Blood Phenylalanine (Phe) Concentration; período: At Baseline and Change from Baseline to Week 48, Week 96, Week 144, Week 216, and Week 240; medida: MEAN; unidade: μmol/L. Baseline: rAvPAL-PEG: 1022.4 | Change from Baseline to Week 48: rAvPAL-PEG: -553.5 | Change from Baseline to Week 96: rAvPAL-PEG: -653.3 | Change from Baseline to Week 144: rAvPAL-PEG: -672.3 | Change from Baseline to Week 216: rAvPAL-PEG: -535.9 | Change from Baseline to Week 240: rAvPAL-PEG: -574.9",
+        "Denominadores registrados (Baseline, Participants): rAvPAL-PEG: 68",
+        "Denominadores registrados (Change from Baseline to Week 48, Participants): rAvPAL-PEG: 60",
+        "Denominadores registrados (Change from Baseline to Week 96, Participants): rAvPAL-PEG: 53",
+        "Denominadores registrados (Change from Baseline to Week 144, Participants): rAvPAL-PEG: 44",
+        "Denominadores registrados (Change from Baseline to Week 216, Participants): rAvPAL-PEG: 31",
+        "Denominadores registrados (Change from Baseline to Week 240, Participants): rAvPAL-PEG: 29"
+      ]
+    },
+    {
+      "nct": "NCT03694353",
+      "titulo": "Safety and Efficacy of Self Administered Injections of Pegvaliase (>40mg/Day Dose) in Adults With PKU",
+      "atualizado_em": "2022-02-17",
+      "linhas": [
+        "Condições registradas: Phenylketonuria (PKU)",
+        "Participantes inscritos: 37. Sexo: ALL; idade mínima: 18 Years; idade máxima: 70 Years.",
+        "Desfecho primário: Number of Participants With Treatment-emergent Adverse Events (TEAEs) as Assessed by CTCAE v5.0. Período: Up to Day 741 (approximately Week 106). Medida: COUNT_OF_PARTICIPANTS; unidade: Participants.",
+        "Descrição do desfecho: A treatment-emergent AE was defined as any adverse event (AE) newly appearing or worsened in severity following initiation of study drug until 4 weeks after last dose of pegvaliase",
+        "População analisada: Population consisted of all subjects receiving at least one dose of pegvaliase during the study.",
+        "Grupo All Subjects: Self administered subcutaneous pegvaliase injection using a prefilled syringe.",
+        "Desfecho primário: Number of Participants With Treatment-emergent Adverse Events (TEAEs) as Assessed by CTCAE v5.0; período: Up to Day 741 (approximately Week 106); medida: COUNT_OF_PARTICIPANTS; unidade: Participants. TEAE: All Subjects: 36 | Related TEAE: All Subjects: 17 | Serious TEAE: All Subjects: 7 | Related Serious TEAE: All Subjects: 1",
+        "Denominadores registrados (TEAE, Participants): All Subjects: 37",
+        "Denominadores registrados (Related TEAE, Participants): All Subjects: 37",
+        "Denominadores registrados (Serious TEAE, Participants): All Subjects: 37",
+        "Denominadores registrados (Related Serious TEAE, Participants): All Subjects: 37",
+        "Desfecho primário: Change in Blood Phe Concentration. Período: The Outcome Measure Data Table below uses the 'analysis visit' as defined by the mapping rule in the SAP. The last Phe measurement was mapped to 'analysis visit' week 121. The actual date of the last Phe measurement was day 836 (approximately Week 119).. Medida: MEAN; unidade: µmol/L.",
+        "Descrição do desfecho: Change in blood phenylalanine (Phe) concentration from Parent Study baseline (naïve/pretreatment).",
+        "População analisada: Efficacy population consisted of all subjects receiving at least one dose of pegvaliase during the study and having a post-treatment blood Phe concentration measurement.",
+        "Grupo All Subjects: Self administered subcutaneous pegvaliase injection using a prefilled syringe.",
+        "Desfecho primário: Change in Blood Phe Concentration; período: The Outcome Measure Data Table below uses the 'analysis visit' as defined by the mapping rule in the SAP. The last Phe measurement was mapped to 'analysis visit' week 121. The actual date of the last Phe measurement was day 836 (approximately Week 119).; medida: MEAN; unidade: µmol/L. Parent Study Baseline (naïve/pretreatment): All Subjects: 1376.9 | Change from Baseline to Screening/Day 1: All Subjects: -761 | Change from Baseline at week 9: All Subjects: -970.6 | Change from Baseline at Week 17: All Subjects: -963.4 | Change from Baseline at Week 25: All Subjects: -830.6 | Change from Baseline at Week 33: All Subjects: -999.8 | Change from Baseline at Week 41: All Subjects: -984.1 | Change from Baseline at Week 49: All Subjects: -1001.7 | Change from Baseline at Week 57: All Subjects: -867 | Change from Baseline at Week 65: All Subjects: -913.2 | Change from Baseline at Week 73: All Subjects: -896 | Change from Baseline at Week 81: All Subjects: -847.8 | Change from Baseline at Week 89: All Subjects: -962.3 | Change from Baseline at Week 97: All Subjects: -865.6 | Change from Baseline at Week 105: All Subjects: -817.4 | Change from Baseline at Week 113: All Subjects: -1319 | Change from Baseline at Week 121: All Subjects: -1123",
+        "Denominadores registrados (Parent Study Baseline (naïve/pretreatment), Participants): All Subjects: 37",
+        "Denominadores registrados (Change from Baseline to Screening/Day 1, Participants): All Subjects: 30",
+        "Denominadores registrados (Change from Baseline at week 9, Participants): All Subjects: 37",
+        "Denominadores registrados (Change from Baseline at Week 17, Participants): All Subjects: 37",
+        "Denominadores registrados (Change from Baseline at Week 25, Participants): All Subjects: 33",
+        "Denominadores registrados (Change from Baseline at Week 33, Participants): All Subjects: 35",
+        "Denominadores registrados (Change from Baseline at Week 41, Participants): All Subjects: 36",
+        "Denominadores registrados (Change from Baseline at Week 49, Participants): All Subjects: 33",
+        "Denominadores registrados (Change from Baseline at Week 57, Participants): All Subjects: 33",
+        "Denominadores registrados (Change from Baseline at Week 65, Participants): All Subjects: 25",
+        "Denominadores registrados (Change from Baseline at Week 73, Participants): All Subjects: 13",
+        "Denominadores registrados (Change from Baseline at Week 81, Participants): All Subjects: 26",
+        "Denominadores registrados (Change from Baseline at Week 89, Participants): All Subjects: 26",
+        "Denominadores registrados (Change from Baseline at Week 97, Participants): All Subjects: 27",
+        "Denominadores registrados (Change from Baseline at Week 105, Participants): All Subjects: 18",
+        "Denominadores registrados (Change from Baseline at Week 113, Participants): All Subjects: 2",
+        "Denominadores registrados (Change from Baseline at Week 121, Participants): All Subjects: 1"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "consultado_em": "2026-12-03T18:12:42.919024+00:00",
+  "estudos": [
+    {
+      "nct": "NCT05936151",
+      "titulo": "A Study of Retatrutide (LY3437943) on Renal Function in Participants With Overweight or Obesity and Chronic Kidney Disease With or Without Type 2 Diabetes",
+      "atualizado_em": "2026-11-09",
+      "linhas": [
+        "Condições registradas: Overweight or Obesity; CKD; Type 2 Diabetes",
+        "Participantes inscritos: 146. Sexo: ALL; idade mínima: 18 Years; idade máxima: não informada.",
+        "Desfecho primário: Change From Baseline in Measured Glomerular Filtration Rate (mGFR) Using Iohexol Clearance at Week 24. Período: Baseline, Week 24. Medida: LEAST_SQUARES_MEAN; unidade: mL/min/1.73 m².",
+        "Descrição do desfecho: Measured glomerular filtration rate (mGFR) was determined from iohexol plasma clearance following a single iohexol injection and serial blood sampling. LS mean was estimated using a mixed model for repeated measures (MMRM) including baseline, joint levels of stratification factors, treatment, time, time-by-baseline interaction, and treatment-by-time interaction (Type III sums of squares), with an unstructured covariance matrix. Change from baseline was calculated as the Week 24 Body Surface Area (BSA)-indexed mGFR minus the baseline BSA-indexed mGFR and was reported in milliliters per minute per 1.73 square meters (mL/min/1.73 m²). Only participants with a non-missing baseline value and at least one post-baseline value were analyzed.",
+        "População analisada: All randomized participants who received at least one dose of study drug and had evaluable data for this specific outcome were included in the analysis. Data collected during the treatment period, defined as randomization through the earliest date of study intervention discontinuation or initiation of new sodium-glucose cotransporter-2 (SGLT2) inhibitor, angiotensin-converting enzyme (ACE) inhibitor, or angiotensin receptor blocker (ARB) were included.",
+        "Grupo Placebo: Participants received placebo matched retatrutide administered subcutaneously once weekly for approximately 24 weeks. To maintain blinding, participants followed a sham dose-escalation schedule with changes in administered volume every 4 weeks to match the retatrutide dose-escalation schedule.",
+        "Grupo Retatrutide: Participants received retatrutide administered subcutaneously once weekly for approximately 24 weeks. Treatment was initiated at 2 mg once weekly and escalated every 4 weeks to 4 mg, 6 mg, 9 mg, and 12 mg. The target maintenance dose was 12 mg once weekly. Participants who did not tolerate the 12 mg dose could remain on a maintenance dose of 4 mg, 6 mg, or 9 mg.",
+        "Desfecho primário: Change From Baseline in Measured Glomerular Filtration Rate (mGFR) Using Iohexol Clearance at Week 24; período: Baseline, Week 24; medida: LEAST_SQUARES_MEAN; unidade: mL/min/1.73 m². Placebo: -0.19; Retatrutide: -1.62",
+        "Denominadores registrados (grupo, Participants): Placebo: 58; Retatrutide: 55"
+      ]
+    }
+  ]
+}

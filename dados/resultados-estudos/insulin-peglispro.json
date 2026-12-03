@@ -1,0 +1,36 @@
+{
+  "consultado_em": "2026-12-03T18:12:37.526678+00:00",
+  "estudos": [
+    {
+      "nct": "NCT02109029",
+      "titulo": "A Study of LY2605541 (Insulin Peglispro) and Human Insulin Concentrations in Fat Tissue",
+      "atualizado_em": "2019-03-06",
+      "linhas": [
+        "Condições registradas: Diabetes Mellitus, Type 1",
+        "Participantes inscritos: 24. Sexo: ALL; idade mínima: 18 Years; idade máxima: 65 Years.",
+        "Desfecho primário: Part B: Pharmacokinetics: ISF-to-Serum Concentrations. Período: 16, 20, 24, and 28 hours postdose. Medida: NUMBER; unidade: picomol per liter (pmol/L).",
+        "Descrição do desfecho: Absolute concentration of ISF of insulin peglispro and human insulin.",
+        "População analisada: All participants who received at least 1 dose of study drug in Part B and had evaluable pharmacokinetic data.",
+        "Grupo Insulin Peglispro: Participants received a priming dose of 2.00 U LY2605541 followed by a constant infusion of 0.92 U/h for up to 36 hours.",
+        "Grupo Human Insulin: Participants received 6 pmol/kg/min constant IV infusion of human insulin for up to 36 hours.",
+        "Desfecho primário: Part B: Pharmacokinetics: ISF-to-Serum Concentrations; período: 16, 20, 24, and 28 hours postdose; medida: NUMBER; unidade: picomol per liter (pmol/L). Insulin Peglispro: 1428.4; Human Insulin: 137.9",
+        "Denominadores registrados (grupo, Participants): Insulin Peglispro: 10; Human Insulin: 11"
+      ]
+    },
+    {
+      "nct": "NCT01995526",
+      "titulo": "A Study of Insulin Peglispro in Healthy Male Japanese Participants",
+      "atualizado_em": "2018-10-19",
+      "linhas": [
+        "Condições registradas: Healthy Volunteers",
+        "Participantes inscritos: 11. Sexo: MALE; idade mínima: 20 Years; idade máxima: 45 Years.",
+        "Desfecho primário: Pharmacokinetics: Area Under the Concentration Curve (AUC) of Insulin Peglispro. Período: Predose and 2, 4, 8, 12, 24, 30, 36, 48, 96, 144, and 192 hours postdose. Medida: GEOMETRIC_MEAN; unidade: picomoles*hours/liter (pmol*h/L).",
+        "Descrição do desfecho: AUC from time zero to infinity (AUC\\[0-∞\\]) of insulin peglispro was evaluated.",
+        "População analisada: All participants who received insulin peglispro and had evaluable AUC(0-∞) data.",
+        "Grupo Insulin Peglispro: Single subcutaneous dose of 1.3 U/kg insulin peglispro on Day 1.",
+        "Desfecho primário: Pharmacokinetics: Area Under the Concentration Curve (AUC) of Insulin Peglispro; período: Predose and 2, 4, 8, 12, 24, 30, 36, 48, 96, 144, and 192 hours postdose; medida: GEOMETRIC_MEAN; unidade: picomoles*hours/liter (pmol*h/L). Insulin Peglispro: 280000",
+        "Denominadores registrados (grupo, Participants): Insulin Peglispro: 10"
+      ]
+    }
+  ]
+}

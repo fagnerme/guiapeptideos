@@ -1,0 +1,59 @@
+{
+  "consultado_em": "2026-12-03T18:12:40.577745+00:00",
+  "estudos": [
+    {
+      "nct": "NCT06045221",
+      "titulo": "A Study of Orforglipron (LY3502970) Compared With Semaglutide in Participants With Type 2 Diabetes Inadequately Controlled With Metformin",
+      "atualizado_em": "2026-09-15",
+      "linhas": [
+        "Condições registradas: Type 2 Diabetes",
+        "Participantes inscritos: 1698. Sexo: ALL; idade mínima: 18 Years; idade máxima: não informada.",
+        "Desfecho primário: Change From Baseline in Hemoglobin A1c (HbA1c) [Non-inferiority of 36 mg Orforglipron Versus 14 mg Semaglutide and 12 mg Orforglipron Versus 7 mg Semaglutide]. Período: Baseline, Week 52. Medida: LEAST_SQUARES_MEAN; unidade: Percentage of HbA1c.",
+        "Descrição do desfecho: * HbA1c is the glycosylated fraction of hemoglobin A. It is measured to identify average plasma glucose concentration over prolonged periods of time.\n* LS mean was analysed by mixed model repeated measures (MMRM) model with Country + Baseline\\*Time\\*Treatment + Strata\\*Time\\*Treatment as variables. Strata is defined by joint levels of HbA1c level (\\<=8.0%, \\>8.0%).",
+        "População analisada: All randomised participants who had evaluable data for this outcome. Data points obtained during the treatment period, defined as at or after baseline and up to the earliest date of discontinuation of study drug or initiation of additional antihyperglycemic medications (\\>14 days of use).",
+        "Grupo 12 mg Orforglipron: Participants initiated treatment with a 1 mg once-daily oral dose of orforglipron and increased the dose every 4 weeks until the targeted dose of 12 mg once-daily was reached, after which this dose was to be continued for the remainder of the 52-week treatment period.",
+        "Grupo 36 mg Orforglipron: Participants initiated treatment with a 1 mg once-daily oral dose of orforglipron and increased the dose every 4 weeks until the targeted dose of 36 mg once-daily was reached, after which this dose was to be continued for the remainder of the 52-week treatment period.",
+        "Grupo 7 mg Semaglutide: Participants initiated treatment with a 3 mg once-daily oral dose of semaglutide and increased the dose every 4 weeks until the targeted dose of 7 mg once-daily was reached, after which this dose was to be continued for the remainder of the 52-week treatment period.",
+        "Grupo 14 mg Semaglutide: Participants initiated treatment with a 3 mg once-daily oral dose of semaglutide and increased the dose every 4 weeks until the targeted dose of 14 mg once-daily was reached, after which this dose was to be continued for the remainder of the 52-week treatment period.",
+        "Desfecho primário: Change From Baseline in Hemoglobin A1c (HbA1c) [Non-inferiority of 36 mg Orforglipron Versus 14 mg Semaglutide and 12 mg Orforglipron Versus 7 mg Semaglutide]; período: Baseline, Week 52; medida: LEAST_SQUARES_MEAN; unidade: Percentage of HbA1c. 12 mg Orforglipron: -1.91; 36 mg Orforglipron: -2.16; 7 mg Semaglutide: -1.11; 14 mg Semaglutide: -1.45",
+        "Denominadores registrados (grupo, Participants): 12 mg Orforglipron: 326; 36 mg Orforglipron: 322; 7 mg Semaglutide: 325; 14 mg Semaglutide: 351"
+      ]
+    },
+    {
+      "nct": "NCT05872620",
+      "titulo": "A Study of Orforglipron in Adult Participants With Obesity or Overweight and Type 2 Diabetes",
+      "atualizado_em": "2026-09-04",
+      "linhas": [
+        "Condições registradas: Obesity; Overweight; Type 2 Diabetes",
+        "Participantes inscritos: 1613. Sexo: ALL; idade mínima: 18 Years; idade máxima: não informada.",
+        "Desfecho primário: Percent Change From Baseline in Body Weight. Período: Baseline, Week 72. Medida: LEAST_SQUARES_MEAN; unidade: percent change.",
+        "Descrição do desfecho: Values represented under Least Squares (LS) Mean are model-based estimates (MBE) of the unconditional average treatment effect. MBE was calculated using a mixed-model repeated measures (MMRM) for post-baseline measures with region + Baseline\\*Time\\*Treatment + Strata\\*Time\\*Treatment in the model. Strata were defined by joint levels of sex (female, male) and background oral antihyperglycemic medications (AHMs) classified according to their potential effect on body weight (promoting weight gain, weight reduction, or weight neutrality). Variance-covariance structure for change from baseline was unstructured.",
+        "População analisada: All randomized participants. All data points obtained during the treatment period, defined as at or after baseline up to the earliest date of discontinuation of study drug or initiation of prohibited weight management treatments were included in this analysis.",
+        "Grupo Placebo: Participants received matching placebo capsule orally once daily. Treatment was initiated with placebo corresponding to 1 mg equivalent to Orforglipron, with dose escalation every 4 weeks to maintain blinding, and was continued through Week 72, unless dose modification was required.",
+        "Grupo 6 mg Orforglipron QD: Participants received oral orforglipron capsule once daily. Treatment was initiated at 1 mg once daily, with dose escalation every 4 weeks to a target dose of 6 mg, which was maintained through Week 72, unless dose modification was required.",
+        "Grupo 12 mg Orforglipron QD: Participants received oral orforglipron capsule once daily. Treatment was initiated at 1 mg once daily, with dose escalation every 4 weeks to a target dose of 12 mg, which was maintained through Week 72, unless dose modification was required.",
+        "Grupo 36 mg Orforglipron QD: Participants received oral orforglipron capsule once daily. Treatment was initiated at 1 mg once daily, with dose escalation every 4 weeks to a target dose of 36 mg, which was maintained through Week 72, unless dose modification was required.",
+        "Desfecho primário: Percent Change From Baseline in Body Weight; período: Baseline, Week 72; medida: LEAST_SQUARES_MEAN; unidade: percent change. Placebo: -2.21; 6 mg Orforglipron QD: -5.50; 12 mg Orforglipron QD: -7.78; 36 mg Orforglipron QD: -10.54",
+        "Denominadores registrados (grupo, Participants): Placebo: 630; 6 mg Orforglipron QD: 329; 12 mg Orforglipron QD: 332; 36 mg Orforglipron QD: 322"
+      ]
+    },
+    {
+      "nct": "NCT06192108",
+      "titulo": "A Study of Orforglipron (LY3502970) Compared With Dapagliflozin in Adult Participants With Type 2 Diabetes and Inadequate Glycemic Control With Metformin",
+      "atualizado_em": "2026-10-16",
+      "linhas": [
+        "Condições registradas: Type 2 Diabetes",
+        "Participantes inscritos: 962. Sexo: ALL; idade mínima: 18 Years; idade máxima: não informada.",
+        "Desfecho primário: Change From Baseline in HbA1c [Noninferiority Analysis]. Período: Baseline, Week 40. Medida: LEAST_SQUARES_MEAN; unidade: percentage of HbA1c.",
+        "Descrição do desfecho: * Hemoglobin A1c (HbA1c) is the glycosylated fraction of hemoglobin A, measured to reflect average plasma glucose concentration over a prolonged period of time.\n* Values represented under \"Least Squares (LS) Mean\" are model-based estimates (MBE) of the unconditional average treatment effect. MBE were calculated using a mixed-model repeated measures (MMRM) analysis for post-baseline measures, with country, baseline by time by treatment, and strata by time by treatment in the model. Strata were defined by joint levels of HbA1c level (\\<= \\[less than or equal to\\] 8.0% ,\\> \\[greater than\\] 8.0%). Variance-covariance structure for change from baseline was unstructured.",
+        "População analisada: All randomized participants who had evaluable data for this specific outcome were included. Data points obtained during the treatment period, defined as at or after baseline up to the earliest date of discontinuation of study drug or initiation of additional antihyperglycemic medications ( \\> 14 days of use).",
+        "Grupo Orforglipron 3 mg: Participants received orforglipron, administered orally QD, starting at a dose of 1 mg and escalated at week 4 to a dose of 3 mg, which was then maintained up to week 40.",
+        "Grupo Orforglipron 12 mg: Participants received orforglipron, administered orally QD, starting at a dose of 1 mg and escalated every 4 weeks (to 3 mg at week 4 and 6 mg at week 8) until reaching a dose of 12 mg at week 12, which was then maintained up to week 40.",
+        "Grupo Orforglipron 36 mg: Participants received orforglipron, administered orally QD, starting at a dose of 1 mg and escalated every 4 weeks (to 3 mg at week 4, 6 mg at week 8, 12 mg at week 12, and 24 mg at week 16) until reaching a dose of 36 mg at week 20, which was then maintained up to week 40.",
+        "Grupo Dapagliflozin 10 mg: Participants received dapagliflozin, administered orally QD, at a fixed dose of 10 mg starting at randomization, which was maintained up to week 40.",
+        "Desfecho primário: Change From Baseline in HbA1c [Noninferiority Analysis]; período: Baseline, Week 40; medida: LEAST_SQUARES_MEAN; unidade: percentage of HbA1c. Orforglipron 3 mg: -1.32; Orforglipron 12 mg: -1.74; Orforglipron 36 mg: -1.73; Dapagliflozin 10 mg: -0.76",
+        "Denominadores registrados (grupo, Participants): Orforglipron 3 mg: 240; Orforglipron 12 mg: 241; Orforglipron 36 mg: 241; Dapagliflozin 10 mg: 240"
+      ]
+    }
+  ]
+}

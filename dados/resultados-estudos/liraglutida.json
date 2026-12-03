@@ -1,0 +1,75 @@
+{
+  "consultado_em": "2026-12-03T18:12:38.334222+00:00",
+  "estudos": [
+    {
+      "nct": "NCT01179048",
+      "titulo": "Liraglutide Effect and Action in Diabetes: Evaluation of Cardiovascular Outcome Results",
+      "atualizado_em": "2019-07-17",
+      "linhas": [
+        "Condições registradas: Diabetes; Diabetes Mellitus, Type 2",
+        "Participantes inscritos: 9341. Sexo: ALL; idade mínima: 50 Years; idade máxima: não informada.",
+        "Desfecho primário: Time From Randomisation to First Occurrence of Cardiovascular Death, Non-fatal Myocardial Infarction, or Non-fatal Stroke (a Composite Cardiovascular Outcome). Período: from randomisation (visit 3; month 0) to last contact (visit 16; up to month 60+30 days). Medida: NUMBER; unidade: percentage of subjects.",
+        "Descrição do desfecho: Time from randomisation to first occurrence of cardiovascular death, non-fatal myocardial infarction, or non-fatal stroke (a composite cardiovascular outcome). The percentage of subjects experiencing a first event of cardiovascular death, non-fatal myocardial infarction, or non-fatal stroke (a composite cardiovascular outcome) is presented.",
+        "População analisada: All randomised subjects.",
+        "Grupo Liraglutide: Subjects received liraglutide once daily by subcutaneous injection in the abdomen, thigh or upper arm, at any time of the day and irrespective of meals, for a treatment period of 42 to 60 months. It was recommended to keep the time of injection consistent from day to day. Liraglutide was initiated at a dose of 0.6 mg and up-titrated to 1.2 mg after 1 week and to 1.8 mg after one additional week up to 42-60 months.",
+        "Grupo Placebo: Subjects received placebo (matched to liraglutide) daily by subcutaneous injection in the abdomen, thigh or upper arm, at any time of the day and irrespective of meals, for a treatment period of 42 to 60 months. It was recommended to keep the time of injection consistent from day to day. Placebo was initiated at a dose of 0.6 mg and up-titrated to 1.2 mg after 1 week and to 1.8 mg after one additional week up to 42-60 months.",
+        "Desfecho primário: Time From Randomisation to First Occurrence of Cardiovascular Death, Non-fatal Myocardial Infarction, or Non-fatal Stroke (a Composite Cardiovascular Outcome); período: from randomisation (visit 3; month 0) to last contact (visit 16; up to month 60+30 days); medida: NUMBER; unidade: percentage of subjects. Liraglutide: 13.0; Placebo: 14.9",
+        "Denominadores registrados (grupo, Participants): Liraglutide: 4668; Placebo: 4672"
+      ]
+    },
+    {
+      "nct": "NCT01272219",
+      "titulo": "Effect of Liraglutide on Body Weight in Non-diabetic Obese Subjects or Overweight Subjects With Co-morbidities: SCALE™ - Obesity and Pre-diabetes",
+      "atualizado_em": "2018-01-19",
+      "linhas": [
+        "Condições registradas: Metabolism and Nutrition Disorder; Obesity",
+        "Participantes inscritos: 3731. Sexo: ALL; idade mínima: 18 Years; idade máxima: não informada.",
+        "Desfecho primário: Change From Baseline in Fasting Body Weight. Período: Week 0, Week 56. Medida: MEAN; unidade: percent change.",
+        "Descrição do desfecho: The observed mean change from baseline in fasting body weight (%) after 56-weeks of treatment (main treatment period).",
+        "População analisada: The full analysis set (FAS) included all randomised subjects who were exposed to at least one dose of trial product (liraglutide 3.0 mg or liraglutide placebo) and who provided at least one post-baseline efficacy value. Missing data were imputed using last observation carried forward (LOCF).",
+        "Grupo Liraglutide 3.0 mg (56-Week): Subjects belong to Arm 1 (with no pre-diabetes at screening) and Arm 3 (with pre-diabetes at screening), received liraglutide 3.0 mg, once daily (OD) subcutaneously (s.c. injection, under the skin) for 56 weeks, from randomisation.",
+        "Grupo Liraglutide Placebo (56-Week): Subjects belong to Arm 2 (with no pre-diabetes at screening) and Arm 4 (with pre-diabetes at screening), received liraglutide Placebo, once daily (OD) subcutaneously (s.c. injection, under the skin) for 56 weeks, from randomisation.",
+        "Desfecho primário: Change From Baseline in Fasting Body Weight; período: Week 0, Week 56; medida: MEAN; unidade: percent change. Liraglutide 3.0 mg (56-Week): -7.98; Liraglutide Placebo (56-Week): -2.62",
+        "Denominadores registrados (grupo, Participants): Liraglutide 3.0 mg (56-Week): 2432; Liraglutide Placebo (56-Week): 1220",
+        "Desfecho primário: Proportion of Subjects Losing at Least 5% of Baseline Fasting Body Weight.. Período: At Week 56. Medida: NUMBER; unidade: percentage of subjects.",
+        "Descrição do desfecho: Percentage of subjects losing at least 5% of baseline fasting body weight after 56-weeks of treatment (main treatment period).",
+        "População analisada: The FAS included all randomised subjects who were exposed to at least one dose of trial product (liraglutide 3.0 mg or liraglutide placebo) and who provided at least one post-baseline efficacy value. Missing data were imputed using LOCF.",
+        "Grupo Liraglutide 3.0 mg (56-Week): Subjects belong to Arm 1 (with no pre-diabetes at screening) and Arm 3 (with pre-diabetes at screening), received liraglutide 3.0 mg, once daily (OD) subcutaneously (s.c. injection, under the skin) for 56 weeks, from randomisation.",
+        "Grupo Liraglutide Placebo (56-Week): Subjects belong to Arm 2 (with no pre-diabetes at screening) and Arm 4 (with pre-diabetes at screening), received liraglutide Placebo, once daily (OD) subcutaneously (s.c. injection, under the skin) for 56 weeks, from randomisation.",
+        "Desfecho primário: Proportion of Subjects Losing at Least 5% of Baseline Fasting Body Weight.; período: At Week 56; medida: NUMBER; unidade: percentage of subjects. Liraglutide 3.0 mg (56-Week): 63.2; Liraglutide Placebo (56-Week): 27.1",
+        "Denominadores registrados (grupo, Participants): Liraglutide 3.0 mg (56-Week): 2432; Liraglutide Placebo (56-Week): 1220",
+        "Desfecho primário: Proportion of Subjects Losing More Than 10% of Baseline Fasting Body Weight. Período: At 56 weeks. Medida: NUMBER; unidade: percentage of subjects.",
+        "Descrição do desfecho: Percentage of subjects losing \\>10% of baseline fasting body weight after 56-weeks of treatment (main treatment period).",
+        "População analisada: The FAS) included all randomised subjects who were exposed to at least one dose of trial product (liraglutide 3.0 mg or liraglutide placebo) and who provided at least one post-baseline efficacy value. Missing data were imputed using LOCF.",
+        "Grupo Liraglutide 3.0 mg (56-Week): Subjects belong to Arm 1 (with no pre-diabetes at screening) and Arm 3 (with pre-diabetes at screening), received liraglutide 3.0 mg, once daily (OD) subcutaneously (s.c. injection, under the skin) for 56 weeks, from randomisation.",
+        "Grupo Liraglutide Placebo (56-Week): Subjects belong to Arm 2 (with no pre-diabetes at screening) and Arm 4 (with pre-diabetes at screening), received liraglutide Placebo, once daily (OD) subcutaneously (s.c. injection, under the skin) for 56 weeks, from randomisation.",
+        "Desfecho primário: Proportion of Subjects Losing More Than 10% of Baseline Fasting Body Weight; período: At 56 weeks; medida: NUMBER; unidade: percentage of subjects. Liraglutide 3.0 mg (56-Week): 33.1; Liraglutide Placebo (56-Week): 10.6",
+        "Denominadores registrados (grupo, Participants): Liraglutide 3.0 mg (56-Week): 2432; Liraglutide Placebo (56-Week): 1220",
+        "Desfecho primário: Proportion of Subjects With Onset of Type 2 Diabetes. Período: At 160 weeks. Medida: NUMBER; unidade: Subject.",
+        "Descrição do desfecho: Proportion of subjects with onset of Type 2 diabetes mellitus (T2DM) at week 160 (main + extension treatment period) among subjects with pre-diabetes at baseline - evaluated as time to onset of T2DM. Subjects included in FAS, who were stratified to 160-weeks of treatment (i.e., excluding 37 subjects with pre-diabetes who entered the re-randomised period and including 6 subjects without pre-diabetes incorrectly stratified to the 160-week treatment period).",
+        "População analisada: Subjects included in the FAS, who were stratified to 160-weeks of treatment; all randomised subjects who were exposed to at least one dose of trial product (liraglutide 3.0 mg or liraglutide placebo) and with at least one post-baseline efficacy measurement, who were stratified to 160-weeks of treatment. Missing data were imputed using LOCF.",
+        "Grupo Liraglutide 3.0 mg (160-Week): Subjects belong to Arm 3 (with pre-diabetes at screening), received liraglutide 3.0 mg, once daily (OD) subcutaneously (s.c. injection, under the skin) for 160 weeks, from randomisation.",
+        "Grupo Liraglutide Placebo (160-Week): Subjects belong to Arm 4 (with pre-diabetes at screening), received liraglutide placebo, once daily (OD) subcutaneously (s.c. injection, under the skin) for 160 weeks, from randomisation.",
+        "Desfecho primário: Proportion of Subjects With Onset of Type 2 Diabetes; período: At 160 weeks; medida: NUMBER; unidade: Subject. Liraglutide 3.0 mg (160-Week): 26; Liraglutide Placebo (160-Week): 46",
+        "Denominadores registrados (grupo, Participants): Liraglutide 3.0 mg (160-Week): 1472; Liraglutide Placebo (160-Week): 738"
+      ]
+    },
+    {
+      "nct": "NCT01336023",
+      "titulo": "Dual Action of Liraglutide and Insulin Degludec in Type 2 Diabetes: A Trial Comparing the Efficacy and Safety of Insulin Degludec/Liraglutide, Insulin Degludec and Liraglutide in Subjects With Type 2 Diabetes",
+      "atualizado_em": "2018-02-19",
+      "linhas": [
+        "Condições registradas: Diabetes; Diabetes Mellitus, Type 2",
+        "Participantes inscritos: 1663. Sexo: ALL; idade mínima: 18 Years; idade máxima: não informada.",
+        "Desfecho primário: Mean Change From Baseline in HbA1c (Glycosylated Haemoglobin) at Week 26.. Período: Week 0, week 26. Medida: MEAN; unidade: Percentage of glycosylated haemoglobin.",
+        "Descrição do desfecho: Values of mean change in HbA1c.",
+        "População analisada: The FAS included all randomised subjects and missing data was imputed using LOCF. Three subjects did not have their case book signed off due to discontinuation of an investigator's participation in the trial; hence 1 subject from each arm was excluded from the FAS.",
+        "Grupo IDeg: Insulin degludec (IDeg: 100 U/mL) was injected once daily (OD) subcutaneously (s.c.) for 26 weeks (main trial) + 26 weeks (extension trial). IDeg treatment was initiated at a dose of 10 units and titrated twice weekly to the fasting glycaemic target of 4.0-5.0 mmol/L (72-90 mg/dL) based on the mean fasting self-measured plasma glucose (SMPG) from 3 preceeding measurements. Pre-trial metformin/metformin + pioglitazone treatment was continued throughout the trial.",
+        "Grupo IDegLira: Insulin Degludec/Liraglutide (IDegLira: 100 U/3.6 mg per mL) was injected subcutaneously OD for 26 weeks(main trial) + 26 weeks (extension trial). IDegLira treatment was initiated at 10 dose steps (containing 10 units IDeg and 0.36 mg liraglutide) and titrated twice weekly to a fasting glycaemic target of 4.0-5.0 mmol/L (72-90 mg/dL) based on the mean SMPG (fasting) from 3 preceeding measurements. Pre-trial metformin/metformin + pioglitazone treatment was continued throughout the trial.",
+        "Grupo Liraglutide: Liraglutide (6 mg/mL) was injected subcutaneously OD for 26 weeks (main trial). Liraglutide treatment was initiated at a dose of 0.6 mg/day, and subsequently increased by 0.6 mg in weekly dose escalation steps to reach maximum dose of 1.8 mg/day. Subjects continued with liraglutide 1.8 mg once daily in the 26 week extension period. Pre-trial metformin/metformin + pioglitazone treatment was continued throughout the trial.",
+        "Desfecho primário: Mean Change From Baseline in HbA1c (Glycosylated Haemoglobin) at Week 26.; período: Week 0, week 26; medida: MEAN; unidade: Percentage of glycosylated haemoglobin. IDeg: -1.44; IDegLira: -1.91; Liraglutide: -1.28",
+        "Denominadores registrados (grupo, Participants): IDeg: 413; IDegLira: 833; Liraglutide: 414"
+      ]
+    }
+  ]
+}

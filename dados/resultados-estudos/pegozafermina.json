@@ -1,0 +1,46 @@
+{
+  "consultado_em": "2026-12-03T18:12:41.181968+00:00",
+  "estudos": [
+    {
+      "nct": "NCT04541186",
+      "titulo": "Study to Explore the Efficacy and Safety of BIO89-100 (Pegozafermin) in Participants With Severe Hypertriglyceridemia",
+      "atualizado_em": "2024-07-25",
+      "linhas": [
+        "O registro foi encontrado, mas faltam dados estruturados suficientes para apresentar resultados com contexto. Consulte a fonte."
+      ]
+    },
+    {
+      "nct": "NCT04048135",
+      "titulo": "A Multiple Ascending Dose Study of Pegozafermin in Participants With Biopsy Confirmed Nonalcoholic Steatohepatitis (NASH) or Nonalcoholic Fatty Liver Disease (NAFLD) and at High Risk of NASH",
+      "atualizado_em": "2024-04-02",
+      "linhas": [
+        "Condições registradas: NASH",
+        "Participantes inscritos: 101. Sexo: ALL; idade mínima: 21 Years; idade máxima: 75 Years.",
+        "Desfecho primário: Part 1: Number of Participants With Treatment-emergent Adverse Event (TEAEs). Período: Up to 113 days. Medida: COUNT_OF_PARTICIPANTS; unidade: Participants.",
+        "Descrição do desfecho: An adverse event (AE) was any untoward medical occurrence in a clinical study participant, temporally associated with the use of study intervention, whether or not considered related to the study intervention. TEAEs were defined as AEs occurring at or after the first dose date and time, through study termination, or existing prior to the time of and worsening after the time of the first dose of investigational product. A summary of other non-serious AEs and all serious AEs, regardless of causality is located in Reported AE section.",
+        "População analisada: The Safety Analysis set included all randomized participants who received at least 1 dose of study intervention. Arm groups were based upon the actual treatment received for the purpose of safety analysis.",
+        "Grupo Part 1: Pegozafermin 3 mg QW: Participants were administered 3 mg of pegozafermin QW, via SC injection, starting on Day 1 through Day 85.",
+        "Grupo Part 1: Pegozafermin 9 mg QW: Participants were administered 9 mg of pegozafermin QW, via SC injection, starting on Day 1 through Day 85.",
+        "Grupo Part 1: Pegozafermin 18 mg QW: Participants were administered 18 mg of pegozafermin QW, via SC injection, starting on Day 1 through Day 85.",
+        "Grupo Part 1: Pegozafermin 27 mg QW: Participants were administered 27 mg of pegozafermin QW, via SC injection, starting on Day 1 through Day 85.",
+        "Grupo Part 1: Pegozafermin 18 mg Q2W: Participants were administered 18 mg of pegozafermin Q2W, via SC injection, starting on Day 1 through Day 85.",
+        "Grupo Part 1: Pegozafermin 36 mg Q2W: Participants were administered 36 mg of pegozafermin Q2W, via SC injection, starting on Day 1 through Day 85.",
+        "Grupo Part 1: Placebo QW or Q2W: Participants were administered placebo matching to pegozafermin QW or Q2W, via SC injection, starting on Day 1 through Day 85.",
+        "Desfecho primário: Part 1: Number of Participants With Treatment-emergent Adverse Event (TEAEs); período: Up to 113 days; medida: COUNT_OF_PARTICIPANTS; unidade: Participants. Part 1: Pegozafermin 3 mg QW: 6; Part 1: Pegozafermin 9 mg QW: 4; Part 1: Pegozafermin 18 mg QW: 7; Part 1: Pegozafermin 27 mg QW: 7; Part 1: Pegozafermin 18 mg Q2W: 8; Part 1: Pegozafermin 36 mg Q2W: 8; Part 1: Placebo QW or Q2W: 8",
+        "Denominadores registrados (grupo, Participants): Part 1: Pegozafermin 3 mg QW: 7; Part 1: Pegozafermin 9 mg QW: 12; Part 1: Pegozafermin 18 mg QW: 11; Part 1: Pegozafermin 27 mg QW: 10; Part 1: Pegozafermin 18 mg Q2W: 14; Part 1: Pegozafermin 36 mg Q2W: 9; Part 1: Placebo QW or Q2W: 18",
+        "Desfecho primário: Part 2: Number of Participants With TEAEs. Período: Up to 162 days. Medida: COUNT_OF_PARTICIPANTS; unidade: Participants.",
+        "Descrição do desfecho: An AE was any untoward medical occurrence in a clinical study participant, temporally associated with the use of study intervention, whether or not considered related to the study intervention. TEAEs were defined as AEs occurring at or after the first dose date and time, through study termination, or existing prior to the time of and worsening after the time of the first dose of investigational product. A summary of other non-serious AEs and all serious AEs, regardless of causality is located in Reported AE section.",
+        "População analisada: The Full Analysis Set included all enrolled participants in Part 2 who received at least 1 dose of study intervention.",
+        "Grupo Part 2: Pegozafermin 27 mg QW: Participants were administered 27 mg of pegozafermin QW, via SC injection, starting on Day 1 through Day 134.",
+        "Desfecho primário: Part 2: Number of Participants With TEAEs; período: Up to 162 days; medida: COUNT_OF_PARTICIPANTS; unidade: Participants. Part 2: Pegozafermin 27 mg QW: 18",
+        "Denominadores registrados (grupo, Participants): Part 2: Pegozafermin 27 mg QW: 20",
+        "Desfecho primário: Part 2: Number of Participants With at Least a 2-point Improvement in NAFLD Activity Score (NAS) With at Least a 1-point Improvement in Ballooning or Lobular Inflammation, and no Worsening of Fibrosis. Período: Day 141. Medida: COUNT_OF_PARTICIPANTS; unidade: Participants.",
+        "Descrição do desfecho: NAS was the sum of the scores of steatosis, inflammation, and ballooning. NAS score ranges from of 0 to 8, with higher scores indicating worse disease severity.\n\nWorsening of fibrosis was defined as progression of fibrosis ≥1 stage in NASH Clinical Research Network (CRN) fibrosis score.\n\nNASH CRN Fibrosis is staged on a 0-4 scale: 0 (none); 1 (perisinusoidal or periportal fibrosis); 2 (perisinusoidal and portal/periportal fibrosis); 3 (bridging fibrosis); 4 (cirrhosis).",
+        "População analisada: The Histology Biopsy Analysis Set included all enrolled participants who received at least 1 dose of study intervention and who had both baseline (screening or eligible historical) and post-baseline biopsies.",
+        "Grupo Part 2: Pegozafermin 27 mg QW: Participants were administered 27 mg of pegozafermin QW, via SC injection, starting on Day 1 through Day 134.",
+        "Desfecho primário: Part 2: Number of Participants With at Least a 2-point Improvement in NAFLD Activity Score (NAS) With at Least a 1-point Improvement in Ballooning or Lobular Inflammation, and no Worsening of Fibrosis; período: Day 141; medida: COUNT_OF_PARTICIPANTS; unidade: Participants. Part 2: Pegozafermin 27 mg QW: 12",
+        "Denominadores registrados (grupo, Participants): Part 2: Pegozafermin 27 mg QW: 19"
+      ]
+    }
+  ]
+}
