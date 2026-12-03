@@ -14,6 +14,8 @@ def slug(nome):
 texto = (raiz / "dados" / "data.js").read_text(encoding="utf-8")
 nomes = re.findall(r'^\s*nome: "([^"]+)"', texto, re.M) + re.findall(r'^P\("([^"]+)"', texto, re.M)
 
+import publicar_resultados
+publicar_resultados.gerar()
 import gerar_fichas
 fichas, comps = gerar_fichas.gerar(site)
 import gerar_api

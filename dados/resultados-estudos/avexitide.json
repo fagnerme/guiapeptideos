@@ -1,0 +1,22 @@
+{
+  "consultado_em": "2026-12-03T17:21:41.328972+00:00",
+  "estudos": [
+    {
+      "nct": "NCT04652479",
+      "titulo": "Avexitide Safety and Efficacy to Treat Acquired Hyperinsulinemic Hypoglycemia",
+      "atualizado_em": "2023-06-09",
+      "linhas": [
+        "Condições registradas: Acquired Hyperinsulinemic Hypoglycemia",
+        "Participantes inscritos: 25. Sexo: ALL; idade mínima: 18 Years; idade máxima: não informada.",
+        "Desfecho primário: Diurnal Level 2 Hypoglycemia Events (ADA, <54 mg/dL) as Measured by CGM in Patients With Severe Hyperinsulinemic Hypoglycemia (HH). Período: Run-in period (14 days), treatment period 1 (14 days), and treatment period 2 (14 days). Medida: MEAN; unidade: events per 14 days.",
+        "Descrição do desfecho: Level 2 hypoglycemia events (ADA, \\<54 mg/dL) as measured by CGM and defined as the number of events captured by CGM with glucose measures \\<54 mg/dL during diurnal hours (8am-10pm) within the run-in period and respective treatment period; for each period data were collected for 14 days, then divided by number of days, then normalized to duration of 14 days.",
+        "População analisada: Participants with no major protocol deviations who were allocated to treatment.",
+        "Grupo Avexitide 45 mg Twice Daily: Patients receive avexitide 45 mg twice daily for 14 days",
+        "Grupo Avexitide 90 mg Once Daily: Patients receive avexitide 90 mg once daily for 14 days",
+        "Desfecho primário: Diurnal Level 2 Hypoglycemia Events (ADA, <54 mg/dL) as Measured by CGM in Patients With Severe Hyperinsulinemic Hypoglycemia (HH); período: Run-in period (14 days), treatment period 1 (14 days), and treatment period 2 (14 days); medida: MEAN; unidade: events per 14 days. Run-in period: Avexitide 45 mg Twice Daily: 5.2; Avexitide 90 mg Once Daily: 5.2 | Treatment period: Avexitide 45 mg Twice Daily: 2.7; Avexitide 90 mg Once Daily: 2.1",
+        "Denominadores registrados (Run-in period, Participants): Avexitide 45 mg Twice Daily: 16; Avexitide 90 mg Once Daily: 16",
+        "Denominadores registrados (Treatment period, Participants): Avexitide 45 mg Twice Daily: 16; Avexitide 90 mg Once Daily: 16"
+      ]
+    }
+  ]
+}

@@ -46,6 +46,13 @@ Os sinais em `revisao.html` são avisos automáticos, não diagnósticos nem cla
 
 Após executar o build para atualizar o catálogo, use `python tools\revisar.py slug --por "Nome, registro profissional"` para registrar a ficha revisada e retirar seus sinais pendentes. `--status` mostra a fila; `--limpar-sinais` retira sinais sem registrar revisão. A seleção de todo o catálogo exige `--todos --confirmar-todos` e só deve ser usada se todas as fichas tiverem sido realmente revisadas. O script valida os identificadores contra o catálogo do último build, mas não verifica as credenciais do profissional.
 
+### Resultados automáticos sem IA
+O workflow organiza em `tools/novos/sugestoes-estudos.json` os resultados estruturados do ClinicalTrials.gov, em lotes de até 20 fichas por execução. Usa apenas os estudos selecionados pela coleta existente, prioriza fichas de metabolismo ainda não consultadas e depois alterna pelas consultas mais antigas. Uma cobertura inicial pode levar muitas semanas; nem todas as fichas têm estudos compatíveis.
+
+O build gera `dados/resultados-estudos/` e inclui os resultados nas fichas estáticas e dinâmicas, sem substituir seus textos educativos. Quando falta contexto mínimo de população, desfecho ou grupos, mostra apenas a referência ao estudo. As informações originais ficam em inglês, agrupadas por período e intervenção, e não estabelecem eficácia, segurança ou causalidade; não são revisão sistemática ou profissional. Um estudo pode comparar combinações, doses e grupos diferentes; confira o registro completo, inclusive análises e riscos, antes de interpretar valores. Um resultado ausente não significa ausência de estudos ou de efeitos. A coleta ou seu formato podem mudar e conter erros; falhas interrompem a etapa sem substituir a consulta anterior da ficha que falhou.
+
+Use `python tools\sugerir_estudos.py --listar` para listar fichas consultadas com resultados, `python tools\sugerir_estudos.py --mostrar semaglutida` para inspecionar os dados, ou `python tools\sugerir_estudos.py --so semaglutida` para atualizar uma ficha. Depois de uma coleta local, execute o build para atualizar a publicação. O robô não registra revisão profissional.
+
 ## Para fazer
 - Provisionar e publicar o Worker opcional em `worker/`, gerar as chaves VAPID e configurar a URL em `meus-protocolos.html`; ele ainda não foi implantado. Ver [instruções do Worker](worker/README.md).
 - Revisão por IA não faz parte da coleta automática; `tools/revisar_ia.py` não é executado pelo workflow.

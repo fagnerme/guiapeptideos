@@ -58,6 +58,122 @@ class Integracoes(unittest.TestCase):
     def tearDown(self):
         self.ctx.close()
 
+    def test_metabolismo_distingue_estudos_animais_de_beneficio_humano(self):
+        casos = [
+            ("mots-c", "MOTS-c", "camundongos", "não demonstra que administrar MOTS-c"),
+            ("slu-pp-332", "SLU-PP-332", "camundongos", "Não há demonstração de emagrecimento"),
+            ("5-amino-1mq", "5-amino-1MQ", "camundongos", "não demonstram emagrecimento"),
+            ("aicar-acadesina", "AICAR (acadesina)", "camundongos", "não demonstram benefício"),
+        ]
+        sem_js = self.navegador.new_context(java_script_enabled=False)
+        try:
+            estatica = sem_js.new_page()
+            for slug, nome, modelo, limite in casos:
+                with self.subTest(nome=nome):
+                    estatica.goto(self.base + f"fichas/{slug}.html")
+                    resumo_estatico = estatica.locator("#visao-geral").inner_text()
+                    self.assertIn(modelo, resumo_estatico)
+                    self.assertIn(limite, resumo_estatico)
+                    self.pg.goto(self.base + f"peptideo.html?p={slug}")
+                    resumo_dinamico = self.pg.locator("#visao-geral").inner_text()
+                    self.assertIn(modelo, resumo_dinamico)
+                    self.assertIn(limite, resumo_dinamico)
+                    self.assertIn("PubMed", self.pg.locator(".pagina-pep").inner_text())
+        finally:
+            sem_js.close()
+
+    def test_resultados_de_peso_informam_contexto_e_comparador(self):
+        casos = [
+            ("semaglutida", "14,9%", "2,4%", "sem diabetes"),
+            ("tirzepatida", "20,9%", "3,1%", "sem diabetes"),
+            ("retatrutida", "24,2%", "2,1%", "fase 2"),
+            ("tesamorelina", "15,2%", "5,0%", "gordura visceral"),
+            ("liraglutida", "8,0%", "2,6%", "sem diabetes"),
+            ("cagrilintida", "20,4%", "3,0%", "combinação"),
+            ("survodutida", "14,9%", "2,8%", "fase 2"),
+            ("mazdutida", "12,55%", "0,45%", "chineses"),
+        ]
+        sem_js = self.navegador.new_context(java_script_enabled=False)
+        try:
+            estatica = sem_js.new_page()
+            for slug, resultado, placebo, contexto in casos:
+                with self.subTest(slug=slug):
+                    estatica.goto(self.base + f"fichas/{slug}.html")
+                    resumo = estatica.locator("#visao-geral").inner_text()
+                    for trecho in (resultado, placebo, contexto, "placebo"):
+                        self.assertIn(trecho, resumo)
+                    self.pg.goto(self.base + f"peptideo.html?p={slug}")
+                    dinamico = self.pg.locator("#visao-geral").inner_text()
+                    for trecho in (resultado, placebo, contexto, "placebo"):
+                        self.assertIn(trecho, dinamico)
+        finally:
+            sem_js.close()
+
+    def test_aod_distingue_estudos_em_roedores_de_eficacia_humana(self):
+        sem_js = self.navegador.new_context(java_script_enabled=False)
+        try:
+            estatica = sem_js.new_page()
+            estatica.goto(self.base + "fichas/aod-9604.html")
+            self.pg.goto(self.base + "peptideo.html?p=aod-9604")
+            for pagina in (estatica, self.pg):
+                resumo = pagina.locator("#visao-geral").inner_text()
+                self.assertIn("roedores", resumo)
+                self.assertIn("não demonstram eficácia", resumo)
+        finally:
+            sem_js.close()
+
+    def test_mazdutida_situa_aprovacao_e_limita_alcance_geografico(self):
+        sem_js = self.navegador.new_context(java_script_enabled=False)
+        try:
+            estatica = sem_js.new_page()
+            estatica.goto(self.base + "fichas/mazdutida.html")
+            self.pg.goto(self.base + "peptideo.html?p=mazdutida")
+            for pagina in (estatica, self.pg):
+                texto = pagina.locator(".pagina-pep").inner_text()
+                self.assertIn("China", texto)
+                self.assertIn("não significa aprovação em outros países", texto)
+                self.assertNotIn("Sem apresentação aprovada", texto)
+                self.assertNotIn("Não aprovada nas principais agências", texto)
+        finally:
+            sem_js.close()
+
+    def test_resultados_estruturados_aparecem_com_contexto_nas_duas_fichas(self):
+        sem_js = self.navegador.new_context(java_script_enabled=False)
+        try:
+            estatica = sem_js.new_page()
+            estatica.goto(self.base + "fichas/semaglutida.html")
+            self.pg.goto(self.base + "peptideo.html?p=semaglutida")
+            self.pg.locator("#resultados-estudos summary").first.wait_for()
+            for pagina in (estatica, self.pg):
+                texto = pagina.locator(".pagina-pep").text_content()
+                for trecho in ("Resultados estruturados de estudos", "sem revisão profissional",
+                               "NCT03548935", "In-trial observation period", "On-treatment observation period",
+                               "População analisada", "Grupo Placebo"):
+                    self.assertIn(trecho, texto)
+                self.assertGreaterEqual(pagina.locator('a[href="https://clinicaltrials.gov/study/NCT03548935"]').count(), 1)
+        finally:
+            sem_js.close()
+
+    def test_resultados_indisponiveis_e_falha_sao_distinguidos(self):
+        self.pg.goto(self.base + "peptideo.html?p=mots-c")
+        self.pg.get_by_text("Nenhum resultado estruturado disponível", exact=False).wait_for()
+        self.ctx.route("**/dados/resultados-estudos/index.json", lambda rota: rota.fulfill(status=503, body="erro"))
+        self.pg.goto(self.base + "peptideo.html?p=mots-c")
+        self.pg.locator("#resultados-estudos").get_by_text("Não foi possível carregar", exact=False).wait_for()
+
+    def test_resultados_escapam_texto_da_fonte(self):
+        self.ctx.route("**/dados/resultados-estudos/index.json", lambda rota: rota.fulfill(json=["semaglutida"]))
+        self.ctx.route("**/dados/resultados-estudos/semaglutida.json", lambda rota: rota.fulfill(json={
+            "consultado_em": "2026-01-01",
+            "estudos": [{"nct": "NCT12345678", "titulo": "<img src=x onerror=alert(1)>",
+                         "atualizado_em": "2025-01-01", "linhas": ["<script>teste</script>"]}],
+        }))
+        self.pg.goto(self.base + "peptideo.html?p=semaglutida")
+        caixa = self.pg.locator("#resultados-estudos")
+        caixa.locator("summary").wait_for()
+        self.assertIn("<img src=x onerror=alert(1)>", caixa.text_content())
+        self.assertEqual(0, caixa.locator("img, script").count())
+
     def test_busca_duracao_por_marca_e_sem_dados(self):
         self.pg.goto(self.base + "duracao.html")
         self.pg.locator("#filtro-dur").fill("ozempic")

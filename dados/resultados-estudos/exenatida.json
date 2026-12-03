@@ -1,0 +1,45 @@
+{
+  "consultado_em": "2026-12-03T17:21:56.688687+00:00",
+  "estudos": [
+    {
+      "nct": "NCT00960661",
+      "titulo": "A Trial Comparing Two Therapies: Basal Insulin/Glargine, Exenatide and Metformin Therapy (BET) or Basal Insulin/Glargine, Bolus Insulin Lispro and Metformin Therapy (BBT) in Subjects With Type 2 Diabetes",
+      "atualizado_em": "2015-04-07",
+      "linhas": [
+        "Condições registradas: Type 2 Diabetes Mellitus",
+        "Participantes inscritos: 1036. Sexo: ALL; idade mínima: 18 Years; idade máxima: não informada.",
+        "Desfecho primário: Change in Glycosylated Hemoglobin (HbA1c) From Baseline to Week 30. Período: Baseline, 30 weeks. Medida: LEAST_SQUARES_MEAN; unidade: percent of hemoglobin.",
+        "Descrição do desfecho: Change in HbA1c from baseline following 30 weeks of therapy (i.e. HbA1c at week 30 minus HbA1c at baseline).",
+        "População analisada: Participants analyzed for this endpoint included the per protocol population, 247 and 263, respectively.",
+        "Grupo Exenatide (BET): Basal Insulin/Glargine, Exenatide and Metformin Therapy (BET)",
+        "Grupo Insulin Lispro (BBT): Basal Insulin/Glargine, Bolus Insulin Lispro and Metformin Therapy (BBT)",
+        "Desfecho primário: Change in Glycosylated Hemoglobin (HbA1c) From Baseline to Week 30; período: Baseline, 30 weeks; medida: LEAST_SQUARES_MEAN; unidade: percent of hemoglobin. Exenatide (BET): -1.13; Insulin Lispro (BBT): -1.10",
+        "Denominadores registrados (grupo, Participants): Exenatide (BET): 247; Insulin Lispro (BBT): 263"
+      ]
+    },
+    {
+      "nct": "NCT00359762",
+      "titulo": "Exenatide Versus Glimepiride in Patients With Type 2 Diabetes",
+      "atualizado_em": "2015-09-15",
+      "linhas": [
+        "Condições registradas: Type 2 Diabetes Mellitus",
+        "Participantes inscritos: 1029. Sexo: ALL; idade mínima: 18 Years; idade máxima: 85 Years.",
+        "Desfecho primário: Number of Patients With Treatment Failure. Período: Baseline to end of Period II (up to 4.5 years). Medida: NUMBER; unidade: number of patients.",
+        "Descrição do desfecho: Treatment failure is defined as one of the following:1. HbA1c exceeding 9% at any visit after the initial 3 months of treatment (i.e., earliest at Month 6), on the maximally tolerated dose of antidiabetic agents. 2. HbA1c exceeding 7% at 2 consecutive visits 3 months apart, after the initial 6 months of treatment (i.e., earliest at Month 9), on the maximally tolerated dose of antidiabetic agents.",
+        "População analisada: ITT Efficacy Population: Enrolled patients with a baseline and at least one post-baseline measurement of HbA1c in Study Period II (including only Study Period II); patients analyzed according to treatment as randomized.",
+        "Grupo Exen + Met: Exenatide 10 mcg twice daily subcutaneously injected (5 mcg exenatide per dose for first 4 weeks followed by 10 mcg exenatide per dose for the remainder of period II) and daily oral Metformin",
+        "Grupo Glim + Met: Glimepiride one 1 mg tablet daily with subsequent titration every 4 weeks to maximally-tolerated dose for the remainder of Period II and daily oral Metformin",
+        "Desfecho primário: Number of Patients With Treatment Failure; período: Baseline to end of Period II (up to 4.5 years); medida: NUMBER; unidade: number of patients. Number of patients with treatment failure: Exen + Met: 203; Glim + Met: 262 | Number of patients censored: Exen + Met: 287; Glim + Met: 225",
+        "Denominadores registrados (Number of patients with treatment failure, Participants): Exen + Met: 490; Glim + Met: 487",
+        "Denominadores registrados (Number of patients censored, Participants): Exen + Met: 490; Glim + Met: 487",
+        "Desfecho primário: Time to Treatment Failure. Período: Baseline to end of Period II (up to 4.5 years). Medida: MEDIAN; unidade: week.",
+        "Descrição do desfecho: Treatment failure is defined as one of the following:1. HbA1c exceeding 9% at any visit after the initial 3 months of treatment (i.e., earliest at Month 6), on the maximally tolerated dose of antidiabetic agents. 2. HbA1c exceeding 7% at 2 consecutive visits 3 months apart, after the initial 6 months of treatment (i.e., earliest at Month 9), on the maximally tolerated dose of antidiabetic agents.",
+        "População analisada: ITT Efficacy Population.",
+        "Grupo Exen + Met: Exenatide 10 mcg twice daily subcutaneously injected (5 mcg exenatide per dose for first 4 weeks followed by 10 mcg exenatide per dose for the remainder of period II) and daily oral Metformin",
+        "Grupo Glim + Met: Glimepiride one 1 mg tablet daily with subsequent titration every 4 weeks to maximally-tolerated dose for the remainder of Period II and daily oral Metformin",
+        "Desfecho primário: Time to Treatment Failure; período: Baseline to end of Period II (up to 4.5 years); medida: MEDIAN; unidade: week. Exen + Met: 180.0; Glim + Met: 142.1",
+        "Denominadores registrados (grupo, Participants): Exen + Met: 490; Glim + Met: 487"
+      ]
+    }
+  ]
+}

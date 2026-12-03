@@ -38,7 +38,7 @@ jobs:
       - name: Validar versão do cache publicado
         run: python tools/versao_cache.py
       - name: Validar registro de revisões
-        run: python -m unittest tools.test_revisar
+        run: python -m unittest tools.test_revisar tools.test_sugerir_estudos
       - name: Validar transparência das fichas estáticas
         run: python -m unittest tools.test_gerar_fichas
       - name: Abrir páginas no navegador (erros de JS, título, "Item não encontrado", rolagem lateral)

@@ -13,7 +13,7 @@ const FARMACO = {
   retatrutida: { h: 144, txt: "Cerca de 6 dias (dados de estudos)", arm: "Sem apresentação aprovada." },
   cagrilintida: { h: 168, txt: "Cerca de 1 semana (dados de estudos)", arm: "Sem apresentação aprovada." },
   survodutida: { h: 120, txt: "Cerca de 5 dias (dados de estudos)", arm: "Sem apresentação aprovada." },
-  mazdutida: { h: null, txt: "Sem dado confiável de meia-vida; estudada com aplicação semanal", arm: "Sem apresentação aprovada." },
+  mazdutida: { h: null, txt: "Sem dado confiável de meia-vida; estudada com aplicação semanal", arm: "Aprovação anunciada na China; consulte a bula e a disponibilidade local." },
   pramlintida: { h: 0.8, txt: "Cerca de 48 minutos", arm: GELADEIRA },
   setmelanotida: { h: 11, txt: "Cerca de 11 horas", arm: "Conforme a bula (refrigerado antes da abertura)." },
   dasiglucagona: { h: 0.5, txt: "Cerca de 30 minutos", arm: "Conforme a bula (aceita temperatura ambiente por tempo limitado)." },

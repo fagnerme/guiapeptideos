@@ -1,0 +1,26 @@
+{
+  "consultado_em": "2026-12-03T17:21:52.599501+00:00",
+  "estudos": [
+    {
+      "nct": "NCT06230523",
+      "titulo": "A Study of LY3841136 Compared With Placebo in Adult Participants With Obesity or Overweight",
+      "atualizado_em": "2026-06-24",
+      "linhas": [
+        "Condições registradas: Obesity; Overweight",
+        "Participantes inscritos: 263. Sexo: ALL; idade mínima: 18 Years; idade máxima: 75 Years.",
+        "Desfecho primário: Percent Change From Baseline in Body Weight at Week 48. Período: Baseline, Week 48. Medida: LEAST_SQUARES_MEAN; unidade: percent change.",
+        "Descrição do desfecho: Least squares (LS) means were calculated using a mixed-model repeated measures (MMRM) model for post-baseline measures: Variable = Treatment + Time + Sex + Baseline BMI Category + Baseline + Time\\*Sex +Time\\*Baseline BMI Category + Treatment\\*Time + Time\\*Baseline. Variance-Covariance structure (Percent Change from Baseline) = Unstructured.",
+        "População analisada: All randomized participants who had evaluable data for this specific outcome.",
+        "Grupo Placebo: Participants received SC injections of eloralintide-matching placebo administered QW for 48 weeks.",
+        "Grupo 1 mg Eloralintide: Participants received eloralintide 1 mg SC QW for 48 weeks.",
+        "Grupo 3 mg Eloralintide: Participants received eloralintide 3 mg SC QW for 48 weeks.",
+        "Grupo 6 mg Eloralintide: Participants received eloralintide 6 mg SC QW for 48 weeks.",
+        "Grupo 9 mg Eloralintide: Participants received eloralintide 9 mg SC QW for 48 weeks.",
+        "Grupo 6/9 mg Eloralintide: Participants received eloralintide 6 mg SC QW for 20 weeks, followed by eloralintide 9 mg SC QW for 28 weeks, for a total treatment duration of 48 weeks.",
+        "Grupo 3/6/9 mg Eloralintide: Participants received eloralintide 3 mg SC QW for 4 weeks, followed by eloralintide 6 mg SC QW for 4 weeks, followed by eloralintide 9 mg SC QW for 40 weeks, for a total treatment duration of 48 weeks.",
+        "Desfecho primário: Percent Change From Baseline in Body Weight at Week 48; período: Baseline, Week 48; medida: LEAST_SQUARES_MEAN; unidade: percent change. Placebo: -0.4; 1 mg Eloralintide: -9.4; 3 mg Eloralintide: -12.4; 6 mg Eloralintide: -17.6; 9 mg Eloralintide: -20.1; 6/9 mg Eloralintide: -19.9; 3/6/9 mg Eloralintide: -16.5",
+        "Denominadores registrados (grupo, Participants): Placebo: 53; 1 mg Eloralintide: 28; 3 mg Eloralintide: 24; 6 mg Eloralintide: 28; 9 mg Eloralintide: 54; 6/9 mg Eloralintide: 24; 3/6/9 mg Eloralintide: 52"
+      ]
+    }
+  ]
+}

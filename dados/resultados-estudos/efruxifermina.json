@@ -1,0 +1,22 @@
+{
+  "consultado_em": "2026-12-03T17:21:52.013882+00:00",
+  "estudos": [
+    {
+      "nct": "NCT04767529",
+      "titulo": "A Study of Efruxifermin in Non-Cirrhotic Subjects With Histologically Confirmed Nonalcoholic Steatohepatitis (NASH)",
+      "atualizado_em": "2025-06-18",
+      "linhas": [
+        "Condições registradas: NASH - Nonalcoholic Steatohepatitis",
+        "Participantes inscritos: 128. Sexo: ALL; idade mínima: 18 Years; idade máxima: 75 Years.",
+        "Desfecho primário: Effect of Efruxifermin (EFX) vs Placebo on Fibrosis Regression in Participants With Metabolic Dysfunction-associated Steatohepatitis (MASH)-Associated Stage 2 or 3 Fibrosis (F2 or F3). Período: 24 Weeks. Medida: COUNT_OF_PARTICIPANTS; unidade: Participants.",
+        "Descrição do desfecho: Proportions of subjects in EFX vs placebo groups with improvement in liver fibrosis, defined as ≥ 1 stage NASH Clinical Research Network \\[CRN\\] fibrosis score (score ranges from 0 to 4, increasing with fibrosis severity), and no worsening of steatohepatitis (no increase in NASH Activity Score \\[NAS\\], which ranges from 0 to 8 and is the sum of scores of steatosis, lobular inflammation, and hepatocyte ballooning), at Week 24",
+        "População analisada: Week 24 Liver Biopsy Analysis Set",
+        "Grupo Placebo: double-blind, once-weekly subcutaneous injection",
+        "Grupo Efruxifermin 28 mg: double-blind, once-weekly subcutaneous injection",
+        "Grupo Efruxifermin 50 mg: double-blind, once-weekly subcutaneous injection",
+        "Desfecho primário: Effect of Efruxifermin (EFX) vs Placebo on Fibrosis Regression in Participants With Metabolic Dysfunction-associated Steatohepatitis (MASH)-Associated Stage 2 or 3 Fibrosis (F2 or F3); período: 24 Weeks; medida: COUNT_OF_PARTICIPANTS; unidade: Participants. Placebo: 8; Efruxifermin 28 mg: 15; Efruxifermin 50 mg: 14",
+        "Denominadores registrados (grupo, Participants): Placebo: 41; Efruxifermin 28 mg: 38; Efruxifermin 50 mg: 34"
+      ]
+    }
+  ]
+}

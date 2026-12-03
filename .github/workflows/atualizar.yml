@@ -63,6 +63,9 @@ jobs:
       - name: Estudos clínicos (doses, via, duração e esquema, traduzidos para português)
         if: steps.guarda.outputs.pular != 'true'
         run: python tools/coletar_estudos.py
+      - name: Organizar resultados estruturados dos estudos
+        if: steps.guarda.outputs.pular != 'true'
+        run: python tools/sugerir_estudos.py --limite 20
       - name: Medicamentos e nomes comerciais (ChEMBL e Anvisa)
         if: steps.guarda.outputs.pular != 'true'
         run: python tools/coletar_medicamentos.py

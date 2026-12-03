@@ -1,0 +1,62 @@
+{
+  "consultado_em": "2026-12-03T17:21:37.980253+00:00",
+  "estudos": [
+    {
+      "nct": "NCT03914326",
+      "titulo": "A Heart Disease Study of Semaglutide in Patients With Type 2 Diabetes",
+      "atualizado_em": "2025-12-11",
+      "linhas": [
+        "Condições registradas: Diabetes Mellitus, Type 2",
+        "Participantes inscritos: 9651. Sexo: ALL; idade mínima: 50 Years; idade máxima: não informada.",
+        "Desfecho primário: Number of Participants From Randomization to First Occurrence of a Major Adverse Cardiovascular Event (MACE), a Composite Endpoint Consisting of: Cardiovascular (CV) Death/Non-fatal Myocardial Infarction/Non-fatal Stroke. Período: From randomisation (week 0) up to week 265. Medida: COUNT_OF_PARTICIPANTS; unidade: Participants.",
+        "Descrição do desfecho: Number of participants with first occurrence of EAC (event adjudication committee) confirmed major adverse cardiovascular event (MACE), a composite end-point. i.e., from time of randomization to first occurrence of cardiovascular (CV) death, non-fatal myocardial infarction and non-fatal stroke combined data during in-trial period were reported. In-trial observation period was defined as the period from date of randomization to the first of (both inclusive): date of follow-up visit, date when participant withdrew consent, date of last contact with participant (for participant lost to follow-up), and date of death.",
+        "População analisada: FAS included all unique randomized participants who were grouped according to the treatment assigned at randomization.",
+        "Grupo Oral Semaglutide: Participants were to receive once daily semaglutide tablets with a dose escalation every 4 weeks in doses 3 mg (week 0 to week 4), 7 mg (week 4 to week 8) until maintenance dose of 14 mg was reached and maintained till the end of treatment visit (up to week 260).",
+        "Grupo Placebo: Participants were to receive once daily placebo matching oral semaglutide until end of the treatment visit (up to week 260).",
+        "Desfecho primário: Number of Participants From Randomization to First Occurrence of a Major Adverse Cardiovascular Event (MACE), a Composite Endpoint Consisting of: Cardiovascular (CV) Death/Non-fatal Myocardial Infarction/Non-fatal Stroke; período: From randomisation (week 0) up to week 265; medida: COUNT_OF_PARTICIPANTS; unidade: Participants. Oral Semaglutide: 579; Placebo: 668",
+        "Denominadores registrados (grupo, Participants): Oral Semaglutide: 4825; Placebo: 4825"
+      ]
+    },
+    {
+      "nct": "NCT03689374",
+      "titulo": "A Research Study to Compare Semaglutide to Insulin Aspart, When Taken Together With Metformin and Insulin Glargine, in People With Type 2 Diabetes",
+      "atualizado_em": "2022-11-14",
+      "linhas": [
+        "Condições registradas: Diabetes Mellitus, Type 2",
+        "Participantes inscritos: 2274. Sexo: ALL; idade mínima: 18 Years; idade máxima: não informada.",
+        "Desfecho primário: Change From Baseline in Glycated Haemoglobin (HbA1c). Período: Baseline (week 0), week 52. Medida: MEAN; unidade: Percentage of HbA1c.",
+        "Descrição do desfecho: Change from baseline in HbA1c at week 52 is presented. Data is reported for 'on-treatment' observation period: from the date of first dose of trial product (week 0) to the last date on trial product with a visit window of +7 days (week 52).",
+        "População analisada: Full analysis set included all randomized participants. Overall Number of Participants Analyzed = participants with available data for this outcome measure.",
+        "Grupo Semaglutide: Participants received metformin, IGlar U100 and semaglutide for 52 weeks in treatment period. Metformin dose was maintained at same level and frequency as optimized in run-in period unless safety concern related to background medication arose; IGlar U100 dose was adjusted in run-in period, increases in IGlar U100 dose was based on mean of 3 prebreakfast self-measured plasma glucose (SMPG) values obtained on day of visit/telephone contact and 2 days before contact and dose reduction of IGlar U100 was considered in accordance with approved local label to reduce risk of hypoglycaemia. Participants self-administered s.c. injection of semaglutide at an initiation dose of 0.25 mg once weekly, after 4 weeks dose was increased to 0.5 mg, and 1 mg after at least 4 weeks to further improve glycaemic control, at investigator's discretion. Dose reduction from 1 to 0.5 mg was allowed in case of safety concern/unacceptable intolerability. Participants were followed up for 5 weeks (week 57) for safety.",
+        "Grupo Insulin Aspart: Participants received metformin, IGlar U100 and insulin aspart for 52 weeks in treatment period. Metformin dose was maintained at same level and frequency as optimized in run-in period unless safety concern related to background medication arose; IGlar U100 dose was adjusted in run-in period, increases in IGlar U100 dose was based on mean of 3 prebreakfast SMPG values obtained on day of visit/telephone contact and 2 days before contact and dose reduction of IGlar U100 was considered in accordance with approved local label to reduce risk of hypoglycaemia. Participants self-administered s.c. injection of insulin aspart at an initiation dose of 4 units three times daily, dose adjustments were considered twice weekly based on pre-prandial and bedtime SMPG from the preceding 3 days and the individualized goal according to investigator's discretion. Participants were followed up for 5 weeks (week 57) for safety.",
+        "Desfecho primário: Change From Baseline in Glycated Haemoglobin (HbA1c); período: Baseline (week 0), week 52; medida: MEAN; unidade: Percentage of HbA1c. Semaglutide: -1.5; Insulin Aspart: -1.2",
+        "Denominadores registrados (grupo, Participants): Semaglutide: 795; Insulin Aspart: 783"
+      ]
+    },
+    {
+      "nct": "NCT03548935",
+      "titulo": "STEP 1: Research Study Investigating How Well Semaglutide Works in People Suffering From Overweight or Obesity",
+      "atualizado_em": "2021-11-19",
+      "linhas": [
+        "Condições registradas: Metabolism and Nutrition Disorder; Overweight or Obesity",
+        "Participantes inscritos: 1961. Sexo: ALL; idade mínima: 18 Years; idade máxima: não informada.",
+        "Desfecho primário: Change in Body Weight (%). Período: Baseline (week 0) to week 68. Medida: MEAN; unidade: Percentage point.",
+        "Descrição do desfecho: Change in body weight from baseline (week 0) to week 68 is presented. The endpoint was evaluated based on the data from both in-trial and on-treatment observation periods. In-trial observation period: the uninterrupted time interval from date of randomization (week 0) to date of last contact with trial site (week 75). On-treatment observation period: includes all time intervals in which participants are considered to be on treatment from the first (week 0) to last trial product administration (week 68), including 2 weeks of follow-up. It excludes any period of temporary treatment interruption. Temporary treatment interruption is defined as more than 2 consecutive missed doses (off-treatment period).",
+        "População analisada: Overall number of participants analyzed = full analysis set (FAS) which comprised all randomized participants. Number Analyzed = number of participants with available data.",
+        "Grupo Semaglutide 2.4 mg: Participants were to receive once-weekly subcutaneous (s.c) injection of 0.25 mg Semaglutide administered using a PDS290 pre-filled pen-injector with a 3 mL cartridge containing Semaglutide 1.0 mg/mL or 3.0 mg/mL and followed a fixed-dose escalation regimen, with dose increases every 4 weeks (to doses of 0.5, 1.0, 1.7 and 2.4 mg/week), aiming at reaching the maintenance dose of 2.4 mg after 16 weeks. Treatment was continued on the maintenance dose of 2.4 mg Semaglutide once weekly for an additional 52 weeks until week 68. The treatment was an adjunct to a reduced-calorie diet and increased physical activity.",
+        "Grupo Placebo: Participants were to receive once-weekly subcutaneous (s.c) injection of 0.25 mg Semaglutide placebo administered using a PDS290 pre-filled pen-injector with a 3 mL cartridge containing Semaglutide placebo 1.0 mg/mL or 3.0 mg/mL and followed a fixed-dose escalation regimen, with dose increases every 4 weeks (to doses of 0.5, 1.0, 1.7 and 2.4 mg/week), aiming at reaching the maintenance dose of 2.4 mg Semaglutide placebo after 16 weeks. Treatment was continued on the maintenance dose of 2.4 mg once weekly for an additional 52 weeks until week 68. The treatment was an adjunct to a reduced-calorie diet and increased physical activity.",
+        "Desfecho primário: Change in Body Weight (%); período: Baseline (week 0) to week 68; medida: MEAN; unidade: Percentage point. In-trial observation period: Semaglutide 2.4 mg: -15.6; Placebo: -2.8 | On-treatment observation period: Semaglutide 2.4 mg: -16.9; Placebo: -3.1",
+        "Denominadores registrados (In-trial observation period, Participants): Semaglutide 2.4 mg: 1212; Placebo: 577",
+        "Denominadores registrados (On-treatment observation period, Participants): Semaglutide 2.4 mg: 1059; Placebo: 499",
+        "Desfecho primário: Participants Who Achieve 5 or More Percent Body Weight Reduction (Yes/no). Período: After week 68. Medida: COUNT_OF_PARTICIPANTS; unidade: Participants.",
+        "Descrição do desfecho: Number of participants who achieved weight loss more than or equal to 5% (yes/no) at week 68 are presented. The endpoint was evaluated based on the data from both in-trial and on-treatment observation periods. In-trial observation period: the uninterrupted time interval from start of randomization (week 0) to last trial-related subject-site contact (week 75). On-treatment observation period: includes all time intervals in which participants are considered to be on treatment from the first (week 0) to last trial product administration (week 68), including 2 weeks of follow-up. It excludes any period of temporary treatment interruption.",
+        "População analisada: Overall number of participants analyzed = full analysis set (FAS) which comprised all randomized participants. Number Analyzed = number of participants with available data.",
+        "Grupo Semaglutide 2.4 mg: Participants were to receive once-weekly subcutaneous (s.c) injection of 0.25 mg Semaglutide administered using a PDS290 pre-filled pen-injector with a 3 mL cartridge containing Semaglutide 1.0 mg/mL or 3.0 mg/mL and followed a fixed-dose escalation regimen, with dose increases every 4 weeks (to doses of 0.5, 1.0, 1.7 and 2.4 mg/week), aiming at reaching the maintenance dose of 2.4 mg after 16 weeks. Treatment was continued on the maintenance dose of 2.4 mg Semaglutide once weekly for an additional 52 weeks until week 68. The treatment was an adjunct to a reduced-calorie diet and increased physical activity.",
+        "Grupo Placebo: Participants were to receive once-weekly subcutaneous (s.c) injection of 0.25 mg Semaglutide placebo administered using a PDS290 pre-filled pen-injector with a 3 mL cartridge containing Semaglutide placebo 1.0 mg/mL or 3.0 mg/mL and followed a fixed-dose escalation regimen, with dose increases every 4 weeks (to doses of 0.5, 1.0, 1.7 and 2.4 mg/week), aiming at reaching the maintenance dose of 2.4 mg Semaglutide placebo after 16 weeks. Treatment was continued on the maintenance dose of 2.4 mg once weekly for an additional 52 weeks until week 68. The treatment was an adjunct to a reduced-calorie diet and increased physical activity.",
+        "Desfecho primário: Participants Who Achieve 5 or More Percent Body Weight Reduction (Yes/no); período: After week 68; medida: COUNT_OF_PARTICIPANTS; unidade: Participants. In-trial observation period / Yes: Semaglutide 2.4 mg: 1047; Placebo: 182 | In-trial observation period / No: Semaglutide 2.4 mg: 165; Placebo: 395 | On-treatment observation period / Yes: Semaglutide 2.4 mg: 978; Placebo: 165 | On-treatment observation period / No: Semaglutide 2.4 mg: 81; Placebo: 334",
+        "Denominadores registrados (In-trial observation period, Participants): Semaglutide 2.4 mg: 1212; Placebo: 577",
+        "Denominadores registrados (On-treatment observation period, Participants): Semaglutide 2.4 mg: 1059; Placebo: 499"
+      ]
+    }
+  ]
+}

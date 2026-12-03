@@ -1,0 +1,56 @@
+{
+  "consultado_em": "2026-12-03T17:21:50.905418+00:00",
+  "estudos": [
+    {
+      "nct": "NCT04255433",
+      "titulo": "A Study of Tirzepatide (LY3298176) Compared With Dulaglutide on Major Cardiovascular Events in Participants With Type 2 Diabetes",
+      "atualizado_em": "2026-07-08",
+      "linhas": [
+        "Condições registradas: Type 2 Diabetes Mellitus",
+        "Participantes inscritos: 13299. Sexo: ALL; idade mínima: 40 Years; idade máxima: não informada.",
+        "Desfecho primário: Number of Participants From Randomization to First Occurrence of Death From MACE-3 [Composite Endpoint of Major Adverse Cardiovascular Events Death From Cardiovascular Causes, Myocardial Infarction (MI) or Stroke]. Período: From randomization (week 0) up to week 259. Medida: NUMBER; unidade: participants.",
+        "Descrição do desfecho: Number of participants with first occurrence of Clinical Endpoint Committee (CEC), a composite endpoint i.e., from time of randomization to first occurrence of cardiovascular (CV) death, myocardial infarction and stroke combined data was reported. Time to event was defined as the number of days from the date of randomization to the first occurrence of any of these events during the study follow-up period. Participants without an event were censored at their last known contact or end of follow-up.",
+        "População analisada: Modified Intention-to-treat (mITT) Population included all randomized participants who were grouped according to the treatment assigned at randomization.",
+        "Grupo Tirzepatide (MTD): Participants received a starting dose of 2.5 mg tirzepatide administered as SC injection QW and escalated by 2.5 mg every 4 weeks to a maximum of 15 mg QW or MTD tolerated by the participant (5 mg QW or 10 mg QW) for up to 5 years.",
+        "Grupo 1.5 mg Dulaglutide: Participants received 1.5 mg dulaglutide administered as SC injection QW for up to 5 years.",
+        "Desfecho primário: Number of Participants From Randomization to First Occurrence of Death From MACE-3 [Composite Endpoint of Major Adverse Cardiovascular Events Death From Cardiovascular Causes, Myocardial Infarction (MI) or Stroke]; período: From randomization (week 0) up to week 259; medida: NUMBER; unidade: participants. Tirzepatide (MTD): 801; 1.5 mg Dulaglutide: 862",
+        "Denominadores registrados (grupo, Participants): Tirzepatide (MTD): 6586; 1.5 mg Dulaglutide: 6579"
+      ]
+    },
+    {
+      "nct": "NCT03495102",
+      "titulo": "A Study of the Efficacy and Safety of Dulaglutide (LY2189265) in Participants With Type 2 Diabetes",
+      "atualizado_em": "2020-06-12",
+      "linhas": [
+        "Condições registradas: Diabetes Mellitus, Type 2",
+        "Participantes inscritos: 1842. Sexo: ALL; idade mínima: 18 Years; idade máxima: não informada.",
+        "Desfecho primário: Change in Hemoglobin A1c (HbA1c) From Baseline. Período: Baseline, Week 36. Medida: LEAST_SQUARES_MEAN; unidade: Percentage of HbA1c.",
+        "Descrição do desfecho: HbA1c is measured to identify average plasma glucose concentration over prolonged periods of time. The Least Squares (LS) mean was estimated from a mixed-effects model with repeated measures (MMRM) that included the independent variables:Baseline + Pooled Country + Treatment + Time + Treatment\\*Time (Type III sum of squares).",
+        "População analisada: All participants who received at least one dose of study drug and had a baseline and at least 1 post-baseline HbA1c value, excluding data post treatment discontinuation and/or initiation of new antihyperglycemic medications.",
+        "Grupo Dulaglutide 1.5 mg: Dulaglutide 1.5 mg administered subcutaneously (SC) once a week.",
+        "Grupo Dulaglutide 3 mg: Dulaglutide 3 mg administered SC once a week.",
+        "Grupo Dulaglutide 4.5 mg: Dulaglutide 4.5 mg administered SC once a week.",
+        "Desfecho primário: Change in Hemoglobin A1c (HbA1c) From Baseline; período: Baseline, Week 36; medida: LEAST_SQUARES_MEAN; unidade: Percentage of HbA1c. Dulaglutide 1.5 mg: -1.53; Dulaglutide 3 mg: -1.71; Dulaglutide 4.5 mg: -1.87",
+        "Denominadores registrados (grupo, Participants): Dulaglutide 1.5 mg: 523; Dulaglutide 3 mg: 521; Dulaglutide 4.5 mg: 526"
+      ]
+    },
+    {
+      "nct": "NCT02648204",
+      "titulo": "Efficacy and Safety of Semaglutide Versus Dulaglutide as add-on to Metformin in Subjects With Type 2 Diabetes.",
+      "atualizado_em": "2019-10-15",
+      "linhas": [
+        "Condições registradas: Diabetes; Diabetes Mellitus, Type 2",
+        "Participantes inscritos: 1201. Sexo: ALL; idade mínima: 18 Years; idade máxima: não informada.",
+        "Desfecho primário: Change in HbA1c. Período: Week 0, week 40. Medida: LEAST_SQUARES_MEAN; unidade: percentage of HbA1c.",
+        "Descrição do desfecho: Results are based on HbA1c data from on-treatment without rescue medication observation period. The 'on-treatment' observation period was the period where the subject was considered to be exposed to trial product. The 'on-treatment without rescue medication' observation period was a subset of the 'on-treatment' observation period, where subjects did not receive any non-investigational antidiabetic medication (rescue medication). This period includes the observations recorded at, or after the date of first dose of trial product and not after the first occurrence of the following: the end-date of the 'on-treatment' observation period or initiation of rescue medication. The post-baseline responses are analysed using a mixed model for repeated measurements with treatment and country as fixed factors and baseline value as covariate, all nested within visit.",
+        "População analisada: Analysis was based on FAS.",
+        "Grupo Semaglutide 0.5 mg: Subjects received s.c. injections of semaglutide OW for treatment duration of 40 weeks. Subjects received semaglutide 0.25 mg for 4 weeks (weeks 1 to 4) followed by 0.5 mg for 36 weeks (weeks 5 to 40).",
+        "Grupo Semaglutide 1.0 mg: Subjects received s.c. injections of semaglutide OW for treatment duration of 40 weeks. Subjects received semaglutide 0.25 mg for 4 weeks (weeks 1 to 4) followed by 0.5 mg for another 4 weeks (weeks 5 to 8) and then semaglutide 1.0 mg for remaining 32 weeks (weeks 9-40). Subjects were followed for 5 weeks after completion of treatment period.",
+        "Grupo Dulaglutide 0.75 mg: Subjects received s.c. injections of dulaglutide 0.75 mg OW for treatment duration of 40 weeks. Subjects were followed for 5 weeks after completion of treatment period.",
+        "Grupo Dulaglutide 1.5 mg: Subjects received s.c. injections of dulaglutide 1.5 mg OW for treatment duration of 40 weeks. Subjects were followed for 5 weeks after completion of treatment period.",
+        "Desfecho primário: Change in HbA1c; período: Week 0, week 40; medida: LEAST_SQUARES_MEAN; unidade: percentage of HbA1c. Semaglutide 0.5 mg: -1.51; Semaglutide 1.0 mg: -1.78; Dulaglutide 0.75 mg: -1.11; Dulaglutide 1.5 mg: -1.37",
+        "Denominadores registrados (grupo, Participants): Semaglutide 0.5 mg: 301; Semaglutide 1.0 mg: 300; Dulaglutide 0.75 mg: 299; Dulaglutide 1.5 mg: 299"
+      ]
+    }
+  ]
+}

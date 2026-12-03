@@ -271,6 +271,34 @@ async function carregarEstudosDose(p) {
     montarMenuFicha();
   } catch (erro) { statusFonteFicha("estudos-dose", "Estudos clínicos", true, erro); }
 }
+async function carregarResultadosEstudos(p) {
+  const caixa = document.getElementById("resultados-estudos");
+  if (!caixa) return;
+  const titulo = "Resultados estruturados de estudos";
+  try {
+    const indice = await getJson("dados/resultados-estudos/index.json");
+    if (!Array.isArray(indice)) throw new Error("Índice de resultados inválido");
+    const s = slug(p.nome);
+    const aviso = "Dados organizados automaticamente, sem IA e sem revisão profissional. São estudos selecionados, não uma revisão completa; resultados não comprovam segurança nem efeito individual. Grupos podem receber combinações. Confirme análises e riscos na fonte. Textos do registro estão em inglês.";
+    if (!indice.includes(s)) {
+      caixa.innerHTML = `<section class="boas"><h2>${esc(titulo)}</h2><p>${esc(aviso)}</p><p>Nenhum resultado estruturado disponível para esta ficha; isso não significa ausência de estudos.</p></section>`;
+    } else {
+      const dados = await getJson(`dados/resultados-estudos/${s}.json`);
+      if (!dados || typeof dados.consultado_em !== "string" || !Array.isArray(dados.estudos) ||
+          dados.estudos.some(e => !/^NCT\d{8}$/.test(e.nct) || !Array.isArray(e.linhas) || e.linhas.some(x => typeof x !== "string"))) {
+        throw new Error("Resultados estruturados inválidos");
+      }
+      caixa.innerHTML = `<section class="boas"><h2>${esc(titulo)}</h2><p>${esc(aviso)}</p>
+        <p><small>Consulta registrada em: ${esc(dados.consultado_em)}.</small></p>
+        ${dados.estudos.map(e => `<details><summary>${esc(e.nct)} — ${esc(e.titulo)}</summary>
+          <p><a href="https://clinicaltrials.gov/study/${esc(e.nct)}" target="_blank" rel="noopener">Ver registro original: ${esc(e.nct)}</a> · atualização do registro: ${esc(e.atualizado_em || "não informada")}</p>
+          ${e.linhas.map(linha => `<p>${esc(linha)}</p>`).join("")}</details>`).join("")}</section>`;
+    }
+    decorarBlocos();
+    recolherBlocos();
+    montarMenuFicha();
+  } catch (erro) { statusFonteFicha("resultados-estudos", titulo, true, erro); }
+}
 async function carregarBula(p) {
   const s = slug(p.nome);
   try {
@@ -468,6 +496,7 @@ if (!p) {
       ${capitulo(3, "O que a ciência encontrou", "Funciona? Qual a força das provas?")}
       ${secao("Benefícios observados nos estudos", p.beneficios, "", "beneficios")}
       <div id="resumo-auto"></div>
+      <div id="resultados-estudos"></div>
       ${secao("Nível de evidência", p.evidencia, "tecnico", "evidencia")}
       <div class="ad-slot" data-slot="conteudo"></div>
       ${capitulo(4, "Como é usado", "Em que vias, doses e por quanto tempo nos estudos e nas bulas?")}
@@ -507,6 +536,7 @@ if (!p) {
   } catch { /* armazenamento indisponível */ }
   montarMenuFicha();
   carregarEstudosDose(p);
+  carregarResultadosEstudos(p);
   carregarBula(p);
   carregarAlvos(p);
   carregarEstudos(alvo.querySelector(".estudos-box"));

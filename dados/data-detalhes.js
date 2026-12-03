@@ -32,7 +32,7 @@ const DETALHES = {
     oque: "Análogo do GLP-1 com cerca de 97% de semelhança com o hormônio humano, de ação mais longa que o natural.",
     age: ["Ativa o receptor de GLP-1, estimulando a insulina quando a glicose está alta.", "Reduz o apetite por ação no hipotálamo.", "Retarda o esvaziamento gástrico."],
     hist: "Da Novo Nordisk; aprovada para diabetes tipo 2 em 2010 (Victoza) e para obesidade em 2014 (Saxenda). Foi uma das precursoras da semaglutida.",
-    estudos: "O estudo LEADER mostrou redução de eventos cardiovasculares em diabetes tipo 2; os estudos SCALE mostraram perda de peso moderada.",
+    estudos: "No SCALE, pessoas sem diabetes tipo 2 e com obesidade ou excesso de peso com condições associadas perderam em média 8,0% do peso em 56 semanas, contra 2,6% com placebo; ambos os grupos receberam orientação de estilo de vida. O LEADER avaliou eventos cardiovasculares em outra população, com diabetes tipo 2.",
     evitar: "Histórico de carcinoma medular de tireoide ou NEM2, pancreatite, gestação. Náuseas são frequentes no início."
   },
   insulina: {
@@ -51,7 +51,7 @@ const DETALHES = {
   },
   tesamorelina: {
     oque: "Análogo sintético do GHRH (hormônio liberador do hormônio do crescimento), com 44 aminoácidos.",
-    age: ["Estimula a hipófise a liberar o próprio GH do corpo.", "O GH aumenta o IGF-1, que contribui para reduzir a gordura visceral.", "Mantém o ritmo natural de liberação do GH."],
+    age: ["Estimula a hipófise a liberar o próprio GH do corpo.", "Aumenta os níveis de GH e IGF-1; em pessoas com HIV e lipodistrofia, o tratamento reduziu a gordura visceral em estudos clínicos."],
     hist: "Aprovada pela FDA em 2010 (Egrifta) para reduzir o excesso de gordura abdominal em pessoas com HIV e lipodistrofia.",
     estudos: "Dois ensaios de fase 3 mostraram redução da gordura visceral em pessoas vivendo com HIV; o benefício some ao interromper o uso.",
     evitar: "Câncer ativo, gestação e disfunção hipofisária. Pode piorar a tolerância à glicose."
@@ -59,30 +59,30 @@ const DETALHES = {
   retatrutida: {
     oque: "Peptídeo experimental que ativa três receptores ao mesmo tempo: GLP-1, GIP e glucagon (agonista triplo).",
     age: ["Os componentes GLP-1 e GIP reduzem o apetite e melhoram a glicemia.", "O receptor de glucagon pode aumentar o gasto de energia e reduzir a gordura no fígado."],
-    hist: "Desenvolvida pela Eli Lilly e ainda em fase 3 (programa TRIUMPH); não está aprovada.",
-    estudos: "Resultados de fase 2 mostraram perda de peso muito expressiva, publicados em revista de alto impacto; os dados de fase 3 ainda estão sendo concluídos.",
+    hist: "Desenvolvida pela Eli Lilly e investigada em estudos de fase 3 (programa TRIUMPH); não está aprovada.",
+    estudos: "Um estudo de fase 2 mostrou perda de peso. O fabricante também divulgou resultados de fase 3; consulte as publicações completas para avaliar eficácia e segurança.",
     evitar: "Não é aprovada: o uso fora de ensaios clínicos não tem segurança estabelecida. Efeitos gastrintestinais foram frequentes nos estudos."
   },
   cagrilintida: {
     oque: "Análogo de longa duração da amilina, hormônio que acompanha a insulina e ajuda a controlar a saciedade.",
     age: ["Ativa receptores de amilina e calcitonina no cérebro.", "Aumenta a saciedade e retarda o esvaziamento gástrico.", "Costuma ser estudada em combinação com semaglutida (CagriSema)."],
     hist: "Da Novo Nordisk, em fase 3 para obesidade (programa REDEFINE).",
-    estudos: "Estudos de fase 2 mostraram perda de peso, com maior efeito quando associada à semaglutida.",
+    estudos: "No REDEFINE 1, a combinação com semaglutida levou a uma perda média de 20,4% do peso em 68 semanas, contra 3,0% com placebo, em adultos sem diabetes; o resultado não representa cagrilintida isolada.",
     evitar: "Ainda não aprovada. Náuseas foram o efeito adverso mais comum."
   },
   survodutida: {
     oque: "Agonista duplo dos receptores de glucagon e GLP-1, estudado para obesidade e doença hepática gordurosa (MASH).",
-    age: ["O componente GLP-1 reduz o apetite.", "O glucagon aumenta o gasto de energia e a queima de gordura no fígado."],
+    age: ["A ativação do receptor de GLP-1 está ligada à redução do apetite.", "A ativação do receptor de glucagon é estudada por seus possíveis efeitos sobre gasto energético e metabolismo hepático."],
     hist: "Desenvolvida pela Boehringer Ingelheim; em fase 3 (programa SYNCHRONIZE).",
-    estudos: "Fase 2 mostrou perda de peso e redução de gordura no fígado.",
+    estudos: "Em fase 2 para controle de peso, a redução média chegou a 14,9% em 46 semanas, contra 2,8% com placebo. O fabricante divulgou resultados de fase 3, cuja publicação completa deve ser avaliada.",
     evitar: "Não aprovada. Náuseas e vômitos foram frequentes."
   },
   mazdutida: {
     oque: "Agonista duplo de GLP-1 e glucagon desenvolvido na China para obesidade e diabetes tipo 2.",
-    age: ["Reduz o apetite via GLP-1.", "Aumenta o gasto de energia via glucagon."],
-    hist: "Desenvolvida pela Innovent em parceria com a Lilly; em fase 3 na China.",
-    estudos: "Estudos de fase 2 e 3 iniciais mostraram perda de peso e melhora metabólica.",
-    evitar: "Não aprovada nas principais agências. Efeitos gastrintestinais são esperados."
+    age: ["A ativação do receptor de GLP-1 está ligada ao controle do apetite.", "O receptor de glucagon é estudado por possíveis efeitos sobre o metabolismo; a contribuição de cada via é investigada."],
+    hist: "Desenvolvida pela Innovent em parceria com a Lilly. A fabricante anunciou aprovação na China para controle crônico de peso em 2025; a situação varia por país.",
+    estudos: "No GLORY-1, em adultos chineses com excesso de peso ou obesidade, a redução média de peso em 32 semanas foi de 10,09% a 12,55%, conforme o grupo, contra aumento de 0,45% com placebo.",
+    evitar: "Efeitos gastrintestinais são comuns. O uso depende da indicação, da bula e da situação regulatória local."
   },
   pramlintida: {
     oque: "Análogo sintético da amilina, usado junto com insulina às refeições.",

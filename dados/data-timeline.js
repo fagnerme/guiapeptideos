@@ -28,7 +28,7 @@ const TIMELINE = {
   "Kisspeptina-10": [[2003, "Papel da kisspeptina na puberdade humana descrito (muta\u00e7\u00f5es em KISS1R)"]],
   "Cagrilintida": [[2021, "Resultados de fase 2 para obesidade publicados."]],
   "Survodutida": [[2023, "Resultados de fase 2 para obesidade e doen\u00e7a hep\u00e1tica publicados."]],
-  "Mazdutida": [[2023, "Resultados de fase 2 para obesidade em adultos chineses publicados."]],
+  "Mazdutida": [[2023, "Resultados de fase 2 para obesidade em adultos chineses publicados."], [2025, "Fabricante anunciou aprovação na China para controle crônico de peso."]],
   "Orforglipron": [[2023, "Resultados de fase 2 para obesidade publicados."]],
   "Testosterona": [[1935, "Testosterona isolada e caracterizada por grupos de pesquisa na Alemanha e nos Pa\u00edses Baixos."]],
   "Estradiol": [[1935, "Estradiol isolado e caracterizado em estudos sobre horm\u00f4nios ovarianos."]],

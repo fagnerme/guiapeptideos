@@ -1,0 +1,24 @@
+{
+  "consultado_em": "2026-12-03T17:21:53.548286+00:00",
+  "estudos": [
+    {
+      "nct": "NCT02383810",
+      "titulo": "Dose Finding Study in Colorectal Cancer Patients Receiving 5-FU-based Chemotherapy to Assess the Efficacy of Elsiglutide in the Prevention of Chemotherapy Induced Diarrhea (CID)",
+      "atualizado_em": "2024-03-01",
+      "linhas": [
+        "Condições registradas: Drug and/or Toxin-induced Diarrhea",
+        "Participantes inscritos: 498. Sexo: ALL; idade mínima: 18 Years; idade máxima: não informada.",
+        "Desfecho primário: Proportion of Patients Experiencing a Maximum Grade ≥ 2 Diarrhea During the First Cycle of Chemotherapy in the Target Population. Período: 15 days. Medida: NUMBER; unidade: percentage of patients.",
+        "Descrição do desfecho: The endpoint of primary interest for efficacy was the proportion of patients within the Target population experiencing a maximum Grade ≥ 2 diarrhea in Cycle 1 (as assessed by the Investigator). For patient 8031362 who withdrew consent after 11 day in Cycle 1, Investigator assessments for the individual diarrhea events were missing. The data were imputed as Grade 0 for the primary endpoint, in line with the patient's eDiary data.\n\nAdditional population is not included in primary endpoint evaluation.",
+        "População analisada: FAS Target population, not including additional population",
+        "Grupo Elsiglutide 10 mg - Target Population: Elsiglutide 10 mg once daily as s.c. injection for 4 consecutive days in patients receiving 5-FU based chemotherapy\n\nElsiglutide",
+        "Grupo Elsiglutide 20 mg - Target Population: Elsiglutide 20 mg once daily as s.c. injection for 4 consecutive days in patients receiving F-FU based chemotherapy\n\nElsiglutide",
+        "Grupo Elsiglutide 40 mg - Target Population: Elsiglutide 40 mg once daily as s.c. injection for 4 consecutive days in patients receiving 5-FU based chemotherapy\n\nElsiglutide",
+        "Grupo Placebo - Target Population: Placebo once daily as s.c. injection for 4 consecutive days in patients receiving 5-FU based chemotherapy\n\nPlacebo",
+        "Desfecho primário: Proportion of Patients Experiencing a Maximum Grade ≥ 2 Diarrhea During the First Cycle of Chemotherapy in the Target Population; período: 15 days; medida: NUMBER; unidade: percentage of patients. With maximum Grade ≥ 2 diarrhea: Elsiglutide 10 mg - Target Population: 2.5; Elsiglutide 20 mg - Target Population: 5.0; Elsiglutide 40 mg - Target Population: 5.8; Placebo - Target Population: 9.8 | With maximum Grade < 2 diarrhea: Elsiglutide 10 mg - Target Population: 97.5; Elsiglutide 20 mg - Target Population: 95.0; Elsiglutide 40 mg - Target Population: 94.2; Placebo - Target Population: 90.2",
+        "Denominadores registrados (With maximum Grade ≥ 2 diarrhea, Participants): Elsiglutide 10 mg - Target Population: 120; Elsiglutide 20 mg - Target Population: 121; Elsiglutide 40 mg - Target Population: 120; Placebo - Target Population: 123",
+        "Denominadores registrados (With maximum Grade < 2 diarrhea, Participants): Elsiglutide 10 mg - Target Population: 120; Elsiglutide 20 mg - Target Population: 121; Elsiglutide 40 mg - Target Population: 120; Placebo - Target Population: 123"
+      ]
+    }
+  ]
+}

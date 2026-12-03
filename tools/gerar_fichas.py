@@ -82,6 +82,27 @@ def html_dados_embutidos(slug_item, dados):
     conteudo = json.dumps({"slug": slug_item, "item": dados}, ensure_ascii=False, separators=(",", ":")).replace("<", "\\u003c")
     return f'<script type="application/json" id="dados-live-ficha">{conteudo}</script>\n'
 
+
+def html_resultados_estudos(dados):
+    inicio = ('<section class="boas"><h2>Resultados estruturados de estudos</h2>'
+              '<p>Dados organizados automaticamente, sem IA e sem revisão profissional. '
+              'São estudos selecionados, não uma revisão completa; resultados não comprovam segurança nem efeito individual. '
+              'Grupos podem receber combinações. Confirme análises e riscos na fonte. Textos do registro estão em inglês.</p>')
+    if not dados:
+        return inicio + '<p>Nenhum resultado estruturado disponível para esta ficha; isso não significa ausência de estudos.</p></section>'
+    partes = [inicio, f'<p><small>Consulta registrada em: {e(dados["consultado_em"])}.</small></p>']
+    for estudo in dados["estudos"]:
+        nct = estudo["nct"]
+        if not re.fullmatch(r"NCT\d{8}", nct):
+            raise ValueError(f"Identificador de estudo inválido: {nct}")
+        partes.append(f'<details><summary>{e(nct)} — {e(estudo["titulo"])}</summary>'
+                      f'<p><a href="https://clinicaltrials.gov/study/{nct}" target="_blank" rel="noopener">Ver registro original: {e(nct)}</a>'
+                      f' · atualização do registro: {e(estudo["atualizado_em"] or "não informada")}</p>')
+        partes.extend(f'<p>{e(linha)}</p>' for linha in estudo["linhas"])
+        partes.append('</details>')
+    return "".join(partes) + "</section>"
+
+
 def html_duracao_forma(forma):
     dado = forma.get("farmacocinetica")
     if not isinstance(dado, dict) or not dado.get("texto"):
@@ -393,6 +414,11 @@ def gerar(site):
     arquivo_live = raiz / "dados" / "live-data.json"
     live = json.loads(arquivo_live.read_text(encoding="utf-8")) if arquivo_live.exists() else {}
     dados_live = live.get("itens", {})
+    pasta_resultados = raiz / "dados" / "resultados-estudos"
+    indice_resultados = json.loads((pasta_resultados / "index.json").read_text(encoding="utf-8"))
+    if not isinstance(indice_resultados, list):
+        raise ValueError("Índice de resultados estruturados inválido")
+    slugs_resultados = set(indice_resultados)
     modelo = (raiz / "peptideo.html").read_text(encoding="utf-8")
     resto = modelo[modelo.index('<header id="topo">'):]
     resto = re.sub(r'\n?<!--seo-->.*?<!--/seo-->', "", resto, flags=re.S)
@@ -435,6 +461,9 @@ def gerar(site):
                 blocos.append(f"<section class=\"boas\"><h2>{t}</h2><p>{e(p.get(k))}</p></section>")
             if t == "Benefícios observados nos estudos":
                 blocos.append(html_resumo_auto(atualizado, termo_busca))
+                arq_resultado = pasta_resultados / f"{s}.json"
+                resultado = json.loads(arq_resultado.read_text(encoding="utf-8")) if s in slugs_resultados else None
+                blocos.append(html_resultados_estudos(resultado))
             elif t == "Riscos":
                 blocos.append(html_riscos_auto(atualizado, termo_busca))
         corpo = "".join(blocos)
