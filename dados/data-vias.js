@@ -4,7 +4,7 @@ const VIAS_EST = { h: "Testada em humanos", a: "Só em animais", v: "Só in vitr
 const VIAS = {
   semaglutida: [["sc","h"],["oral","h"]], tirzepatida: [["sc","h"]], ocitocina: [["iv","h"],["im","h"],["nasal","h"]],
   "bpc-157": [["oral","a"],["sc","a"],["top","a"]], "tb-500-timosina-beta-4": [["sc","a"],["top","a"],["vit","a"]],
-  "hormonio-do-crescimento-somatropina": [["sc","h"]], "ipamorelina-cjc-1295": [["sc","h"],["iv","h"]], liraglutida: [["sc","h"]],
+  "hormonio-do-crescimento-somatropina": [["sc","h"]], "ipamorelina": [["iv","h"]], "cjc-1295-com-dac": [["sc","h"]], liraglutida: [["sc","h"]],
   insulina: [["sc","h"],["iv","h"],["inal","h"]], teriparatida: [["sc","h"]], "ghk-cu": [["top","h"],["sc","a"]],
   "melanotan-ii": [["sc","h"]], tesamorelina: [["sc","h"]], retatrutida: [["sc","h"]], cagrilintida: [["sc","h"]],
   survodutida: [["sc","h"]], mazdutida: [["sc","h"]], pramlintida: [["sc","h"]], setmelanotida: [["sc","h"]],

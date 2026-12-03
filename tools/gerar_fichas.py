@@ -82,6 +82,10 @@ def html_dados_embutidos(slug_item, dados):
     conteudo = json.dumps({"slug": slug_item, "item": dados}, ensure_ascii=False, separators=(",", ":")).replace("<", "\\u003c")
     return f'<script type="application/json" id="dados-live-ficha">{conteudo}</script>\n'
 
+def html_sinais_embutidos(slug_item, sinais):
+    conteudo = json.dumps({"slug": slug_item, "sinais": sinais}, ensure_ascii=False, separators=(",", ":")).replace("<", "\\u003c")
+    return f'<script type="application/json" id="sinais-ficha">{conteudo}</script>\n'
+
 
 def html_resultados_estudos(dados):
     inicio = ('<section class="boas"><h2>Resultados estruturados de estudos</h2>'
@@ -194,7 +198,30 @@ def html_regulatorio_forma(forma):
             '<small>Os resultados são específicos às fontes e aos nomes consultados. Um produto localizado não confirma todas as apresentações, vias ou indicações. '
             'O status do princípio ativo não é automaticamente atribuído à forma; ausência de resultado não prova ausência de autorização em outros países ou sob outros nomes.</small></details>')
 
-def html_formas_relacionadas(p, slugs_estaticos):
+def html_formas_relacionadas(p, slugs_estaticos, itens_por_slug=None):
+    def quadro(principal):
+        formas = principal.get("_formas") or []
+        if not formas:
+            return ""
+        linhas = []
+        for forma in formas:
+            slug_filho = forma.get("slug")
+            if slug_filho and slug_filho in slugs_estaticos:
+                href = f"fichas/{slug_filho}.html"
+            elif slug_filho:
+                href = f"peptideo.html?p={slug_filho}"
+            else:
+                href = f'fichas/{slug(principal["nome"])}.html#forma-{slug(forma.get("id") or forma.get("nome") or "")}'
+            farmaco = forma.get("farmacocinetica") or {}
+            explicacao = forma.get("explicacao") or "Dados específicos sobre esta forma ainda não estão disponíveis."
+            duracao = farmaco.get("texto") or "Sem dado confiável específico para esta forma."
+            linhas.append(f'<tr><th scope="row"><a href="{e(href)}">{e(forma.get("nome"))}</a></th>'
+                          f'<td>{e(explicacao)}</td><td>{e(duracao)}</td></tr>')
+        return ('<div class="tabela-rolavel"><table class="comparacao"><caption>Diferenças entre formas</caption>'
+                '<thead><tr><th scope="col">Forma</th><th scope="col">Características</th>'
+                f'<th scope="col">Duração / meia-vida</th></tr></thead><tbody>{"".join(linhas)}</tbody></table></div>'
+                '<p><small>Dados ausentes não significam que as formas sejam equivalentes. A duração pode depender da apresentação e da via.</small></p>')
+
     def linha(forma, slug_principal):
         identificador = "forma-" + slug(forma.get("id") or forma.get("nome") or "")
         slug_filho = forma.get("slug")
@@ -223,13 +250,14 @@ def html_formas_relacionadas(p, slugs_estaticos):
         itens = "".join(linha(f, slug(p["nome"])) for f in p["_formas"])
         return ('<section class="boas formas-relacionadas" id="formas-relacionadas"><h2>Formas relacionadas do mesmo princípio ativo</h2>'
                 '<p>As formas abaixo permanecem identificadas separadamente porque podem diferir em composição, via e apresentação.</p>'
-                f'<ul>{itens}</ul><p><small>Dados de molécula, vias, marcas, alertas e ano vêm do ChEMBL. Duração/meia-vida e situação regulatória são distinguidas por forma e ativo-base; a autorização do ativo-base não comprova a apresentação. Confira a bula do produto e os registros do órgão responsável.</small></p></section>')
+                f'{quadro(p)}<ul>{itens}</ul><p><small>Dados de molécula, vias, marcas, alertas e ano vêm do ChEMBL. Duração/meia-vida e situação regulatória são distinguidas por forma e ativo-base; a autorização do ativo-base não comprova a apresentação. Confira a bula do produto e os registros do órgão responsável.</small></p></section>')
     if p.get("_forma") and p.get("_grupoAtivo"):
         forma = p["_forma"]
         principal = p["_grupoAtivo"]
         item = linha(forma, principal)
+        principal_item = (itens_por_slug or {}).get(principal, {})
         return (f'<section class="boas formas-relacionadas" id="forma-{e(slug(forma.get("id") or forma.get("nome") or ""))}"><h2>Forma relacionada</h2>'
-                f'<ul>{item}</ul><p><a href="fichas/{e(principal)}.html#forma-{e(slug(forma.get("id") or forma.get("nome") or ""))}">Ver todas as formas de {e(p.get("_grupoNome") or principal)}</a></p></section>')
+                f'{quadro(principal_item)}<ul>{item}</ul><p><a href="fichas/{e(principal)}.html#forma-{e(slug(forma.get("id") or forma.get("nome") or ""))}">Ver todas as formas de {e(p.get("_grupoNome") or principal)}</a></p></section>')
     return ""
 
 def html_contexto_ativo(p, principal):
@@ -247,6 +275,31 @@ def html_contexto_ativo(p, principal):
             f'<p>As informações abaixo são da ficha de {e(nome)}, não uma avaliação específica de {e(nome_forma)}. '
             'Indicação, riscos e duração podem depender da apresentação; confira a bula desta forma.</p>'
             f'<dl>{itens}</dl><p><a href="fichas/{e(slug(principal["nome"]))}.html">Ver ficha e fontes de {e(nome)} →</a></p></section>')
+
+def html_relacionados(p, itens_por_slug):
+    relacionados = p.get("_relacionados") or []
+    if not relacionados:
+        return ""
+    if any(s not in itens_por_slug for s in relacionados):
+        raise ValueError(f'Ficha relacionada não encontrada para {p["nome"]}')
+    grupo = [p] + [itens_por_slug[s] for s in relacionados]
+    if all(item.get("_diferencaRelacionada") for item in grupo):
+        linhas = []
+        for item in grupo:
+            nome = e(item["nome"])
+            if item is not p:
+                nome = f'<a href="fichas/{e(slug(item["nome"]))}.html">{nome}</a>'
+            linhas.append(f'<tr><th scope="row">{nome}</th><td>{e(item["_diferencaRelacionada"])}</td></tr>')
+        links = ('<div class="tabela-rolavel"><table class="comparacao"><caption>Diferenças principais</caption>'
+                 '<thead><tr><th scope="col">Ficha</th><th scope="col">Como se distingue</th></tr></thead>'
+                 f'<tbody>{"".join(linhas)}</tbody></table></div>')
+    else:
+        links = "<ul>" + "".join(f'<li><a href="fichas/{e(s)}.html">{e(itens_por_slug[s]["nome"])}</a></li>' for s in relacionados) + "</ul>"
+    aviso = ('<p><small>Os nomes das formas podem se sobrepor nas fontes; a coleta automática está suspensa até permitir identificação específica.</small></p>') if p.get("_coletaAmbigua") else ""
+    fonte = (f'<p><small><a href="{e(p["_fonteOficial"])}" target="_blank" rel="noopener">Avaliação da FDA de 2024</a>.</small></p>') if p.get("_fonteOficial") else ""
+    return ('<section class="boas"><h2>Fichas relacionadas</h2>'
+            '<p>Confira a identidade de cada substância ou forma; estudos, duração e situação regulatória não são automaticamente intercambiáveis.</p>'
+            f'{links}{aviso}{fonte}</section>')
 
 def html_visao_geral(p):
     forma = p.get("_forma")
@@ -414,6 +467,13 @@ def gerar(site):
     arquivo_live = raiz / "dados" / "live-data.json"
     live = json.loads(arquivo_live.read_text(encoding="utf-8")) if arquivo_live.exists() else {}
     dados_live = live.get("itens", {})
+    arquivo_sinais = (raiz / "dados" / "revisao-pendente.js").read_text(encoding="utf-8")
+    trecho_sinais = re.search(r"const REVISAO_PENDENTE\s*=\s*(\{.*\})\s*;\s*$", arquivo_sinais, re.S)
+    if not trecho_sinais:
+        raise ValueError("Dados de revisão pendente em formato inválido")
+    sinais = json.loads(trecho_sinais.group(1))
+    if not isinstance(sinais, dict):
+        raise ValueError("Dados de revisão pendente devem ser um objeto")
     pasta_resultados = raiz / "dados" / "resultados-estudos"
     indice_resultados = json.loads((pasta_resultados / "index.json").read_text(encoding="utf-8"))
     if not isinstance(indice_resultados, list):
@@ -455,20 +515,21 @@ def gerar(site):
         secs = [("O que faz", "oQueFaz"), ("Mecanismo de ação", "mecanismo"), ("Benefícios observados nos estudos", "beneficios"),
                 ("Nível de evidência", "evidencia"), ("Riscos", "riscos"), ("Protocolo / contexto de uso", "protocolo")]
         blocos = []
-        atualizado = dados_live.get(s)
+        atualizado = None if p.get("_desambiguacao") or p.get("_coletaAmbigua") else dados_live.get(s)
         for t, k in secs:
             if p.get(k):
                 blocos.append(f"<section class=\"boas\"><h2>{t}</h2><p>{e(p.get(k))}</p></section>")
             if t == "Benefícios observados nos estudos":
                 blocos.append(html_resumo_auto(atualizado, termo_busca))
                 arq_resultado = pasta_resultados / f"{s}.json"
-                resultado = json.loads(arq_resultado.read_text(encoding="utf-8")) if s in slugs_resultados else None
+                resultado = json.loads(arq_resultado.read_text(encoding="utf-8")) if s in slugs_resultados and not p.get("_coletaAmbigua") else None
                 blocos.append(html_resultados_estudos(resultado))
             elif t == "Riscos":
                 blocos.append(html_riscos_auto(atualizado, termo_busca))
         corpo = "".join(blocos)
-        fontes = "".join(f"<li>{e(x)}</li>" for x in p.get("fontes", []) or [])
-        formas = html_formas_relacionadas(p, slugs_estaticos)
+        fontes = "".join(f'<li><a href="{e(x)}">{e(x)}</a></li>' if x.startswith(("https://doi.org/", "https://clinicaltrials.gov/study/"))
+                         else f"<li>{e(x)}</li>" for x in p.get("fontes", []) or [])
+        formas = html_formas_relacionadas(p, slugs_estaticos, itens_por_slug)
         ant = ordenados[i - 1] if i else None
         prox = ordenados[i + 1] if i + 1 < len(ordenados) else None
         nav = "".join([f'<a href="fichas/{slug(ant["nome"])}.html">← {e(ant.get("_nomeExibicao") or ant["nome"])}</a>' if ant else "<span></span>",
@@ -479,10 +540,16 @@ def gerar(site):
                     f'<p><b>{"Registro histórico (ChEMBL)" if p.get("_forma") else "Status do catálogo"}:</b> {e(registro_historico_forma(p) if p.get("_forma") else p.get("status"))}</p>'
                     + (f'<p><b>Nomes comerciais:</b> {e(", ".join(marcas))}</p>' if marcas else "")
                     + html_visao_geral(p)
-                    + f'{html_status_auto(atualizado, termo_busca) if not p.get("_forma") else ""}{formas}{html_contexto_ativo(p, itens_por_slug.get(p.get("_grupoAtivo")))}{corpo}'
+                    + f'{html_status_auto(atualizado, termo_busca) if not p.get("_forma") else ""}{formas}{html_contexto_ativo(p, itens_por_slug.get(p.get("_grupoAtivo")))}{html_relacionados(p, itens_por_slug)}{corpo}'
                     f'<section class="boas"><h2>Fontes</h2><ul>{fontes}</ul></section>'
                     f'<p><small>Conteúdo educativo, não é orientação médica. Veja a <a href="sobre.html">metodologia e a política editorial</a>.</small></p>'
                     f'</article><p class="prox-ant">{nav}</p></div>')
+        if p.get("_desambiguacao"):
+            estatico = (f'<div id="conteudo"><article class="pagina-pep"><h1>Ipamorelina e CJC-1295</h1>'
+                        '<p>Este endereço antigo reunia substâncias diferentes. Escolha a ficha correspondente; '
+                        'o nome CJC-1295 pode designar formas com ou sem DAC.</p>'
+                        f'{html_relacionados(p, itens_por_slug)}</article></div>')
+            ld[0].pop("about", None)
         cab = (f'<!DOCTYPE html>\n<html lang="pt-BR">\n<head>\n<meta charset="UTF-8">\n<meta name="viewport" content="width=device-width, initial-scale=1">\n<meta http-equiv="Content-Security-Policy" content="object-src &#39;none&#39;; base-uri &#39;self&#39;; form-action &#39;self&#39;">\n<base href="../">\n'
                f'<title>{e(titulo)}</title>\n<meta name="description" content="{e(desc)}">\n'
                '<link rel="manifest" href="manifest.webmanifest">\n<meta name="theme-color" content="#1f3a5f">\n'
@@ -494,9 +561,10 @@ def gerar(site):
                + "".join(f'<script type="application/ld+json" data-seo="1">{json.dumps(o, ensure_ascii=False).replace("<", "\\u003c")}</script>\n' for o in ld) + "</head>\n")
         corpo_pag = resto.replace('<div id="conteudo"></div>', estatico, 1)
         corpo_pag = corpo_pag.replace("<body>", "", 1)
+        corpo_pag = corpo_pag.replace('<script defer src="dados/revisao-pendente.js"></script>\n', "")
         if not p.get("_forma") and not p.get("_formas"):
             corpo_pag = corpo_pag.replace('<script defer src="dados/aprovacoes-formas.js"></script>\n', "")
-        pag = cab + "<body>\n" + html_dados_embutidos(s, atualizado) + corpo_pag
+        pag = cab + "<body>\n" + html_dados_embutidos(s, atualizado) + html_sinais_embutidos(s, sinais.get(s, [])) + corpo_pag
         (raiz / "fichas" / f"{s}.html").write_text(aplicar_csp(pag), encoding="utf-8")
     print(f"{len(ordenados)} fichas estaticas geradas")
     comps = gerar_comparacoes(site, ordenados, familias)
@@ -552,6 +620,31 @@ def gerar_comparacoes(site, itens, familias):
                 pag = re.sub(r'<script(?: defer)? src="(?:js/)?peptideo\.js"></script>', '', pag)
                 (raiz / arq).write_text(aplicar_csp(cab + "<body>\n" + pag), encoding="utf-8")
                 feitos.append(arq)
+    legado = "ipamorelina-cjc-1295"
+    alternativas = ("ipamorelina", "cjc-1295-com-dac", "cjc-1295-sem-dac")
+    por_slug = {slug(p["nome"]): p for p in itens}
+    for outro in ("anamorelina", "hormonio-do-crescimento-somatropina", "macimorelina",
+                  "mecasermina-igf-1-recombinante", "pegvisomanto", "tesamorelina"):
+        if outro not in por_slug or not all(s in por_slug for s in alternativas):
+            raise ValueError(f"Fichas necessárias à comparação antiga não encontradas: {outro}")
+        a, b = sorted((legado, outro))
+        nome = por_slug[outro]["nome"]
+        opcoes = "".join(
+            f'<li><a href="comparar.html?a={outro}&amp;b={s}">{e(por_slug[s]["nome"])} e {e(nome)}</a></li>'
+            for s in alternativas
+        )
+        corpo = (f'<div id="conteudo"><article class="pagina-pep"><h1>Comparação com {e(nome)}</h1>'
+                 '<p>Esta comparação antiga usava um nome que reunia substâncias distintas. Escolha a ficha correta:</p>'
+                 f'<ul>{opcoes}</ul><p><a href="fichas/{legado}.html">Entenda a separação das fichas</a></p>'
+                 '</article></div>')
+        cab = ('<!DOCTYPE html>\n<html lang="pt-BR"><head><meta charset="UTF-8">'
+               '<meta name="viewport" content="width=device-width, initial-scale=1">'
+               '<meta name="robots" content="noindex,follow"><base href="../">'
+               f'<title>Comparação com {e(nome)} | {NOME_SITE}</title>'
+               '<link rel="stylesheet" href="style.css"></head>')
+        pag = resto.replace('<div id="conteudo"></div>', corpo, 1).replace("<body>", "", 1)
+        pag = re.sub(r'<script(?: defer)? src="(?:js/)?peptideo\.js"></script>', '', pag)
+        (raiz / "comparar" / f"{a}-vs-{b}.html").write_text(aplicar_csp(cab + "<body>\n" + pag), encoding="utf-8")
     print(f"{len(feitos)} paginas de comparacao geradas")
     return feitos
 

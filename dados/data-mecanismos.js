@@ -8,7 +8,7 @@ const MECANISMOS = [
     peptideos: ["Cagrilintida", "Pramlintida", "Petrelintida", "Eloralintida"] },
   { id: "gh", nome: "Eixo do hormônio do crescimento (GHRH / grelina / GH / IGF-1)", alvo: "Hipófise, receptor de grelina, receptores de IGF-1",
     desc: "Estimulam a liberação do hormônio do crescimento, repõem o GH ou ativam o IGF-1. Muitos constam na lista antidoping da WADA.",
-    peptideos: ["Sermorelina", "Tesamorelina", "Ipamorelina / CJC-1295", "GHRP-6", "GHRP-2 (pralmorelina)", "Hexarelina", "Hormônio do crescimento (somatropina)", "IGF-1 LR3", "MGF / PEG-MGF", "AOD-9604", "Macimorelina", "Anamorelina", "Capromorelina", "Alexamorelina", "Ibutamoren (MK-677; não peptideo, secretagogo oral)", "Fragmento 176-191 do hormônio do crescimento (HGH Frag)", "IGF-1 DES(1-3)", "Mecasermina (IGF-1 recombinante)", "Pegvisomanto", "Grelina"] },
+    peptideos: ["Sermorelina", "Tesamorelina", "Ipamorelina", "CJC-1295 com DAC", "CJC-1295 sem DAC", "GHRP-6", "GHRP-2 (pralmorelina)", "Hexarelina", "Hormônio do crescimento (somatropina)", "IGF-1 LR3", "MGF / PEG-MGF", "AOD-9604", "Macimorelina", "Anamorelina", "Capromorelina", "Alexamorelina", "Ibutamoren (MK-677; não peptideo, secretagogo oral)", "Fragmento 176-191 do hormônio do crescimento (HGH Frag)", "IGF-1 DES(1-3)", "Mecasermina (IGF-1 recombinante)", "Pegvisomanto", "Grelina"] },
   { id: "melanocortina", nome: "Melanocortina", alvo: "Receptores MC1R–MC5R (pigmentação, apetite, função sexual)",
     desc: "Atuam em receptores de melanocortina, envolvidos em pigmentação da pele, apetite e desejo sexual.",
     peptideos: ["Melanotan II", "Setmelanotida", "Bremelanotida (PT-141)", "KPV", "Afamelanotida", "Melanotan I"] },

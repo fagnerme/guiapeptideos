@@ -63,12 +63,52 @@ const PEPTIDES = [
   {
     nome: "Ipamorelina / CJC-1295",
     categoria: "Secretagogos de GH",
-    status: "Não aprovados para uso clínico; proibidos no esporte",
-    mecanismo: "Estimulam liberação de GH (agonista de grelina / análogo de GHRH).",
-    evidencia: "Baixa a moderada — estudos pequenos de fase 1/2.",
-    riscos: "Retenção hídrica, aumento de glicemia, cefaleia; qualidade do produto incerta.",
-    protocolo: "Sem protocolo clínico aprovado. Este guia não fornece doses.",
-    fontes: ["Estudos de fase 1/2 publicados"]
+    _desambiguacao: true,
+    _relacionados: ["ipamorelina", "cjc-1295-com-dac", "cjc-1295-sem-dac"],
+    status: "Endereço antigo: consulte as fichas individuais.",
+    mecanismo: "Ipamorelina e CJC-1295 são substâncias distintas.",
+    evidencia: "As evidências devem ser avaliadas separadamente.",
+    riscos: "A segurança de uma substância ou combinação não pode ser inferida da outra.",
+    protocolo: "Este guia não fornece doses.",
+    fontes: []
+  },
+  {
+    nome: "Ipamorelina",
+    categoria: "Secretagogos de GH",
+    status: "Investigacional; consulte os registros oficiais de cada país.",
+    mecanismo: "Agonista do receptor de grelina GHS-R1a, estimula a liberação de GH pela hipófise. Não é um análogo de GHRH.",
+    evidencia: "Estudos humanos limitados; em fase 2 para recuperação intestinal após cirurgia, o desfecho principal não diferiu significativamente do placebo.",
+    riscos: "Segurança e efeitos de longo prazo são incertos. Produtos sem garantia de composição ou esterilidade podem apresentar riscos adicionais.",
+    protocolo: "Não há protocolo validado para ganho muscular ou antienvelhecimento. Este guia não fornece doses.",
+    fontes: ["Ipamorelin randomized postoperative ileus trial PMID 25331030", "FDA Pharmacy Compounding Advisory Committee ipamorelin 2024"],
+    _fonteOficial: "https://www.fda.gov/media/182088/download",
+    _relacionados: ["cjc-1295-com-dac", "cjc-1295-sem-dac"]
+  },
+  {
+    nome: "CJC-1295 com DAC",
+    categoria: "Secretagogos de GH",
+    status: "Investigacional; consulte os registros oficiais de cada país.",
+    mecanismo: "Análogo de GHRH que estimula a liberação de GH. A modificação DAC promove ligação à albumina e prolonga sua permanência na circulação.",
+    evidencia: "Estudos pequenos e de curta duração em adultos saudáveis mediram GH e IGF-1; não demonstraram benefício clínico de longo prazo.",
+    riscos: "A segurança de longo prazo é incerta. A FDA descreve preocupações de segurança e dados clínicos limitados; produtos sem garantia de composição ou esterilidade podem apresentar riscos adicionais.",
+    protocolo: "Não há protocolo validado para ganho muscular ou antienvelhecimento. Este guia não fornece doses.",
+    fontes: ["Teichman et al. CJC-1295 GH IGF-I healthy adults PMID 16352683", "FDA Pharmacy Compounding Advisory Committee CJC-1295 2024"],
+    _fonteOficial: "https://www.fda.gov/media/183583/download",
+    _coletaAmbigua: true,
+    _relacionados: ["cjc-1295-sem-dac", "ipamorelina"]
+  },
+  {
+    nome: "CJC-1295 sem DAC",
+    categoria: "Secretagogos de GH",
+    status: "Investigacional; consulte os registros oficiais de cada país.",
+    mecanismo: "Nome usado para um análogo de GHRH sem o grupo DAC de ligação à albumina, também chamado de GRF 1-29 modificado. A identidade depende da composição informada pelo produto.",
+    evidencia: "A avaliação da FDA de 2024 não identificou estudos clínicos específicos para as formas sem DAC avaliadas. Estudos da forma com DAC não comprovam efeitos desta forma.",
+    riscos: "A segurança em humanos e a duração específica são incertas. Produtos sem garantia de composição ou esterilidade podem apresentar riscos adicionais.",
+    protocolo: "Não há protocolo humano validado. Este guia não fornece doses.",
+    fontes: ["FDA Pharmacy Compounding Advisory Committee CJC-1295 2024"],
+    _fonteOficial: "https://www.fda.gov/media/183583/download",
+    _coletaAmbigua: true,
+    _relacionados: ["cjc-1295-com-dac", "ipamorelina"]
   }
 ];
 
@@ -158,14 +198,15 @@ const BOAS_PRATICAS = [
 ];
 
 /* ---- Fases e catálogo ampliado ---- */
-const FASES = ["Aprovado", "Fase 3", "Fase 2", "Fase 1", "Pré-clínico (animais)", "In vitro", "Descontinuado"];
+const FASES = ["Aprovado", "Fase 3", "Fase 2", "Fase 1", "Em investigação", "Pré-clínico (animais)", "In vitro", "Descontinuado"];
 
 const FASE_EXISTENTES = {
   "Semaglutida": "Aprovado", "Tirzepatida": "Aprovado", "Ocitocina": "Aprovado", "Liraglutida": "Aprovado",
   "Insulina": "Aprovado", "Teriparatida": "Aprovado", "Tesamorelina": "Aprovado",
   "Hormônio do crescimento (somatropina)": "Aprovado",
   "BPC-157": "Pré-clínico (animais)", "TB-500 (Timosina beta-4)": "Pré-clínico (animais)",
-  "Ipamorelina / CJC-1295": "Fase 2", "GHK-Cu": "In vitro", "Melanotan II": "Fase 2"
+  "Ipamorelina / CJC-1295": "Em investigação", "Ipamorelina": "Fase 2",
+  "CJC-1295 com DAC": "Em investigação", "CJC-1295 sem DAC": "Em investigação", "GHK-Cu": "In vitro", "Melanotan II": "Fase 2"
 };
 PEPTIDES.forEach(p => { p.fase = FASE_EXISTENTES[p.nome] || "Pré-clínico (animais)"; });
 
@@ -177,6 +218,10 @@ function P(nome, categoria, fase, status, mecanismo, evidencia, riscos, fontes) 
 }
 
 // Metabolismo / obesidade
+P("VRX-0075", "Metabolismo", "Pré-clínico (animais)", "Composto experimental; a evidência apresentada é pré-clínica.", "Agonista experimental dos receptores de GLP-1, GIP, glucagon, amilina e calcitonina, estudado em laboratório e em ratos.", "Resumo de congresso de 2026: em ratos com obesidade, houve maior redução de peso que com retatrutida na mesma dose molar. Isso não demonstra superioridade nem eficácia em humanos.", "Segurança e efeitos em humanos são desconhecidos. O resumo relata observações toxicológicas em ambiente não regulatório, insuficientes para demonstrar segurança.", ["https://doi.org/10.2337/db26-2839-LB"]);
+P("LY4086940", "Metabolismo", "Fase 2", "Medicamento oral investigacional em estudo para controle de peso.", "Composto experimental da área de incretinas; seu perfil completo de ação ainda precisa ser confirmado nas publicações do programa.", "Um estudo de fase 2 registrado compara LY4086940 com placebo em adultos com obesidade ou sobrepeso e condição relacionada. O registro do estudo não comprova eficácia.", "Benefícios, eventos adversos e segurança de longo prazo ainda estão em avaliação.", ["https://clinicaltrials.gov/study/NCT07890376"]);
+P("AZD9550", "Metabolismo", "Fase 2", "Medicamento investigacional estudado isoladamente e em associação.", "Agonista dos receptores de GLP-1 e glucagon, investigado para obesidade e outras condições metabólicas.", "Um estudo de fases 1 e 2 investiga segurança e efeitos do AZD9550 isolado e associado a AZD6234. Os resultados da combinação não podem ser atribuídos ao AZD9550 sozinho.", "Segurança e eficácia ainda estão em avaliação; não se deve presumir que os efeitos sejam iguais aos de outros agonistas.", ["https://clinicaltrials.gov/study/NCT06151964"]);
+P("PF-08653945", "Metabolismo", "Fase 2", "Medicamento investigacional também identificado como MET-233i.", "PF-08653945, também chamado MET-233i, é um análogo experimental de amilina estudado isoladamente e em associação com outro medicamento investigacional.", "O estudo SOLIS-1 de fase 2 avalia PF-08653945 sozinho e em combinação com PF-08653944 contra placebo; a existência do estudo não comprova benefício.", "Eficácia, eventos adversos e segurança de longo prazo ainda estão em avaliação.", ["https://clinicaltrials.gov/study/NCT07575932"]);
 P("Retatrutida", "Metabolismo", "Fase 3", "Investigacional (Eli Lilly); não aprovado", "Ativa receptores de GIP, GLP-1 e glucagon, envolvidos no controle do apetite e do metabolismo. O papel de cada via no resultado clínico ainda está em investigação.", "Fase 2 publicada; resultados de fase 3 também foram divulgados pelo fabricante e devem ser avaliados nas publicações completas.", "Efeitos gastrointestinais, aumento de frequência cardíaca; segurança de longo prazo em avaliação.", ["Jastreboff et al. Triple-Hormone-Receptor Agonist Retatrutide Obesity 2023 PMID 37366315", "Eli Lilly TRIUMPH-1 retatrutide phase 3 2026"]);
 P("Cagrilintida", "Metabolismo", "Fase 3", "Investigacional (Novo Nordisk), isolada ou com semaglutida (CagriSema)", "Análogo de longa ação da amilina, hormônio relacionado à saciedade; estudado isoladamente e com semaglutida.", "Resultados de fase 3 publicados para a combinação com semaglutida; não equivalem a resultados da cagrilintida isolada.", "Náuseas, vômitos e outros efeitos gastrointestinais; segurança de longo prazo em avaliação.", ["Lau et al. cagrilintide obesity 2021", "Coadministered Cagrilintide and Semaglutide REDEFINE 1 2025 PMID 40544433"]);
 P("Survodutida", "Metabolismo", "Fase 3", "Investigacional (Boehringer Ingelheim)", "Ativa receptores de GLP-1 e glucagon; está em estudo para obesidade e doença hepática (MASH).", "Fase 2 publicada; resultados de fase 3 também foram divulgados pelo fabricante.", "Náuseas, vômitos e outros efeitos gastrointestinais; segurança de longo prazo em avaliação.", ["Survodutide obesity phase 2 2024 PMID 38330987", "Boehringer Ingelheim SYNCHRONIZE-1 survodutide phase 3 2026"]);
@@ -976,6 +1021,34 @@ P("SS-20", "Mitocondrial", "Pré-clínico (animais)", "Peptídeo pré-clínico i
 P("PE-22-28", "Neuroproteção", "Pré-clínico (animais)", "Derivado da espadina; sem uso clínico.", "Bloqueia canais de potássio TREK-1.", "Estudos em roedores de depressão.", "Segurança humana desconhecida.", ["PubMed — literatura clínica"]);
 P("NA-Semax", "Neuroproteção", "Pré-clínico (animais)", "Derivado do Semax; sem uso clínico.", "Análogo N-acetilado do Semax.", "Dados limitados.", "Segurança humana desconhecida.", ["PubMed — literatura clínica"]);
 P("Des(1-3)IGF-1", "Experimental", "Pré-clínico (animais)", "Variante truncada do IGF-1; proibida no esporte.", "Liga-se ao receptor de IGF-1 com menor ligação às proteínas de transporte.", "Estudos em animais.", "Hipoglicemia e risco de crescimento de tumores.", ["Lista de substâncias proibidas da WADA"]);
+[
+  [["GHRP-2 (pralmorelina)", "ghrp-2-pralmorelina"], ["GHRP-6", "ghrp-6"],
+   ["Hexarelina", "hexarelina"], ["Ipamorelina", "ipamorelina"]],
+  [["IGF-1 LR3", "igf-1-lr3"], ["IGF-1 DES(1-3)", "igf-1-des-1-3"],
+   ["Des(1-3)IGF-1", "des-1-3-igf-1"], ["Mecasermina (IGF-1 recombinante)", "mecasermina-igf-1-recombinante"]]
+].forEach(grupo => {
+  grupo.forEach(([nome, id]) => {
+    const item = PEPTIDES.find(p => p.nome === nome);
+    if (!item) throw new Error(`Ficha relacionada não encontrada: ${nome}`);
+    item._relacionados = [...new Set([...(item._relacionados || []), ...grupo.map(([, s]) => s).filter(s => s !== id)])];
+  });
+});
+[
+  ["Ipamorelina", "Agonista do receptor de grelina; não é um análogo de GHRH."],
+  ["CJC-1295 com DAC", "Análogo de GHRH com DAC, que promove ligação à albumina e prolonga sua permanência."],
+  ["CJC-1295 sem DAC", "Nome usado para análogo de GHRH sem DAC; a composição deve ser confirmada."],
+  ["GHRP-2 (pralmorelina)", "Secretagogo de GH distinto do GHRP-6; também estudado para diagnóstico."],
+  ["GHRP-6", "Secretagogo de GH distinto do GHRP-2; sua ação sobre apetite também foi estudada."],
+  ["Hexarelina", "Secretagogo de GH relacionado à família GHRP, com estrutura e estudos próprios."],
+  ["IGF-1 LR3", "Variante modificada de IGF-1 usada em pesquisa; não é mecasermina."],
+  ["IGF-1 DES(1-3)", "Variante truncada; IGF-1 DES(1-3) e Des(1-3)IGF-1 são nomes da mesma variante."],
+  ["Des(1-3)IGF-1", "Variante truncada; Des(1-3)IGF-1 e IGF-1 DES(1-3) são nomes da mesma variante."],
+  ["Mecasermina (IGF-1 recombinante)", "IGF-1 humano recombinante com indicação médica específica em alguns países."]
+].forEach(([nome, diferenca]) => {
+  const item = PEPTIDES.find(p => p.nome === nome);
+  if (!item) throw new Error(`Ficha comparativa não encontrada: ${nome}`);
+  item._diferencaRelacionada = diferenca;
+});
 P("Adamax", "Experimental", "Pré-clínico (animais)", "Dipeptídeo derivado do Semax, sem uso clínico.", "Análogo experimental.", "Dados muito limitados.", "Segurança humana desconhecida.", ["PubMed — literatura clínica"]);
 P("Ácido graxo", "Suplemento e metabólito", "Fase 3", "Presente em suplementos alimentares vendidos nos EUA (base DSLD/NIH). Suplementos não passam por aprovação prévia como medicamento; o status e os limites de dose variam por país, então confira o FDA, a EMA e a Anvisa.", "O mecanismo de ação não foi organizado automaticamente nesta ficha; veja o texto de apresentação e as fontes.", "Ficha de dados automáticos, sem avaliação editorial da qualidade das evidências. O ClinicalTrials.gov registra 1353 estudo(s) de suplemento com este ativo (fase 3: 96; fase 2: 142; fase 1: 61). Condições mais estudadas nos ensaios: Obesidade (7), Câncer de mama (5), Síndrome metabólica (3), Sarcopenia (3), Resistência à insulina (3), Inflamação (3). Quantidade de estudos não indica eficácia: leia as revisões nas fontes.", "Os riscos não foram organizados automaticamente. Suplementos podem interagir com medicamentos, e a dose e a pureza importam; converse com um profissional de saúde.", ["DSLD — Dietary Supplement Label Database (NIH)", "Wikipédia, CC BY-SA 4.0: https://pt.wikipedia.org/wiki/%C3%81cido_graxo", "ClinicalTrials.gov: https://clinicaltrials.gov/search?intr=Fatty%20acids"]);
 P("Pegfilgrastim", "Imunomodulador", "Aprovado", "Aprovado em pelo menos um país segundo o ChEMBL (primeira aprovação registrada: 2002); o status varia por país, então confira o órgão regulador (FDA, EMA, Anvisa).", "Segundo o ChEMBL: Granulocyte colony stimulating factor receptor agonist.", "Ficha de dados automáticos, sem avaliação editorial da qualidade das evidências. Fase máxima de desenvolvimento no ChEMBL: 4. Indicações registradas: Neoplasms, Multiple Myeloma, Breast Neoplasms, Lymphoma, Carcinoma, Non-Small-Cell Lung, Hodgkin Disease, Lymphoma, Large B-Cell, Diffuse, Neoplasms, Germ Cell and Embryonal.", "Os riscos não foram organizados automaticamente; consulte a bula ou o órgão regulador.", ["ChEMBL CHEMBL1201568 (https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL1201568/)", "ClinicalTrials.gov", "openFDA / EMA"]);

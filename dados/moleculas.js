@@ -41,7 +41,7 @@ const MOLECULAS = {
   "seq": "SDKPDMAEXEKFDKSKLKKXEXQEKNPLPSKEXXEQEKQAGES",
   "condensada": "Ac-DL-Ser-DL-Asp-DL-Lys-DL-Pro-DL-Asp-DL-Met-DL-Ala-DL-Glu-DL-xiIle-DL-Glu-DL-Lys-DL-Phe-DL-Asp-DL-Lys-DL-Ser-DL-Lys-DL-Leu-DL-Lys-DL-Lys-DL-xiThr-DL-Glu-DL-xiThr-DL-Gln-DL-Glu-DL-Lys-DL-Asn-DL-Pro-DL-Leu-DL-Pro-DL-Ser-DL-Lys-DL-Glu-DL-xiThr-DL-xiIle-DL-Glu-DL-Gln-DL-Glu-DL-Lys-DL-Gln-DL-Ala-Gly-DL-Glu-DL-Ser-OH"
  },
- "ipamorelina-cjc-1295": {
+ "ipamorelina": {
   "cid": 9831659,
   "titulo": "Ipamorelin",
   "formula": "C38H49N9O5",

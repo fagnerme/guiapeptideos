@@ -125,7 +125,7 @@ def main():
     args = sys.argv[1:]
     so = set(args[args.index("--so") + 1:]) if "--so" in args else set()
     limite = int(args[args.index("--limite") + 1]) if "--limite" in args else 0
-    cat = A.catalogo()
+    cat = A.catalogo_coletavel()
     if so:
         cat = [c for c in cat if A.slug(c[0]) in so]
     PASTA.mkdir(exist_ok=True)

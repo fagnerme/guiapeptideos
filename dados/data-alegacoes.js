@@ -15,7 +15,7 @@ const ALEGACOES = [
   { id: "emagrece", texto: "“Qualquer substância divulgada para emagrecer funciona.”", veredito: "falso",
     explicacao: "Eficácia depende da substância, da indicação e de evidências clínicas. Alguns medicamentos específicos têm indicação regulatória para controle do peso; isso não se estende a outras substâncias.", termos: ["GLP-1", "Agonista", "Bula"], pep: "Semaglutida" },
   { id: "gh", texto: "“Peptídeos que estimulam GH rejuvenescem.”", veredito: "enganoso",
-    explicacao: "Não há evidência de que estimular GH em adultos saudáveis reverta o envelhecimento. Pode haver riscos, e a situação regulatória varia; não se deve extrapolar resultados de marcadores para benefício clínico.", termos: ["Secretagogo de GH", "Doping"], pep: "Ipamorelina / CJC-1295" },
+    explicacao: "Não há evidência de que estimular GH em adultos saudáveis reverta o envelhecimento. Pode haver riscos, e a situação regulatória varia; não se deve extrapolar resultados de marcadores para benefício clínico.", termos: ["Secretagogo de GH", "Doping"], pep: "Ipamorelina" },
   { id: "creme", texto: "“Um creme ou spray com peptídeo age como a injeção.”", veredito: "enganoso",
     explicacao: "Absorção e efeito dependem da substância, da formulação e da via. Resultados de uma apresentação não podem ser automaticamente transferidos para outra.", termos: ["Biodisponibilidade"] },
   { id: "rato", texto: "“Funcionou em ratos, então funciona em pessoas.”", veredito: "falso",

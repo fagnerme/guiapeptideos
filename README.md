@@ -43,6 +43,10 @@ Em `revisao.html`, o painel de qualidade filtra consultas parciais, com falha, s
 
 As bulas específicas de formas relacionadas são coletadas em lotes de até 10 por execução (`python tools\coletar_bulas.py --formas --limite 10`). A correspondência exige ingrediente ativo estruturado com o nome exato da forma e produto sem associação; buscas pelo ativo-base não são usadas como prova. Os dados específicos são armazenados separadamente pelo identificador ChEMBL, sem sobrescrever bulas anteriores associadas ao nome. Algumas bulas, inclusive antigas, não têm ingrediente estruturado e ficam sem confirmação automática. Trechos originais em inglês são exibidos por produto e via, somente na ficha com JavaScript; o DailyMed não confirma autorização atual. Ausência de resultado não prova ausência de bula. A primeira cobertura pode levar muitas semanas. Se uma consulta posterior não confirmar a bula, a cópia anterior é exibida com aviso; falhas de rede não a substituem.
 
+CJC-1295 com DAC, CJC-1295 sem DAC e ipamorelina têm fichas separadas. A coleta automática por nome está suspensa para as duas formas de CJC-1295, pois os nomes são usados de maneiras diferentes nas fontes e não identificam a forma com segurança. O endereço antigo combinado direciona para as fichas individuais sem apresentar dados antigos da ipamorelina como se fossem da combinação.
+
+As formas relacionadas identificadas no catálogo, como ésteres e sais, têm fichas próprias e quadros comparativos ligados ao ativo-base. Os quadros usam dados específicos disponíveis; não inferem duração, equivalência ou autorização a partir do ativo-base. A cobertura depende das formas identificadas nas fontes e não garante que todas as variações existentes tenham sido catalogadas.
+
 ## Revisão profissional
 Os sinais em `revisao.html` são avisos automáticos, não diagnósticos nem classificação de urgência. Uma revisão anterior não comprova que sinais pendentes foram avaliados. Só registre a revisão depois de realizada por profissional de saúde, com identificação autorizada para publicação.
 

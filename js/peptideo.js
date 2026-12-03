@@ -16,6 +16,20 @@ function htmlDetalhes(p) {
     <p><small>Texto educativo resumido; confirme na bula e nas fontes oficiais. Não é orientação médica.</small></p></section>`;
 }
 
+function htmlRelacionados(p) {
+  if (!p._relacionados?.length) return "";
+  const itens = p._relacionados.map(s => porSlug(s)).filter(Boolean);
+  const aviso = p._coletaAmbigua
+    ? '<p><small>Os nomes das formas podem se sobrepor nas fontes; a coleta automática está suspensa até permitir identificação específica.</small></p>' : "";
+  const fonte = p._fonteOficial ? `<p><small><a href="${esc(p._fonteOficial)}" target="_blank" rel="noopener">Avaliação da FDA de 2024</a>.</small></p>` : "";
+  const grupo = [p, ...itens];
+  const comparativo = grupo.every(item => item._diferencaRelacionada)
+    ? `<div class="tabela-rolavel"><table class="comparacao"><caption>Diferenças principais</caption><thead><tr><th scope="col">Ficha</th><th scope="col">Como se distingue</th></tr></thead><tbody>${grupo.map(item => `<tr><th scope="row">${item === p ? esc(item.nome) : `<a href="${esc(urlPeptideo(item.nome))}">${esc(item.nome)}</a>`}</th><td>${esc(item._diferencaRelacionada)}</td></tr>`).join("")}</tbody></table></div>`
+    : `<ul>${itens.map(item => `<li><a href="${esc(urlPeptideo(item.nome))}">${esc(item.nome)}</a></li>`).join("")}</ul>`;
+  return `<section class="boas"><h2>Fichas relacionadas</h2><p>Confira a identidade de cada substância ou forma; estudos, duração e situação regulatória não são automaticamente intercambiáveis.</p>
+    ${comparativo}${aviso}${fonte}</section>`;
+}
+
 function htmlAssociacao(p) {
   const ativos = p.combo.map(s => porSlug(s)).filter(Boolean);
   const cx = a => /caixa preta|boxed warning/i.test(a.riscos || "");
@@ -46,6 +60,18 @@ function htmlMarcas(p) {
     : `<p><small>${tr("Nenhum nome comercial registrado nas fontes consultadas (ChEMBL e Anvisa).")}</small></p>`}${assoc}</section>`;
 }
 function htmlFormasRelacionadas(p) {
+  const quadro = principal => {
+    const formas = principal._formas || [];
+    if (!formas.length) return "";
+    const linhas = formas.map(f => {
+      const filho = f.slug && porSlug(f.slug);
+      const href = filho ? urlPeptideo(filho.nome) : `${urlPeptideo(principal.nome)}#${idForma(f)}`;
+      const farmaco = f.farmacocinetica || dadosFarmacoForma(f);
+      const duracao = farmaco?.texto || "Sem dado confiável específico para esta forma.";
+      return `<tr><th scope="row"><a href="${esc(href)}">${esc(f.nome)}</a></th><td>${esc(explicacaoForma(f))}</td><td>${esc(duracao)}</td></tr>`;
+    }).join("");
+    return `<div class="tabela-rolavel"><table class="comparacao"><caption>Diferenças entre formas</caption><thead><tr><th scope="col">Forma</th><th scope="col">Características</th><th scope="col">Duração / meia-vida</th></tr></thead><tbody>${linhas}</tbody></table></div><p><small>Dados ausentes não significam que as formas sejam equivalentes. A duração pode depender da apresentação e da via.</small></p>`;
+  };
   const linha = (f, pai) => {
     const filho = f.slug && porSlug(f.slug);
     const href = filho && filho !== p ? urlPeptideo(filho.nome) : `${urlPeptideo(pai.nome)}#${idForma(f)}`;
@@ -59,12 +85,12 @@ function htmlFormasRelacionadas(p) {
     return `<li id="${idForma(f)}"><a href="${esc(href)}"><b>${esc(f.nome)}</b></a>${dados.length ? `<p>${esc(dados.join(" · "))}</p>` : ""}${f.original ? `<small>Nome na fonte: ${esc(f.original)}. ` : "<small>"}${f.chembl ? `ChEMBL <a href="https://www.ebi.ac.uk/chembl/compound_report_card/${encodeURIComponent(f.chembl)}/" target="_blank" rel="noopener">${esc(f.chembl)}</a>.` : ""}</small>${htmlFarmacoForma(f)}${htmlRegulatorioForma(f)}</li>`;
   };
   if (p._formas && p._formas.length) {
-    return `<section class="boas formas-relacionadas" id="formas-relacionadas"><h2>Formas relacionadas do mesmo princípio ativo</h2><p>As formas abaixo permanecem identificadas separadamente porque podem diferir em composição, via e apresentação.</p><ul>${p._formas.map(f => linha(f, p)).join("")}</ul><p><small>Dados de molécula, vias, marcas, alertas e ano vêm do ChEMBL. Duração/meia-vida e situação regulatória só são exibidas quando há dados específicos para a forma; não são herdadas do princípio ativo. Confira a bula do produto e os registros do órgão responsável.</small></p></section>`;
+    return `<section class="boas formas-relacionadas" id="formas-relacionadas"><h2>Formas relacionadas do mesmo princípio ativo</h2><p>As formas abaixo permanecem identificadas separadamente porque podem diferir em composição, via e apresentação.</p>${quadro(p)}<ul>${p._formas.map(f => linha(f, p)).join("")}</ul><p><small>Dados de molécula, vias, marcas, alertas e ano vêm do ChEMBL. Duração/meia-vida e situação regulatória só são exibidas quando há dados específicos para a forma; não são herdadas do princípio ativo. Confira a bula do produto e os registros do órgão responsável.</small></p></section>`;
   }
   if (p._forma && p._grupoAtivo) {
     const principal = porSlug(p._grupoAtivo);
     if (!principal) return "";
-    return `<section class="boas formas-relacionadas" id="${idForma(p._forma)}"><h2>Forma relacionada</h2><ul>${linha(p._forma, principal)}</ul><p><a href="${esc(urlPeptideo(principal.nome))}#${idForma(p._forma)}">Ver todas as formas de ${esc(p._grupoNome || principal.nome)}</a></p></section>`;
+    return `<section class="boas formas-relacionadas" id="${idForma(p._forma)}"><h2>Forma relacionada</h2>${quadro(principal)}<ul>${linha(p._forma, principal)}</ul><p><a href="${esc(urlPeptideo(principal.nome))}#${idForma(p._forma)}">Ver todas as formas de ${esc(p._grupoNome || principal.nome)}</a></p></section>`;
   }
   return "";
 }
@@ -87,16 +113,31 @@ function htmlOficiais(p) {
     <ul class="explore">${a(`https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=BasicSearch.process&searchTerm=${q}`, "FDA (EUA): Drugs@FDA")}${a(`https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=${q}`, "DailyMed: bulas dos EUA")}${a(`https://www.ema.europa.eu/en/search?search_api_fulltext=${q}`, "EMA (Europa)")}${a("https://consultas.anvisa.gov.br/#/medicamentos/", "Anvisa (Brasil): consulta de medicamentos")}${a(`https://health-products.canada.ca/api/drug/activeingredient/?ingredientname=${q}&lang=en&type=json`, "Health Canada: Drug Product Database")}${a(`https://clinicaltrials.gov/search?term=${q}`, "ClinicalTrials.gov: estudos em andamento")}${a(`https://pubchem.ncbi.nlm.nih.gov/#query=${q}`, "PubChem: estrutura e dados químicos")}</ul>
     <p><small>As bases consultadas não representam todos os países nem todas as categorias de produtos. Ausência de resultado não comprova ausência de aprovação.</small></p></section>`;
 }
+function sinaisDaFicha(p) {
+  const s = slug(p.nome);
+  if (typeof REVISAO_PENDENTE !== "undefined") return REVISAO_PENDENTE[s] || [];
+  const elemento = document.getElementById("sinais-ficha");
+  if (!elemento) return null;
+  try {
+    const dados = JSON.parse(elemento.textContent);
+    if (dados.slug !== s || !Array.isArray(dados.sinais)) throw new Error("Dados de sinais inválidos para esta ficha");
+    return dados.sinais;
+  } catch (erro) {
+    console.error("Não foi possível ler os sinais desta ficha.", erro);
+    return null;
+  }
+}
 function htmlRevisaoHumana(p) {
   const s = slug(p.nome), disponivel = typeof REVISOES !== "undefined", rev = disponivel && REVISOES[s];
+  const sinaisFicha = sinaisDaFicha(p);
   const linha = !disponivel
     ? `<small class="revisao">Não foi possível verificar a revisão profissional desta ficha.</small>`
     : rev
     ? `<small class="revisao">✔️ Revisado por ${esc(rev.por)} em ${dataBR(rev.data)}</small>`
     : `<small class="revisao"><b>Conteúdo informativo.</b> Consulte as fontes apresentadas nesta ficha e converse com um profissional de saúde sobre sua aplicação ao seu caso.</small>`;
-  const sinais = rev && typeof REVISAO_PENDENTE === "undefined"
+  const sinais = rev && sinaisFicha === null
     ? `<p><small>Não foi possível verificar se há sinais pendentes de revisão.</small></p>`
-    : rev && (REVISAO_PENDENTE[s] || []).length
+    : rev && sinaisFicha.length
     ? `<p><small>Há sinais automáticos pendentes de revisão; o registro anterior não confirma que eles foram avaliados. <a href="revisao.html">Ver atualizações automáticas</a>.</small></p>`
     : "";
   const auto = typeof AUTO_DADOS !== "undefined" && AUTO_DADOS.includes(s)
@@ -111,7 +152,9 @@ function frasesSinal(x) {
   return notaAuto(x.texto);
 }
 function htmlSinais(p) {
-  const pend = ((typeof REVISAO_PENDENTE !== "undefined" && REVISAO_PENDENTE[slug(p.nome)]) || []).slice().sort((a, b) => b.data.localeCompare(a.data));
+  const sinais = sinaisDaFicha(p);
+  if (sinais === null) return '<p><small>Não foi possível carregar os sinais de atualização desta ficha.</small></p>';
+  const pend = sinais.slice().sort((a, b) => b.data.localeCompare(a.data));
   if (!pend.length) return "";
   let viuEstudos = false;
   const itens = pend.filter(x => {
@@ -462,6 +505,10 @@ if (!p) {
   seoNaoIndexar();
   document.title = "Item não encontrado — Guia de Peptídeos, Hormônios, Suplementos e Medicamentos";
   alvo.innerHTML = `<section class="boas"><h2>${tr("Item não encontrado")}</h2><p><a href="index.html">${tr("Voltar ao catálogo")}</a></p></section>`;
+} else if (!redirecionarFicha && p._desambiguacao) {
+  document.title = "Ipamorelina e CJC-1295 — fichas separadas";
+  alvo.innerHTML = `<article class="pagina-pep"><h1>Ipamorelina e CJC-1295</h1>
+    <p>Este endereço antigo reunia substâncias diferentes. Escolha a ficha correspondente; o nome CJC-1295 pode designar formas com ou sem DAC.</p>${htmlRelacionados(p)}</article>`;
 } else if (!redirecionarFicha) {
   const nome = nomeExibicao(p);
   const desc = `${nome}: ${p.oQueFaz}${p._forma ? "" : ` Fase: ${p.fase}.`} Conteúdo educativo.`;
@@ -496,6 +543,7 @@ if (!p) {
       ${htmlMarcas(p)}
       ${htmlFormasRelacionadas(p)}
       ${htmlContextoAtivo(p)}
+      ${htmlRelacionados(p)}
       ${htmlDetalhes(p)}
       ${capitulo(2, "Detalhes técnicos", "Como age e como o corpo lida com esta substância?")}
       ${secao("Mecanismo de ação", p.mecanismo, "tecnico", "mecanismo")}
@@ -545,12 +593,19 @@ if (!p) {
     localStorage.setItem("recentes_v1", JSON.stringify(rec.slice(0, 8)));
   } catch { /* armazenamento indisponível */ }
   montarMenuFicha();
-  carregarEstudosDose(p);
-  carregarResultadosEstudos(p);
-  carregarBula(p);
-  carregarAlvos(p);
-  carregarEstudos(alvo.querySelector(".estudos-box"));
-  const embutido = dadosEmbutidosFicha(p);
+  if (p._coletaAmbigua) {
+    for (const [id, titulo] of [["estudos-dose", "Estudos clínicos"], ["resultados-estudos", "Resultados estruturados de estudos"], ["bula-oficial", "Bula oficial"], ["alvos-bio", "Dados moleculares"]]) {
+      statusFonteFicha(id, titulo);
+    }
+    alvo.querySelector(".estudos-box").textContent = "Busca automática suspensa: o nome não distingue com segurança as formas com e sem DAC.";
+  } else {
+    carregarEstudosDose(p);
+    carregarResultadosEstudos(p);
+    carregarBula(p);
+    carregarAlvos(p);
+    carregarEstudos(alvo.querySelector(".estudos-box"));
+  }
+  const embutido = p._coletaAmbigua ? null : dadosEmbutidosFicha(p);
   const dadosFicha = embutido === undefined ? snapshot().then(snap => snap?.itens?.[slug(p.nome)] || null) : Promise.resolve(embutido);
   dadosFicha.then(automatico => {
     carregarLive(alvo.querySelector(".live"), automatico);

@@ -58,6 +58,147 @@ class Integracoes(unittest.TestCase):
     def tearDown(self):
         self.ctx.close()
 
+    def test_ipamorelina_e_cjc_tem_fichas_separadas_e_endereco_antigo_seguro(self):
+        casos = (
+            ("ipamorelina", "Ipamorelina", "receptor de grelina", "fichas/cjc-1295-com-dac.html"),
+            ("cjc-1295-com-dac", "CJC-1295 com DAC", "albumina", "fichas/cjc-1295-sem-dac.html"),
+            ("cjc-1295-sem-dac", "CJC-1295 sem DAC", "não podem ser atribuídos", "fichas/cjc-1295-com-dac.html"),
+        )
+        sem_js = self.navegador.new_context(java_script_enabled=False)
+        try:
+            estatica = sem_js.new_page()
+            for slug, nome, trecho, relacionado in casos:
+                with self.subTest(slug=slug):
+                    estatica.goto(self.base + f"fichas/{slug}.html")
+                    self.pg.goto(self.base + f"peptideo.html?p={slug}")
+                    self.pg.wait_for_url(f"**/fichas/{slug}.html")
+                    for pagina in (estatica, self.pg):
+                        corpo = pagina.locator(".pagina-pep")
+                        self.assertIn(nome, corpo.inner_text())
+                        self.assertIn(trecho, corpo.text_content())
+                        self.assertGreaterEqual(corpo.locator(f'a[href="{relacionado}"]').count(), 1)
+                        if slug.startswith("cjc-1295"):
+                            self.assertIn("coleta automática está suspensa", corpo.text_content())
+                            self.assertGreaterEqual(corpo.locator('a[href="https://www.fda.gov/media/183583/download"]').count(), 1)
+            for pagina in (estatica, self.pg):
+                pagina.goto(self.base + "fichas/ipamorelina-cjc-1295.html")
+                corpo = pagina.locator(".pagina-pep")
+                self.assertIn("endereço antigo", corpo.inner_text().lower())
+                for slug in ("ipamorelina", "cjc-1295-com-dac", "cjc-1295-sem-dac"):
+                    self.assertGreaterEqual(corpo.locator(f'a[href="fichas/{slug}.html"]').count(), 1)
+                self.assertNotIn("NCT01280344", corpo.text_content())
+                self.assertNotIn("Estrutura molecular", corpo.text_content())
+        finally:
+            sem_js.close()
+
+    def test_dados_moleculares_de_ipamorelina_nao_sao_atribuidos_a_cjc(self):
+        pagina = self.ctx.new_page()
+        pagina.add_script_tag(url=self.base + "dados/moleculas.js")
+        presentes = pagina.evaluate("""() => Object.keys(MOLECULAS).filter(
+            id => id.includes('ipamorelina') || id.includes('cjc-1295')
+        )""")
+        self.assertEqual(["ipamorelina"], presentes)
+
+    def test_ficha_estatica_carrega_apenas_seus_sinais_de_revisao(self):
+        requests = []
+        self.pg.on("request", lambda request: requests.append(request.url))
+        self.pg.goto(self.base + "fichas/semaglutida.html")
+        sinais = self.pg.evaluate("() => sinaisDaFicha(porSlug('semaglutida'))")
+        fonte = (RAIZ / "dados" / "revisao-pendente.js").read_text(encoding="utf-8")
+        todos = json.loads(re.search(r"const REVISAO_PENDENTE\s*=\s*(\{.*\})\s*;\s*$", fonte, re.S).group(1))
+        self.assertEqual(todos["semaglutida"], sinais)
+        self.assertTrue(sinais)
+        self.assertFalse(any(url.endswith("/dados/revisao-pendente.js") for url in requests))
+        self.assertIn("Novidades nas fontes", self.pg.locator(".pagina-pep").inner_text())
+
+    def test_fichas_de_ghrp_e_igf_relacionadas_em_ambos_os_sentidos(self):
+        grupos = (
+            ("ghrp-2-pralmorelina", "ghrp-6", "hexarelina", "ipamorelina"),
+            ("igf-1-lr3", "igf-1-des-1-3", "des-1-3-igf-1", "mecasermina-igf-1-recombinante"),
+        )
+        sem_js = self.navegador.new_context(java_script_enabled=False)
+        try:
+            estatica = sem_js.new_page()
+            for grupo in grupos:
+                for slug in grupo:
+                    with self.subTest(slug=slug):
+                        for pagina in (estatica, self.pg):
+                            pagina.goto(self.base + f"fichas/{slug}.html")
+                            secao = pagina.locator(".pagina-pep section").filter(
+                                has=pagina.get_by_role("heading", name="Fichas relacionadas")
+                            )
+                            self.assertIn("Diferenças principais", secao.inner_text())
+                            for outro in grupo:
+                                if outro != slug:
+                                    self.assertEqual(1, secao.locator(f'a[href="fichas/{outro}.html"]').count())
+                            if slug in ("igf-1-des-1-3", "des-1-3-igf-1"):
+                                self.assertIn("nomes da mesma variante", secao.inner_text())
+        finally:
+            sem_js.close()
+
+    def test_formas_de_ativos_tem_quadro_e_fichas_individuais(self):
+        sem_js = self.navegador.new_context(java_script_enabled=False)
+        try:
+            estatica = sem_js.new_page()
+            casos = (
+                ("testosterona", "testosterone-cypionate", "testosterone-propionate"),
+                ("testosterone-cypionate", "testosterone-enanthate", "testosterone-propionate"),
+                ("teriparatida", "acetato-de-teriparatida", None),
+                ("acetato-de-teriparatida", "acetato-de-teriparatida", None),
+            )
+            for slug, primeiro, segundo in casos:
+                with self.subTest(slug=slug):
+                    for pagina in (estatica, self.pg):
+                        resposta = pagina.goto(self.base + f"fichas/{slug}.html")
+                        self.assertEqual(200, resposta.status)
+                        tabela = pagina.locator(".formas-relacionadas table")
+                        self.assertIn("Diferenças entre formas", tabela.inner_text())
+                        self.assertEqual(1, tabela.locator(f'a[href="fichas/{primeiro}.html"]').count())
+                        if segundo:
+                            self.assertEqual(1, tabela.locator(f'a[href="fichas/{segundo}.html"]').count())
+                            self.assertIn("Sem dado confiável específico para esta forma", tabela.inner_text())
+            self.pg.goto(self.base + "fichas/teriparatida.html")
+            ausentes = self.pg.evaluate("""() => PEPTIDES.flatMap(p => (p._formas || [])
+                .filter(f => !f.slug || !porSlug(f.slug)).map(f => f.nome))""")
+            self.assertEqual([], ausentes)
+        finally:
+            sem_js.close()
+
+    def test_vrx_0075_descreve_evidencia_pre_clinica_e_fonte_primaria(self):
+        sem_js = self.navegador.new_context(java_script_enabled=False)
+        try:
+            estatica = sem_js.new_page()
+            estatica.goto(self.base + "fichas/vrx-0075.html")
+            self.pg.goto(self.base + "fichas/vrx-0075.html")
+            for pagina in (estatica, self.pg):
+                conteudo = pagina.locator(".pagina-pep")
+                self.assertIn("VRX-0075", conteudo.inner_text())
+                self.assertIn("ratos", conteudo.inner_text())
+                self.assertIn("humanos", conteudo.inner_text())
+                self.assertGreaterEqual(conteudo.locator('a[href="https://doi.org/10.2337/db26-2839-LB"]').count(), 1)
+        finally:
+            sem_js.close()
+
+    def test_comparacao_antiga_oferece_opcoes_separadas(self):
+        self.pg.goto(self.base + "comparar/anamorelina-vs-ipamorelina-cjc-1295.html")
+        conteudo = self.pg.locator(".pagina-pep")
+        self.assertIn("substâncias distintas", conteudo.inner_text())
+        for slug in ("ipamorelina", "cjc-1295-com-dac", "cjc-1295-sem-dac"):
+            self.assertEqual(1, conteudo.locator(f'a[href="comparar.html?a=anamorelina&b={slug}"]').count())
+
+    def test_novas_fichas_de_estudos_tem_fontes_e_nao_prometem_eficacia(self):
+        casos = (("ly4086940", "NCT07890376"), ("azd9550", "NCT06151964"),
+                 ("pf-08653945", "NCT07575932"))
+        for slug, nct in casos:
+            with self.subTest(slug=slug):
+                self.pg.goto(self.base + f"fichas/{slug}.html")
+                conteudo = self.pg.locator(".pagina-pep")
+                self.assertIn("Fase 2", conteudo.inner_text())
+                self.assertGreaterEqual(
+                    conteudo.locator(f'a[href="https://clinicaltrials.gov/study/{nct}"]').count(), 1
+                )
+                self.assertIn("avaliação", conteudo.inner_text())
+
     def test_metabolismo_distingue_estudos_animais_de_beneficio_humano(self):
         casos = [
             ("mots-c", "MOTS-c", "camundongos", "não demonstra que administrar MOTS-c"),

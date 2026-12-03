@@ -74,8 +74,8 @@ def construir(live, peptideos, catalogo_itens):
     peps = {p["nome"]: p for p in peptideos}
     itens = []
     for nome, fase, termo in catalogo_itens:
-        item = dados_live.get(slug(nome), {})
         pep = peps.get(nome, {})
+        item = {} if pep.get("_desambiguacao") or pep.get("_coletaAmbigua") else dados_live.get(slug(nome), {})
         fda_data = item.get("fdaAprovacao")
         fda_verificado = item.get("fdaVerificadoEm")
         fda_url = "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=BasicSearch.process&searchterm=" + quote(termo)

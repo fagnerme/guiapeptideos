@@ -135,7 +135,7 @@ def salvar(caminho, fila):
 
 
 def executar(limite, so=None):
-    catalogo = {A.slug(nome): (nome, termo) for nome, _, termo in A.catalogo()}
+    catalogo = {A.slug(nome): (nome, termo) for nome, _, termo in A.catalogo_coletavel()}
     indice = json.loads((ESTUDOS / "index.json").read_text(encoding="utf-8"))
     if not isinstance(indice, list) or any(not isinstance(s, str) or not re.fullmatch(r"[a-z0-9-]+", s) for s in indice):
         raise ValueError("Índice de estudos inválido")

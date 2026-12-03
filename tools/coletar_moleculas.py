@@ -12,7 +12,7 @@ VIEW = "https://pubchem.ncbi.nlm.nih.gov/rest/pug_view/data/compound"
 ALT = {
     "bpc-157": ["BPC 157", "Bepecin", "pentadecapeptide BPC 157"],
     "tb-500-timosina-beta-4": ["thymosin beta-4", "TB-500", "Ac-SDKP"],
-    "ipamorelina-cjc-1295": ["ipamorelin"],
+    "ipamorelina": ["ipamorelin"],
     "melanotan-ii": ["melanotan II", "Melanotan-2"],
     "ghrp-2-pralmorelina": ["pralmorelin", "GHRP-2"],
     "ghrp-6": ["GHRP-6", "growth hormone releasing peptide-6"],
@@ -117,7 +117,7 @@ def main():
         m = re.search(r"=\s*(\{.*\});", t, re.S)
         if m:
             atual = json.loads(m.group(1))
-    for nome, fase, termo in A.catalogo():
+    for nome, fase, termo in A.catalogo_coletavel():
         s = A.slug(nome)
         if so and s not in so:
             continue

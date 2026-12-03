@@ -10,6 +10,22 @@ from tools.atualizar import _status_fontes
 
 
 class ApiTests(unittest.TestCase):
+    def test_dados_ambiguos_nao_sao_atribuidos_as_fichas_cjc_ou_endereco_antigo(self):
+        nomes = ("Ipamorelina / CJC-1295", "CJC-1295 com DAC", "CJC-1295 sem DAC", "Ipamorelina")
+        flags = ("_desambiguacao", "_coletaAmbigua", "_coletaAmbigua", None)
+        peptideos = [
+            {"nome": nome, **({flag: True} if flag else {})}
+            for nome, flag in zip(nomes, flags)
+        ]
+        live = {"itens": {atualizar.slug(nome): {"ensaios": 123, "fdaAprovacao": "registro"}
+                          for nome in nomes}}
+        catalogo = [(nome, "Em investigação", nome) for nome in nomes]
+        itens = {item["name"]: item for item in construir(live, peptideos, catalogo)["items"]}
+        for nome in nomes[:3]:
+            self.assertIsNone(itens[nome]["research"]["clinicalTrials"]["counts"]["studies"])
+            self.assertEqual("not_verified", itens[nome]["regulatory"]["fda"]["result"])
+        self.assertEqual(123, itens["Ipamorelina"]["research"]["clinicalTrials"]["counts"]["studies"])
+
     def test_published_snapshot_has_stable_unique_ids_and_expected_shape(self):
         path = pathlib.Path(__file__).resolve().parent.parent / "api" / "v1" / "catalog.json"
         result = json.loads(path.read_text(encoding="utf-8"))

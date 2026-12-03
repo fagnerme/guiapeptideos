@@ -9,8 +9,8 @@ document.getElementById("classes-conteudo").innerHTML =
     ["liraglutida", "semaglutida", "tirzepatida", "survodutida", "mazdutida", "retatrutida", "cagrilintida", "pramlintida", "dasiglucagona", "teduglutida", "apraglutida"], ["glp-1", "gip", "glucagon", "amilina", "glp-2"],
     { liraglutida: "Agonista único", semaglutida: "Agonista único", tirzepatida: "Duplo (GIP/GLP-1)", survodutida: "Duplo (glucagon/GLP-1)", mazdutida: "Duplo (glucagon/GLP-1)", retatrutida: "Triplo (em estudo)", cagrilintida: "Análogo de amilina (em estudo)", pramlintida: "Análogo de amilina", dasiglucagona: "Resgate de hipoglicemia", teduglutida: "Intestino curto", apraglutida: "Intestino curto (em estudo)" }) +
   matriz("Eixo do hormônio do crescimento", "Alguns atuam no “acelerador” (GHRH ou grelina), outros no próprio GH e um age como freio (somatostatina).",
-    ["tesamorelina", "sermorelina", "ipamorelina-cjc-1295", "ghrp-6", "ghrp-2-pralmorelina", "hexarelina", "hormonio-do-crescimento-somatropina", "octreotida"], ["ghrh", "ghsr", "gh-igf1", "somatostatina"],
-    { tesamorelina: "Análogo do GHRH", sermorelina: "Análogo do GHRH", "ipamorelina-cjc-1295": "Combinação (não aprovada)", octreotida: "Freia o GH" }) +
+    ["tesamorelina", "sermorelina", "cjc-1295-com-dac", "cjc-1295-sem-dac", "ipamorelina", "ghrp-6", "ghrp-2-pralmorelina", "hexarelina", "hormonio-do-crescimento-somatropina", "octreotida"], ["ghrh", "ghsr", "gh-igf1", "somatostatina"],
+    { tesamorelina: "Análogo do GHRH", sermorelina: "Análogo do GHRH", "cjc-1295-com-dac": "Análogo do GHRH com DAC", "cjc-1295-sem-dac": "Análogo do GHRH sem DAC", ipamorelina: "Agonista do receptor de grelina", octreotida: "Freia o GH" }) +
   matriz("Eixo reprodutivo e ósseo", "Pulsos ativam, exposição contínua desliga (GnRH). No osso, o PTH em picos forma osso.",
     ["gonadorelina-gnrh", "leuprorrelina", "kisspeptina-10", "teriparatida", "abaloparatida", "vosoritida"], ["gnrh", "kisspeptina", "pth", "cnp"],
     { leuprorrelina: "Uso contínuo suprime os hormônios sexuais", teriparatida: "Em picos forma osso", vosoritida: "Crianças com acondroplasia" }) +

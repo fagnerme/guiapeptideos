@@ -85,6 +85,11 @@ def catalogo():
     termos = dict(re.findall(r'"([^"]+)":\s*"([^"]+)"', tbl + "\n" + extras))
     return [(n, f, termos.get(n, re.sub(r"\s*\(.*\)", "", n))) for n, f in itens.items()]
 
+def catalogo_coletavel():
+    # Os nomes de CJC não distinguem as formas com segurança nas buscas automáticas.
+    ambiguos = {"ipamorelina-cjc-1295", "cjc-1295-com-dac", "cjc-1295-sem-dac"}
+    return [item for item in catalogo() if slug(item[0]) not in ambiguos]
+
 def normalizar_ingrediente(valor):
     s = unicodedata.normalize("NFD", str(valor or "").lower())
     s = "".join(c for c in s if unicodedata.category(c) != "Mn")
@@ -459,7 +464,7 @@ def main():
     filtro = set(sys.argv[sys.argv.index("--so") + 1:]) if "--so" in sys.argv else None
     novo, sugestoes, historico = dict(antigo.get("itens", {})), [], []
     itens_processados = falhas_consulta = 0
-    cat = catalogo()
+    cat = catalogo_coletavel()
     try:
         dados_anvisa = coletar_anvisa(cat)
     except (OSError, UnicodeError, csv.Error, http.client.HTTPException, ValueError) as erro:

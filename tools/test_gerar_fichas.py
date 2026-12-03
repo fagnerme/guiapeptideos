@@ -5,10 +5,19 @@ import tempfile
 from unittest.mock import patch
 
 from tools import gerar_fichas
+from tools import atualizar
 from tools.gerar_fichas import html_contexto_ativo, html_dados_embutidos, html_resumo_auto, html_riscos_auto, html_status_auto, registro_historico_forma
 
 
 class FontesEstaticas(unittest.TestCase):
+    def test_coleta_automatica_nao_associa_nomes_ambiguos_de_cjc(self):
+        completo = {atualizar.slug(n): termo for n, _, termo in atualizar.catalogo()}
+        coletavel = {atualizar.slug(n): termo for n, _, termo in atualizar.catalogo_coletavel()}
+        self.assertEqual("ipamorelin", coletavel["ipamorelina"])
+        for slug in ("ipamorelina-cjc-1295", "cjc-1295-com-dac", "cjc-1295-sem-dac"):
+            self.assertIn(slug, completo)
+            self.assertNotIn(slug, coletavel)
+
     def test_cache_de_catalogo_nao_esconde_mudanca_regulatoria(self):
         with tempfile.TemporaryDirectory() as pasta:
             raiz = pathlib.Path(pasta)
@@ -41,6 +50,11 @@ class FontesEstaticas(unittest.TestCase):
 
     def test_dados_embutidos_nao_podem_fechar_o_elemento_script(self):
         html = html_dados_embutidos("teste", {"nome": "</script><script>malicioso</script>"})
+        self.assertEqual(1, html.count("</script>"))
+        self.assertIn("\\u003c/script>", html)
+
+    def test_sinais_embutidos_nao_podem_fechar_o_elemento_script(self):
+        html = gerar_fichas.html_sinais_embutidos("teste", [{"texto": "</script><script>malicioso</script>"}])
         self.assertEqual(1, html.count("</script>"))
         self.assertIn("\\u003c/script>", html)
 

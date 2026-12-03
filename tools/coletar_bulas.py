@@ -300,7 +300,7 @@ def main():
     so = set(args[args.index("--so") + 1:]) if "--so" in args else set()
     limite = int(args[args.index("--limite") + 1]) if "--limite" in args else 0
     novos_med = int(args[args.index("--novos") + 1]) if "--novos" in args else 40
-    cat = [c for c in A.catalogo() if c[1] == "Aprovado" or so]
+    cat = [c for c in A.catalogo_coletavel() if c[1] == "Aprovado" or so]
     PASTA.mkdir(exist_ok=True)
     idx_path = PASTA / "index.json"
     idx = set(json.loads(idx_path.read_text(encoding="utf-8"))) if idx_path.exists() else set()

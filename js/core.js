@@ -132,13 +132,31 @@ function htmlFormasBusca(p) {
     const registro = novos.get(slug(i.n));
     const principal = i.g ? principalDe(i.g) : null;
     const forma = principal ? {
-      id: i.c, slug: !i.f && slug(i.n) !== i.g ? slug(i.n) : "", grupoAtivo: i.g, grupoNome: i.pa, nome: i.pn || i.n, tipo: i.ft || "forma relacionada",
+      id: i.c, slug: i.f && i.pn ? slug(i.pn) : !i.f && slug(i.n) !== i.g ? slug(i.n) : "", grupoAtivo: i.g, grupoNome: i.pa, nome: i.pn || i.n, tipo: i.ft || "forma relacionada",
       original: i.e, chavesFonte: [...new Set([i.n, i.e, i.pn].filter(Boolean).map(slug).filter(s => s !== i.g))],
       vias: i.v || [], marcas: i.m || [], ano: i.y, alerta: !!i.cx, chembl: i.c
     } : null;
     if (principal && forma) {
       principal._formas = principal._formas || [];
       principal._formas.push(forma);
+    }
+    if (i.f && forma && forma.slug) {
+      if (forma.slug === i.g || porSlug(forma.slug) || novos.has(forma.slug)) {
+        throw new Error(`Identificador duplicado para forma relacionada: ${forma.nome}`);
+      }
+      PEPTIDES.push({
+        nome: forma.nome, categoria: principal.categoria, fase: i.r ? "Descontinuado" : "Aprovado",
+        _med: i.b ? "biologico" : "farmaco", _nomeExibicao: forma.nome,
+        _grupoAtivo: i.g, _grupoNome: i.pa, _forma: forma, marcas: i.m,
+        status: "Forma relacionada identificada no ChEMBL; consulte a situação regulatória específica.",
+        mecanismo: "O mecanismo específico desta forma não foi organizado automaticamente; consulte as fontes.",
+        evidencia: "Os benefícios desta forma não foram avaliados automaticamente; consulte as fontes específicas.",
+        riscos: "Os riscos específicos desta forma não foram organizados automaticamente; consulte a bula.",
+        protocolo: "Esta ficha não traz doses. Consulte a bula e um profissional de saúde.",
+        fontes: [`ChEMBL ${i.c} (https://www.ebi.ac.uk/chembl/compound_report_card/${i.c}/)`, "DailyMed"],
+        oQueFaz: explicacaoForma(forma),
+        beneficios: "Os benefícios específicos desta forma não foram organizados automaticamente."
+      });
     }
     if (i.f || !registro || (principal && slug(i.n) === i.g)) return;
     const medicamento = registro.pep;
@@ -217,6 +235,7 @@ const autorizadoCanada = a => a?.canada?.situacao === "autorizado";
 function aplicarAprovacoesAutomaticas() {
   if (typeof APROVACOES_AUTO === "undefined") return;
   PEPTIDES.forEach(p => {
+    if (p._desambiguacao || p._coletaAmbigua) return;
     const a = APROVACOES_AUTO[slug(p.nome)];
     if (!a) return;
     const orgaos = [
@@ -367,6 +386,7 @@ function marcaPesquisada(p, q) {
 }
 /* Onde está aprovado: os resultados são limitados às bases e aos nomes consultados. */
 function dadosAprovacao(p) {
+  if (p._desambiguacao || p._coletaAmbigua) return {};
   const chaves = [...new Set([...(p.chavesFonte || []), p.slug, p.original, p.nome].filter(Boolean).map(slug))];
   if (typeof APROVACOES_AUTO === "undefined") return {};
   return chaves.map(chave => APROVACOES_AUTO[chave]).find(Boolean) || {};
@@ -500,7 +520,9 @@ function verificar(p, tipo) {
   const url = PUBMED + encodeURIComponent(`${termoEn(p.nome)}[Title/Abstract] AND ${c[1]}`);
   return `<small class="verificar">🔎 Conferir no <a href="${url}" target="_blank" rel="noopener">PubMed: ${c[0]}</a></small>`;
 }
-const linkFonte = f => `<a href="${PUBMED}${encodeURIComponent(f)}" target="_blank" rel="noopener" title="Buscar esta referência no PubMed">${esc(f)}</a>`;
+const linkFonte = f => f.startsWith("https://doi.org/") || f.startsWith("https://clinicaltrials.gov/study/")
+  ? `<a href="${esc(f)}" target="_blank" rel="noopener">${esc(f)}</a>`
+  : `<a href="${PUBMED}${encodeURIComponent(f)}" target="_blank" rel="noopener" title="Buscar esta referência no PubMed">${esc(f)}</a>`;
 
 /* Alertas de segurança: recalls de medicamentos na base openFDA (janela de 3 anos), da coleta automática. */
 function alertasDe(p, dadosFicha) {
@@ -519,6 +541,7 @@ const SELOS = {
   solido:  { icone: "✅", rotulo: "Aprovado · evidência sólida", classe: "selo-solido" },
   aprovado:{ icone: "🟡", rotulo: "Aprovado · evidência variável", classe: "selo-aprovado" },
   estudo:  { icone: "🔵", rotulo: "Em estudo clínico", classe: "selo-estudo" },
+  investigacao: { icone: "🔵", rotulo: "Evidência específica limitada", classe: "selo-estudo" },
   pre:     { icone: "🟠", rotulo: "Sem comprovação em humanos", classe: "selo-pre" },
   desc:    { icone: "⚪", rotulo: "Desenvolvimento descontinuado", classe: "selo-desc" }
 };
@@ -526,6 +549,7 @@ function seloDe(p) {
   const alta = /^alta/i.test(p.evidencia);
   if (p.fase === "Aprovado") return alta ? SELOS.solido : SELOS.aprovado;
   if (p.fase === "Descontinuado") return SELOS.desc;
+  if (p.fase === "Em investigação") return SELOS.investigacao;
   if (["Fase 1", "Fase 2", "Fase 3"].includes(p.fase)) return SELOS.estudo;
   return SELOS.pre;
 }
@@ -1169,7 +1193,7 @@ const TERMO_EN = {
   "Elamipretida (SS-31)": "elamipretide", "Humanina": "humanin", "Davunetida": "davunetide",
   "Bremelanotida (PT-141)": "bremelanotide", "Dermorfina": "dermorphin", "Melitina": "melittin",
   "Nisina": "nisin", "Defensinas humanas": "defensin", "Glutationa": "glutathione", "Carnosina": "carnosine",
-  "Ipamorelina / CJC-1295": "ipamorelin", "Melanotan II": "melanotan", "TB-500 (Timosina beta-4)": "thymosin beta 4",
+  "Ipamorelina": "ipamorelin", "CJC-1295 com DAC": "CJC-1295 DAC", "CJC-1295 sem DAC": "CJC-1295 without DAC", "Melanotan II": "melanotan", "TB-500 (Timosina beta-4)": "thymosin beta 4",
   "GHRP-2 (pralmorelina)": "pralmorelin", "MGF / PEG-MGF": "mechano growth factor",
   "Argireline (acetil hexapeptídeo-8)": "acetyl hexapeptide-8", "Matrixyl (palmitoil pentapeptídeo-4)": "palmitoyl pentapeptide",
   "Epitalon (Epithalon)": "epitalon",
