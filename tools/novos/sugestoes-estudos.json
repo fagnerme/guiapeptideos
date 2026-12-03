@@ -9986,6 +9986,3459 @@
       "nome": "Survodutida",
       "consultado_em": "2026-12-03T18:12:43.776764+00:00",
       "sugestoes": []
+    },
+    "taspoglutide": {
+      "nome": "Taspoglutide",
+      "consultado_em": "2026-12-03T20:10:56.166411+00:00",
+      "sugestoes": []
+    },
+    "tirzepatida": {
+      "nome": "Tirzepatida",
+      "consultado_em": "2026-12-03T20:10:56.861512+00:00",
+      "sugestoes": [
+        {
+          "fonte": "https://clinicaltrials.gov/study/NCT04255433",
+          "nct": "NCT04255433",
+          "titulo_original": "A Study of Tirzepatide (LY3298176) Compared With Dulaglutide on Major Cardiovascular Events in Participants With Type 2 Diabetes",
+          "condicoes_originais": [
+            "Type 2 Diabetes Mellitus"
+          ],
+          "desenho": {
+            "studyType": "INTERVENTIONAL",
+            "phases": [
+              "PHASE3"
+            ],
+            "designInfo": {
+              "allocation": "RANDOMIZED",
+              "interventionModel": "PARALLEL",
+              "primaryPurpose": "TREATMENT",
+              "maskingInfo": {
+                "masking": "DOUBLE",
+                "whoMasked": [
+                  "PARTICIPANT",
+                  "INVESTIGATOR"
+                ]
+              }
+            },
+            "enrollmentInfo": {
+              "count": 13299,
+              "type": "ACTUAL"
+            }
+          },
+          "elegibilidade": {
+            "eligibilityCriteria": "Inclusion Criteria:\n\n* Men or women at least 40 years old with a diagnosis of type 2 diabetes\n* Established cardiovascular disease, including at least 1 of the following:\n\n  * Coronary artery disease (CAD) with any of the following:\n\n    * Documented history of spontaneous myocardial infarction (MI)\n    * ≥50% stenosis in 1 or more major coronary arteries, determined by invasive angiography\n    * ≥50% stenosis in 2 or more major coronary arteries, determined by computed tomography coronary angiography (CTCA)\n    * History of surgical or percutaneous coronary revascularization procedure\n  * Cerebrovascular disease - any of the following:\n\n    * Documented history of ischemic stroke\n    * Carotid arterial disease with ≥50% stenosis, documented by carotid ultrasound, magnetic resonance imaging (MRI), or angiography\n    * Carotid stenting or surgical revascularization\n  * Peripheral arterial disease with either of the following:\n\n    * Intermittent claudication and ankle-brachial index \\<0.9\n    * Prior nontraumatic amputation or peripheral vascular procedure (eg, stenting or surgical revascularization), due to peripheral arterial ischemia\n  * Note: Supporting medical documentation is required in all instances\n* HbA1c ≥7% (≥53 mmol/mol) and ≤10.5% (≤91.3 mmol/mol) based on central laboratory assessment at screening\n* Body mass index (BMI) ≥25 kg/m2\n* At the time of signing the informed consent: Contraceptive use by men or women should be consistent with local regulations regarding the methods of contraception for those participating in clinical trials.\n\n  * Male patients: Men, regardless of their fertility status, with nonpregnant women of childbearing potential (WOCBP) partners must agree to either remain abstinent (if this is their preferred and usual lifestyle) or use condoms, as well as 1 additional highly effective (less than 1% failure rate) method of contraception (such as combination oral contraceptives, implanted contraceptives, or intrauterine devices) or effective method of contraception (such as diaphragms with spermicide or cervical sponges) for the duration of the study and until their plasma concentrations are below the level that could result in a relevant potential exposure to a possible fetus, predicted to be 90 days following the last dose of study drug.\n\n    * Men and their partners may choose to use a double-barrier method of contraception. (Barrier protection methods without concomitant use of a spermicide are not an effective or acceptable method of contraception. Thus, each barrier method must include use of a spermicide. It should be noted, however, that the use of male and female condoms as a double barrier method is not considered acceptable due to the high failure rate when these barrier methods are combined).\n    * Periodic abstinence (eg, calendar, ovulation, symptothermal, or postovulation methods), declaration of abstinence just for the duration of a trial, and withdrawal are not acceptable methods of contraception.\n  * Men with pregnant partners should use condoms during intercourse for the duration of the study and until the end of the estimated relevant potential exposure in WOCBP (90 days). Men should refrain from sperm donation for the duration of the study and until their plasma concentrations are below the level that could result in a relevant potential exposure to a possible fetus, predicted to be 90 days following the last dose of study drug. Men who are in exclusively same-sex relationships (as their preferred and usual lifestyle) are not required to use contraception.\n  * Female patients: Women of childbearing potential who are abstinent (if this is complete abstinence, as their preferred and usual lifestyle) or in a same-sex relationship (as part of their preferred and usual lifestyle) must agree to either remain abstinent or stay in a same-sex relationship without sexual relationships with males. Periodic abstinence (eg, calendar, ovulation, symptothermal, or postovulation methods), declaration of abstinence just for the duration of a trial, and withdrawal are not acceptable methods of contraception. Otherwise, WOCBP participating must agree to use 2 forms of effective contraception, where at least 1 form is highly effective (less than 1% failure rate), for the entirety of the study. Contraception must continue following completion of study drug administration for the entirety of the study and for 30 days thereafter.\n\n    * WOCBP participating must test negative for pregnancy prior to initiation of treatment as indicated by a negative serum pregnancy test at the screening visit followed by a negative urine pregnancy test within 24 hours prior to exposure.\n    * Two forms of effective contraception, where at least 1 form is highly effective, (such as combination oral contraceptives, implanted contraceptives, or intrauterine devices) will be used. Effective contraception (such as male or female condoms with spermicide, diaphragms with spermicide, or cervical sponges) may be used as the second therapy. Barrier protection methods without concomitant use of a spermicide are not a reliable or acceptable method. Thus, each barrier method must include use of a spermicide (ie, condom with spermicide, diaphragm with spermicide, or female condom with spermicide). It should be noted that the use of male and female condoms as a double barrier method is not considered acceptable due to the high failure rate when these methods are combined.\n  * Women not of childbearing potential may participate and include those who are:\n\n    * infertile due to surgical sterilization (hysterectomy, bilateral oophorectomy, or tubal ligation), congenital anomaly such as mullerian agenesis, or\n    * postmenopausal - defined as either: A woman at least 40 years of age with an intact uterus, not on hormone therapy, who has cessation of menses for at least 1 year without an alternative medical cause, AND a follicle-stimulating hormone \\>40 mIU/mL; or ii. A woman 55 or older not on hormone therapy, who has had at least 12 months of spontaneous amenorrhea; or A woman at least 55 years of age with a diagnosis of menopause prior to starting hormone replacement therapy.\n* In the investigator's opinion, are well motivated, capable, and willing to:\n\n  * learn how to self-inject treatment (tirzepatide or dulaglutide), as required for this protocol (visually impaired persons who are not able to perform the injections must have the assistance of a sighted individual trained to inject the study drug; persons with physical limitations who are not able to perform the injections must have the assistance of an individual trained to inject the study drug),\n  * inject study drug weekly,\n  * have a sufficient understanding of 1 of the provided languages of the country such that they will be able to complete the patient questionnaires, and\n  * make themselves available for the duration of the study, and who will comply with the required study visits.\n* Capable of giving signed informed consent\n\nExclusion Criteria:\n\n* Have type 1 diabetes mellitus\n* Have uncontrolled diabetes requiring immediate therapy (such as diabetic ketoacidosis) at screening or randomization, in the judgment of the physician\n* Have had 1 or more events of severe hypoglycemia and/or 1 or more events of hypoglycemia unawareness within 6 months prior to screening\n* Are currently planning treatment for diabetic retinopathy and/or macular edema.\n* Have been hospitalized for congestive heart failure (CHF) within 2 months prior to screening\n* Have chronic New York Heart Association Functional Classification IV CHF\n* Are currently planning a coronary, carotid, or peripheral artery revascularization\n* Had chronic or acute pancreatitis any time prior to screening, irrespective of etiology\n* Have a known clinically significant gastric emptying abnormality such as severe gastroparesis or gastric outlet obstruction, or have undergone or currently planning any gastric bypass (bariatric) surgery or restrictive bariatric surgery\n* Have acute or chronic hepatitis, signs or symptoms of any other liver disease, an alanine aminotransferase (ALT) level ≥3 times the upper limit of normal (ULN) for the reference range, as determined by the central laboratory (Note: Patients with nonalcoholic fatty liver disease are eligible to participate if their ALT level is \\<3 times the ULN for the reference range)\n* Have known chronic severe renal failure (defined as a known estimated glomerular filtration rate (eGFR) \\<15 mL/minute/1.73 m2) or are on chronic dialysis\n* Have evidence of a significant, uncontrolled endocrine abnormality (eg, thyrotoxicosis or adrenal crises)\n* Have a family or personal history of multiple endocrine neoplasia type 2 (MEN2) or familial medullary thyroid carcinoma (MTC) or personal history of nonfamilial MTC\n* Have a serum calcitonin level at screening of: (based on central laboratory results)\n\n  * ≥20 ng/L at Visit 1, if eGFR ≥60 mL/min/1.73 m2, or\n  * ≥35 ng/L at Visit 1, if eGFR \\<60 mL/min/1.73 m2\n* Have a history of an active or untreated malignancy or are in remission from a clinically significant malignancy for less than 5 years. An exception for this criterion is basal or squamous cell skin cancer, in situ carcinomas of the cervix, or in situ prostate cancer\n* Have a history of any other condition (such as known drug or alcohol abuse or psychiatric disorder) that, in the opinion of the investigator, may preclude the patient from following and completing the protocol\n* Have had a transplanted organ (corneal transplants \\[keratoplasty\\] allowed) or awaiting an organ transplant\n* Have any other condition (eg, hypersensitivity) that is a contraindication to any incretin or glucagon-like peptide-1 (GLP-1) receptor agonist (RA)\n* Have had an MI, percutaneous coronary revascularization procedure, ischemic stroke, carotid stenting or surgical revascularization, nontraumatic amputation, or peripheral vascular procedure (eg, stenting or surgical revascularization) less than 60 days prior to screening\n* Have had coronary artery bypass graft surgery less than 5 years prior to screening\n* Have had a blood transfusion or severe blood loss within 90 days prior to screening or have known hematological conditions that may interfere with HbA1c measurement\n* Treatment with GLP-1 RA or pramlintide, in a period of 3 months prior to Visit 1\n* Discontinuation of GLP-1 RA or pramlintide, due to intolerability any time prior to Visit 1\n* Are currently enrolled in any other clinical study involving an investigational product or any other type of medical research judged not to be scientifically or medically compatible with this study\n* Have participated within the last 30 days in a clinical trial involving an investigational product. If the previous investigational product has a long half-life, 3 months or 5 half-lives (whichever is longer) should have passed\n* Have previously completed or withdrawn from this study or randomized into any other study investigating tirzepatide",
+            "healthyVolunteers": false,
+            "sex": "ALL",
+            "minimumAge": "40 Years",
+            "stdAges": [
+              "ADULT",
+              "OLDER_ADULT"
+            ]
+          },
+          "intervencoes_originais": [
+            {
+              "type": "DRUG",
+              "name": "Tirzepatide",
+              "description": "Administered SC",
+              "armGroupLabels": [
+                "Tirzepatide - Maximum Tolerated Dose (MTD)"
+              ],
+              "otherNames": [
+                "LY3298176"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Dulaglutide",
+              "description": "Administered SC",
+              "armGroupLabels": [
+                "1.5 mg Dulaglutide"
+              ],
+              "otherNames": [
+                "LY2189265"
+              ]
+            }
+          ],
+          "atualizado_em": "2026-07-08",
+          "texto_sugerido": "No estudo NCT04255433, os resultados registrados para os desfechos primários estão organizados abaixo por grupo e período. Confira população, intervenções, análises e limitações na fonte antes de redigir qualquer conclusão.",
+          "desfechos_originais": [
+            {
+              "title": "Number of Participants From Randomization to First Occurrence of Death From MACE-3 [Composite Endpoint of Major Adverse Cardiovascular Events Death From Cardiovascular Causes, Myocardial Infarction (MI) or Stroke]",
+              "description": "Number of participants with first occurrence of Clinical Endpoint Committee (CEC), a composite endpoint i.e., from time of randomization to first occurrence of cardiovascular (CV) death, myocardial infarction and stroke combined data was reported. Time to event was defined as the number of days from the date of randomization to the first occurrence of any of these events during the study follow-up period. Participants without an event were censored at their last known contact or end of follow-up.",
+              "populationDescription": "Modified Intention-to-treat (mITT) Population included all randomized participants who were grouped according to the treatment assigned at randomization.",
+              "timeFrame": "From randomization (week 0) up to week 259",
+              "unitOfMeasure": "participants",
+              "paramType": "NUMBER",
+              "groups": [
+                {
+                  "id": "OG000",
+                  "title": "Tirzepatide (MTD)",
+                  "description": "Participants received a starting dose of 2.5 mg tirzepatide administered as SC injection QW and escalated by 2.5 mg every 4 weeks to a maximum of 15 mg QW or MTD tolerated by the participant (5 mg QW or 10 mg QW) for up to 5 years."
+                },
+                {
+                  "id": "OG001",
+                  "title": "1.5 mg Dulaglutide",
+                  "description": "Participants received 1.5 mg dulaglutide administered as SC injection QW for up to 5 years."
+                }
+              ],
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "6586"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "6579"
+                    }
+                  ]
+                }
+              ],
+              "classes": [
+                {
+                  "categories": [
+                    {
+                      "measurements": [
+                        {
+                          "groupId": "OG000",
+                          "value": "801"
+                        },
+                        {
+                          "groupId": "OG001",
+                          "value": "862"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "texto_sugerido": "Desfecho primário: Number of Participants From Randomization to First Occurrence of Death From MACE-3 [Composite Endpoint of Major Adverse Cardiovascular Events Death From Cardiovascular Causes, Myocardial Infarction (MI) or Stroke]; período: From randomization (week 0) up to week 259; medida: NUMBER; unidade: participants. Tirzepatide (MTD): 801; 1.5 mg Dulaglutide: 862"
+            }
+          ]
+        },
+        {
+          "fonte": "https://clinicaltrials.gov/study/NCT04184622",
+          "nct": "NCT04184622",
+          "titulo_original": "A Study of Tirzepatide (LY3298176) in Participants With Obesity or Overweight",
+          "condicoes_originais": [
+            "Overweight",
+            "Obesity"
+          ],
+          "desenho": {
+            "studyType": "INTERVENTIONAL",
+            "phases": [
+              "PHASE3"
+            ],
+            "designInfo": {
+              "allocation": "RANDOMIZED",
+              "interventionModel": "PARALLEL",
+              "primaryPurpose": "TREATMENT",
+              "maskingInfo": {
+                "masking": "DOUBLE",
+                "whoMasked": [
+                  "PARTICIPANT",
+                  "INVESTIGATOR"
+                ]
+              }
+            },
+            "enrollmentInfo": {
+              "count": 2539,
+              "type": "ACTUAL"
+            }
+          },
+          "elegibilidade": {
+            "eligibilityCriteria": "Inclusion Criteria:\n\n* Body mass Index (BMI) ≥30 kilograms per square meter (kg/m²), or ≥27 kg/m² and previous diagnosis with at least one of the following comorbidities: hypertension, dyslipidemia, obstructive sleep apnea, cardiovascular disease\n* History of at least one unsuccessful dietary effort to lose body weight\n\nExclusion Criteria:\n\n* Diabetes mellitus\n* Change in body weight greater than 5 kg within 3 months prior to starting study\n* Obesity induced by other endocrinologic disorders or monogenetic or syndromic forms of obesity\n* History of pancreatitis\n* Family or personal history of medullary thyroid carcinoma (MTC) or multiple endocrine neoplasia syndrome type 2 (MEN-2)\n* History of significant active or unstable major depressive disorder (MDD) or other severe psychiatric disorder within the last 2 years\n* Any lifetime history of a suicide attempt",
+            "healthyVolunteers": false,
+            "sex": "ALL",
+            "minimumAge": "18 Years",
+            "stdAges": [
+              "ADULT",
+              "OLDER_ADULT"
+            ]
+          },
+          "intervencoes_originais": [
+            {
+              "type": "DRUG",
+              "name": "Tirzepatide",
+              "description": "Administered SC",
+              "armGroupLabels": [
+                "10 mg Tirzepatide",
+                "15 mg Tirzepatide",
+                "5 mg Tirzepatide"
+              ],
+              "otherNames": [
+                "LY3298176"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Placebo",
+              "description": "Administered SC",
+              "armGroupLabels": [
+                "Placebo"
+              ]
+            }
+          ],
+          "atualizado_em": "2025-07-24",
+          "texto_sugerido": "No estudo NCT04184622, os resultados registrados para os desfechos primários estão organizados abaixo por grupo e período. Confira população, intervenções, análises e limitações na fonte antes de redigir qualquer conclusão.",
+          "desfechos_originais": [
+            {
+              "title": "Percent Change From Baseline in Body Weight (Primary Treatment Period)",
+              "description": "Least Squares (LS) Mean was calculated using mixed-model repeated measures (MMRM) with baseline, analysis country, sex, prediabetes status at randomization, treatment, time, treatment\\*time (Type III sum of squares) in the model.",
+              "populationDescription": "All participants who received at least one dose of study drug and had baseline and at least one post-baseline body weight value, excluding data after prematurely stopping study drug.",
+              "timeFrame": "Baseline, Week 72",
+              "unitOfMeasure": "percent change",
+              "paramType": "LEAST_SQUARES_MEAN",
+              "dispersionType": "Standard Error",
+              "groups": [
+                {
+                  "id": "OG000",
+                  "title": "Placebo",
+                  "description": "Primary Treatment Period (Week 0-Week 72): Participants with normoglycemia or prediabetes at the time of randomization received QW SC doses of a matching placebo, administered over a period of 72 weeks."
+                },
+                {
+                  "id": "OG001",
+                  "title": "5 mg Tirzepatide",
+                  "description": "Primary Treatment Period (Week 0-Week 72): Participants with normoglycemia or prediabetes at the time of randomization received QW SC doses of tirzepatide, starting at 2.5 mg and increasing by 2.5 mg every 4 weeks until reaching a dose of 5 mg, which was then maintained up to week 72."
+                },
+                {
+                  "id": "OG002",
+                  "title": "10 mg Tirzepatide",
+                  "description": "Primary Treatment Period (Week 0-Week 72): Participants with normoglycemia or prediabetes at the time of randomization received QW SC doses of tirzepatide, starting at 2.5 mg and increasing by 2.5 mg every 4 weeks until reaching a dose of 10 mg, which was then maintained up to week 72."
+                },
+                {
+                  "id": "OG003",
+                  "title": "15 mg Tirzepatide",
+                  "description": "Primary Treatment Period (Week 0-Week 72): Participants with normoglycemia or prediabetes at the time of randomization received QW SC doses of tirzepatide, starting at 2.5 mg and increasing by 2.5 mg every 4 weeks until reaching a dose of 15 mg, which was then maintained up to week 72."
+                }
+              ],
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "635"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "623"
+                    },
+                    {
+                      "groupId": "OG002",
+                      "value": "629"
+                    },
+                    {
+                      "groupId": "OG003",
+                      "value": "625"
+                    }
+                  ]
+                }
+              ],
+              "classes": [
+                {
+                  "categories": [
+                    {
+                      "measurements": [
+                        {
+                          "groupId": "OG000",
+                          "value": "-2.4",
+                          "spread": "0.40"
+                        },
+                        {
+                          "groupId": "OG001",
+                          "value": "-16.0",
+                          "spread": "0.39"
+                        },
+                        {
+                          "groupId": "OG002",
+                          "value": "-21.4",
+                          "spread": "0.39"
+                        },
+                        {
+                          "groupId": "OG003",
+                          "value": "-22.5",
+                          "spread": "0.39"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "analyses": [
+                {
+                  "groupIds": [
+                    "OG000",
+                    "OG001"
+                  ],
+                  "nonInferiorityType": "SUPERIORITY",
+                  "pValue": "<0.001",
+                  "statisticalMethod": "Mixed Models Analysis",
+                  "paramType": "Least Square (LS) Mean Difference (Net)",
+                  "paramValue": "-13.5",
+                  "ciPctValue": "95",
+                  "ciNumSides": "TWO_SIDED",
+                  "ciLowerLimit": "-14.6",
+                  "ciUpperLimit": "-12.5"
+                },
+                {
+                  "groupIds": [
+                    "OG000",
+                    "OG002"
+                  ],
+                  "nonInferiorityType": "SUPERIORITY",
+                  "pValue": "<0.001",
+                  "statisticalMethod": "Mixed Models Analysis",
+                  "paramType": "LS Mean Difference (Net)",
+                  "paramValue": "-18.9",
+                  "ciPctValue": "95",
+                  "ciNumSides": "TWO_SIDED",
+                  "ciLowerLimit": "-20.0",
+                  "ciUpperLimit": "-17.8"
+                },
+                {
+                  "groupIds": [
+                    "OG000",
+                    "OG003"
+                  ],
+                  "nonInferiorityType": "SUPERIORITY",
+                  "pValue": "<0.001",
+                  "statisticalMethod": "Mixed Models Analysis",
+                  "paramType": "LS Mean Difference (Net)",
+                  "paramValue": "-20.1",
+                  "ciPctValue": "95",
+                  "ciNumSides": "TWO_SIDED",
+                  "ciLowerLimit": "-21.2",
+                  "ciUpperLimit": "-19.0"
+                }
+              ],
+              "texto_sugerido": "Desfecho primário: Percent Change From Baseline in Body Weight (Primary Treatment Period); período: Baseline, Week 72; medida: LEAST_SQUARES_MEAN; unidade: percent change. Placebo: -2.4; 5 mg Tirzepatide: -16.0; 10 mg Tirzepatide: -21.4; 15 mg Tirzepatide: -22.5"
+            },
+            {
+              "title": "Percentage of Participants Who Achieve ≥5% Body Weight Reduction (Primary Treatment Period)",
+              "description": "Percentage of participants who achieve greater than or equal to( ≥) 5% body weight reduction.",
+              "populationDescription": "All participants who received at least one dose of study drug and had baseline and at least one post-baseline value for ≥5% Body Weight Reduction, excluding data after prematurely stopping study drug.",
+              "timeFrame": "Week 72",
+              "unitOfMeasure": "Percentage of Participants",
+              "paramType": "NUMBER",
+              "groups": [
+                {
+                  "id": "OG000",
+                  "title": "Placebo",
+                  "description": "Primary Treatment Period (Week 0-Week 72): Participants with normoglycemia or prediabetes at the time of randomization received QW SC doses of a matching placebo, administered over a period of 72 weeks."
+                },
+                {
+                  "id": "OG001",
+                  "title": "5 mg Tirzepatide",
+                  "description": "Primary Treatment Period (Week 0-Week 72): Participants with normoglycemia or prediabetes at the time of randomization received QW SC doses of tirzepatide, starting at 2.5 mg and increasing by 2.5 mg every 4 weeks until reaching a dose of 5 mg, which was then maintained up to week 72."
+                },
+                {
+                  "id": "OG002",
+                  "title": "10 mg Tirzepatide",
+                  "description": "Primary Treatment Period (Week 0-Week 72): Participants with normoglycemia or prediabetes at the time of randomization received QW SC doses of tirzepatide, starting at 2.5 mg and increasing by 2.5 mg every 4 weeks until reaching a dose of 10 mg, which was then maintained up to week 72."
+                },
+                {
+                  "id": "OG003",
+                  "title": "15 mg Tirzepatide",
+                  "description": "Primary Treatment Period (Week 0-Week 72): Participants with normoglycemia or prediabetes at the time of randomization received QW SC doses of tirzepatide, starting at 2.5 mg and increasing by 2.5 mg every 4 weeks until reaching a dose of 15 mg, which was then maintained up to week 72."
+                }
+              ],
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "635"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "623"
+                    },
+                    {
+                      "groupId": "OG002",
+                      "value": "629"
+                    },
+                    {
+                      "groupId": "OG003",
+                      "value": "625"
+                    }
+                  ]
+                }
+              ],
+              "classes": [
+                {
+                  "categories": [
+                    {
+                      "measurements": [
+                        {
+                          "groupId": "OG000",
+                          "value": "27.87"
+                        },
+                        {
+                          "groupId": "OG001",
+                          "value": "89.41"
+                        },
+                        {
+                          "groupId": "OG002",
+                          "value": "96.18"
+                        },
+                        {
+                          "groupId": "OG003",
+                          "value": "96.32"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "analyses": [
+                {
+                  "groupIds": [
+                    "OG000",
+                    "OG001"
+                  ],
+                  "nonInferiorityType": "SUPERIORITY",
+                  "pValue": "<0.001",
+                  "statisticalMethod": "Regression, Logistic",
+                  "paramType": "Odds Ratio (OR)",
+                  "paramValue": "23.99",
+                  "ciPctValue": "95",
+                  "ciNumSides": "TWO_SIDED",
+                  "ciLowerLimit": "17.43",
+                  "ciUpperLimit": "33.02"
+                },
+                {
+                  "groupIds": [
+                    "OG000",
+                    "OG002"
+                  ],
+                  "nonInferiorityType": "SUPERIORITY",
+                  "pValue": "<0.001",
+                  "statisticalMethod": "Regression, Logistic",
+                  "paramType": "Odds Ratio (OR)",
+                  "paramValue": "73.63",
+                  "ciPctValue": "95",
+                  "ciNumSides": "TWO_SIDED",
+                  "ciLowerLimit": "46.98",
+                  "ciUpperLimit": "115.39"
+                },
+                {
+                  "groupIds": [
+                    "OG000",
+                    "OG003"
+                  ],
+                  "nonInferiorityType": "SUPERIORITY",
+                  "pValue": "<0.001",
+                  "statisticalMethod": "Regression, Logistic",
+                  "paramType": "Odds Ratio (OR)",
+                  "paramValue": "75.48",
+                  "ciPctValue": "95",
+                  "ciNumSides": "TWO_SIDED",
+                  "ciLowerLimit": "47.86",
+                  "ciUpperLimit": "119.03"
+                }
+              ],
+              "texto_sugerido": "Desfecho primário: Percentage of Participants Who Achieve ≥5% Body Weight Reduction (Primary Treatment Period); período: Week 72; medida: NUMBER; unidade: Percentage of Participants. Placebo: 27.87; 5 mg Tirzepatide: 89.41; 10 mg Tirzepatide: 96.18; 15 mg Tirzepatide: 96.32"
+            }
+          ]
+        },
+        {
+          "fonte": "https://clinicaltrials.gov/study/NCT03730662",
+          "nct": "NCT03730662",
+          "titulo_original": "A Study of Tirzepatide (LY3298176) Once a Week Versus Insulin Glargine Once a Day in Participants With Type 2 Diabetes and Increased Cardiovascular Risk",
+          "condicoes_originais": [
+            "Type 2 Diabetes Mellitus"
+          ],
+          "desenho": {
+            "studyType": "INTERVENTIONAL",
+            "phases": [
+              "PHASE3"
+            ],
+            "designInfo": {
+              "allocation": "RANDOMIZED",
+              "interventionModel": "PARALLEL",
+              "primaryPurpose": "TREATMENT",
+              "maskingInfo": {
+                "masking": "NONE"
+              }
+            },
+            "enrollmentInfo": {
+              "count": 2002,
+              "type": "ACTUAL"
+            }
+          },
+          "elegibilidade": {
+            "eligibilityCriteria": "Inclusion Criteria:\n\nParticipants must:\n\n* Have been diagnosed with type 2 diabetes mellitus (T2DM)\n* Have HbA1c between ≥7.5% and ≤10.5%\n* Be on stable treatment with unchanged dose of at least 1 and no more than 3 types of oral antihyperglycemic drugs, which may only include metformin, SGLT-2 inhibitors, and/or sulfonylureas for at least 3 months before screening\n* Have increased risk for cardiovascular (CV) events\n* Be of stable weight (± 5%)\n* Have a BMI ≥25 kilograms per meter squared (kg/m2) at screening\n\nExclusion Criteria\n\nParticipants must not:\n\n* Have type 1 diabetes mellitus\n* Have had chronic or acute pancreatitis any time prior to study entry\n* Have proliferative diabetic retinopathy or diabetic maculopathy or nonproliferative diabetic retinopathy requiring immediate or urgent treatment\n* Have disorders associated with slowed emptying of the stomach, or have had any stomach surgeries for the purpose of weight loss\n* Have acute or chronic hepatitis, signs and symptoms of any other liver disease, or blood alanine transaminase (ALT) enzyme level \\>3.0 times the upper limit of normal (ULN) for the reference range, as determined by the central laboratory. Participants with nonalcoholic fatty liver disease (NAFLD) are eligible for participation in this trial only if there ALT level is ≤3.0 the ULN for the reference range\n* Have had a heart attack, stroke, or hospitalization for congestive heart failure in the past 2 months\n* Have a personal or family history of medullary thyroid carcinoma or personal history of multiple endocrine neoplasia syndrome type 2\n* Have been taking any other diabetes medicines other than metformin, SGLT-2 inhibitors, and/or sulfonylureas during the last 3 months\n* Have been taking weight loss drugs, including over-the-counter medications during the last 3 months",
+            "healthyVolunteers": false,
+            "sex": "ALL",
+            "minimumAge": "18 Years",
+            "stdAges": [
+              "ADULT",
+              "OLDER_ADULT"
+            ]
+          },
+          "intervencoes_originais": [
+            {
+              "type": "DRUG",
+              "name": "Tirzepatide",
+              "description": "Administered SC.",
+              "armGroupLabels": [
+                "10 mg Tirzepatide",
+                "15 mg Tirzepatide",
+                "5 mg Tirzepatide"
+              ],
+              "otherNames": [
+                "LY3298176"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Insulin Glargine",
+              "description": "Administered SC",
+              "armGroupLabels": [
+                "Insulin Glargine"
+              ]
+            }
+          ],
+          "atualizado_em": "2022-02-14",
+          "texto_sugerido": "No estudo NCT03730662, os resultados registrados para os desfechos primários estão organizados abaixo por grupo e período. Confira população, intervenções, análises e limitações na fonte antes de redigir qualquer conclusão.",
+          "desfechos_originais": [
+            {
+              "title": "Change From Baseline in Hemoglobin A1c (HbA1c) (10 mg and 15 mg)",
+              "description": "HbA1c is the glycosylated fraction of hemoglobin A. HbA1c is measured primarily to identify average plasma glucose concentration over prolonged periods of time. Least Squares (LS) mean was determined by mixed-model repeated measures (MMRM) model for post-baseline measures: Variable = Baseline + Pooled Country + Baseline sodium-glucose co-transporter-2 inhibitor (SGLT-2i) use Flag (Yes, No) + Treatment + Time + Treatment\\*Time (Type III sum of squares).",
+              "populationDescription": "All randomized participants who received at least one dose of study drug and had a baseline and at least 1 post-baseline value, excluding participants discontinuing study drug due to inadvertent enrollment",
+              "timeFrame": "Baseline, Week 52",
+              "unitOfMeasure": "Percentage of HbA1c",
+              "paramType": "LEAST_SQUARES_MEAN",
+              "dispersionType": "Standard Error",
+              "groups": [
+                {
+                  "id": "OG000",
+                  "title": "10 mg Tirzepatide",
+                  "description": "10 mg tirzepatide administered SC once a week."
+                },
+                {
+                  "id": "OG001",
+                  "title": "15 mg Tirzepatide",
+                  "description": "15 mg tirzepatide administered SC once a week."
+                },
+                {
+                  "id": "OG002",
+                  "title": "Insulin Glargine",
+                  "description": "Insulin glargine administered SC once a day. Doses were individualized and titrated according to protocol-defined targets.\n\nThe starting dose of insulin glargine was 10 IU/day at bedtime, titrated to a FBG \\<100 mg/dL, following a treat-to-target (TTT) algorithm."
+                }
+              ],
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "289"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "291"
+                    },
+                    {
+                      "groupId": "OG002",
+                      "value": "887"
+                    }
+                  ]
+                }
+              ],
+              "classes": [
+                {
+                  "categories": [
+                    {
+                      "measurements": [
+                        {
+                          "groupId": "OG000",
+                          "value": "-2.43",
+                          "spread": "0.053"
+                        },
+                        {
+                          "groupId": "OG001",
+                          "value": "-2.58",
+                          "spread": "0.053"
+                        },
+                        {
+                          "groupId": "OG002",
+                          "value": "-1.44",
+                          "spread": "0.030"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "analyses": [
+                {
+                  "groupIds": [
+                    "OG000",
+                    "OG002"
+                  ],
+                  "nonInferiorityType": "NON_INFERIORITY",
+                  "nonInferiorityComment": "Although the primary objective is to establish noninferiority, sample size selection is guided by the objective of establishing superiority. The chosen sample size and randomization ratio also provides \\>90% power to establish superiority of 10 mg LY3298176 and 15 mg LY3298176 doses to insulin glargine in absence of confounding effects of rescue therapy for persistent severe hyperglycemia (\"efficacy\" estimand).",
+                  "pValue": "<0.001",
+                  "statisticalMethod": "Mixed Models Analysis",
+                  "paramType": "Mean Difference (Net)",
+                  "paramValue": "-0.99",
+                  "ciPctValue": "97.5",
+                  "ciNumSides": "TWO_SIDED",
+                  "ciLowerLimit": "-1.13",
+                  "ciUpperLimit": "-0.86"
+                },
+                {
+                  "groupIds": [
+                    "OG001",
+                    "OG002"
+                  ],
+                  "nonInferiorityType": "NON_INFERIORITY",
+                  "nonInferiorityComment": "Although the primary objective is to establish noninferiority, sample size selection is guided by the objective of establishing superiority. The chosen sample size and randomization ratio also provides \\>90% power to establish superiority of 10 mg LY3298176 and 15 mg LY3298176 doses to insulin glargine in absence of confounding effects of rescue therapy for persistent severe hyperglycemia (\"efficacy\" estimand).",
+                  "pValue": "<0.001",
+                  "statisticalMethod": "Mixed Models Analysis",
+                  "paramType": "Mean Difference (Net)",
+                  "paramValue": "-1.14",
+                  "ciPctValue": "97.5",
+                  "ciNumSides": "TWO_SIDED",
+                  "ciLowerLimit": "-1.28",
+                  "ciUpperLimit": "-1.00"
+                }
+              ],
+              "texto_sugerido": "Desfecho primário: Change From Baseline in Hemoglobin A1c (HbA1c) (10 mg and 15 mg); período: Baseline, Week 52; medida: LEAST_SQUARES_MEAN; unidade: Percentage of HbA1c. 10 mg Tirzepatide: -2.43; 15 mg Tirzepatide: -2.58; Insulin Glargine: -1.44"
+            }
+          ]
+        }
+      ]
+    },
+    "18f-fba-a20fmdv2": {
+      "nome": "[18f]-fba-a20fmdv2",
+      "consultado_em": "2026-12-03T20:10:56.999732+00:00",
+      "sugestoes": []
+    },
+    "5-htp": {
+      "nome": "5-HTP",
+      "consultado_em": "2026-12-03T20:10:57.416032+00:00",
+      "sugestoes": [
+        {
+          "fonte": "https://clinicaltrials.gov/study/NCT05030129",
+          "nct": "NCT05030129",
+          "titulo_original": "ERG/5-HTP in Fragile X Syndrome (FXS)",
+          "condicoes_originais": [
+            "Fragile X Syndrome"
+          ],
+          "desenho": {
+            "studyType": "INTERVENTIONAL",
+            "phases": [
+              "PHASE2"
+            ],
+            "designInfo": {
+              "allocation": "RANDOMIZED",
+              "interventionModel": "SEQUENTIAL",
+              "interventionModelDescription": "This study will use a single-blind, 4-period sequential design. Fifteen participants with Fragile X Syndrome ages 18-45 years will enter a Screening period of up to 28 days followed by four 4 week single-blind treatment periods (summarized below).\n\n* Period 1: Ergoloid mesylates 1 mg and matching placebo for 5-Hydroxytryptophan 100 mg, taken three times per day\n* Period 2: Ergoloid mesylates 1 mg and 5-Hydroxytryptophan 100 mg, taken three times per day\n* Period 3: 5-Hydroxytryptophan 100 mg and matching placebo for Ergoloid mesylates 1mg, taken three times per day\n* Period 4: Matching placebo for Ergoloid mesylates 1mg and matching placebo for 5- Hydroxytryptophan 100mg, taken three times per day",
+              "primaryPurpose": "TREATMENT",
+              "maskingInfo": {
+                "masking": "DOUBLE",
+                "maskingDescription": "This is a single-blind study, meaning the participant and his family/caregivers will not know what drug or combination the participant is receiving during each time period. The investigator and study coordinator will know what drug the participant is taking. The remainder of the study team performing assessments such as the Vineland, eye tracking, ERP, Toolbox, and the KiTAP will not know the type of treatment the patient is on when testing is done.",
+                "whoMasked": [
+                  "PARTICIPANT",
+                  "OUTCOMES_ASSESSOR"
+                ]
+              }
+            },
+            "enrollmentInfo": {
+              "count": 15,
+              "type": "ACTUAL"
+            }
+          },
+          "elegibilidade": {
+            "eligibilityCriteria": "Inclusion Criteria:\n\n1. Male aged 18 to 45 years, inclusive.\n2. Participant has Fragile X Syndrome with a molecular genetic confirmation of the full Fragile X Mental Retardation (FMR1) mutation (≥200 CGG repeats).\n3. Current treatment with no more than 3 prescribed psychotropic medications. Anti-epileptic medications are permitted and are not counted as psychotropic medications if they are used for treatment of seizures. Anti-epileptics for other indications, such as the treatment of mood disorders, count towards the limit of permitted medications.\n4. Permitted concomitant psychotropic medications must be at a stable dose and dosing regimen for at least 2 weeks prior to Screening and must remain stable during the period between Screening and the commencement of study medication.\n5. Anti-epileptic medications must be at a stable dose and dosing regimen for 12 weeks prior to Screening and must remain stable during the period between Screening and the commencement of study medication.\n6. Participants with a history of seizure disorder who are currently receiving treatment with anti-epileptics must have been seizure-free for 3 months preceding screening, or must be seizure-free for 3 years if not currently receiving anti-epileptics.\n7. Behavioral and therapy treatments/interventions must be stable for 4 weeks prior to Screening and must remain stable during the period between Screening and the commencement of study medication, and throughout the study. Minor changes in hours or times of therapy that are not considered clinically significant will not be exclusionary. Changes in therapies provided through a school program, due to school vacations, are allowed.\n8. Participant must be willing to practice barrier methods of contraception while on study, if sexually active. Abstinence is also considered a reasonable form of birth control in this study population.\n9. Participant has a parent, legal authorized guardian or consistent caregiver.\n10. Participant and caregiver are able to attend the clinic regularly and reliably.\n11. Participant is able to swallow capsules.\n12. For participants who are not their own legal guardian, participant's parent/legal authorized guardian is able to understand and sign an informed consent form to participate in the study.\n13. If participant is his own legal guardian, he can understand and sign informed consent to participate in the study.\n14. If participant is not their own legal guardian, the participant provides assent for participation in the study, if the participant has the cognitive ability to provide assent.\n\nExclusion Criteria:\n\n1. History of, or current cardiovascular, renal, hepatic, respiratory, gastrointestinal, psychiatric, neurologic, cerebrovascular, or other systemic disease that would place the participant at risk or potentially interfere with the interpretation of the safety, tolerability, or efficacy of the study medication.\n\n   Common diseases such as mild hypertension, well-controlled type 2 diabetes mellitus (hemoglobin A1C \\[Hgb A1C\\] \\<6.5%), etc. are allowed per the investigator's judgment as long as they are stable and controlled by medical therapy that is constant for at least 4 weeks before randomization.\n2. Clinically significant abnormalities, in the investigator's judgment, in safety laboratory tests, vital signs, as measured during Screening.\n3. History of substance abuse within the past year, according to investigator assessment.\n4. Use of CYP3A4 inhibitors, beta-blockers, MAO inhibitors or triptans at any time during participation in the study.\n5. Significant hearing or visual impairment that may affect the participant's ability to complete the test procedures.\n6. Concurrent major psychiatric condition (e.g., Major Depressive Disorder, Schizophrenia or Bipolar Disorder) as diagnosed by the investigator. Participants with additional diagnosis of Autism Spectrum Disorder or Anxiety Disorder will be allowed as these are characteristics of FXS.\n7. Participant has active diseases that would interfere with participation, such as acquired immunodeficiency disorder, hepatitis C, hepatitis B, or tuberculosis.\n8. Participant is planning to commence psychotherapy or cognitive behavior therapy (CBT) during the period of the study or had begun psychotherapy or CBT within 4 weeks prior to Screening.\n9. Participant has participated in another clinical trial within the 30 days preceding Screening.",
+            "healthyVolunteers": false,
+            "sex": "MALE",
+            "minimumAge": "18 Years",
+            "maximumAge": "45 Years",
+            "stdAges": [
+              "ADULT"
+            ]
+          },
+          "intervencoes_originais": [
+            {
+              "type": "DRUG",
+              "name": "5-Hydroxytryptophan",
+              "description": "5-HTP will be over-encapsulated in identical size 00 capsules. During the 5-HTP Treatment Period (Period 3) and 5-HTP/EM Treatment Period (Period 2), subjects will take 1 capsule of 5-HTP 3 times per day.",
+              "armGroupLabels": [
+                "5-hydroxytryptophan (5-HTP)",
+                "Ergoloid mesylates (EM) and 5-hydroxytryptophan (5-HTP)"
+              ],
+              "otherNames": [
+                "5-HTP, Basic Vitamins"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Ergoloid Mesylates",
+              "description": "Ergoloid mesylates 1 mg will be mixed with methyl cellulose and placed in a size 00 capsule. During the EM Treatment Period (Period 1) and 5-HTP/EM Treatment Period (Period 2), subjects will take 1 capsule of EM 3 times per day.",
+              "armGroupLabels": [
+                "Ergoloid mesylates (EM)",
+                "Ergoloid mesylates (EM) and 5-hydroxytryptophan (5-HTP)"
+              ],
+              "otherNames": [
+                "Medisca"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Matching placebo for Ergoloid mesylates",
+              "description": "Matching placebo for Ergoloid mesylates will be ascorbic acid powder in identical size 00 capsules. During the 5-HTP Treatment Period (Period 3) and Placebo Treatment Period (Period 4), subjects will take 1 capsule of matching placebo for EM 3 times per day.",
+              "armGroupLabels": [
+                "5-hydroxytryptophan (5-HTP)",
+                "Placebo"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Matching placebo for 5-Hydroxytryptophan",
+              "description": "Matching placebo for 5-Hydroxytryptophan will be ascorbic acid powder in identical size 00 capsules. During the EM Treatment Period (Period 2) and Placebo Treatment Period (Period 4), subjects will take 1 capsule of matching placebo for 5-HTP 3 times per day.",
+              "armGroupLabels": [
+                "Ergoloid mesylates (EM)",
+                "Placebo"
+              ]
+            }
+          ],
+          "atualizado_em": "2024-09-19",
+          "texto_sugerido": "No estudo NCT05030129, os resultados registrados para os desfechos primários estão organizados abaixo por grupo e período. Confira população, intervenções, análises e limitações na fonte antes de redigir qualquer conclusão.",
+          "desfechos_originais": [
+            {
+              "title": "Safety and Tolerability - Number of Treatment-Emergent Adverse Events",
+              "description": "Adverse Events (AEs), including clinically meaningful laboratory abnormalities and significant behavioral changes will be recorded from the time of the subject's first dose of study drug to the end of the study (Week 17) or longer if needed. Adverse events will be assessed at each visit as well as during each phone call and will be tabulated for each treatment period.",
+              "populationDescription": "The Safety population will include all participants who received at least one dose of study treatment.",
+              "timeFrame": "Baseline through Week 17",
+              "unitOfMeasure": "Number of Adverse Events",
+              "paramType": "NUMBER",
+              "groups": [
+                {
+                  "id": "OG000",
+                  "title": "Ergoloid Mesylates (EM)",
+                  "description": "During treatment period 1, subjects will receive EM 1 mg (Medisca) and matching placebo for 5-HTP 100mg (ascorbic acid powder). One of each capsule (both size 00) will be taken three times per day for four weeks."
+                },
+                {
+                  "id": "OG001",
+                  "title": "Ergoloid Mesylates (EM) and 5-hydroxytryptophan (5-HTP)",
+                  "description": "During treatment period 2, subjects will receive EM 1 mg (Medisca) and 5-HTP 100 mg (5-HTP, Basic Vitamins). One of each capsule (both size 00) will be taken three times per day for four weeks."
+                },
+                {
+                  "id": "OG002",
+                  "title": "5-hydroxytryptophan (5-HTP)",
+                  "description": "During treatment period 3, subjects will receive 5-HTP 100 mg (5-HTP, Basic Vitamins) and matching placebo for EM 1 mg (ascorbic acid powder). One of each capsule (both size 00) will be taken three times per day for four weeks."
+                },
+                {
+                  "id": "OG003",
+                  "title": "Placebo",
+                  "description": "During treatment period 4, subjects will receive matching placebo for EM 1mg (ascorbic acid powder) and matching placebo for 5-Hydroxytryptophan 100mg (ascorbic acid powder). One of each capsule (both size 00) will be taken three times per day for four weeks."
+                }
+              ],
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "15"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "15"
+                    },
+                    {
+                      "groupId": "OG002",
+                      "value": "15"
+                    },
+                    {
+                      "groupId": "OG003",
+                      "value": "15"
+                    }
+                  ]
+                }
+              ],
+              "classes": [
+                {
+                  "categories": [
+                    {
+                      "measurements": [
+                        {
+                          "groupId": "OG000",
+                          "value": "2"
+                        },
+                        {
+                          "groupId": "OG001",
+                          "value": "1"
+                        },
+                        {
+                          "groupId": "OG002",
+                          "value": "1"
+                        },
+                        {
+                          "groupId": "OG003",
+                          "value": "3"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "texto_sugerido": "Desfecho primário: Safety and Tolerability - Number of Treatment-Emergent Adverse Events; período: Baseline through Week 17; medida: NUMBER; unidade: Number of Adverse Events. Ergoloid Mesylates (EM): 2; Ergoloid Mesylates (EM) and 5-hydroxytryptophan (5-HTP): 1; 5-hydroxytryptophan (5-HTP): 1; Placebo: 3"
+            },
+            {
+              "title": "Safety and Tolerability - Severity of Treatment Emergent Adverse Events",
+              "description": "Adverse Events (AEs), including clinically meaningful laboratory abnormalities and significant behavioral changes will be tabulated for each treatment period.\n\nThe Investigator is responsible for assessing the severity (intensity) of each adverse event as mild, moderate, or severe according to the following definitions:\n\nMild - An event that is easily tolerated and generally not interfering with normal daily activities. Moderate - An event that is sufficiently discomforting to interfere with normal daily activities. Severe - An event that is incapacitating with inability to work or perform normal daily activities.",
+              "populationDescription": "The Safety population will include all participants who received at least one dose of study treatment.",
+              "timeFrame": "Baseline through Week 17",
+              "unitOfMeasure": "Number of Adverse Events",
+              "paramType": "NUMBER",
+              "groups": [
+                {
+                  "id": "OG000",
+                  "title": "Ergoloid Mesylates (EM)",
+                  "description": "During treatment period 1, subjects will receive EM 1 mg (Medisca) and matching placebo for 5-HTP 100mg (ascorbic acid powder). One of each capsule (both size 00) will be taken three times per day for four weeks."
+                },
+                {
+                  "id": "OG001",
+                  "title": "Ergoloid Mesylates (EM) and 5-hydroxytryptophan (5-HTP)",
+                  "description": "During treatment period 2, subjects will receive EM 1 mg (Medisca) and 5-HTP 100 mg (5-HTP, Basic Vitamins). One of each capsule (both size 00) will be taken three times per day for four weeks."
+                },
+                {
+                  "id": "OG002",
+                  "title": "5-hydroxytryptophan (5-HTP)",
+                  "description": "During treatment period 3, subjects will receive 5-HTP 100 mg (5-HTP, Basic Vitamins) and matching placebo for EM 1 mg (ascorbic acid powder). One of each capsule (both size 00) will be taken three times per day for four weeks."
+                },
+                {
+                  "id": "OG003",
+                  "title": "Placebo",
+                  "description": "During treatment period 4, subjects will receive matching placebo for EM 1mg (ascorbic acid powder) and matching placebo for 5-Hydroxytryptophan 100mg (ascorbic acid powder). One of each capsule (both size 00) will be taken three times per day for four weeks."
+                }
+              ],
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "15"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "15"
+                    },
+                    {
+                      "groupId": "OG002",
+                      "value": "15"
+                    },
+                    {
+                      "groupId": "OG003",
+                      "value": "15"
+                    }
+                  ]
+                }
+              ],
+              "classes": [
+                {
+                  "title": "Mild",
+                  "categories": [
+                    {
+                      "measurements": [
+                        {
+                          "groupId": "OG000",
+                          "value": "2"
+                        },
+                        {
+                          "groupId": "OG001",
+                          "value": "1"
+                        },
+                        {
+                          "groupId": "OG002",
+                          "value": "1"
+                        },
+                        {
+                          "groupId": "OG003",
+                          "value": "2"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "title": "Moderate",
+                  "categories": [
+                    {
+                      "measurements": [
+                        {
+                          "groupId": "OG000",
+                          "value": "0"
+                        },
+                        {
+                          "groupId": "OG001",
+                          "value": "0"
+                        },
+                        {
+                          "groupId": "OG002",
+                          "value": "0"
+                        },
+                        {
+                          "groupId": "OG003",
+                          "value": "1"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "title": "Severe",
+                  "categories": [
+                    {
+                      "measurements": [
+                        {
+                          "groupId": "OG000",
+                          "value": "0"
+                        },
+                        {
+                          "groupId": "OG001",
+                          "value": "0"
+                        },
+                        {
+                          "groupId": "OG002",
+                          "value": "0"
+                        },
+                        {
+                          "groupId": "OG003",
+                          "value": "0"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "texto_sugerido": "Desfecho primário: Safety and Tolerability - Severity of Treatment Emergent Adverse Events; período: Baseline through Week 17; medida: NUMBER; unidade: Number of Adverse Events. Mild: Ergoloid Mesylates (EM): 2; Ergoloid Mesylates (EM) and 5-hydroxytryptophan (5-HTP): 1; 5-hydroxytryptophan (5-HTP): 1; Placebo: 2 | Moderate: Ergoloid Mesylates (EM): 0; Ergoloid Mesylates (EM) and 5-hydroxytryptophan (5-HTP): 0; 5-hydroxytryptophan (5-HTP): 0; Placebo: 1 | Severe: Ergoloid Mesylates (EM): 0; Ergoloid Mesylates (EM) and 5-hydroxytryptophan (5-HTP): 0; 5-hydroxytryptophan (5-HTP): 0; Placebo: 0"
+            }
+          ]
+        }
+      ]
+    },
+    "abaloparatida": {
+      "nome": "Abaloparatida",
+      "consultado_em": "2026-12-03T20:10:57.835934+00:00",
+      "sugestoes": []
+    },
+    "abarelix": {
+      "nome": "Abarelix",
+      "consultado_em": "2026-12-03T20:10:57.979519+00:00",
+      "sugestoes": []
+    },
+    "abatacept": {
+      "nome": "Abatacept",
+      "consultado_em": "2026-12-03T20:10:58.613539+00:00",
+      "sugestoes": [
+        {
+          "fonte": "https://clinicaltrials.gov/study/NCT02504268",
+          "nct": "NCT02504268",
+          "titulo_original": "Effects of Abatacept in Patients With Early Rheumatoid Arthritis",
+          "condicoes_originais": [
+            "Rheumatoid Arthritis"
+          ],
+          "desenho": {
+            "studyType": "INTERVENTIONAL",
+            "phases": [
+              "PHASE3"
+            ],
+            "designInfo": {
+              "allocation": "RANDOMIZED",
+              "interventionModel": "PARALLEL",
+              "primaryPurpose": "TREATMENT",
+              "maskingInfo": {
+                "masking": "QUADRUPLE",
+                "whoMasked": [
+                  "PARTICIPANT",
+                  "CARE_PROVIDER",
+                  "INVESTIGATOR",
+                  "OUTCOMES_ASSESSOR"
+                ]
+              }
+            },
+            "enrollmentInfo": {
+              "count": 994,
+              "type": "ACTUAL"
+            }
+          },
+          "elegibilidade": {
+            "eligibilityCriteria": "For more information regarding BMS clinical trial participation, please visit www.BMSStudyConnect.com\n\nInclusion Criteria:\n\n* Rheumatoid arthritis (RA) diagnosis less than 6 months\n* CRP \\> 3 mg/L or Erythrocyte Sedimentation Rate (ESR) ≥ 28 mm/h\n* At least 3 swollen and 3 tender joints\n* Anti-citrullinated protein antibodies (ACPA) positive\n\nExclusion Criteria:\n\n* At risk for tuberculosis\n* Have acute infection\n* Have chronic or recurrent bacterial or serious latent viral infection\n* History of malignancies in the last 5 years except squamous skin, basal skin or cervical carcinoma\n* Previous treatment with any conventional or biologic Disease-modifying anti rheumatic drugs (DMARD)",
+            "healthyVolunteers": false,
+            "sex": "ALL",
+            "minimumAge": "18 Years",
+            "stdAges": [
+              "ADULT",
+              "OLDER_ADULT"
+            ]
+          },
+          "intervencoes_originais": [
+            {
+              "type": "DRUG",
+              "name": "Abatacept",
+              "armGroupLabels": [
+                "Combination Therapy: Abatacept + Methotrexate"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Methotrexate",
+              "armGroupLabels": [
+                "Combination Therapy: Abatacept + Methotrexate",
+                "Methotrexate treatment"
+              ]
+            },
+            {
+              "type": "OTHER",
+              "name": "Abatacept Placebo",
+              "armGroupLabels": [
+                "Abatacept Placebo"
+              ]
+            },
+            {
+              "type": "OTHER",
+              "name": "Methotrexate Placebo",
+              "armGroupLabels": [
+                "Methotrexate Placebo"
+              ]
+            }
+          ],
+          "atualizado_em": "2021-06-28",
+          "texto_sugerido": "No estudo NCT02504268, os resultados registrados para os desfechos primários estão organizados abaixo por grupo e período. Confira população, intervenções, análises e limitações na fonte antes de redigir qualquer conclusão.",
+          "desfechos_originais": [
+            {
+              "title": "Percentage of Participants in Simple Disease Activity Index (SDAI) Remission at Week 24",
+              "description": "Simple Disease Activity Index (SDAI) is calculated using the following formula: TJC + SJC + PGA + MDGA + CRP (TJC = number of painful joints from 28 joints, SJC = number of swollen joints from 28 joints, PGA = patient global assessment on a visual analog scale 0-10 cm, MDGA = physician global assessment on a visual analog scale 0-10 cm, and CRP = c-reactive protein in mg/dL) SDAI Remission is defined as SDAI \\<= 3.3.\n\nUsing a logistic regression model that includes treatment arm, randomization stratification factor, and baseline SDAI as continuous variable and point estimate of adjusted ORs, corresponding 95% CI and p-value was provided. SDAI total score range: 0 to 86. SDAI \\<= 3.3 indicates disease remission and SDAI \\>26 = high disease activity.",
+              "populationDescription": "Primary analysis population included the first 50 Japanese and 325 rest of world (ROW) randomized and treated subjects in cohort 1 in the Induction Period. Intention to treat analysis. Non-Responder imputation.",
+              "timeFrame": "Week 24",
+              "unitOfMeasure": "Percentage of participants",
+              "paramType": "NUMBER",
+              "dispersionType": "95% Confidence Interval",
+              "groups": [
+                {
+                  "id": "OG000",
+                  "title": "Combination Therapy: Abatacept + Methotrexate (Cohort 1, IP)",
+                  "description": "Abatacept 125 mg subcutaneous injection once per week + Methotrexate at least 15mg per week tablet or capsule orally once per week"
+                },
+                {
+                  "id": "OG001",
+                  "title": "Placebo + Methotrexate (Cohort 1, IP)",
+                  "description": "Placebo of Abatacept 125 mg subcutaneous injection once per week + Methotrexate at least 15mg per week tablet or capsule orally once per week"
+                },
+                {
+                  "id": "OG002",
+                  "title": "Combination Therapy: Abatacept + Methotrexate (Cohort 2, IP)",
+                  "description": "Active abatacept SC (125 mg) weekly + methotrexate weekly"
+                },
+                {
+                  "id": "OG003",
+                  "title": "Abatacept + Methotrexate (De-Escalation Period)",
+                  "description": "Active Abatacept SC (125 mg) weekly + MTX weekly"
+                },
+                {
+                  "id": "OG004",
+                  "title": "Abatacept (End of Week) + Methotrexate (De-Escalation Period)",
+                  "description": "Active Abatacept SC (125 mg) alternating with placebo for abatacept every other week + MTX weekly"
+                },
+                {
+                  "id": "OG005",
+                  "title": "Abatacept Monotherapy (De-Escalation Period)",
+                  "description": "Active Abatacept SC (125 mg) weekly + placebo MTX weekly"
+                },
+                {
+                  "id": "OG006",
+                  "title": "Methotrexate Monotherapy (De-Escalation Period)",
+                  "description": "Placebo Abatacept SC weekly + methotrexate weekly"
+                },
+                {
+                  "id": "OG007",
+                  "title": "Abatacept + Methotrexate (Open Label Period)",
+                  "description": "weekly abatacept SC 125 mg + methotrexate"
+                },
+                {
+                  "id": "OG008",
+                  "title": "Abatacept + Methotrexate (Open Label Extension Period)",
+                  "description": "abatacept SC (125 mg) qw for 24 weeks"
+                }
+              ],
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "225"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "150"
+                    },
+                    {
+                      "groupId": "OG002",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "OG003",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "OG004",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "OG005",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "OG006",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "OG007",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "OG008",
+                      "value": "0"
+                    }
+                  ]
+                }
+              ],
+              "classes": [
+                {
+                  "categories": [
+                    {
+                      "measurements": [
+                        {
+                          "groupId": "OG000",
+                          "value": "21.3",
+                          "lowerLimit": "16.0",
+                          "upperLimit": "26.7"
+                        },
+                        {
+                          "groupId": "OG001",
+                          "value": "16.0",
+                          "lowerLimit": "10.1",
+                          "upperLimit": "21.9"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "analyses": [
+                {
+                  "groupIds": [
+                    "OG000",
+                    "OG001"
+                  ],
+                  "nonInferiorityType": "SUPERIORITY",
+                  "pValue": "0.2359",
+                  "statisticalMethod": "Regression, Logistic"
+                }
+              ],
+              "texto_sugerido": "Desfecho primário: Percentage of Participants in Simple Disease Activity Index (SDAI) Remission at Week 24; período: Week 24; medida: NUMBER; unidade: Percentage of participants. Combination Therapy: Abatacept + Methotrexate (Cohort 1, IP): 21.3; Placebo + Methotrexate (Cohort 1, IP): 16.0"
+            }
+          ]
+        },
+        {
+          "fonte": "https://clinicaltrials.gov/study/NCT00048581",
+          "nct": "NCT00048581",
+          "titulo_original": "Phase III Study of BMS-188667 (CTLA4Ig) in Patients With Rheumatoid Arthritis Who Are Currently Failing Anti-TNF Therapy or Who Have Failed Anti-TNF Therapy in the Past.",
+          "condicoes_originais": [
+            "Rheumatoid Arthritis"
+          ],
+          "desenho": {
+            "studyType": "INTERVENTIONAL",
+            "phases": [
+              "PHASE3"
+            ],
+            "designInfo": {
+              "allocation": "RANDOMIZED",
+              "interventionModel": "PARALLEL",
+              "primaryPurpose": "TREATMENT",
+              "maskingInfo": {
+                "masking": "DOUBLE",
+                "whoMasked": [
+                  "PARTICIPANT",
+                  "INVESTIGATOR"
+                ]
+              }
+            },
+            "enrollmentInfo": {
+              "count": 738,
+              "type": "ACTUAL"
+            }
+          },
+          "elegibilidade": {
+            "eligibilityCriteria": "Eligibility Criteria:\n\n* Active rheumatoid arthritis currently failing anti-TNF therapy or have failed anti-TNF therapy in the past.\n\nExclusion Criteria:\n\n* Women who are pregnant or breast feeding\n* Current symptoms of serious medical disease\n* History of cancer in last 5 years other than non-melanoma skin cancer\n* Chronic serious infection\n* Active TB requiring treatment in last 5 years\n* Herpes zoster in last 2 months\n* Any active viral infection including Human Immunodeficiency Virus (HIV)\n* Serious side effects associated with previous anti-TNF therapy",
+            "healthyVolunteers": false,
+            "sex": "ALL",
+            "minimumAge": "18 Years",
+            "stdAges": [
+              "ADULT",
+              "OLDER_ADULT"
+            ]
+          },
+          "intervencoes_originais": [
+            {
+              "type": "DRUG",
+              "name": "Abatacept",
+              "description": "Vials, intravenous (IV), \\~10mg/kg abatacept, One every 2 weeks for first month then every 4 weeks thereafter, 6 months.",
+              "armGroupLabels": [
+                "Abatacept"
+              ],
+              "otherNames": [
+                "Orencia",
+                "BMS-188667",
+                "CTLA4Ig"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Placebo",
+              "description": "Vials, IV, 0mg, One every 2 weeks for first month then every 4 weeks thereafter, 6 months.",
+              "armGroupLabels": [
+                "Placebo"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Abatacept",
+              "description": "Vials, IV, \\~10mg/kg abatacept, every 4 weeks, 5.5 years",
+              "armGroupLabels": [
+                "Abatacept (Long Term)"
+              ],
+              "otherNames": [
+                "Orencia",
+                "BMS-188667",
+                "CTLA4Ig"
+              ]
+            }
+          ],
+          "atualizado_em": "2011-11-21",
+          "texto_sugerido": "No estudo NCT00048581, os resultados registrados para os desfechos primários estão organizados abaixo por grupo e período. Confira população, intervenções, análises e limitações na fonte antes de redigir qualquer conclusão.",
+          "desfechos_originais": [
+            {
+              "title": "Double-blind Period (DB); Number of Participants With American College of Rheumatology (ACR) 20 Response at Day 169",
+              "description": "ACR 20 response requires a participant to have a 20% reduction in the number of swollen and tender joints, and a reduction of 20% in three of the following five parameters: physician global assessment of disease, participant global assessment of disease, participant assessment of pain, C-reactive protein or erythrocyte sedimentation rate, and degree of disability in Health Assessment Questionnaire (HAQ) score. A participant achieved a sustained ACR 20 response if the participant had ACR 20 observed for at least 2 consecutive study visits.",
+              "populationDescription": "Analysis was carried out on the intent-to-treat (ITT) population defined as all randomized participants who received at least one dose of study medication. Two participants were unevaluable for response due to each missing 2 infusions of study drug.",
+              "timeFrame": "Day 169",
+              "unitOfMeasure": "participants",
+              "paramType": "NUMBER",
+              "groups": [
+                {
+                  "id": "OG000",
+                  "title": "Abatacept (ABA)",
+                  "description": "Participants with active RA who met the inclusion/exclusion criteria for this study were randomized to receive abatacept on a background of DMARDs. Participants must have been treated with anti-TNF therapy for at least 3 months and designated as anti-TNF therapy failures due to inadequate efficacy. Participants weighing \\< 60 kg received 500 mg, participants weighing 60 kg to 100 kg received 750 mg, and participants weighing \\> 100 kg received 1 gram. Study medication was administered on Days 1, 15, 29 and every 28 days thereafter for a total of 7 doses. Each dose was infused intravenously over approximately 30 minutes."
+                },
+                {
+                  "id": "OG001",
+                  "title": "Placebo (PLA)",
+                  "description": "Participants with active RA who met the inclusion/exclusion criteria for this study were randomized to receive placebo on a background of DMARDs. Participants must have been treated with anti-TNF therapy for at least 3 months and designated as anti-TNF therapy failures due to inadequate efficacy. Placebo was administered IV on Days 1, 15, 29, 57, 85, 113, and 141."
+                }
+              ],
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "256"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "133"
+                    }
+                  ]
+                }
+              ],
+              "classes": [
+                {
+                  "categories": [
+                    {
+                      "measurements": [
+                        {
+                          "groupId": "OG000",
+                          "value": "129"
+                        },
+                        {
+                          "groupId": "OG001",
+                          "value": "26"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "analyses": [
+                {
+                  "groupIds": [
+                    "OG000",
+                    "OG001"
+                  ],
+                  "groupDescription": "The first coprimary endpoint efficacy analysis tested for differences in ACR 20 response rate (RR) between the treatment arm receiving ABA plus background DMARDs and the treatment arm receiving placebo plus background DMARDs on Day 169. A 2-sided Cochran-Mantel-Haenszel (CMH) Chi-square test was used to compare these two treatment groups at the .05 level of significance, with stratification based on baseline history of anti-TNF status (current or prior use).",
+                  "testedNonInferiority": false,
+                  "nonInferiorityType": "SUPERIORITY_OR_OTHER",
+                  "pValue": "<0.001",
+                  "pValueComment": "The a priori threshold for statistical significance was 5%. ACR 20 RR at 6 mos for PLA was expected to be \\~25%. A sample of 256 in the ABA arm and 128 in PLA arm will yield a 96% power to detect a difference of 20% in ACR 20 at 5% significance level.",
+                  "statisticalMethod": "Cochran-Mantel-Haenszel",
+                  "statisticalComment": "All statistical tests and CI were 2-sided. Percentage of participants with response compared by estimate of weighted difference (Est of Weighted Diff)",
+                  "paramType": "Est. Weighted. Diff: Day 169 ACR 20",
+                  "paramValue": "30.8",
+                  "ciPctValue": "95",
+                  "ciNumSides": "TWO_SIDED",
+                  "ciLowerLimit": "20.6",
+                  "ciUpperLimit": "41.1",
+                  "estimateComment": "Differences in ACR response between the two treatment groups represent the weighted average of the individual stratum differences."
+                }
+              ],
+              "texto_sugerido": "Desfecho primário: Double-blind Period (DB); Number of Participants With American College of Rheumatology (ACR) 20 Response at Day 169; período: Day 169; medida: NUMBER; unidade: participants. Abatacept (ABA): 129; Placebo (PLA): 26"
+            },
+            {
+              "title": "DB; Number of Participants Achieving Clinically Meaningful Improvement in Health Assessment Questionnaire (HAQ)",
+              "description": "The disability section of the full HAQ includes 20 questions to assess physical functions in 8 domains: dressing, arising, eating, walking, hygiene, reach, grip and common activities. The questions are evaluated on a 4-point scale: 0=without any difficulty, 1= with some difficulty, 2= with much difficulty, and 3= unable to do. Higher scores= greater dysfunction. A disability index was calculated by summing the worst scores in each domain and dividing by the number of domains answered. Clinically meaningful HAQ response=an improvement of at least 0.3 units from baseline in HAQ disability Index.",
+              "populationDescription": "Analysis was carried out on the intent-to-treat (ITT) population defined as all randomized subjects who received at least one dose of study medication. Two participants were unevaluable for response due to each missing 2 infusions of study drug.",
+              "timeFrame": "Day 169",
+              "unitOfMeasure": "participants",
+              "paramType": "NUMBER",
+              "groups": [
+                {
+                  "id": "OG000",
+                  "title": "Abatacept (ABA)",
+                  "description": "Participants with active RA who met the inclusion/exclusion criteria for this study were randomized to receive abatacept on a background of DMARDs. Participants must have been treated with anti-TNF therapy for at least 3 months and designated as anti-TNF therapy failures due to inadequate efficacy. Participants weighing \\< 60 kg received 500 mg, participants weighing 60 kg to 100 kg received 750 mg, and participants weighing \\> 100 kg received 1 gram. Study medication was administered on Days 1, 15, 29 and every 28 days thereafter for a total of 7 doses. Each dose was infused intravenously over approximately 30 minutes."
+                },
+                {
+                  "id": "OG001",
+                  "title": "Placebo (PLA)",
+                  "description": "Participants with active RA who met the inclusion/exclusion criteria for this study were randomized to receive placebo on a background of DMARDs. Participants must have been treated with anti-TNF therapy for at least 3 months and designated as anti-TNF therapy failures due to inadequate efficacy. Placebo was administered IV on Days 1, 15, 29, 57, 85, 113, and 141."
+                }
+              ],
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "256"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "133"
+                    }
+                  ]
+                }
+              ],
+              "classes": [
+                {
+                  "categories": [
+                    {
+                      "measurements": [
+                        {
+                          "groupId": "OG000",
+                          "value": "121"
+                        },
+                        {
+                          "groupId": "OG001",
+                          "value": "31"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "analyses": [
+                {
+                  "groupIds": [
+                    "OG000",
+                    "OG001"
+                  ],
+                  "groupDescription": "The two primary efficacy analyses tested first for differences in ACR 20 followed by testing HAQ response rates between the treatment arm receiving ABA plus background DMARDs and the treatment arm receiving PLA plus background DMARDs on Day 169. A 2-sided Cochran-Mantel-Haenszel (CMH) Chi-square test was used to compare these two treatment groups at the .05 level of significance, with stratification based on baseline history of anti-TNF status (current or prior use).",
+                  "testedNonInferiority": false,
+                  "nonInferiorityType": "SUPERIORITY_OR_OTHER",
+                  "pValue": "<0.001",
+                  "pValueComment": "If the ACR20 analysis was not significant (5% level), then the comparison for HAQ response was not undertaken. If ACR20 comparison was significant (5% level), then CMH Chi-square test compared HAQ response between groups (5% level).",
+                  "statisticalMethod": "Cochran-Mantel-Haenszel",
+                  "statisticalComment": "All statistical tests and CI were 2-sided. Percentage of participants with response compared by estimate of weighted difference (Est of Weighted Diff)",
+                  "paramType": "Est. of Weighted Diff: Day 169 HAQ",
+                  "paramValue": "24.0",
+                  "ciPctValue": "95",
+                  "ciNumSides": "TWO_SIDED",
+                  "ciLowerLimit": "13.8",
+                  "ciUpperLimit": "34.2",
+                  "estimateComment": "All comparisons of changes from baseline and construction of confidence intervals for continuous measures were based on an ANCOVA model with treatment as the main factor and baseline value as covariate."
+                }
+              ],
+              "texto_sugerido": "Desfecho primário: DB; Number of Participants Achieving Clinically Meaningful Improvement in Health Assessment Questionnaire (HAQ); período: Day 169; medida: NUMBER; unidade: participants. Abatacept (ABA): 121; Placebo (PLA): 31"
+            },
+            {
+              "title": "Open-Label Period (OL); Number of Participants With Death, Serious Adverse Events (SAEs), Related SAEs, SAEs Leading to Discontinuation, AEs, Related AEs, or AEs Leading to Discontinuation",
+              "description": "AE=any new untoward medical occurrence or worsening of a pre-existing medical condition which does not necessarily have a causal relationship with treatment. SAE=any untoward medical occurrence that at any dose: results in death, is life-threatening, requires inpatient hospitalization or causes prolongation of existing hospitalization, results in persistent or significant disability/incapacity, is a congenital anomaly/birth defect, results in development of drug dependency or drug abuse, is an important medical event.Related AE/SAE=Certain,Probable,Possible,or Missing relationship to Drug",
+              "populationDescription": "All treated participants",
+              "timeFrame": "From first day of OL to 5.5 years",
+              "unitOfMeasure": "participants",
+              "paramType": "NUMBER",
+              "groups": [
+                {
+                  "id": "OG000",
+                  "title": "Open-label ABA",
+                  "description": "All participants who completed the double-blind period were eligible to continue in the open-label period. At the beginning of the open-label period (Day 169), all eligible participants were re-allocated to a 10 mg/kg weight-tiered dose of abatacept at their enrollment visit into the open-label period, based on their entry weight into the study. Participant dose was adjusted based on annual anniversary weight. Participants weighing \\> 100 kg received 1 g, participants weighing ≥ 60 kg and ≤ 100 kg received 750 mg, and participants weighing \\< 60 kg received 500 mg on a background of DMARDs (at discretion of the investigator). Concomitant biologic RA therapies were later excluded."
+                }
+              ],
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "317"
+                    }
+                  ]
+                }
+              ],
+              "classes": [
+                {
+                  "title": "Deaths",
+                  "categories": [
+                    {
+                      "measurements": [
+                        {
+                          "groupId": "OG000",
+                          "value": "6"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "title": "SAEs",
+                  "categories": [
+                    {
+                      "measurements": [
+                        {
+                          "groupId": "OG000",
+                          "value": "136"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "title": "Related SAEs",
+                  "categories": [
+                    {
+                      "measurements": [
+                        {
+                          "groupId": "OG000",
+                          "value": "24"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "title": "SAEs Leading to Discontinuation",
+                  "categories": [
+                    {
+                      "measurements": [
+                        {
+                          "groupId": "OG000",
+                          "value": "20"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "title": "AEs",
+                  "categories": [
+                    {
+                      "measurements": [
+                        {
+                          "groupId": "OG000",
+                          "value": "302"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "title": "Related AEs",
+                  "categories": [
+                    {
+                      "measurements": [
+                        {
+                          "groupId": "OG000",
+                          "value": "192"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "title": "AEs Leading to Discontinuation",
+                  "categories": [
+                    {
+                      "measurements": [
+                        {
+                          "groupId": "OG000",
+                          "value": "34"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "texto_sugerido": "Desfecho primário: Open-Label Period (OL); Number of Participants With Death, Serious Adverse Events (SAEs), Related SAEs, SAEs Leading to Discontinuation, AEs, Related AEs, or AEs Leading to Discontinuation; período: From first day of OL to 5.5 years; medida: NUMBER; unidade: participants. Deaths: Open-label ABA: 6 | SAEs: Open-label ABA: 136 | Related SAEs: Open-label ABA: 24 | SAEs Leading to Discontinuation: Open-label ABA: 20 | AEs: Open-label ABA: 302 | Related AEs: Open-label ABA: 192 | AEs Leading to Discontinuation: Open-label ABA: 34"
+            },
+            {
+              "title": "OL; Number of Participants AEs of Special Interest",
+              "description": "AE=any new untoward medical occurrence or worsening of a pre-existing medical condition which does not necessarily have a causal relationship with this treatment. AEs of special interest are those AEs that may be associated with the use of immunomodulatory drugs, including all infections, serious infections, and opportunistic infections; autoimmune disorders; neoplasms; acute infusional AEs (pre-specified AEs occurring within 1 hour of start of infusion) and peri-infusional AEs (pre-specified AEs occurring within 24 hours of the start of infusion).",
+              "populationDescription": "All treated participants",
+              "timeFrame": "From first day of OL to 5.5 years",
+              "unitOfMeasure": "participants",
+              "paramType": "NUMBER",
+              "groups": [
+                {
+                  "id": "OG000",
+                  "title": "Open-label ABA",
+                  "description": "All participants who completed the double-blind period were eligible to continue in the open-label period. At the beginning of the open-label period (Day 169), all eligible participants were re-allocated to a 10 mg/kg weight-tiered dose of abatacept at their enrollment visit into the open-label period, based on their entry weight into the study. Participant dose was adjusted based on annual anniversary weight. Participants weighing \\> 100 kg received 1 g, participants weighing ≥ 60 kg and ≤ 100 kg received 750 mg, and participants weighing \\< 60 kg received 500 mg on a background of DMARDs (at discretion of the investigator). Concomitant biologic RA therapies were later excluded."
+                }
+              ],
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "317"
+                    }
+                  ]
+                }
+              ],
+              "classes": [
+                {
+                  "title": "Infections",
+                  "categories": [
+                    {
+                      "measurements": [
+                        {
+                          "groupId": "OG000",
+                          "value": "254"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "title": "Neoplasms (benign, malignant, and unspecified)",
+                  "categories": [
+                    {
+                      "measurements": [
+                        {
+                          "groupId": "OG000",
+                          "value": "42"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "title": "Malignancies",
+                  "categories": [
+                    {
+                      "measurements": [
+                        {
+                          "groupId": "OG000",
+                          "value": "21"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "title": "Pre-specified autoimmune disorders",
+                  "categories": [
+                    {
+                      "measurements": [
+                        {
+                          "groupId": "OG000",
+                          "value": "17"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "title": "Acute infusional AEs",
+                  "categories": [
+                    {
+                      "measurements": [
+                        {
+                          "groupId": "OG000",
+                          "value": "65"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "title": "Peri-infusional AEs",
+                  "categories": [
+                    {
+                      "measurements": [
+                        {
+                          "groupId": "OG000",
+                          "value": "22"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "texto_sugerido": "Desfecho primário: OL; Number of Participants AEs of Special Interest; período: From first day of OL to 5.5 years; medida: NUMBER; unidade: participants. Infections: Open-label ABA: 254 | Neoplasms (benign, malignant, and unspecified): Open-label ABA: 42 | Malignancies: Open-label ABA: 21 | Pre-specified autoimmune disorders: Open-label ABA: 17 | Acute infusional AEs: Open-label ABA: 65 | Peri-infusional AEs: Open-label ABA: 22"
+            },
+            {
+              "title": "OL; Number of Participants With Hematology Laboratories Meeting Marked Abnormality Criteria",
+              "description": "Upper Normal Limit (ULN), Lower Normal Limit (LLN), Baseline (BL). Marked abnormality criteria are: Hemoglobin (HGB): \\>3 g/dL decrease from BL; Hematocrit: \\<0.75 \\* BL; Erythrocytes: \\<0.75 \\* BL; Platelets (PLT): \\<0.67 \\* LLN/\\>1.5 \\* ULN, or if BL \\< LLN then use 0.5 \\* BL/\\<100,000 mm\\^3; Leukocytes: \\<0.75 \\* LLN/ \\>1.25 \\* ULN, or if BL\\<LLN then use \\<0.8 \\* BL/\\>ULN, or if BL\\>ULN then use \\>1.2 \\* BL/\\<LLN; neutrophils+bands: \\<1.0 \\* 10\\^3 c/uL; eosinophils: \\>0.750 \\* 10\\^3 c/uL; basophils: \\> 400 mm\\^3; monocytes: \\>2000 mm\\^3; lymphocytes: \\<0.750 \\* 10\\^3 c/uL/ \\>7.50 \\* 10\\^3 c/uL.",
+              "populationDescription": "All treated participants",
+              "timeFrame": "From first day of OL to 5.5 years",
+              "unitOfMeasure": "participants",
+              "paramType": "NUMBER",
+              "groups": [
+                {
+                  "id": "OG000",
+                  "title": "Open-label ABA",
+                  "description": "All participants who completed the double-blind period were eligible to continue in the open-label period. At the beginning of the open-label period (Day 169), all eligible participants were re-allocated to a 10 mg/kg weight-tiered dose of abatacept at their enrollment visit into the open-label period, based on their entry weight into the study. Participant dose was adjusted based on annual anniversary weight. Participants weighing \\> 100 kg received 1 g, participants weighing ≥ 60 kg and ≤ 100 kg received 750 mg, and participants weighing \\< 60 kg received 500 mg on a background of DMARDs (at discretion of the investigator). Concomitant biologic RA therapies were later excluded."
+                }
+              ],
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "315"
+                    }
+                  ]
+                }
+              ],
+              "classes": [
+                {
+                  "title": "Low HGB (LLN=11.5 g/dL)",
+                  "categories": [
+                    {
+                      "measurements": [
+                        {
+                          "groupId": "OG000",
+                          "value": "12"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "title": "Low hematocrit (LLN=34%)",
+                  "categories": [
+                    {
+                      "measurements": [
+                        {
+                          "groupId": "OG000",
+                          "value": "18"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "title": "Low erythrocytes (LLN=3.8 x10*6 cells/μL)",
+                  "categories": [
+                    {
+                      "measurements": [
+                        {
+                          "groupId": "OG000",
+                          "value": "9"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "title": "Low PLT (LLN=140*10^9 cells/L)",
+                  "categories": [
+                    {
+                      "measurements": [
+                        {
+                          "groupId": "OG000",
+                          "value": "8"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "title": "High PLT (ULN=450*10^9 cells/L)",
+                  "categories": [
+                    {
+                      "measurements": [
+                        {
+                          "groupId": "OG000",
+                          "value": "1"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "title": "Low leukocytes (LLN=3.8*10^3 cells/μL)",
+                  "categories": [
+                    {
+                      "measurements": [
+                        {
+                          "groupId": "OG000",
+                          "value": "6"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "title": "High leukocytes (ULN=10.6*10^3 c/μL)",
+                  "categories": [
+                    {
+                      "measurements": [
+                        {
+                          "groupId": "OG000",
+                          "value": "49"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "title": "Low neutrophils + bands (LLN=1.8*10^3 c/μL))",
+                  "categories": [
+                    {
+                      "measurements": [
+                        {
+                          "groupId": "OG000",
+                          "value": "2"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "title": "Low lymphocytes (LLN=0.7*10^3 cells/μL)",
+                  "categories": [
+                    {
+                      "measurements": [
+                        {
+                          "groupId": "OG000",
+                          "value": "61"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "title": "High lymphocytes (ULN=4.5*10^3 cells/μL)",
+                  "categories": [
+                    {
+                      "measurements": [
+                        {
+                          "groupId": "OG000",
+                          "value": "0"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "title": "High monocytes (ULN=1*10^3 cells/μL)",
+                  "categories": [
+                    {
+                      "measurements": [
+                        {
+                          "groupId": "OG000",
+                          "value": "2"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "title": "High basophils (ULN=0.2*10^3 cells/μL)",
+                  "categories": [
+                    {
+                      "measurements": [
+                        {
+                          "groupId": "OG000",
+                          "value": "0"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "title": "High eosinophils (ULN=7*10^3 cells/μL)",
+                  "categories": [
+                    {
+                      "measurements": [
+                        {
+                          "groupId": "OG000",
+                          "value": "31"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "texto_sugerido": "Desfecho primário: OL; Number of Participants With Hematology Laboratories Meeting Marked Abnormality Criteria; período: From first day of OL to 5.5 years; medida: NUMBER; unidade: participants. Low HGB (LLN=11.5 g/dL): Open-label ABA: 12 | Low hematocrit (LLN=34%): Open-label ABA: 18 | Low erythrocytes (LLN=3.8 x10*6 cells/μL): Open-label ABA: 9 | Low PLT (LLN=140*10^9 cells/L): Open-label ABA: 8 | High PLT (ULN=450*10^9 cells/L): Open-label ABA: 1 | Low leukocytes (LLN=3.8*10^3 cells/μL): Open-label ABA: 6 | High leukocytes (ULN=10.6*10^3 c/μL): Open-label ABA: 49 | Low neutrophils + bands (LLN=1.8*10^3 c/μL)): Open-label ABA: 2 | Low lymphocytes (LLN=0.7*10^3 cells/μL): Open-label ABA: 61 | High lymphocytes (ULN=4.5*10^3 cells/μL): Open-label ABA: 0 | High monocytes (ULN=1*10^3 cells/μL): Open-label ABA: 2 | High basophils (ULN=0.2*10^3 cells/μL): Open-label ABA: 0 | High eosinophils (ULN=7*10^3 cells/μL): Open-label ABA: 31"
+            },
+            {
+              "title": "OL; Number of Participants With Blood Chemistry Laboratories Meeting Marked Abnormality Criteria",
+              "description": "Marked abnormality criteria: Alkaline phosphatase (ALP): \\>2\\* ULN, or if BL\\>ULN then use \\>3\\* BL; aspartate aminotransferase (AST): \\>3\\* ULN, or if BL\\>ULN then use \\>4\\* BL; alanine aminotransferase (ALT): \\>3\\* ULN, or if BL\\>ULN then use \\>4\\* BL; G-Glutamyl transferase (GGT): \\>2\\* ULN, or if BL\\>ULN then use \\>3\\* BL; Bilirubin: \\>2\\* ULN, or if BL\\>ULN then use \\>4\\* BL; blood urea nitrogen (BUN): \\>2\\* BL; creatinine: \\>1.5\\* BL",
+              "populationDescription": "All treated participants",
+              "timeFrame": "From first day of OL to 5.5 years",
+              "unitOfMeasure": "participants",
+              "paramType": "NUMBER",
+              "groups": [
+                {
+                  "id": "OG000",
+                  "title": "Open-label ABA",
+                  "description": "All participants who completed the double-blind period were eligible to continue in the open-label period. At the beginning of the open-label period (Day 169), all eligible participants were re-allocated to a 10 mg/kg weight-tiered dose of abatacept at their enrollment visit into the open-label period, based on their entry weight into the study. Participant dose was adjusted based on annual anniversary weight. Participants weighing \\> 100 kg received 1 g, participants weighing ≥ 60 kg and ≤ 100 kg received 750 mg, and participants weighing \\< 60 kg received 500 mg on a background of DMARDs (at discretion of the investigator). Concomitant biologic RA therapies were later excluded."
+                }
+              ],
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "315"
+                    }
+                  ]
+                }
+              ],
+              "classes": [
+                {
+                  "title": "High ALP (ULN=400 U/L)",
+                  "categories": [
+                    {
+                      "measurements": [
+                        {
+                          "groupId": "OG000",
+                          "value": "3"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "title": "High AST (ULN=44 U/L)",
+                  "categories": [
+                    {
+                      "measurements": [
+                        {
+                          "groupId": "OG000",
+                          "value": "12"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "title": "High ALT (ULN=55 U/L)",
+                  "categories": [
+                    {
+                      "measurements": [
+                        {
+                          "groupId": "OG000",
+                          "value": "12"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "title": "High GGT (ULN=65 U/L)",
+                  "categories": [
+                    {
+                      "measurements": [
+                        {
+                          "groupId": "OG000",
+                          "value": "30"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "title": "High bilirubin (ULN=1.2 mg/dL)",
+                  "categories": [
+                    {
+                      "measurements": [
+                        {
+                          "groupId": "OG000",
+                          "value": "2"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "title": "High BUN (ULN=26 mg/dL)",
+                  "categories": [
+                    {
+                      "measurements": [
+                        {
+                          "groupId": "OG000",
+                          "value": "20"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "title": "High creatinine (ULN=1.5 mg/dL)",
+                  "categories": [
+                    {
+                      "measurements": [
+                        {
+                          "groupId": "OG000",
+                          "value": "77"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "texto_sugerido": "Desfecho primário: OL; Number of Participants With Blood Chemistry Laboratories Meeting Marked Abnormality Criteria; período: From first day of OL to 5.5 years; medida: NUMBER; unidade: participants. High ALP (ULN=400 U/L): Open-label ABA: 3 | High AST (ULN=44 U/L): Open-label ABA: 12 | High ALT (ULN=55 U/L): Open-label ABA: 12 | High GGT (ULN=65 U/L): Open-label ABA: 30 | High bilirubin (ULN=1.2 mg/dL): Open-label ABA: 2 | High BUN (ULN=26 mg/dL): Open-label ABA: 20 | High creatinine (ULN=1.5 mg/dL): Open-label ABA: 77"
+            },
+            {
+              "title": "OL; Mean Time-matched Baseline Immunoglobulin (Ig) Levels Over the OL",
+              "description": "Serum samples collected from participants were used to determine serum levels of IgA, IgM, and IgG. Time-matched baseline values were presented by visit and represented the mean baseline value for only that cohort of participants with serum samples available at that visit.",
+              "populationDescription": "All treated participants with available serum samples. N=the total number of participants analyzed, n=the number of participants at that time point with available serum samples. Mean time-matched baseline values reflect changing n-values over time.",
+              "timeFrame": "Baseline and Days 169, 365, 729, and 1093",
+              "unitOfMeasure": "mg/dL",
+              "paramType": "MEAN",
+              "dispersionType": "Standard Deviation",
+              "groups": [
+                {
+                  "id": "OG000",
+                  "title": "OL: ABA",
+                  "description": "Participants treated in the OL who were randomized to receive placebo on a background of DMARDs in the DB. Participants weighing \\> 100 kg received 1 g, participants weighing ≥ 60 kg and ≤ 100 kg received 750 mg, and participants weighing \\< 60 kg received 500 mg on a background of DMARDs IV on Days 1, 15, 29, 57, 85, 113, and 141."
+                },
+                {
+                  "id": "OG001",
+                  "title": "OL: PLA",
+                  "description": "Participants treated in the OL who were randomized to receive placebo on a background of DMARDs in the DB. Placebo was administered IV on Days 1, 15, 29, 57, 85, 113, and 141."
+                }
+              ],
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "201"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "96"
+                    }
+                  ]
+                }
+              ],
+              "classes": [
+                {
+                  "title": "Day 169 cohort (n=201, n=96): IgA",
+                  "categories": [
+                    {
+                      "measurements": [
+                        {
+                          "groupId": "OG000",
+                          "value": "327.9",
+                          "spread": "170.8"
+                        },
+                        {
+                          "groupId": "OG001",
+                          "value": "326.9",
+                          "spread": "203.3"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "title": "Day 169 cohort (n=201, n=96): IgG",
+                  "categories": [
+                    {
+                      "measurements": [
+                        {
+                          "groupId": "OG000",
+                          "value": "1346.0",
+                          "spread": "473.0"
+                        },
+                        {
+                          "groupId": "OG001",
+                          "value": "1364.0",
+                          "spread": "532.2"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "title": "Day 169 cohort (n=201, n=96): IgM",
+                  "categories": [
+                    {
+                      "measurements": [
+                        {
+                          "groupId": "OG000",
+                          "value": "180.1",
+                          "spread": "128.3"
+                        },
+                        {
+                          "groupId": "OG001",
+                          "value": "160.1",
+                          "spread": "86.91"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "title": "Day 365 cohort (n=182, n=84): IgA",
+                  "categories": [
+                    {
+                      "measurements": [
+                        {
+                          "groupId": "OG000",
+                          "value": "337.6",
+                          "spread": "173.0"
+                        },
+                        {
+                          "groupId": "OG001",
+                          "value": "318.6",
+                          "spread": "204.4"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "title": "Day 365 cohort (n=182, n=84): IgG",
+                  "categories": [
+                    {
+                      "measurements": [
+                        {
+                          "groupId": "OG000",
+                          "value": "1320.0",
+                          "spread": "421.2"
+                        },
+                        {
+                          "groupId": "OG001",
+                          "value": "1341.0",
+                          "spread": "525.9"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "title": "Day 365 cohort (n=182, n=84): IgM",
+                  "categories": [
+                    {
+                      "measurements": [
+                        {
+                          "groupId": "OG000",
+                          "value": "175.7",
+                          "spread": "113.5"
+                        },
+                        {
+                          "groupId": "OG001",
+                          "value": "159.5",
+                          "spread": "88.33"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "title": "Day 729 cohort (n=163, n=75): IgA",
+                  "categories": [
+                    {
+                      "measurements": [
+                        {
+                          "groupId": "OG000",
+                          "value": "322.2",
+                          "spread": "156.8"
+                        },
+                        {
+                          "groupId": "OG001",
+                          "value": "327.6",
+                          "spread": "218.5"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "title": "Day 729 cohort (n=163, n=75): IgG",
+                  "categories": [
+                    {
+                      "measurements": [
+                        {
+                          "groupId": "OG000",
+                          "value": "1337.0",
+                          "spread": "421.4"
+                        },
+                        {
+                          "groupId": "OG001",
+                          "value": "1338.0",
+                          "spread": "528.7"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "title": "Day 729 cohort (n=163, n=75): IgM",
+                  "categories": [
+                    {
+                      "measurements": [
+                        {
+                          "groupId": "OG000",
+                          "value": "184.1",
+                          "spread": "137.0"
+                        },
+                        {
+                          "groupId": "OG001",
+                          "value": "165.9",
+                          "spread": "91.12"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "title": "Day 1093 cohort (n=76, n=42): IgG",
+                  "categories": [
+                    {
+                      "measurements": [
+                        {
+                          "groupId": "OG000",
+                          "value": "294.1",
+                          "spread": "128.6"
+                        },
+                        {
+                          "groupId": "OG001",
+                          "value": "329.6",
+                          "spread": "167.8"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "title": "Day 1093 cohort (n=76, n=42): IgG",
+                  "categories": [
+                    {
+                      "measurements": [
+                        {
+                          "groupId": "OG000",
+                          "value": "1374.0",
+                          "spread": "537.3"
+                        },
+                        {
+                          "groupId": "OG001",
+                          "value": "1478.0",
+                          "spread": "562.9"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "title": "Day 1093 cohort (n=76, n=42): IgM",
+                  "categories": [
+                    {
+                      "measurements": [
+                        {
+                          "groupId": "OG000",
+                          "value": "175.5",
+                          "spread": "158.1"
+                        },
+                        {
+                          "groupId": "OG001",
+                          "value": "174.2",
+                          "spread": "89.43"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "texto_sugerido": "Desfecho primário: OL; Mean Time-matched Baseline Immunoglobulin (Ig) Levels Over the OL; período: Baseline and Days 169, 365, 729, and 1093; medida: MEAN; unidade: mg/dL. Day 169 cohort (n=201, n=96): IgA: OL: ABA: 327.9; OL: PLA: 326.9 | Day 169 cohort (n=201, n=96): IgG: OL: ABA: 1346.0; OL: PLA: 1364.0 | Day 169 cohort (n=201, n=96): IgM: OL: ABA: 180.1; OL: PLA: 160.1 | Day 365 cohort (n=182, n=84): IgA: OL: ABA: 337.6; OL: PLA: 318.6 | Day 365 cohort (n=182, n=84): IgG: OL: ABA: 1320.0; OL: PLA: 1341.0 | Day 365 cohort (n=182, n=84): IgM: OL: ABA: 175.7; OL: PLA: 159.5 | Day 729 cohort (n=163, n=75): IgA: OL: ABA: 322.2; OL: PLA: 327.6 | Day 729 cohort (n=163, n=75): IgG: OL: ABA: 1337.0; OL: PLA: 1338.0 | Day 729 cohort (n=163, n=75): IgM: OL: ABA: 184.1; OL: PLA: 165.9 | Day 1093 cohort (n=76, n=42): IgG: OL: ABA: 294.1; OL: PLA: 329.6 | Day 1093 cohort (n=76, n=42): IgG: OL: ABA: 1374.0; OL: PLA: 1478.0 | Day 1093 cohort (n=76, n=42): IgM: OL: ABA: 175.5; OL: PLA: 174.2"
+            },
+            {
+              "title": "OL; Mean Time-matched Change From Baseline in Immunoglobulin (Ig) Levels Over the OL",
+              "description": "Serum samples collected from participants were used to determine serum levels of IgA, IgM, and IgG. Time-matched mean change from baseline = Post-baseline value - time-matched baseline value, where the time-matched baseline value represents the mean baseline value for only that cohort of participants with serum samples available at that visit.",
+              "populationDescription": "All treated participants with available serum samples. N=the total number of participants analyzed, n=the number of participants at that time point with available serum samples. Mean time-matched baseline values reflect changing n-values over time.",
+              "timeFrame": "BL, Days 169, 365, 729, and 1093",
+              "unitOfMeasure": "mg/dL",
+              "paramType": "MEAN",
+              "dispersionType": "Standard Error",
+              "groups": [
+                {
+                  "id": "OG000",
+                  "title": "OL: ABA",
+                  "description": "Participants treated in the OL who were randomized to receive placebo on a background of DMARDs in the DB. Participants weighing \\> 100 kg received 1 g, participants weighing ≥ 60 kg and ≤ 100 kg received 750 mg, and participants weighing \\< 60 kg received 500 mg on a background of DMARDs IV on Days 1, 15, 29, 57, 85, 113, and 141."
+                },
+                {
+                  "id": "OG001",
+                  "title": "OL: PLA",
+                  "description": "Participants treated in the OL who were randomized to receive placebo on a background of DMARDs in the DB. Placebo was administered IV on Days 1, 15, 29, 57, 85, 113, and 141."
+                }
+              ],
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "201"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "96"
+                    }
+                  ]
+                }
+              ],
+              "classes": [
+                {
+                  "title": "Day 169 cohort (n=201, n=96): IgA",
+                  "categories": [
+                    {
+                      "measurements": [
+                        {
+                          "groupId": "OG000",
+                          "value": "-35.3",
+                          "spread": "3.61"
+                        },
+                        {
+                          "groupId": "OG001",
+                          "value": "1.10",
+                          "spread": "8.12"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "title": "Day 169 cohort (n=201, n=96): IgG",
+                  "categories": [
+                    {
+                      "measurements": [
+                        {
+                          "groupId": "OG000",
+                          "value": "-233.0",
+                          "spread": "19.54"
+                        },
+                        {
+                          "groupId": "OG001",
+                          "value": "-72.8",
+                          "spread": "35.74"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "title": "Day 169 cohort (n=201, n=96): IgM",
+                  "categories": [
+                    {
+                      "measurements": [
+                        {
+                          "groupId": "OG000",
+                          "value": "-17.8",
+                          "spread": "3.59"
+                        },
+                        {
+                          "groupId": "OG001",
+                          "value": "-5.42",
+                          "spread": "3.63"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "title": "Day 365 cohort (n=182, n=84): IgA",
+                  "categories": [
+                    {
+                      "measurements": [
+                        {
+                          "groupId": "OG000",
+                          "value": "-37.5",
+                          "spread": "4.93"
+                        },
+                        {
+                          "groupId": "OG001",
+                          "value": "-33.0",
+                          "spread": "10.12"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "title": "Day 365 cohort (n=182, n=84): IgG",
+                  "categories": [
+                    {
+                      "measurements": [
+                        {
+                          "groupId": "OG000",
+                          "value": "-282.0",
+                          "spread": "18.60"
+                        },
+                        {
+                          "groupId": "OG001",
+                          "value": "-251.0",
+                          "spread": "39.41"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "title": "Day 365 cohort (n=182, n=84): IgM",
+                  "categories": [
+                    {
+                      "measurements": [
+                        {
+                          "groupId": "OG000",
+                          "value": "-23.0",
+                          "spread": "4.21"
+                        },
+                        {
+                          "groupId": "OG001",
+                          "value": "-18.3",
+                          "spread": "4.21"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "title": "Day 729 cohort (n=163, n=75): IgA",
+                  "categories": [
+                    {
+                      "measurements": [
+                        {
+                          "groupId": "OG000",
+                          "value": "-37.3",
+                          "spread": "6.13"
+                        },
+                        {
+                          "groupId": "OG001",
+                          "value": "-30.0",
+                          "spread": "10.42"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "title": "Day 729 cohort (n=163, n=75): IgG",
+                  "categories": [
+                    {
+                      "measurements": [
+                        {
+                          "groupId": "OG000",
+                          "value": "-344.0",
+                          "spread": "2.81"
+                        },
+                        {
+                          "groupId": "OG001",
+                          "value": "-257.0",
+                          "spread": "38.30"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "title": "Day 729 cohort (n=163, n=75): IgM",
+                  "categories": [
+                    {
+                      "measurements": [
+                        {
+                          "groupId": "OG000",
+                          "value": "-19.4",
+                          "spread": "6.01"
+                        },
+                        {
+                          "groupId": "OG001",
+                          "value": "-16.1",
+                          "spread": "6.02"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "title": "Day 1093 cohort (n=76, n=41): IgA",
+                  "categories": [
+                    {
+                      "measurements": [
+                        {
+                          "groupId": "OG000",
+                          "value": "-35.6",
+                          "spread": "7.50"
+                        },
+                        {
+                          "groupId": "OG001",
+                          "value": "-69.4",
+                          "spread": "16.83"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "title": "Day 1093 cohort (n=76, n=42): IgG",
+                  "categories": [
+                    {
+                      "measurements": [
+                        {
+                          "groupId": "OG000",
+                          "value": "-396.0",
+                          "spread": "46.77"
+                        },
+                        {
+                          "groupId": "OG001",
+                          "value": "-377.0",
+                          "spread": "55.94"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "title": "Day 1093 cohort (n=76, n=42): IgM",
+                  "categories": [
+                    {
+                      "measurements": [
+                        {
+                          "groupId": "OG000",
+                          "value": "-29.7",
+                          "spread": "9.03"
+                        },
+                        {
+                          "groupId": "OG001",
+                          "value": "-24.7",
+                          "spread": "9.51"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "texto_sugerido": "Desfecho primário: OL; Mean Time-matched Change From Baseline in Immunoglobulin (Ig) Levels Over the OL; período: BL, Days 169, 365, 729, and 1093; medida: MEAN; unidade: mg/dL. Day 169 cohort (n=201, n=96): IgA: OL: ABA: -35.3; OL: PLA: 1.10 | Day 169 cohort (n=201, n=96): IgG: OL: ABA: -233.0; OL: PLA: -72.8 | Day 169 cohort (n=201, n=96): IgM: OL: ABA: -17.8; OL: PLA: -5.42 | Day 365 cohort (n=182, n=84): IgA: OL: ABA: -37.5; OL: PLA: -33.0 | Day 365 cohort (n=182, n=84): IgG: OL: ABA: -282.0; OL: PLA: -251.0 | Day 365 cohort (n=182, n=84): IgM: OL: ABA: -23.0; OL: PLA: -18.3 | Day 729 cohort (n=163, n=75): IgA: OL: ABA: -37.3; OL: PLA: -30.0 | Day 729 cohort (n=163, n=75): IgG: OL: ABA: -344.0; OL: PLA: -257.0 | Day 729 cohort (n=163, n=75): IgM: OL: ABA: -19.4; OL: PLA: -16.1 | Day 1093 cohort (n=76, n=41): IgA: OL: ABA: -35.6; OL: PLA: -69.4 | Day 1093 cohort (n=76, n=42): IgG: OL: ABA: -396.0; OL: PLA: -377.0 | Day 1093 cohort (n=76, n=42): IgM: OL: ABA: -29.7; OL: PLA: -24.7"
+            }
+          ]
+        },
+        {
+          "fonte": "https://clinicaltrials.gov/study/NCT03086343",
+          "nct": "NCT03086343",
+          "titulo_original": "A Phase 3 Study to Compare Upadacitinib to Abatacept in Subjects With Rheumatoid Arthritis on Stable Dose of Conventional Synthetic Disease- Modifying Antirheumatic Drugs (csDMARDs) Who Have an Inadequate Response or Intolerance to Biologic DMARDs",
+          "condicoes_originais": [
+            "Rheumatoid Arthritis (RA)"
+          ],
+          "desenho": {
+            "studyType": "INTERVENTIONAL",
+            "phases": [
+              "PHASE3"
+            ],
+            "designInfo": {
+              "allocation": "RANDOMIZED",
+              "interventionModel": "PARALLEL",
+              "primaryPurpose": "TREATMENT",
+              "maskingInfo": {
+                "masking": "QUADRUPLE",
+                "whoMasked": [
+                  "PARTICIPANT",
+                  "CARE_PROVIDER",
+                  "INVESTIGATOR",
+                  "OUTCOMES_ASSESSOR"
+                ]
+              }
+            },
+            "enrollmentInfo": {
+              "count": 657,
+              "type": "ACTUAL"
+            }
+          },
+          "elegibilidade": {
+            "eligibilityCriteria": "Main Inclusion Criteria:\n\n* Diagnosis of rheumatoid arthritis (RA) for ≥ 3 months who also fulfill the 2010 American College of Rheumatology (ACR)/European League Against Rheumatism (EULAR) classification criteria for RA\n* Participants have been treated for ≥ 3 months prior to the screening visit with ≥ 1 bDMARD therapy, but continue to exhibit active RA or had to discontinue due to intolerability or toxicity, irrespective of treatment duration and have never received abatacept prior to the first dose of study drug\n* Participants have been receiving csDMARD therapy ≥ 3 months and on a stable dose for ≥ 4 weeks prior to the first dose of study drug. The following csDMARDs are allowed: methotrexate (MTX), sulfasalazine, hydroxychloroquine, chloroquine, and leflunomide. A combination of up to two background csDMARDs is allowed except the combination of MTX and leflunomide\n* Meets the following criteria: ≥ 6 swollen joints (based on 66 joint counts) and ≥ 6 tender joints (based on 68 joint counts) at Screening and Baseline Visits and high-sensitivity C-reactive protein (hsCRP) ≥ 3 mg/L at Screening\n\nMain Exclusion Criteria:\n\n* Prior exposure to any Janus kinase (JAK) inhibitor (including but not limited to upadacitinib, tofacitinib, baricitinib and filgotinib)\n* Prior exposure to abatacept\n* History of any arthritis with onset prior to age 17 years or current diagnosis of inflammatory joint disease other than RA. Current diagnosis of secondary Sjogren's Syndrome is permitted\n* Laboratory values meeting the following criteria within the Screening period prior to the first dose of study drug: serum aspartate transaminase \\> 2 × upper limit of normal (ULN); serum alanine transaminase \\> 2 × ULN; estimated glomerular filtration rate by simplified 4-variable Modification of Diet in Renal Disease formula \\< 40 mL/minute/1.73 meter (m)\\^2; total white blood cell count \\< 2,500/ μL; absolute neutrophil count \\< 1,500/μL; platelet count \\< 100,000/μL; absolute lymphocyte count \\< 800/μL; and hemoglobin \\< 10 g/dL",
+            "healthyVolunteers": false,
+            "sex": "ALL",
+            "minimumAge": "18 Years",
+            "stdAges": [
+              "ADULT",
+              "OLDER_ADULT"
+            ]
+          },
+          "intervencoes_originais": [
+            {
+              "type": "DRUG",
+              "name": "Abatacept",
+              "description": "IV infusion",
+              "armGroupLabels": [
+                "30 mg Cohort: Abatacept/Upadacitinib 30 mg QD",
+                "Primary Cohort: Abatacept/Upadacitinib 15 mg QD"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Placebo for abatacept (0.9% Sodium Chloride Injection or Solution for Infusion)",
+              "description": "IV infusion",
+              "armGroupLabels": [
+                "30 mg Cohort: Upadacitinib 30 mg QD/Upadacitinib 30 mg QD",
+                "Primary Cohort: Upadacitinib 15 mg QD/Upadacitinib 15 mg QD"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Upadacitinib",
+              "description": "15 mg extended release tablet",
+              "armGroupLabels": [
+                "30 mg Cohort: Abatacept/Upadacitinib 30 mg QD",
+                "30 mg Cohort: Upadacitinib 30 mg QD/Upadacitinib 30 mg QD",
+                "Primary Cohort: Abatacept/Upadacitinib 15 mg QD",
+                "Primary Cohort: Upadacitinib 15 mg QD/Upadacitinib 15 mg QD"
+              ],
+              "otherNames": [
+                "ABT-494"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Placebo for upadacitinib",
+              "description": "Film-coated tablet",
+              "armGroupLabels": [
+                "30 mg Cohort: Abatacept/Upadacitinib 30 mg QD",
+                "Primary Cohort: Abatacept/Upadacitinib 15 mg QD"
+              ]
+            }
+          ],
+          "atualizado_em": "2024-07-18",
+          "texto_sugerido": "No estudo NCT03086343, os resultados registrados para os desfechos primários estão organizados abaixo por grupo e período. Confira população, intervenções, análises e limitações na fonte antes de redigir qualquer conclusão.",
+          "desfechos_originais": [
+            {
+              "title": "Change From Baseline in Disease Activity Score (DAS) 28 C-Reactive Protein (CRP) at Week 12 (Non-inferiority)",
+              "description": "The Disease Activity Score (DAS) 28 is a composite index used to assess rheumatoid arthritis disease activity, calculated based on the tender joint count (out of 28 evaluated joints), swollen joint count (out of 28 evaluated joints), Patient's Global Assessment of Disease Activity (0-100 mm), and high-sensitivity C-reactive protein (hsCRP; in mg/L). Scores on the DAS28 range from 0 to approximately 10, where higher scores indicate more disease activity. A negative change from Baseline indicates improvement in disease activity.",
+              "populationDescription": "Full Analysis Set: all randomized participants who received at least one dose of study drug; multiple imputation was used for missing data. (The Statistical Analysis Plan (SAP) excluded the the 30 mg Cohorts from these efficacy analyses.)",
+              "timeFrame": "Baseline and Week 12",
+              "unitOfMeasure": "units on a scale",
+              "paramType": "LEAST_SQUARES_MEAN",
+              "dispersionType": "95% Confidence Interval",
+              "groups": [
+                {
+                  "id": "OG000",
+                  "title": "Upadacitinib 15 mg",
+                  "description": "One 15 mg tablet taken once per day by mouth for 24 weeks"
+                },
+                {
+                  "id": "OG001",
+                  "title": "Abatacept",
+                  "description": "500 mg (for body weight \\<60 kg); 750 mg (for body weight 60-100 kg); and 1000 mg (for body weight \\>100 kg) intravenous (IV) infusion at Baseline, Week 2, Week 4, Week 8, Week 12, Week 16 and Week 20"
+                }
+              ],
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "303"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "309"
+                    }
+                  ]
+                }
+              ],
+              "classes": [
+                {
+                  "categories": [
+                    {
+                      "measurements": [
+                        {
+                          "groupId": "OG000",
+                          "value": "-2.52",
+                          "lowerLimit": "-2.66",
+                          "upperLimit": "-2.37"
+                        },
+                        {
+                          "groupId": "OG001",
+                          "value": "-2.00",
+                          "lowerLimit": "-2.14",
+                          "upperLimit": "-1.85"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "analyses": [
+                {
+                  "groupIds": [
+                    "OG000",
+                    "OG001"
+                  ],
+                  "groupDescription": "In order to preserve Type I error, a step-down approach was used to test the primary and ranked secondary endpoints in a pre-specified order where statistical significance at the 0.05 level could be claimed for a lower ranked endpoint only if the previous endpoint in the sequence met the requirements of significance.",
+                  "nonInferiorityType": "NON_INFERIORITY",
+                  "nonInferiorityComment": "The non-inferiority of upadacitinib 15 mg versus abatacept was tested using the 95% confidence interval (CI) of treatment difference against a non-inferiority margin of 0.6.",
+                  "pValue": "< 0.001",
+                  "pValueComment": "The ANCOVA model included treatment as the fixed factor; corresponding baseline value and the stratification factor of prior bDMARD used as covariates.",
+                  "statisticalMethod": "ANCOVA",
+                  "paramType": "LS Mean Difference",
+                  "paramValue": "-0.52",
+                  "ciPctValue": "95",
+                  "ciNumSides": "TWO_SIDED",
+                  "ciLowerLimit": "-0.69",
+                  "ciUpperLimit": "-0.35",
+                  "estimateComment": "Treatment Difference = Upadacitinib 15 mg - Abatacept"
+                }
+              ],
+              "texto_sugerido": "Desfecho primário: Change From Baseline in Disease Activity Score (DAS) 28 C-Reactive Protein (CRP) at Week 12 (Non-inferiority); período: Baseline and Week 12; medida: LEAST_SQUARES_MEAN; unidade: units on a scale. Upadacitinib 15 mg: -2.52; Abatacept: -2.00"
+            }
+          ]
+        }
+      ]
+    },
+    "abicipar-pegol": {
+      "nome": "Abicipar Pegol",
+      "consultado_em": "2026-12-03T20:10:59.080293+00:00",
+      "sugestoes": [
+        {
+          "fonte": "https://clinicaltrials.gov/study/NCT02462486",
+          "nct": "NCT02462486",
+          "titulo_original": "Safety and Efficacy of Abicipar Pegol in Participants With Neovascular Age-related Macular Degeneration",
+          "condicoes_originais": [
+            "Macular Degeneration"
+          ],
+          "desenho": {
+            "studyType": "INTERVENTIONAL",
+            "phases": [
+              "PHASE3"
+            ],
+            "designInfo": {
+              "allocation": "RANDOMIZED",
+              "interventionModel": "PARALLEL",
+              "primaryPurpose": "TREATMENT",
+              "maskingInfo": {
+                "masking": "TRIPLE",
+                "whoMasked": [
+                  "PARTICIPANT",
+                  "INVESTIGATOR",
+                  "OUTCOMES_ASSESSOR"
+                ]
+              }
+            },
+            "enrollmentInfo": {
+              "count": 949,
+              "type": "ACTUAL"
+            }
+          },
+          "elegibilidade": {
+            "eligibilityCriteria": "Inclusion Criteria:\n\n* Diagnosis of age-related macular degeneration in at least 1 eye\n* Best corrected visual acuity of 20/40 to 20/320 in the study eye\n* Best corrected visual acuity of 20/200 or better in the non-study eye\n\nExclusion Criteria:\n\n* History of vitrectomy, macular surgery, or glaucoma surgery in the study eye\n* Cataract or refractive surgery in the study eye within the last 3 months",
+            "healthyVolunteers": false,
+            "sex": "ALL",
+            "minimumAge": "50 Years",
+            "stdAges": [
+              "ADULT",
+              "OLDER_ADULT"
+            ]
+          },
+          "intervencoes_originais": [
+            {
+              "type": "DRUG",
+              "name": "Abicipar Pegol",
+              "description": "Abicipar pegol intravitreal injection.",
+              "armGroupLabels": [
+                "Abicipar Pegol 2 mg (2Q12)",
+                "Abicipar Pegol 2 mg (2Q8)"
+              ],
+              "otherNames": [
+                "AGN-150998"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Ranibizumab",
+              "description": "Ranibizumab intravitreal injection.",
+              "armGroupLabels": [
+                "Ranibizumab (rQ4)"
+              ],
+              "otherNames": [
+                "Lucentis®"
+              ]
+            },
+            {
+              "type": "OTHER",
+              "name": "Sham Procedure",
+              "description": "Sham injection.",
+              "armGroupLabels": [
+                "Abicipar Pegol 2 mg (2Q12)",
+                "Abicipar Pegol 2 mg (2Q8)"
+              ]
+            }
+          ],
+          "atualizado_em": "2020-07-30",
+          "texto_sugerido": "No estudo NCT02462486, os resultados registrados para os desfechos primários estão organizados abaixo por grupo e período. Confira população, intervenções, análises e limitações na fonte antes de redigir qualquer conclusão.",
+          "desfechos_originais": [
+            {
+              "title": "Percentage of Participants With Stable Vision at Week 52",
+              "description": "Stable vision was defined as vision loss of fewer than 15 letters in Best-corrected Visual Acuity (BCVA) from baseline. BCVA is measured using an eye chart and is reported as the number of letters read correctly using the ETDRS Scale (ranging from 0 to 100 letters) in the study eye. The lower the number of letters read correctly on the eye chart, the worse the vision (or visual acuity). An increase in the number of letters read correctly means that vision has improved. The percentage of participants with a BCVA loss of fewer than 15 letters are reported. Study eye was defined as the eye that meets the entry criteria. If both the eyes met all of the entry criteria, the eye with worse BCVA at baseline (Day 1) was selected. If BCVA values for both eyes were identical then participant had to select the non-dominant eye, or else right eye was selected as study eye.",
+              "populationDescription": "Per Protocol (PP) population included all randomized and treated participants without any protocol deviations that impacted the primary efficacy variable and with treatment compliance to represent the intended regimen adequately.",
+              "timeFrame": "Baseline to Week 52",
+              "unitOfMeasure": "percentage of participants",
+              "paramType": "NUMBER",
+              "groups": [
+                {
+                  "id": "OG000",
+                  "title": "Abicipar Pegol 2 mg (2Q8)",
+                  "description": "Abicipar pegol 2 mg was administered to the study eye by intravitreal injection on Day 1, Week 4, and Week 8, followed by injections every 8 weeks through Week 96. Scheduled visits occurred every 4 weeks. To maintain masking, sham was administered to the study eye at scheduled visits where abicipar was not administered."
+                },
+                {
+                  "id": "OG001",
+                  "title": "Abicipar Pegol 2 mg (2Q12)",
+                  "description": "Abicipar pegol 2 mg was administered to the study eye by intravitreal injection on Day 1, Week 4, and Week 12, followed by injections every 12 weeks through Week 96. Scheduled visits occurred every 4 weeks. To maintain masking, sham was administered to the study eye at scheduled visits where abicipar was not administered."
+                },
+                {
+                  "id": "OG002",
+                  "title": "Ranibizumab (rQ4)",
+                  "description": "Ranibizumab (Lucentis®) was administered to the study eye by intravitreal injection every 4 weeks from Day 1 through Week 96."
+                }
+              ],
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "267"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "265"
+                    },
+                    {
+                      "groupId": "OG002",
+                      "value": "299"
+                    }
+                  ]
+                }
+              ],
+              "classes": [
+                {
+                  "categories": [
+                    {
+                      "measurements": [
+                        {
+                          "groupId": "OG000",
+                          "value": "94.8"
+                        },
+                        {
+                          "groupId": "OG001",
+                          "value": "91.3"
+                        },
+                        {
+                          "groupId": "OG002",
+                          "value": "96.0"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "analyses": [
+                {
+                  "groupIds": [
+                    "OG000",
+                    "OG002"
+                  ],
+                  "nonInferiorityType": "NON_INFERIORITY",
+                  "nonInferiorityComment": "For hypothesis testing, if the lower limit of the 95.1% confidence interval for the difference between an abicipar group and ranibizumab is greater than or equal to -10%, non-inferiority of abicipar group is established.",
+                  "paramType": "Percentage Difference",
+                  "paramValue": "-1.2",
+                  "ciPctValue": "95",
+                  "ciNumSides": "TWO_SIDED",
+                  "ciLowerLimit": "-5.0",
+                  "ciUpperLimit": "2.4",
+                  "estimateComment": "The 95.1% CI for the weighted difference were calculated based on the Newcombe method using the Cochran-Mantel-Haenszel weights and baseline BCVA (≤55 vs \\>55 letters) as stratification factor."
+                },
+                {
+                  "groupIds": [
+                    "OG001",
+                    "OG002"
+                  ],
+                  "nonInferiorityType": "NON_INFERIORITY",
+                  "nonInferiorityComment": "For hypothesis testing, if the lower limit of the 95.1% confidence interval for the difference between an abicipar group and ranibizumab is greater than or equal to -10%, non-inferiority of abicipar group is established.",
+                  "paramType": "Percentage Difference",
+                  "paramValue": "-4.6",
+                  "ciPctValue": "95",
+                  "ciNumSides": "TWO_SIDED",
+                  "ciLowerLimit": "-9.0",
+                  "ciUpperLimit": "-0.5",
+                  "estimateComment": "The 95.1% CI for the weighted difference were calculated based on the Newcombe method using the Cochran-Mantel-Haenszel weights and baseline BCVA (≤55 vs \\>55 letters) as stratification factor."
+                }
+              ],
+              "texto_sugerido": "Desfecho primário: Percentage of Participants With Stable Vision at Week 52; período: Baseline to Week 52; medida: NUMBER; unidade: percentage of participants. Abicipar Pegol 2 mg (2Q8): 94.8; Abicipar Pegol 2 mg (2Q12): 91.3; Ranibizumab (rQ4): 96.0"
+            }
+          ]
+        },
+        {
+          "fonte": "https://clinicaltrials.gov/study/NCT02462928",
+          "nct": "NCT02462928",
+          "titulo_original": "A Safety and Efficacy Study of Abicipar Pegol in Participants With Neovascular Age-related Macular Degeneration",
+          "condicoes_originais": [
+            "Macular Degeneration"
+          ],
+          "desenho": {
+            "studyType": "INTERVENTIONAL",
+            "phases": [
+              "PHASE3"
+            ],
+            "designInfo": {
+              "allocation": "RANDOMIZED",
+              "interventionModel": "PARALLEL",
+              "primaryPurpose": "TREATMENT",
+              "maskingInfo": {
+                "masking": "QUADRUPLE",
+                "whoMasked": [
+                  "PARTICIPANT",
+                  "CARE_PROVIDER",
+                  "INVESTIGATOR",
+                  "OUTCOMES_ASSESSOR"
+                ]
+              }
+            },
+            "enrollmentInfo": {
+              "count": 939,
+              "type": "ACTUAL"
+            }
+          },
+          "elegibilidade": {
+            "eligibilityCriteria": "Inclusion Criteria:\n\n* Diagnosis of age-related macular degeneration in at least 1 eye\n* Best corrected visual acuity of 20/40 to 20/320 in the study eye\n* Best corrected visual acuity of 20/200 or better in the non-study eye\n\nExclusion Criteria:\n\n* History of vitrectomy, macular surgery, or glaucoma surgery in the study eye\n* Cataract or refractive surgery in the study eye within the last 3 months",
+            "healthyVolunteers": false,
+            "sex": "ALL",
+            "minimumAge": "50 Years",
+            "stdAges": [
+              "ADULT",
+              "OLDER_ADULT"
+            ]
+          },
+          "intervencoes_originais": [
+            {
+              "type": "DRUG",
+              "name": "Abicipar Pegol",
+              "description": "Abicipar pegol intravitreal injection.",
+              "armGroupLabels": [
+                "Abicipar Pegol 2 mg (2Q12)",
+                "Abicipar Pegol 2 mg (2Q8)"
+              ],
+              "otherNames": [
+                "AGN-150998"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Ranibizumab",
+              "description": "Ranibizumab intravitreal injection.",
+              "armGroupLabels": [
+                "Ranibizumab 0.5 mg (rQ4)"
+              ],
+              "otherNames": [
+                "Lucentis®"
+              ]
+            },
+            {
+              "type": "OTHER",
+              "name": "Sham Procedure",
+              "description": "Sham injection.",
+              "armGroupLabels": [
+                "Abicipar Pegol 2 mg (2Q12)",
+                "Abicipar Pegol 2 mg (2Q8)"
+              ]
+            }
+          ],
+          "atualizado_em": "2020-07-28",
+          "texto_sugerido": "No estudo NCT02462928, os resultados registrados para os desfechos primários estão organizados abaixo por grupo e período. Confira população, intervenções, análises e limitações na fonte antes de redigir qualquer conclusão.",
+          "desfechos_originais": [
+            {
+              "title": "Percentage of Participants With Stable Vision at Week 52",
+              "description": "Stable vision was defined as a loss of fewer than 15 letters in BCVA compared to baseline. BCVA was measured using an eye chart and reported as the number of letters read correctly using the Early Treatment of Diabetic Retinopathy Study (ETDRS) Scale (ranging from 0 to 100 letters) in the study eye. The lower the number of letters read correctly on the eye chart, the worse the vision (or visual acuity). An increase in the number of letters read correctly means that vision has improved. The percentage of participants with a BCVA loss of fewer than 15 letters are reported. The study eye is defined as the eye that meets the entry criteria. If both eyes met the entry criteria, the eye with the worse BCVA at baseline (Day 1) was selected as the study eye. If both eyes had same BCVA values at baseline (Day 1), then the participant had to select their non-dominant eye for treatment, or else the right eye was selected as the study eye.",
+              "populationDescription": "The per-protocol (PP) population included all randomized and treated participants without any protocol deviations that impacted the primary efficacy variable and with treatment compliance to represent the intended regimen adequately.",
+              "timeFrame": "Baseline to Week 52",
+              "unitOfMeasure": "percentage of participants",
+              "paramType": "NUMBER",
+              "groups": [
+                {
+                  "id": "OG000",
+                  "title": "Abicipar Pegol 2 mg (2Q8)",
+                  "description": "Abicipar pegol 2 mg was administered to the study eye by intravitreal injection on Day 1, Week 4, Week 8 and every 8 weeks (2Q8) thereafter through Week 96. Scheduled visits occurred every 4 weeks. To maintain masking, sham was administered to the study eye at scheduled visits where abicipar was not administered."
+                },
+                {
+                  "id": "OG001",
+                  "title": "Abicipar Pegol 2 mg (2Q12)",
+                  "description": "Abicipar pegol 2 mg was administered to the study eye by intravitreal injection on Day 1, Week 4, Week 12, and every 12 weeks (2Q12) thereafter through week 96. Scheduled visits occurred every 4 weeks. To maintain masking, sham was administered to the study eye at scheduled visits where abicipar was not administered."
+                },
+                {
+                  "id": "OG002",
+                  "title": "Ranibizumab 0.5 mg (rQ4)",
+                  "description": "Ranibizumab (Lucentis®) 0.5 mg was administered to the study eye by intravitreal injection every 4 weeks (rQ4) from Day 1 through Week 96."
+                }
+              ],
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "265"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "262"
+                    },
+                    {
+                      "groupId": "OG002",
+                      "value": "290"
+                    }
+                  ]
+                }
+              ],
+              "classes": [
+                {
+                  "categories": [
+                    {
+                      "measurements": [
+                        {
+                          "groupId": "OG000",
+                          "value": "91.7"
+                        },
+                        {
+                          "groupId": "OG001",
+                          "value": "91.2"
+                        },
+                        {
+                          "groupId": "OG002",
+                          "value": "95.5"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "analyses": [
+                {
+                  "groupIds": [
+                    "OG000",
+                    "OG002"
+                  ],
+                  "nonInferiorityType": "NON_INFERIORITY",
+                  "nonInferiorityComment": "For hypothesis testing, if the lower limit of 95.1% Confidence Interval (CI) for the difference between an abicipar group and ranibizumab was greater than or equal to -10%, non-inferiority of abicipar was established.",
+                  "paramType": "Percentage Difference",
+                  "paramValue": "-3.8",
+                  "ciPctValue": "95.1",
+                  "ciNumSides": "TWO_SIDED",
+                  "ciLowerLimit": "-8.2",
+                  "ciUpperLimit": "0.3",
+                  "estimateComment": "The 95.1% CI for the weighted difference were calculated based on the Newcombe method using the Cochran-Mantel-Haenszel weights and baseline BCVA (≤55 vs \\>55 letters) as stratification factor."
+                },
+                {
+                  "groupIds": [
+                    "OG001",
+                    "OG002"
+                  ],
+                  "nonInferiorityType": "NON_INFERIORITY",
+                  "nonInferiorityComment": "For hypothesis testing, if the lower limit of 95.1% Confidence Interval (CI) for the difference between an abicipar group and ranibizumab was greater than or equal to -10%, non-inferiority of abicipar was established.",
+                  "paramType": "Percentage Difference",
+                  "paramValue": "-4.2",
+                  "ciPctValue": "95.1",
+                  "ciNumSides": "TWO_SIDED",
+                  "ciLowerLimit": "-8.7",
+                  "ciUpperLimit": "0.0",
+                  "estimateComment": "The 95.1% CI for the weighted difference were calculated based on the Newcombe method using the Cochran-Mantel-Haenszel weights and baseline BCVA (≤55 vs \\>55 letters) as stratification factor."
+                }
+              ],
+              "texto_sugerido": "Desfecho primário: Percentage of Participants With Stable Vision at Week 52; período: Baseline to Week 52; medida: NUMBER; unidade: percentage of participants. Abicipar Pegol 2 mg (2Q8): 91.7; Abicipar Pegol 2 mg (2Q12): 91.2; Ranibizumab 0.5 mg (rQ4): 95.5"
+            }
+          ]
+        }
+      ]
+    },
+    "abt-510": {
+      "nome": "Abt-510",
+      "consultado_em": "2026-12-03T20:10:59.337899+00:00",
+      "sugestoes": [
+        {
+          "fonte": "https://clinicaltrials.gov/study/NCT00113334",
+          "nct": "NCT00113334",
+          "titulo_original": "Study of ABT-510 (Thrombospondin Analogue) in Patients With Advanced Head and Neck Cancer",
+          "condicoes_originais": [
+            "Head and Neck Cancer"
+          ],
+          "desenho": {
+            "studyType": "INTERVENTIONAL",
+            "phases": [
+              "PHASE1",
+              "PHASE2"
+            ],
+            "designInfo": {
+              "allocation": "NA",
+              "interventionModel": "SINGLE_GROUP",
+              "primaryPurpose": "TREATMENT",
+              "maskingInfo": {
+                "masking": "NONE"
+              }
+            },
+            "enrollmentInfo": {
+              "count": 6,
+              "type": "ACTUAL"
+            }
+          },
+          "elegibilidade": {
+            "eligibilityCriteria": "Inclusion Criteria:\n\n* Patient has histologically proven squamous cell carcinoma of the head and neck that is not amenable to curative therapy, including radiation or surgery (including surgery following induction chemotherapy or chemo-radiation).\n* Patient's tumor is biopsy accessible.\n* Patient has a Karnofsky performance status \\>/= 70.\n* Patient has adequate bone marrow function: White blood count (WBC) \\>/= 3,000 cells/mm3, absolute neutrophil count (ANC) \\>/= 1,500 cells/mm3, platelet count \\>/= 100,000 cells/mm3, Hgb \\>/= 9.0 g/dL.\n* Patient has adequate liver function: total bilirubin level \\</= 2.0 mg/dL, albumin \\>/= 2.5 g/dL.\n* Transaminases (SGOT and/or SGPT) may be up to 2.5 \\* upper limit of normal (ULN) if alkaline phosphatase is \\</= ULN, or alkaline phosphatase may be up to 4 x ULN if transaminases are \\</= ULN. However, patients who have both transaminase elevation \\> 1.5 \\* ULN and alkaline phosphatase \\> 2.5 \\* ULN are not eligible for this study.\n* Patient has serum creatinine \\< 2 mg/dl\n* Patient has signed a written informed consent.\n* Patient may have received any number of prior chemotherapeutic regimens for recurrent or metastatic disease.\n* The subject must not be pregnant or breastfeeding. All subjects (male and female) should practice contraception (e.g., barrier, hormonal, intrauterine device \\[IUD\\]) or abstain from sexual intercourse while in the study and for up to two months following completion of therapy.\n* The subject is able to self-administer or has a caregiver who can reliably administer subcutaneous (SC) injections.\n* Patient \\>/= 18 years of age.\n\nExclusion Criteria:\n\n* No biopsy accessible tissue.\n* Patient has received prior radiation therapy to biopsy site within the past 3 months. (Patient may have received palliative radiation within the past 2 weeks, but not to the biopsy site.)\n* Patient exhibits confusion, disorientation, or has a history of major psychiatric illness which may impair patient's understanding of the informed consent.\n* Patient requires total parenteral nutrition with lipids.\n* Patient has a history of uncontrolled heart disease including congestive heart failure, angina at rest, myocardial infarct in the last 6 months, uncontrolled hypertension with systolic blood pressure (BP) \\>160 or diastolic BP \\>90, systolic blood pressure (BP) \\<90 or symptomatic hypotension, or symptomatic or potentially life-threatening tachycardia, bradycardia or arrhythmia.\n* Pregnant women and women who are currently breast-feeding may not participate in this study. All women of childbearing potential must have a negative pregnancy test within 24 hours prior to enrolling in the study.\n* Serious infection or other intercurrent illness requiring immediate therapy.\n* The subject has a history of or currently exhibits clinically significant cancer related events of bleeding (e.g., hemoptysis). The subject has a recent history of (within 4 weeks from Study Day 1) or currently exhibits other clinically significant events of bleeding.\n* If subject is receiving therapeutic anticoagulation therapy, low dose anticoagulation for catheter prophylaxis will be permitted; PT/PTT must be within normal limits.\n* The patient has a history of or currently exhibits central nervous system (CNS) metastasis. Brain magnetic resonance imaging (MRI) within 28 days of enrollment is required to confirm the absence of CNS metastases.\n* Patient has received chemotherapy or biologic therapy within 3 weeks of registration.",
+            "healthyVolunteers": false,
+            "sex": "ALL",
+            "minimumAge": "18 Years",
+            "stdAges": [
+              "ADULT",
+              "OLDER_ADULT"
+            ]
+          },
+          "intervencoes_originais": [
+            {
+              "type": "DRUG",
+              "name": "ABT-510",
+              "description": "100 mg subcutaneously twice daily",
+              "armGroupLabels": [
+                "ABT-510 (Thrombospondin)"
+              ],
+              "otherNames": [
+                "Thrombospondin Analogue"
+              ]
+            }
+          ],
+          "atualizado_em": "2014-08-07",
+          "texto_sugerido": "No estudo NCT00113334, os resultados registrados para os desfechos primários estão organizados abaixo por grupo e período. Confira população, intervenções, análises e limitações na fonte antes de redigir qualquer conclusão.",
+          "desfechos_originais": [
+            {
+              "title": "Response Rate",
+              "description": "Response rate defined as percentage of number of complete response or partial response in total number of participants treated. Response Evaluation Criteria in Solid Tumors (RECIST): Complete Response (CR): Disappearance of all target lesions; Partial Response (PR): \\>30% decrease in sum longest diameter (LD) of target lesions, reference baseline sum LD; Progressive Disease (PD): \\>20% increase in sum LD of target lesions, reference smallest sum LD recorded since treatment started or appearance of 1/\\> new lesions; Stable Disease (SD): Neither sufficient shrinkage for PR nor sufficient increase for PD, reference smallest sum LD. Trial conducted by Simon's optimal two-stage design and response rate estimated accordingly. For status of PR or CR, changes in tumor measurements confirmed by repeat assessments performed at 6 weeks, no less than 4 weeks after criteria for response is first met.",
+              "populationDescription": "Three (3) patients were inevaluable for response.",
+              "timeFrame": "Baseline to 6 weeks for PR or CR response assessment (minimal 4 week cycle + assessments). Overall study period 3 years.",
+              "unitOfMeasure": "participants",
+              "paramType": "NUMBER",
+              "groups": [
+                {
+                  "id": "OG000",
+                  "title": "ABT-510 (Thrombospondin)",
+                  "description": "Fixed dose level of thrombospondin 100 mg subcutaneously twice daily."
+                }
+              ],
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "3"
+                    }
+                  ]
+                }
+              ],
+              "classes": [
+                {
+                  "title": "No Change/Stable Disease",
+                  "categories": [
+                    {
+                      "measurements": [
+                        {
+                          "groupId": "OG000",
+                          "value": "2"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "title": "Progressive Disease",
+                  "categories": [
+                    {
+                      "measurements": [
+                        {
+                          "groupId": "OG000",
+                          "value": "1"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "texto_sugerido": "Desfecho primário: Response Rate; período: Baseline to 6 weeks for PR or CR response assessment (minimal 4 week cycle + assessments). Overall study period 3 years.; medida: NUMBER; unidade: participants. No Change/Stable Disease: ABT-510 (Thrombospondin): 2 | Progressive Disease: ABT-510 (Thrombospondin): 1"
+            }
+          ]
+        }
+      ]
+    },
+    "acarbose": {
+      "nome": "Acarbose",
+      "consultado_em": "2026-12-03T20:10:59.732938+00:00",
+      "sugestoes": [
+        {
+          "fonte": "https://clinicaltrials.gov/study/NCT01177384",
+          "nct": "NCT01177384",
+          "titulo_original": "Clinical Trial to Evaluate the Safety and Efficacy of the Addition of Sitagliptin in Participants With Type 2 Diabetes Mellitus Receiving Acarbose Monotherapy (MK-0431-130)",
+          "condicoes_originais": [
+            "Type 2 Diabetes Mellitus"
+          ],
+          "desenho": {
+            "studyType": "INTERVENTIONAL",
+            "phases": [
+              "PHASE3"
+            ],
+            "designInfo": {
+              "allocation": "RANDOMIZED",
+              "interventionModel": "PARALLEL",
+              "primaryPurpose": "TREATMENT",
+              "maskingInfo": {
+                "masking": "DOUBLE",
+                "whoMasked": [
+                  "PARTICIPANT",
+                  "INVESTIGATOR"
+                ]
+              }
+            },
+            "enrollmentInfo": {
+              "count": 380,
+              "type": "ACTUAL"
+            }
+          },
+          "elegibilidade": {
+            "eligibilityCriteria": "Inclusion Criteria:\n\n* has T2DM and is on acarbose alone at a stable dose of at least 50 mg t.i.d.(three times a day) for at least 10 weeks or on acarbose at a stable dose of at least 50 mg t.i.d. (three times a day) for at least 10 weeks in combination with another antihyperglycemic agent (AHA)\n* is at least 18 years of age (for participants in India: between 18 and 65 years of age)\n* male or female who is unlikely to conceive (not of reproductive potential, or agrees to remain abstinent or use \\[or have partner use\\] acceptable birth control if of reproductive potential)\n\nExclusion Criteria:\n\n* has a history of type 1 diabetes mellitus\n* use of thiazolidinedione (TZD), dipeptidyl peptidase-4 (DPP-4) inhibitors, glucagon-like peptide-1 (GLP-1) receptor agonists, or insulin\n* has the following cardiovascular disorders: acute coronary syndrome; new or worsening symptoms of coronary heart disease; coronary artery intervention; stroke or transient ischemic neurological disorder\n* has liver or kidney disease\n* has cancer or any clinically significant disease or disorder as judged by the Investigator",
+            "healthyVolunteers": false,
+            "sex": "ALL",
+            "minimumAge": "18 Years",
+            "stdAges": [
+              "ADULT",
+              "OLDER_ADULT"
+            ]
+          },
+          "intervencoes_originais": [
+            {
+              "type": "DRUG",
+              "name": "Sitagliptin phosphate",
+              "description": "Sitagliptin, 100 mg tablet once daily, orally for 24 weeks",
+              "armGroupLabels": [
+                "Sitagliptin"
+              ],
+              "otherNames": [
+                "Januvia"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Comparator: Placebo",
+              "description": "Placebo, to match sitagliptin tablet, once daily, orally for 24 weeks",
+              "armGroupLabels": [
+                "Placebo"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Acarbose",
+              "description": "Acarbose 50 mg or 100 mg tablet, 3 times daily, orally (continuing on the stable dose established prior to screening) for 24 weeks",
+              "armGroupLabels": [
+                "Placebo",
+                "Sitagliptin"
+              ],
+              "otherNames": [
+                "Precose"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Glimepiride",
+              "description": "Participants not meeting specific glycemic goals during the study will use glimepiride as rescue therapy. For countries where glimepiride is not available, participants will receive a sulfonylurea marketed in that country as rescue therapy.",
+              "armGroupLabels": [
+                "Placebo",
+                "Sitagliptin"
+              ],
+              "otherNames": [
+                "Amaryl®",
+                "Glimy"
+              ]
+            }
+          ],
+          "atualizado_em": "2018-08-16",
+          "texto_sugerido": "No estudo NCT01177384, os resultados registrados para os desfechos primários estão organizados abaixo por grupo e período. Confira população, intervenções, análises e limitações na fonte antes de redigir qualquer conclusão.",
+          "desfechos_originais": [
+            {
+              "title": "Change From Baseline in Hemoglobin A1c (A1C) at Week 24",
+              "description": "A1C is measured as a percent. Thus, this change from baseline reflects the Week 24 A1C percent minus the Week 0 A1C percent. Efficacy analyses treated data as missing after the initiation of rescue therapy.",
+              "populationDescription": "Full Analysis Set, all randomized participants except those who: failed to take at least 1 dose of study treatment, lacked all post-randomization data for the A1C subsequent to at least 1 dose of study treatment, or lacked baseline data for the A1C. Last observation carried forward (missing data approach).",
+              "timeFrame": "Baseline and Week 24",
+              "unitOfMeasure": "Percent",
+              "paramType": "LEAST_SQUARES_MEAN",
+              "dispersionType": "95% Confidence Interval",
+              "groups": [
+                {
+                  "id": "OG000",
+                  "title": "Sitagliptin",
+                  "description": "Sitagliptin 100 mg daily (q.d.) + acarbose (continuing the current stable dose of at least 50 mg three times daily \\[t.i.d.\\])"
+                },
+                {
+                  "id": "OG001",
+                  "title": "Placebo",
+                  "description": "Placebo q.d. + acarbose (continuing the current stable dose of at least 50 mg t.i.d.)"
+                }
+              ],
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "185"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "180"
+                    }
+                  ]
+                }
+              ],
+              "classes": [
+                {
+                  "categories": [
+                    {
+                      "measurements": [
+                        {
+                          "groupId": "OG000",
+                          "value": "-0.76",
+                          "lowerLimit": "-0.93",
+                          "upperLimit": "-0.59"
+                        },
+                        {
+                          "groupId": "OG001",
+                          "value": "-0.14",
+                          "lowerLimit": "-0.32",
+                          "upperLimit": "0.03"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "analyses": [
+                {
+                  "groupIds": [
+                    "OG000",
+                    "OG001"
+                  ],
+                  "nonInferiorityType": "SUPERIORITY_OR_OTHER",
+                  "pValue": "<.001",
+                  "pValueComment": "The ANCOVA model included terms for treatment and prior antihyperglycemic agent (AHA) therapy status (on acarbose monotherapy, or on acarbose in combination with other AHA(s)) and a covariate for baseline A1C.",
+                  "statisticalMethod": "ANCOVA",
+                  "paramType": "Difference in least squares mean",
+                  "paramValue": "-0.62",
+                  "ciPctValue": "95",
+                  "ciNumSides": "TWO_SIDED",
+                  "ciLowerLimit": "-0.79",
+                  "ciUpperLimit": "-0.44"
+                }
+              ],
+              "texto_sugerido": "Desfecho primário: Change From Baseline in Hemoglobin A1c (A1C) at Week 24; período: Baseline and Week 24; medida: LEAST_SQUARES_MEAN; unidade: Percent. Sitagliptin: -0.76; Placebo: -0.14"
+            },
+            {
+              "title": "Number of Participants Who Experienced at Least One Adverse Event",
+              "populationDescription": "All participants as treated population defined as all randomized participants who received at least one dose of study drug. Data were excluded after the initiation of rescue therapy.",
+              "timeFrame": "Up to Week 24 + 14 Day Post-Study Follow-up",
+              "unitOfMeasure": "Participants",
+              "paramType": "NUMBER",
+              "groups": [
+                {
+                  "id": "OG000",
+                  "title": "Sitagliptin",
+                  "description": "Sitagliptin 100 mg daily (q.d.) + acarbose (continuing the current stable dose of at least 50 mg three times daily \\[t.i.d.\\])"
+                },
+                {
+                  "id": "OG001",
+                  "title": "Placebo",
+                  "description": "Placebo q.d. + acarbose (continuing the current stable dose of at least 50 mg t.i.d.)"
+                }
+              ],
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "191"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "189"
+                    }
+                  ]
+                }
+              ],
+              "classes": [
+                {
+                  "categories": [
+                    {
+                      "measurements": [
+                        {
+                          "groupId": "OG000",
+                          "value": "62"
+                        },
+                        {
+                          "groupId": "OG001",
+                          "value": "58"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "texto_sugerido": "Desfecho primário: Number of Participants Who Experienced at Least One Adverse Event; período: Up to Week 24 + 14 Day Post-Study Follow-up; medida: NUMBER; unidade: Participants. Sitagliptin: 62; Placebo: 58"
+            },
+            {
+              "title": "Number of Participants Who Discontinued Study Drug Due to an Adverse Event",
+              "populationDescription": "All participants as treated population defined as all randomized participants who received at least one dose of study drug. Data were excluded after the initiation of rescue therapy.",
+              "timeFrame": "Up to 24 Weeks",
+              "unitOfMeasure": "Participants",
+              "paramType": "NUMBER",
+              "groups": [
+                {
+                  "id": "OG000",
+                  "title": "Sitagliptin",
+                  "description": "Sitagliptin 100 mg daily (q.d.) + acarbose (continuing the current stable dose of at least 50 mg three times daily \\[t.i.d.\\])"
+                },
+                {
+                  "id": "OG001",
+                  "title": "Placebo",
+                  "description": "Placebo q.d. + acarbose (continuing the current stable dose of at least 50 mg t.i.d.)"
+                }
+              ],
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "191"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "189"
+                    }
+                  ]
+                }
+              ],
+              "classes": [
+                {
+                  "categories": [
+                    {
+                      "measurements": [
+                        {
+                          "groupId": "OG000",
+                          "value": "5"
+                        },
+                        {
+                          "groupId": "OG001",
+                          "value": "2"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "texto_sugerido": "Desfecho primário: Number of Participants Who Discontinued Study Drug Due to an Adverse Event; período: Up to 24 Weeks; medida: NUMBER; unidade: Participants. Sitagliptin: 5; Placebo: 2"
+            }
+          ]
+        }
+      ]
+    },
+    "acetil-l-carnitina": {
+      "nome": "Acetil-L-carnitina",
+      "consultado_em": "2026-12-03T20:11:00.110598+00:00",
+      "sugestoes": []
+    },
+    "acido-alfa-lipoico": {
+      "nome": "Ácido alfa-lipoico",
+      "consultado_em": "2026-12-03T20:11:00.490316+00:00",
+      "sugestoes": []
+    },
+    "acido-azelaico": {
+      "nome": "Ácido azelaico",
+      "consultado_em": "2026-12-03T20:11:00.662411+00:00",
+      "sugestoes": []
+    },
+    "acido-estearico": {
+      "nome": "Ácido esteárico",
+      "consultado_em": "2026-12-03T20:11:00.811322+00:00",
+      "sugestoes": []
+    },
+    "acido-graxo": {
+      "nome": "Ácido graxo",
+      "consultado_em": "2026-12-03T20:11:01.193674+00:00",
+      "sugestoes": []
+    },
+    "acido-hialuronico": {
+      "nome": "Ácido hialurônico",
+      "consultado_em": "2026-12-03T20:11:01.345631+00:00",
+      "sugestoes": []
+    },
+    "acido-lactico": {
+      "nome": "Ácido láctico",
+      "consultado_em": "2026-12-03T20:11:01.727749+00:00",
+      "sugestoes": []
+    },
+    "acido-linoleico": {
+      "nome": "Ácido linoleico",
+      "consultado_em": "2026-12-03T20:11:02.124333+00:00",
+      "sugestoes": []
+    },
+    "acido-lipoico": {
+      "nome": "Ácido lipoico",
+      "consultado_em": "2026-12-03T20:11:02.504075+00:00",
+      "sugestoes": []
+    },
+    "acido-malico": {
+      "nome": "Ácido málico",
+      "consultado_em": "2026-12-03T20:11:02.975179+00:00",
+      "sugestoes": []
     }
   }
 }

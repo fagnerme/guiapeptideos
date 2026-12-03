@@ -1,0 +1,21 @@
+{
+  "consultado_em": "2026-12-03T20:10:59.732938+00:00",
+  "estudos": [
+    {
+      "nct": "NCT01177384",
+      "titulo": "Clinical Trial to Evaluate the Safety and Efficacy of the Addition of Sitagliptin in Participants With Type 2 Diabetes Mellitus Receiving Acarbose Monotherapy (MK-0431-130)",
+      "atualizado_em": "2018-08-16",
+      "linhas": [
+        "Condições registradas: Type 2 Diabetes Mellitus",
+        "Participantes inscritos: 380. Sexo: ALL; idade mínima: 18 Years; idade máxima: não informada.",
+        "Desfecho primário: Change From Baseline in Hemoglobin A1c (A1C) at Week 24. Período: Baseline and Week 24. Medida: LEAST_SQUARES_MEAN; unidade: Percent.",
+        "Descrição do desfecho: A1C is measured as a percent. Thus, this change from baseline reflects the Week 24 A1C percent minus the Week 0 A1C percent. Efficacy analyses treated data as missing after the initiation of rescue therapy.",
+        "População analisada: Full Analysis Set, all randomized participants except those who: failed to take at least 1 dose of study treatment, lacked all post-randomization data for the A1C subsequent to at least 1 dose of study treatment, or lacked baseline data for the A1C. Last observation carried forward (missing data approach).",
+        "Grupo Sitagliptin: Sitagliptin 100 mg daily (q.d.) + acarbose (continuing the current stable dose of at least 50 mg three times daily \\[t.i.d.\\])",
+        "Grupo Placebo: Placebo q.d. + acarbose (continuing the current stable dose of at least 50 mg t.i.d.)",
+        "Desfecho primário: Change From Baseline in Hemoglobin A1c (A1C) at Week 24; período: Baseline and Week 24; medida: LEAST_SQUARES_MEAN; unidade: Percent. Sitagliptin: -0.76; Placebo: -0.14",
+        "Denominadores registrados (grupo, Participants): Sitagliptin: 185; Placebo: 180"
+      ]
+    }
+  ]
+}

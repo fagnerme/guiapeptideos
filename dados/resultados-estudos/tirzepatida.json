@@ -1,0 +1,65 @@
+{
+  "consultado_em": "2026-12-03T20:10:56.861512+00:00",
+  "estudos": [
+    {
+      "nct": "NCT04255433",
+      "titulo": "A Study of Tirzepatide (LY3298176) Compared With Dulaglutide on Major Cardiovascular Events in Participants With Type 2 Diabetes",
+      "atualizado_em": "2026-07-08",
+      "linhas": [
+        "Condições registradas: Type 2 Diabetes Mellitus",
+        "Participantes inscritos: 13299. Sexo: ALL; idade mínima: 40 Years; idade máxima: não informada.",
+        "Desfecho primário: Number of Participants From Randomization to First Occurrence of Death From MACE-3 [Composite Endpoint of Major Adverse Cardiovascular Events Death From Cardiovascular Causes, Myocardial Infarction (MI) or Stroke]. Período: From randomization (week 0) up to week 259. Medida: NUMBER; unidade: participants.",
+        "Descrição do desfecho: Number of participants with first occurrence of Clinical Endpoint Committee (CEC), a composite endpoint i.e., from time of randomization to first occurrence of cardiovascular (CV) death, myocardial infarction and stroke combined data was reported. Time to event was defined as the number of days from the date of randomization to the first occurrence of any of these events during the study follow-up period. Participants without an event were censored at their last known contact or end of follow-up.",
+        "População analisada: Modified Intention-to-treat (mITT) Population included all randomized participants who were grouped according to the treatment assigned at randomization.",
+        "Grupo Tirzepatide (MTD): Participants received a starting dose of 2.5 mg tirzepatide administered as SC injection QW and escalated by 2.5 mg every 4 weeks to a maximum of 15 mg QW or MTD tolerated by the participant (5 mg QW or 10 mg QW) for up to 5 years.",
+        "Grupo 1.5 mg Dulaglutide: Participants received 1.5 mg dulaglutide administered as SC injection QW for up to 5 years.",
+        "Desfecho primário: Number of Participants From Randomization to First Occurrence of Death From MACE-3 [Composite Endpoint of Major Adverse Cardiovascular Events Death From Cardiovascular Causes, Myocardial Infarction (MI) or Stroke]; período: From randomization (week 0) up to week 259; medida: NUMBER; unidade: participants. Tirzepatide (MTD): 801; 1.5 mg Dulaglutide: 862",
+        "Denominadores registrados (grupo, Participants): Tirzepatide (MTD): 6586; 1.5 mg Dulaglutide: 6579"
+      ]
+    },
+    {
+      "nct": "NCT04184622",
+      "titulo": "A Study of Tirzepatide (LY3298176) in Participants With Obesity or Overweight",
+      "atualizado_em": "2025-07-24",
+      "linhas": [
+        "Condições registradas: Overweight; Obesity",
+        "Participantes inscritos: 2539. Sexo: ALL; idade mínima: 18 Years; idade máxima: não informada.",
+        "Desfecho primário: Percent Change From Baseline in Body Weight (Primary Treatment Period). Período: Baseline, Week 72. Medida: LEAST_SQUARES_MEAN; unidade: percent change.",
+        "Descrição do desfecho: Least Squares (LS) Mean was calculated using mixed-model repeated measures (MMRM) with baseline, analysis country, sex, prediabetes status at randomization, treatment, time, treatment\\*time (Type III sum of squares) in the model.",
+        "População analisada: All participants who received at least one dose of study drug and had baseline and at least one post-baseline body weight value, excluding data after prematurely stopping study drug.",
+        "Grupo Placebo: Primary Treatment Period (Week 0-Week 72): Participants with normoglycemia or prediabetes at the time of randomization received QW SC doses of a matching placebo, administered over a period of 72 weeks.",
+        "Grupo 5 mg Tirzepatide: Primary Treatment Period (Week 0-Week 72): Participants with normoglycemia or prediabetes at the time of randomization received QW SC doses of tirzepatide, starting at 2.5 mg and increasing by 2.5 mg every 4 weeks until reaching a dose of 5 mg, which was then maintained up to week 72.",
+        "Grupo 10 mg Tirzepatide: Primary Treatment Period (Week 0-Week 72): Participants with normoglycemia or prediabetes at the time of randomization received QW SC doses of tirzepatide, starting at 2.5 mg and increasing by 2.5 mg every 4 weeks until reaching a dose of 10 mg, which was then maintained up to week 72.",
+        "Grupo 15 mg Tirzepatide: Primary Treatment Period (Week 0-Week 72): Participants with normoglycemia or prediabetes at the time of randomization received QW SC doses of tirzepatide, starting at 2.5 mg and increasing by 2.5 mg every 4 weeks until reaching a dose of 15 mg, which was then maintained up to week 72.",
+        "Desfecho primário: Percent Change From Baseline in Body Weight (Primary Treatment Period); período: Baseline, Week 72; medida: LEAST_SQUARES_MEAN; unidade: percent change. Placebo: -2.4; 5 mg Tirzepatide: -16.0; 10 mg Tirzepatide: -21.4; 15 mg Tirzepatide: -22.5",
+        "Denominadores registrados (grupo, Participants): Placebo: 635; 5 mg Tirzepatide: 623; 10 mg Tirzepatide: 629; 15 mg Tirzepatide: 625",
+        "Desfecho primário: Percentage of Participants Who Achieve ≥5% Body Weight Reduction (Primary Treatment Period). Período: Week 72. Medida: NUMBER; unidade: Percentage of Participants.",
+        "Descrição do desfecho: Percentage of participants who achieve greater than or equal to( ≥) 5% body weight reduction.",
+        "População analisada: All participants who received at least one dose of study drug and had baseline and at least one post-baseline value for ≥5% Body Weight Reduction, excluding data after prematurely stopping study drug.",
+        "Grupo Placebo: Primary Treatment Period (Week 0-Week 72): Participants with normoglycemia or prediabetes at the time of randomization received QW SC doses of a matching placebo, administered over a period of 72 weeks.",
+        "Grupo 5 mg Tirzepatide: Primary Treatment Period (Week 0-Week 72): Participants with normoglycemia or prediabetes at the time of randomization received QW SC doses of tirzepatide, starting at 2.5 mg and increasing by 2.5 mg every 4 weeks until reaching a dose of 5 mg, which was then maintained up to week 72.",
+        "Grupo 10 mg Tirzepatide: Primary Treatment Period (Week 0-Week 72): Participants with normoglycemia or prediabetes at the time of randomization received QW SC doses of tirzepatide, starting at 2.5 mg and increasing by 2.5 mg every 4 weeks until reaching a dose of 10 mg, which was then maintained up to week 72.",
+        "Grupo 15 mg Tirzepatide: Primary Treatment Period (Week 0-Week 72): Participants with normoglycemia or prediabetes at the time of randomization received QW SC doses of tirzepatide, starting at 2.5 mg and increasing by 2.5 mg every 4 weeks until reaching a dose of 15 mg, which was then maintained up to week 72.",
+        "Desfecho primário: Percentage of Participants Who Achieve ≥5% Body Weight Reduction (Primary Treatment Period); período: Week 72; medida: NUMBER; unidade: Percentage of Participants. Placebo: 27.87; 5 mg Tirzepatide: 89.41; 10 mg Tirzepatide: 96.18; 15 mg Tirzepatide: 96.32",
+        "Denominadores registrados (grupo, Participants): Placebo: 635; 5 mg Tirzepatide: 623; 10 mg Tirzepatide: 629; 15 mg Tirzepatide: 625"
+      ]
+    },
+    {
+      "nct": "NCT03730662",
+      "titulo": "A Study of Tirzepatide (LY3298176) Once a Week Versus Insulin Glargine Once a Day in Participants With Type 2 Diabetes and Increased Cardiovascular Risk",
+      "atualizado_em": "2022-02-14",
+      "linhas": [
+        "Condições registradas: Type 2 Diabetes Mellitus",
+        "Participantes inscritos: 2002. Sexo: ALL; idade mínima: 18 Years; idade máxima: não informada.",
+        "Desfecho primário: Change From Baseline in Hemoglobin A1c (HbA1c) (10 mg and 15 mg). Período: Baseline, Week 52. Medida: LEAST_SQUARES_MEAN; unidade: Percentage of HbA1c.",
+        "Descrição do desfecho: HbA1c is the glycosylated fraction of hemoglobin A. HbA1c is measured primarily to identify average plasma glucose concentration over prolonged periods of time. Least Squares (LS) mean was determined by mixed-model repeated measures (MMRM) model for post-baseline measures: Variable = Baseline + Pooled Country + Baseline sodium-glucose co-transporter-2 inhibitor (SGLT-2i) use Flag (Yes, No) + Treatment + Time + Treatment\\*Time (Type III sum of squares).",
+        "População analisada: All randomized participants who received at least one dose of study drug and had a baseline and at least 1 post-baseline value, excluding participants discontinuing study drug due to inadvertent enrollment",
+        "Grupo 10 mg Tirzepatide: 10 mg tirzepatide administered SC once a week.",
+        "Grupo 15 mg Tirzepatide: 15 mg tirzepatide administered SC once a week.",
+        "Grupo Insulin Glargine: Insulin glargine administered SC once a day. Doses were individualized and titrated according to protocol-defined targets.\n\nThe starting dose of insulin glargine was 10 IU/day at bedtime, titrated to a FBG \\<100 mg/dL, following a treat-to-target (TTT) algorithm.",
+        "Desfecho primário: Change From Baseline in Hemoglobin A1c (HbA1c) (10 mg and 15 mg); período: Baseline, Week 52; medida: LEAST_SQUARES_MEAN; unidade: Percentage of HbA1c. 10 mg Tirzepatide: -2.43; 15 mg Tirzepatide: -2.58; Insulin Glargine: -1.44",
+        "Denominadores registrados (grupo, Participants): 10 mg Tirzepatide: 289; 15 mg Tirzepatide: 291; Insulin Glargine: 887"
+      ]
+    }
+  ]
+}

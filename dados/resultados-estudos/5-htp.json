@@ -1,0 +1,34 @@
+{
+  "consultado_em": "2026-12-03T20:10:57.416032+00:00",
+  "estudos": [
+    {
+      "nct": "NCT05030129",
+      "titulo": "ERG/5-HTP in Fragile X Syndrome (FXS)",
+      "atualizado_em": "2024-09-19",
+      "linhas": [
+        "Condições registradas: Fragile X Syndrome",
+        "Participantes inscritos: 15. Sexo: MALE; idade mínima: 18 Years; idade máxima: 45 Years.",
+        "Desfecho primário: Safety and Tolerability - Number of Treatment-Emergent Adverse Events. Período: Baseline through Week 17. Medida: NUMBER; unidade: Number of Adverse Events.",
+        "Descrição do desfecho: Adverse Events (AEs), including clinically meaningful laboratory abnormalities and significant behavioral changes will be recorded from the time of the subject's first dose of study drug to the end of the study (Week 17) or longer if needed. Adverse events will be assessed at each visit as well as during each phone call and will be tabulated for each treatment period.",
+        "População analisada: The Safety population will include all participants who received at least one dose of study treatment.",
+        "Grupo Ergoloid Mesylates (EM): During treatment period 1, subjects will receive EM 1 mg (Medisca) and matching placebo for 5-HTP 100mg (ascorbic acid powder). One of each capsule (both size 00) will be taken three times per day for four weeks.",
+        "Grupo Ergoloid Mesylates (EM) and 5-hydroxytryptophan (5-HTP): During treatment period 2, subjects will receive EM 1 mg (Medisca) and 5-HTP 100 mg (5-HTP, Basic Vitamins). One of each capsule (both size 00) will be taken three times per day for four weeks.",
+        "Grupo 5-hydroxytryptophan (5-HTP): During treatment period 3, subjects will receive 5-HTP 100 mg (5-HTP, Basic Vitamins) and matching placebo for EM 1 mg (ascorbic acid powder). One of each capsule (both size 00) will be taken three times per day for four weeks.",
+        "Grupo Placebo: During treatment period 4, subjects will receive matching placebo for EM 1mg (ascorbic acid powder) and matching placebo for 5-Hydroxytryptophan 100mg (ascorbic acid powder). One of each capsule (both size 00) will be taken three times per day for four weeks.",
+        "Desfecho primário: Safety and Tolerability - Number of Treatment-Emergent Adverse Events; período: Baseline through Week 17; medida: NUMBER; unidade: Number of Adverse Events. Ergoloid Mesylates (EM): 2; Ergoloid Mesylates (EM) and 5-hydroxytryptophan (5-HTP): 1; 5-hydroxytryptophan (5-HTP): 1; Placebo: 3",
+        "Denominadores registrados (grupo, Participants): Ergoloid Mesylates (EM): 15; Ergoloid Mesylates (EM) and 5-hydroxytryptophan (5-HTP): 15; 5-hydroxytryptophan (5-HTP): 15; Placebo: 15",
+        "Desfecho primário: Safety and Tolerability - Severity of Treatment Emergent Adverse Events. Período: Baseline through Week 17. Medida: NUMBER; unidade: Number of Adverse Events.",
+        "Descrição do desfecho: Adverse Events (AEs), including clinically meaningful laboratory abnormalities and significant behavioral changes will be tabulated for each treatment period.\n\nThe Investigator is responsible for assessing the severity (intensity) of each adverse event as mild, moderate, or severe according to the following definitions:\n\nMild - An event that is easily tolerated and generally not interfering with normal daily activities. Moderate - An event that is sufficiently discomforting to interfere with normal daily activities. Severe - An event that is incapacitating with inability to work or perform normal daily activities.",
+        "População analisada: The Safety population will include all participants who received at least one dose of study treatment.",
+        "Grupo Ergoloid Mesylates (EM): During treatment period 1, subjects will receive EM 1 mg (Medisca) and matching placebo for 5-HTP 100mg (ascorbic acid powder). One of each capsule (both size 00) will be taken three times per day for four weeks.",
+        "Grupo Ergoloid Mesylates (EM) and 5-hydroxytryptophan (5-HTP): During treatment period 2, subjects will receive EM 1 mg (Medisca) and 5-HTP 100 mg (5-HTP, Basic Vitamins). One of each capsule (both size 00) will be taken three times per day for four weeks.",
+        "Grupo 5-hydroxytryptophan (5-HTP): During treatment period 3, subjects will receive 5-HTP 100 mg (5-HTP, Basic Vitamins) and matching placebo for EM 1 mg (ascorbic acid powder). One of each capsule (both size 00) will be taken three times per day for four weeks.",
+        "Grupo Placebo: During treatment period 4, subjects will receive matching placebo for EM 1mg (ascorbic acid powder) and matching placebo for 5-Hydroxytryptophan 100mg (ascorbic acid powder). One of each capsule (both size 00) will be taken three times per day for four weeks.",
+        "Desfecho primário: Safety and Tolerability - Severity of Treatment Emergent Adverse Events; período: Baseline through Week 17; medida: NUMBER; unidade: Number of Adverse Events. Mild: Ergoloid Mesylates (EM): 2; Ergoloid Mesylates (EM) and 5-hydroxytryptophan (5-HTP): 1; 5-hydroxytryptophan (5-HTP): 1; Placebo: 2 | Moderate: Ergoloid Mesylates (EM): 0; Ergoloid Mesylates (EM) and 5-hydroxytryptophan (5-HTP): 0; 5-hydroxytryptophan (5-HTP): 0; Placebo: 1 | Severe: Ergoloid Mesylates (EM): 0; Ergoloid Mesylates (EM) and 5-hydroxytryptophan (5-HTP): 0; 5-hydroxytryptophan (5-HTP): 0; Placebo: 0",
+        "Denominadores registrados (Mild, Participants): Ergoloid Mesylates (EM): 15; Ergoloid Mesylates (EM) and 5-hydroxytryptophan (5-HTP): 15; 5-hydroxytryptophan (5-HTP): 15; Placebo: 15",
+        "Denominadores registrados (Moderate, Participants): Ergoloid Mesylates (EM): 15; Ergoloid Mesylates (EM) and 5-hydroxytryptophan (5-HTP): 15; 5-hydroxytryptophan (5-HTP): 15; Placebo: 15",
+        "Denominadores registrados (Severe, Participants): Ergoloid Mesylates (EM): 15; Ergoloid Mesylates (EM) and 5-hydroxytryptophan (5-HTP): 15; 5-hydroxytryptophan (5-HTP): 15; Placebo: 15"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "consultado_em": "2026-12-03T20:10:59.337899+00:00",
+  "estudos": [
+    {
+      "nct": "NCT00113334",
+      "titulo": "Study of ABT-510 (Thrombospondin Analogue) in Patients With Advanced Head and Neck Cancer",
+      "atualizado_em": "2014-08-07",
+      "linhas": [
+        "Condições registradas: Head and Neck Cancer",
+        "Participantes inscritos: 6. Sexo: ALL; idade mínima: 18 Years; idade máxima: não informada.",
+        "Desfecho primário: Response Rate. Período: Baseline to 6 weeks for PR or CR response assessment (minimal 4 week cycle + assessments). Overall study period 3 years.. Medida: NUMBER; unidade: participants.",
+        "Descrição do desfecho: Response rate defined as percentage of number of complete response or partial response in total number of participants treated. Response Evaluation Criteria in Solid Tumors (RECIST): Complete Response (CR): Disappearance of all target lesions; Partial Response (PR): \\>30% decrease in sum longest diameter (LD) of target lesions, reference baseline sum LD; Progressive Disease (PD): \\>20% increase in sum LD of target lesions, reference smallest sum LD recorded since treatment started or appearance of 1/\\> new lesions; Stable Disease (SD): Neither sufficient shrinkage for PR nor sufficient increase for PD, reference smallest sum LD. Trial conducted by Simon's optimal two-stage design and response rate estimated accordingly. For status of PR or CR, changes in tumor measurements confirmed by repeat assessments performed at 6 weeks, no less than 4 weeks after criteria for response is first met.",
+        "População analisada: Three (3) patients were inevaluable for response.",
+        "Grupo ABT-510 (Thrombospondin): Fixed dose level of thrombospondin 100 mg subcutaneously twice daily.",
+        "Desfecho primário: Response Rate; período: Baseline to 6 weeks for PR or CR response assessment (minimal 4 week cycle + assessments). Overall study period 3 years.; medida: NUMBER; unidade: participants. No Change/Stable Disease: ABT-510 (Thrombospondin): 2 | Progressive Disease: ABT-510 (Thrombospondin): 1",
+        "Denominadores registrados (No Change/Stable Disease, Participants): ABT-510 (Thrombospondin): 3",
+        "Denominadores registrados (Progressive Disease, Participants): ABT-510 (Thrombospondin): 3"
+      ]
+    }
+  ]
+}

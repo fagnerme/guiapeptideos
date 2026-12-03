@@ -1,0 +1,39 @@
+{
+  "consultado_em": "2026-12-03T20:10:59.080293+00:00",
+  "estudos": [
+    {
+      "nct": "NCT02462486",
+      "titulo": "Safety and Efficacy of Abicipar Pegol in Participants With Neovascular Age-related Macular Degeneration",
+      "atualizado_em": "2020-07-30",
+      "linhas": [
+        "Condições registradas: Macular Degeneration",
+        "Participantes inscritos: 949. Sexo: ALL; idade mínima: 50 Years; idade máxima: não informada.",
+        "Desfecho primário: Percentage of Participants With Stable Vision at Week 52. Período: Baseline to Week 52. Medida: NUMBER; unidade: percentage of participants.",
+        "Descrição do desfecho: Stable vision was defined as vision loss of fewer than 15 letters in Best-corrected Visual Acuity (BCVA) from baseline. BCVA is measured using an eye chart and is reported as the number of letters read correctly using the ETDRS Scale (ranging from 0 to 100 letters) in the study eye. The lower the number of letters read correctly on the eye chart, the worse the vision (or visual acuity). An increase in the number of letters read correctly means that vision has improved. The percentage of participants with a BCVA loss of fewer than 15 letters are reported. Study eye was defined as the eye that meets the entry criteria. If both the eyes met all of the entry criteria, the eye with worse BCVA at baseline (Day 1) was selected. If BCVA values for both eyes were identical then participant had to select the non-dominant eye, or else right eye was selected as study eye.",
+        "População analisada: Per Protocol (PP) population included all randomized and treated participants without any protocol deviations that impacted the primary efficacy variable and with treatment compliance to represent the intended regimen adequately.",
+        "Grupo Abicipar Pegol 2 mg (2Q8): Abicipar pegol 2 mg was administered to the study eye by intravitreal injection on Day 1, Week 4, and Week 8, followed by injections every 8 weeks through Week 96. Scheduled visits occurred every 4 weeks. To maintain masking, sham was administered to the study eye at scheduled visits where abicipar was not administered.",
+        "Grupo Abicipar Pegol 2 mg (2Q12): Abicipar pegol 2 mg was administered to the study eye by intravitreal injection on Day 1, Week 4, and Week 12, followed by injections every 12 weeks through Week 96. Scheduled visits occurred every 4 weeks. To maintain masking, sham was administered to the study eye at scheduled visits where abicipar was not administered.",
+        "Grupo Ranibizumab (rQ4): Ranibizumab (Lucentis®) was administered to the study eye by intravitreal injection every 4 weeks from Day 1 through Week 96.",
+        "Desfecho primário: Percentage of Participants With Stable Vision at Week 52; período: Baseline to Week 52; medida: NUMBER; unidade: percentage of participants. Abicipar Pegol 2 mg (2Q8): 94.8; Abicipar Pegol 2 mg (2Q12): 91.3; Ranibizumab (rQ4): 96.0",
+        "Denominadores registrados (grupo, Participants): Abicipar Pegol 2 mg (2Q8): 267; Abicipar Pegol 2 mg (2Q12): 265; Ranibizumab (rQ4): 299"
+      ]
+    },
+    {
+      "nct": "NCT02462928",
+      "titulo": "A Safety and Efficacy Study of Abicipar Pegol in Participants With Neovascular Age-related Macular Degeneration",
+      "atualizado_em": "2020-07-28",
+      "linhas": [
+        "Condições registradas: Macular Degeneration",
+        "Participantes inscritos: 939. Sexo: ALL; idade mínima: 50 Years; idade máxima: não informada.",
+        "Desfecho primário: Percentage of Participants With Stable Vision at Week 52. Período: Baseline to Week 52. Medida: NUMBER; unidade: percentage of participants.",
+        "Descrição do desfecho: Stable vision was defined as a loss of fewer than 15 letters in BCVA compared to baseline. BCVA was measured using an eye chart and reported as the number of letters read correctly using the Early Treatment of Diabetic Retinopathy Study (ETDRS) Scale (ranging from 0 to 100 letters) in the study eye. The lower the number of letters read correctly on the eye chart, the worse the vision (or visual acuity). An increase in the number of letters read correctly means that vision has improved. The percentage of participants with a BCVA loss of fewer than 15 letters are reported. The study eye is defined as the eye that meets the entry criteria. If both eyes met the entry criteria, the eye with the worse BCVA at baseline (Day 1) was selected as the study eye. If both eyes had same BCVA values at baseline (Day 1), then the participant had to select their non-dominant eye for treatment, or else the right eye was selected as the study eye.",
+        "População analisada: The per-protocol (PP) population included all randomized and treated participants without any protocol deviations that impacted the primary efficacy variable and with treatment compliance to represent the intended regimen adequately.",
+        "Grupo Abicipar Pegol 2 mg (2Q8): Abicipar pegol 2 mg was administered to the study eye by intravitreal injection on Day 1, Week 4, Week 8 and every 8 weeks (2Q8) thereafter through Week 96. Scheduled visits occurred every 4 weeks. To maintain masking, sham was administered to the study eye at scheduled visits where abicipar was not administered.",
+        "Grupo Abicipar Pegol 2 mg (2Q12): Abicipar pegol 2 mg was administered to the study eye by intravitreal injection on Day 1, Week 4, Week 12, and every 12 weeks (2Q12) thereafter through week 96. Scheduled visits occurred every 4 weeks. To maintain masking, sham was administered to the study eye at scheduled visits where abicipar was not administered.",
+        "Grupo Ranibizumab 0.5 mg (rQ4): Ranibizumab (Lucentis®) 0.5 mg was administered to the study eye by intravitreal injection every 4 weeks (rQ4) from Day 1 through Week 96.",
+        "Desfecho primário: Percentage of Participants With Stable Vision at Week 52; período: Baseline to Week 52; medida: NUMBER; unidade: percentage of participants. Abicipar Pegol 2 mg (2Q8): 91.7; Abicipar Pegol 2 mg (2Q12): 91.2; Ranibizumab 0.5 mg (rQ4): 95.5",
+        "Denominadores registrados (grupo, Participants): Abicipar Pegol 2 mg (2Q8): 265; Abicipar Pegol 2 mg (2Q12): 262; Ranibizumab 0.5 mg (rQ4): 290"
+      ]
+    }
+  ]
+}
