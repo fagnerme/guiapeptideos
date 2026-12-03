@@ -279,7 +279,7 @@ async function carregarResultadosEstudos(p) {
     const indice = await getJson("dados/resultados-estudos/index.json");
     if (!Array.isArray(indice)) throw new Error("Índice de resultados inválido");
     const s = slug(p.nome);
-    const aviso = "Dados organizados automaticamente, sem IA e sem revisão profissional. São estudos selecionados, não uma revisão completa; resultados não comprovam segurança nem efeito individual. Grupos podem receber combinações. Confirme análises e riscos na fonte. Textos do registro estão em inglês.";
+    const aviso = "Dados organizados automaticamente a partir dos registros dos estudos. São estudos selecionados, não uma revisão completa; resultados não comprovam segurança nem efeito individual. Grupos podem receber combinações. Confirme análises e riscos na fonte. Textos do registro estão em inglês.";
     if (!indice.includes(s)) {
       caixa.innerHTML = `<section class="boas"><h2>${esc(titulo)}</h2><p>${esc(aviso)}</p><p>Nenhum resultado estruturado disponível para esta ficha; isso não significa ausência de estudos.</p></section>`;
     } else {
@@ -300,18 +300,26 @@ async function carregarResultadosEstudos(p) {
   } catch (erro) { statusFonteFicha("resultados-estudos", titulo, true, erro); }
 }
 async function carregarBula(p) {
-  const s = slug(p.nome);
+  const forma = p._forma;
+  const s = forma ? forma.id : slug(p.nome);
   try {
-    const idx = await getJson("dados/bulas/index.json");
+    if (forma && !/^CHEMBL\d+$/.test(s)) throw new Error("Identificador de forma inválido");
+    const pasta = forma ? "dados/bulas/formas" : "dados/bulas";
+    const idx = await getJson(`${pasta}/index.json`);
     if (!Array.isArray(idx)) throw new Error("Índice de bulas inválido");
     if (!idx.includes(s)) { statusFonteFicha("bula-oficial", "Bula oficial"); return; }
-    const d = await getJson(`dados/bulas/${s}.json`);
+    const d = await getJson(`${pasta}/${s}.json`);
     const caixa = document.getElementById("bula-oficial");
     if (!caixa) return;
     if (!Array.isArray(d.bulas)) throw new Error("Formato de bula inválido");
-    const ROT = { caixa: "⚠️ Alerta de caixa preta", contraindicacoes: "Contraindicações", interacoes: "Interações com outros medicamentos" };
+    if (p._forma && d.formaId !== p._forma.id) {
+      statusFonteFicha("bula-oficial", "Bula oficial");
+      return;
+    }
+    const ROT = { indicacoes: "Indicações", farmacologia: "Farmacologia clínica", caixa: "⚠️ Alerta de caixa preta",
+      advertencias: "Advertências", contraindicacoes: "Contraindicações", interacoes: "Interações com outros medicamentos", reacoes: "Reações adversas" };
     const grupos = d.bulas.map(b => {
-      const blocos = ["caixa", "contraindicacoes", "interacoes"].filter(k => b.secoes[k]).map(k => {
+      const blocos = ["indicacoes", "farmacologia", "caixa", "advertencias", "contraindicacoes", "interacoes", "reacoes"].filter(k => b.secoes[k]).map(k => {
         const x = b.secoes[k], txt = x.pt || x.en;
         if (typeof txt !== "string" || !txt.trim()) throw new Error("Trecho de bula inválido");
         return `<details${k === "caixa" ? " open" : ""}><summary>${ROT[k]}</summary><p class="bula-trecho">${esc(txt)}</p>${x.cortado ? "<p><small><i>Trecho inicial; a bula completa tem mais.</i></small></p>" : ""}${x.pt ? "" : "<p><small>Em inglês: tradução indisponível.</small></p>"}</details>`;
@@ -323,8 +331,10 @@ async function carregarBula(p) {
     if (!grupos.length) { statusFonteFicha("bula-oficial", "Bula oficial"); return; }
     caixa.innerHTML = `<section class="boas bula-oficial"><h2>O que diz a bula oficial</h2>
       <p><small>A bula depende da via de administração (oral, subcutânea, intravenosa etc.): cada uma tem indicação, dose e cuidados próprios. Os trechos mantêm a ordem do texto, inclusive quando mencionam tanto animais quanto pessoas. Resultados em animais não comprovam efeitos ou segurança em pessoas.</small></p>
+      ${p._forma ? `<p><small>Ingrediente específico confirmado no registro estruturado: ${esc(d.ingrediente)}. A bula descreve um produto, não todas as apresentações; sua presença no DailyMed não comprova situação regulatória atual.</small></p>` : ""}
+      ${d.ultimaTentativa?.status === "nao_identificada" ? `<p><small>Na consulta mais recente (${esc(d.ultimaTentativa.data)}), não foi confirmada bula específica; são mostrados dados da coleta anterior.</small></p>` : ""}
       ${grupos.join("")}
-      <p><small>Fonte: ${esc(d.fonte)} · coleta registrada em ${Number.isFinite(Date.parse(d.coletadaEm || "")) ? esc(new Date(d.coletadaEm).toLocaleString(LOCALE)) : "data não registrada"}. Tradução automática do inglês, pode conter erros. Bulas dos EUA: as de outros países podem diferir. Não substitui a orientação de um profissional de saúde.</small></p></section>`;
+      <p><small>Fonte: ${esc(d.fonte)} · coleta registrada em ${Number.isFinite(Date.parse(d.coletadaEm || "")) ? esc(new Date(d.coletadaEm).toLocaleString(LOCALE)) : "data não registrada"}. ${p._forma ? "Trechos originais em inglês." : "Tradução automática do inglês, pode conter erros."} Bulas dos EUA: as de outros países podem diferir. Não substitui a orientação de um profissional de saúde.</small></p></section>`;
     decorarBlocos();
     recolherBlocos();
     montarMenuFicha();

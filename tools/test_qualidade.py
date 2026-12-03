@@ -1,6 +1,7 @@
 import functools
 import http.server
 import pathlib
+import re
 import threading
 import unittest
 
@@ -84,6 +85,43 @@ class QualidadeDoSite(unittest.TestCase):
                 sem_alt = pg.locator("img:not([alt])").count()
                 self.assertEqual(0, sem_alt, f"{pagina}: imagem sem atributo alt")
                 pg.close()
+
+    def test_contraste_dos_controles_principais_nos_temas(self):
+        def luminancia(cor):
+            canais = [int(c) / 255 for c in re.findall(r"\d+", cor)[:3]]
+            self.assertEqual(3, len(canais), cor)
+            canais = [c / 12.92 if c <= .04045 else ((c + .055) / 1.055) ** 2.4 for c in canais]
+            return sum(c * peso for c, peso in zip(canais, (.2126, .7152, .0722)))
+
+        for preferencia, escolha in (("light", "claro"), ("dark", "escuro"),
+                                    ("dark", "claro"), ("light", "escuro"), ("dark", None)):
+            with self.subTest(preferencia=preferencia, escolha=escolha):
+                ctx = self.navegador.new_context(color_scheme=preferencia, service_workers="block")
+                ctx.route("https://**/*", lambda rota: rota.abort())
+                ctx.add_init_script("localStorage.setItem('onb_v1', '1');"
+                                    "sessionStorage.setItem('apoio_exibido_v1', '1');")
+                if escolha:
+                    ctx.add_init_script(f"localStorage.setItem('tema', '{escolha}');")
+                try:
+                    pg = ctx.new_page()
+                    for pagina, seletores in (
+                        ("index.html", ("header nav a[aria-current=page]", ".busca-atalhos .btn",
+                                        ".chips-tipo .chip-filtro.ativo")),
+                        ("calculadora.html", ("#prot-salvar",)),
+                    ):
+                        pg.goto(self.base + pagina)
+                        for seletor in seletores:
+                            elemento = pg.locator(seletor).first
+                            elemento.wait_for(state="attached")
+                            cores = elemento.evaluate("""el => {
+                                const estilo = getComputedStyle(el);
+                                return [estilo.color, estilo.backgroundColor, estilo.backgroundImage];
+                            }""")
+                            self.assertEqual("none", cores[2], seletor)
+                            a, b = sorted((luminancia(cores[0]), luminancia(cores[1])), reverse=True)
+                            self.assertGreaterEqual((a + .05) / (b + .05), 4.5, (seletor, cores))
+                finally:
+                    ctx.close()
 
     def test_orcamentos_de_payload_e_renderizacao(self):
         ctx = self.navegador.new_context(

@@ -146,10 +146,13 @@ class Integracoes(unittest.TestCase):
             self.pg.locator("#resultados-estudos summary").first.wait_for()
             for pagina in (estatica, self.pg):
                 texto = pagina.locator(".pagina-pep").text_content()
-                for trecho in ("Resultados estruturados de estudos", "sem revisão profissional",
+                for trecho in ("Resultados estruturados de estudos", "Dados organizados automaticamente",
+                               "não uma revisão completa",
                                "NCT03548935", "In-trial observation period", "On-treatment observation period",
                                "População analisada", "Grupo Placebo"):
                     self.assertIn(trecho, texto)
+                self.assertNotIn("sem IA", texto)
+                self.assertNotIn("sem revisão profissional", texto)
                 self.assertGreaterEqual(pagina.locator('a[href="https://clinicaltrials.gov/study/NCT03548935"]').count(), 1)
         finally:
             sem_js.close()
@@ -256,6 +259,50 @@ class Integracoes(unittest.TestCase):
         self.assertNotIn("Em humanos", bula.inner_text())
         self.assertIn("coleta registrada em", bula.inner_text())
         self.assertIn("2026", bula.inner_text())
+
+    def test_bula_da_forma_exige_identificador_e_sinaliza_historico(self):
+        codigo = "CHEMBL1201101"
+        dados = {
+            "formaId": codigo, "ingrediente": "TESTOSTERONE CYPIONATE",
+            "fonte": "DailyMed", "coletadaEm": "2026-01-15T12:00:00+00:00",
+            "ultimaTentativa": {"status": "nao_identificada", "data": "2026-02-01"},
+            "bulas": [{"via": "Intramuscular", "setid": "teste", "titulo": "Produto teste",
+                       "secoes": {"indicacoes": {"en": "Original indication for this product."},
+                                  "advertencias": {"en": "Original warnings for this product."}}}],
+        }
+        estado = {"dados": dados, "indice": [codigo], "falha": False}
+        self.ctx.route("**/dados/bulas/formas/index.json",
+                       lambda rota: rota.fulfill(json=estado["indice"]))
+        def responder(rota):
+            if estado["falha"]:
+                rota.abort()
+            else:
+                rota.fulfill(json=estado["dados"])
+        self.ctx.route(f"**/dados/bulas/formas/{codigo}.json", responder)
+        bula = self.pg.locator("#bula-oficial")
+        self.pg.goto(self.base + "fichas/testosterone-cypionate.html")
+        bula.locator(".bula-trecho").first.wait_for(state="attached")
+        self.assertIn("Indicações", bula.inner_text())
+        self.assertIn("Advertências", bula.inner_text())
+        self.assertIn("coleta anterior", bula.inner_text())
+        self.assertIn("não comprova situação regulatória atual", bula.inner_text())
+        self.assertIn("Original indication", bula.text_content())
+        for identificador in (None, "CHEMBL999"):
+            with self.subTest(identificador=identificador):
+                estado["dados"] = {**dados, "formaId": identificador}
+                self.pg.reload()
+                bula.locator(".fonte-status").wait_for()
+                self.assertIn("Nenhum registro disponível", bula.inner_text())
+                self.assertNotIn("Original indication", bula.text_content())
+        estado["indice"] = []
+        self.pg.reload()
+        bula.locator(".fonte-status").wait_for()
+        self.assertIn("Nenhum registro disponível", bula.inner_text())
+        estado["indice"] = [codigo]
+        estado["falha"] = True
+        self.pg.reload()
+        bula.locator(".fonte-status").wait_for()
+        self.assertIn("Não foi possível carregar", bula.inner_text())
 
     def test_redirecionamento_de_ficha_nao_cancela_carregamentos(self):
         falhas = []

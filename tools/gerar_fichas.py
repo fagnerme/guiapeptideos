@@ -85,7 +85,7 @@ def html_dados_embutidos(slug_item, dados):
 
 def html_resultados_estudos(dados):
     inicio = ('<section class="boas"><h2>Resultados estruturados de estudos</h2>'
-              '<p>Dados organizados automaticamente, sem IA e sem revisão profissional. '
+              '<p>Dados organizados automaticamente a partir dos registros dos estudos. '
               'São estudos selecionados, não uma revisão completa; resultados não comprovam segurança nem efeito individual. '
               'Grupos podem receber combinações. Confirme análises e riscos na fonte. Textos do registro estão em inglês.</p>')
     if not dados:

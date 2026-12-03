@@ -41,6 +41,8 @@ O endpoint da API é um snapshot estático sem SLA. Confira datas e estado de co
 As fichas, inclusive sem JavaScript, indicam quando o estado da consulta é parcial, falhou ou não foi registrado. A data da última consulta completa pode ser anterior aos dados mais recentes exibidos.
 Em `revisao.html`, o painel de qualidade filtra consultas parciais, com falha, sem registro ou com última consulta completa há mais de oito dias; ele reflete apenas o snapshot publicado.
 
+As bulas específicas de formas relacionadas são coletadas em lotes de até 10 por execução (`python tools\coletar_bulas.py --formas --limite 10`). A correspondência exige ingrediente ativo estruturado com o nome exato da forma e produto sem associação; buscas pelo ativo-base não são usadas como prova. Os dados específicos são armazenados separadamente pelo identificador ChEMBL, sem sobrescrever bulas anteriores associadas ao nome. Algumas bulas, inclusive antigas, não têm ingrediente estruturado e ficam sem confirmação automática. Trechos originais em inglês são exibidos por produto e via, somente na ficha com JavaScript; o DailyMed não confirma autorização atual. Ausência de resultado não prova ausência de bula. A primeira cobertura pode levar muitas semanas. Se uma consulta posterior não confirmar a bula, a cópia anterior é exibida com aviso; falhas de rede não a substituem.
+
 ## Revisão profissional
 Os sinais em `revisao.html` são avisos automáticos, não diagnósticos nem classificação de urgência. Uma revisão anterior não comprova que sinais pendentes foram avaliados. Só registre a revisão depois de realizada por profissional de saúde, com identificação autorizada para publicação.
 

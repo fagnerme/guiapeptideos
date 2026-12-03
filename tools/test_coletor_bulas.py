@@ -1,4 +1,5 @@
 import pathlib
+import json
 import tempfile
 import unittest
 import urllib.error
@@ -11,6 +12,114 @@ from tools import coletar_bulas as coletor
 
 
 class ColetorBulas(unittest.TestCase):
+    def test_forma_exige_ingrediente_ativo_exato_em_todos_os_produtos(self):
+        def xml(ingredientes):
+            produtos = "".join(
+                '<manufacturedProduct><manufacturedProduct>' + "".join(
+                    f'<ingredient classCode="ACTIB"><ingredientSubstance><name>{nome}</name></ingredientSubstance></ingredient>'
+                    for nome in nomes
+                ) + '</manufacturedProduct></manufacturedProduct>'
+                for nomes in ingredientes
+            )
+            return (f'<document xmlns="urn:hl7-org:v3">{produtos}'
+                    '<routeCode displayName="INTRAMUSCULAR"/>'
+                    '<section><code code="34067-9"/><title>Indications</title>'
+                    '<text>Indications apply to this particular presentation only.</text></section></document>').encode()
+
+        forma = {"id": "CHEMBL1", "ingles": "Testosterone Cypionate"}
+        candidato = [{"setid": "teste", "title": "Bula", "published_date": "2026-01-01"}]
+        for ingredientes, esperado in (
+            ([["TESTOSTERONE CYPIONATE"]], True),
+            ([["TESTOSTERONE"]], False),
+            ([["TESTOSTERONE ENANTHATE"]], False),
+            ([["TESTOSTERONE CYPIONATE", "OTHER"]], False),
+            ([["TESTOSTERONE CYPIONATE"], ["TESTOSTERONE ENANTHATE"]], False),
+            ([[]], False),
+        ):
+            with self.subTest(ingredientes=ingredientes), \
+                    patch.object(coletor, "candidatos", return_value=candidato), \
+                    patch.object(coletor, "baixar", return_value=xml(ingredientes)):
+                dados = coletor.coletar_forma(forma)
+            self.assertEqual(esperado, dados is not None)
+            if dados:
+                self.assertEqual("CHEMBL1", dados["formaId"])
+                self.assertIn("indicacoes", dados["bulas"][0]["secoes"])
+                self.assertNotIn("pt", dados["bulas"][0]["secoes"]["indicacoes"])
+
+    def test_coleta_de_formas_preserva_bula_anterior_quando_nao_confirmada(self):
+        with tempfile.TemporaryDirectory() as pasta:
+            raiz = pathlib.Path(pasta)
+            dados = raiz / "dados"
+            dados.mkdir()
+            bulas = dados / "bulas"
+            bulas.mkdir()
+            formas = bulas / "formas"
+            formas.mkdir()
+            itens = {"itens": [{"c": "CHEMBL1", "g": "ativo", "n": "Example Ester", "e": "Example Ester"}]}
+            (dados / "medicamentos.js").write_text("const MEDICAMENTOS = " + json.dumps(itens) + ";", encoding="utf-8")
+            (formas / "index.json").write_text('["CHEMBL1"]', encoding="utf-8")
+            arquivo = formas / "CHEMBL1.json"
+            anterior = {"formaId": "CHEMBL1", "bulas": [{"titulo": "Anterior"}], "coletadaEm": "2025-01-01"}
+            arquivo.write_text(json.dumps(anterior), encoding="utf-8")
+            with patch.object(coletor, "raiz", raiz), patch.object(coletor, "PASTA", bulas), \
+                    patch.object(coletor, "coletar_forma", return_value=None):
+                coletor.coletar_formas(1)
+            atual = json.loads(arquivo.read_text(encoding="utf-8"))
+            self.assertEqual(anterior["bulas"], atual["bulas"])
+            self.assertEqual("2025-01-01", atual["coletadaEm"])
+            self.assertEqual("nao_identificada", atual["ultimaTentativa"]["status"])
+            self.assertEqual("nao_identificada", json.loads((bulas / "formas-progresso.json").read_text())["CHEMBL1"]["status"])
+
+    def test_forma_nao_sobrescreve_bula_legada_do_mesmo_nome(self):
+        with tempfile.TemporaryDirectory() as pasta:
+            raiz = pathlib.Path(pasta)
+            dados = raiz / "dados"
+            dados.mkdir()
+            bulas = dados / "bulas"
+            bulas.mkdir()
+            itens = {"itens": [{"c": "CHEMBL1", "g": "ativo", "n": "Example", "e": "Example Besylate"}]}
+            (dados / "medicamentos.js").write_text("const MEDICAMENTOS = " + json.dumps(itens) + ";", encoding="utf-8")
+            legado = bulas / "example.json"
+            legado.write_text('{"bulas":[{"titulo":"original"}]}', encoding="utf-8")
+            (bulas / "index.json").write_text('["example"]', encoding="utf-8")
+            resultado = {"formaId": "CHEMBL1", "bulas": [{"titulo": "Específica"}]}
+            with patch.object(coletor, "raiz", raiz), patch.object(coletor, "PASTA", bulas), \
+                    patch.object(coletor, "coletar_forma", return_value=resultado):
+                coletor.coletar_formas(1)
+            self.assertEqual("original", json.loads(legado.read_text(encoding="utf-8"))["bulas"][0]["titulo"])
+            self.assertEqual("CHEMBL1", json.loads((bulas / "formas" / "CHEMBL1.json").read_text(encoding="utf-8"))["formaId"])
+            self.assertEqual(["CHEMBL1"], json.loads((bulas / "formas" / "index.json").read_text(encoding="utf-8")))
+            self.assertEqual(["example"], json.loads((bulas / "index.json").read_text(encoding="utf-8")))
+
+    def test_forma_falha_sem_avancar_progresso(self):
+        with tempfile.TemporaryDirectory() as pasta:
+            raiz = pathlib.Path(pasta)
+            dados = raiz / "dados"
+            dados.mkdir()
+            itens = {"itens": [{"c": "CHEMBL1", "g": "ativo", "n": "Example", "e": "Example Ester"}]}
+            (dados / "medicamentos.js").write_text("const MEDICAMENTOS = " + json.dumps(itens) + ";", encoding="utf-8")
+            with patch.object(coletor, "raiz", raiz), patch.object(coletor, "PASTA", dados / "bulas"), \
+                    patch.object(coletor, "coletar_forma", side_effect=urllib.error.URLError("indisponível")):
+                with self.assertRaises(urllib.error.URLError):
+                    coletor.coletar_formas(1)
+            self.assertFalse((dados / "bulas" / "formas-progresso.json").exists())
+
+    def test_colisao_de_slug_entre_formas_e_rejeitada(self):
+        with tempfile.TemporaryDirectory() as pasta:
+            raiz = pathlib.Path(pasta)
+            dados = raiz / "dados"
+            dados.mkdir()
+            itens = {"itens": [
+                {"c": "CHEMBL1", "g": "ativo", "n": "Example Ester", "e": "Example Ester"},
+                {"c": "CHEMBL2", "g": "outro", "n": "Example-Ester", "e": "Other Ester"},
+            ]}
+            (dados / "medicamentos.js").write_text("const MEDICAMENTOS = " + json.dumps(itens) + ";", encoding="utf-8")
+            with patch.object(coletor, "raiz", raiz), patch.object(coletor, "PASTA", dados / "bulas"), \
+                    patch.object(coletor, "coletar_forma") as coleta:
+                with self.assertRaisesRegex(ValueError, "duplicado"):
+                    coletor.coletar_formas(1)
+                coleta.assert_not_called()
+
     def test_coleta_registra_quando_a_bula_foi_baixada(self):
         xml = b'''<document xmlns="urn:hl7-org:v3">
           <component><structuredBody>
