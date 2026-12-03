@@ -1,0 +1,45 @@
+{
+  "consultado_em": "2026-12-03T21:48:00.329764+00:00",
+  "estudos": [
+    {
+      "nct": "NCT00066573",
+      "titulo": "Exemestane or Anastrozole in Treating Postmenopausal Women Who Have Undergone Surgery for Primary Breast Cancer",
+      "atualizado_em": "2023-08-25",
+      "linhas": [
+        "O registro foi encontrado, mas faltam dados estruturados suficientes para apresentar resultados com contexto. Consulte a fonte."
+      ]
+    },
+    {
+      "nct": "NCT00248170",
+      "titulo": "Comparison Trial of Letrozole to Anastrozole in the Adjuvant Treatment of Postmenopausal Women With Hormone Receptor and Node Positive Breast Cancer",
+      "atualizado_em": "2016-04-19",
+      "linhas": [
+        "Condições registradas: Breast Cancer",
+        "Participantes inscritos: 4172. Sexo: FEMALE; idade mínima: 33 Years; idade máxima: 96 Years.",
+        "Desfecho primário: Disease Free Survival. Período: 84 months. Medida: MEDIAN; unidade: Months.",
+        "Descrição do desfecho: Disease-free survival was defined as the time from the date of randomization to the date of the first documentation of re-occurrence of invasive breast cancer in local, regional or distant sites, new invasive breast cancer in the contra-lateral breast, or death from any cause.",
+        "População analisada: Intent-to-treat (ITT) - the ITT contained randomized participants who had no protocol deviations.",
+        "Grupo Letrozole: 2.5 mg by mouth (p.o.) once daily",
+        "Grupo Anastrozole: 1 mg p.o. once daily",
+        "Desfecho primário: Disease Free Survival; período: 84 months; medida: MEDIAN; unidade: Months. Letrozole: NA; Anastrozole: NA",
+        "Denominadores registrados (grupo, Participants): Letrozole: 2061; Anastrozole: 2075"
+      ]
+    },
+    {
+      "nct": "NCT00295620",
+      "titulo": "Secondary Adjuvant Long Term Study With Arimidex",
+      "atualizado_em": "2019-10-02",
+      "linhas": [
+        "Condições registradas: Breast Cancer",
+        "Participantes inscritos: 3484. Sexo: FEMALE; idade mínima: 18 Years; idade máxima: 80 Years.",
+        "Desfecho primário: Disease-free Survival After Prolonged Endocrine Treatment. Período: DFS was defined as the time from two years after randomization to the earliest occurrence of loco-regional recurrence, distant recurrence, contralateral new breast cancer, second cancer or death from any cause, assessed up to a maximum of 8.5 years. Medida: MEDIAN; unidade: Years.",
+        "Descrição do desfecho: To determine whether 5 years of additional Anastrozole was more effective than 2 years of additional Anastrozole after 5 years of adjuvant endocrine therapy in terms of disease-free survival.",
+        "População analisada: Per-Protocol (PP) Population, defined as all randomized patients who signed the informed consent who complied with the inclusion and exclusion criteria, who had at least one follow-up examination after randomization and who survived without recurrence for two years.",
+        "Grupo Arm A: Anastrozol: 1 mg per day for 2 years",
+        "Grupo Arm B: Anastrozol: 1 mg per day for 5 years",
+        "Desfecho primário: Disease-free Survival After Prolonged Endocrine Treatment; período: DFS was defined as the time from two years after randomization to the earliest occurrence of loco-regional recurrence, distant recurrence, contralateral new breast cancer, second cancer or death from any cause, assessed up to a maximum of 8.5 years; medida: MEDIAN; unidade: Years. Arm A: Anastrozol: NA; Arm B: Anastrozol: NA",
+        "Denominadores registrados (grupo, Participants): Arm A: Anastrozol: 1281; Arm B: Anastrozol: 1323"
+      ]
+    }
+  ]
+}

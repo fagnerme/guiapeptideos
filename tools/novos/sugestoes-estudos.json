@@ -13439,6 +13439,3801 @@
       "nome": "Ácido málico",
       "consultado_em": "2026-12-03T20:11:02.975179+00:00",
       "sugestoes": []
+    },
+    "acido-salicilico": {
+      "nome": "Ácido salicílico",
+      "consultado_em": "2026-12-03T21:47:55.982767+00:00",
+      "sugestoes": []
+    },
+    "acyline": {
+      "nome": "Acyline",
+      "consultado_em": "2026-12-03T21:47:56.385619+00:00",
+      "sugestoes": [
+        {
+          "fonte": "https://clinicaltrials.gov/study/NCT01327495",
+          "nct": "NCT01327495",
+          "titulo_original": "PROS-2 Dose Response Effects of Exogenous Testosterone on the Prostate",
+          "condicoes_originais": [
+            "Healthy"
+          ],
+          "desenho": {
+            "studyType": "INTERVENTIONAL",
+            "phases": [
+              "PHASE2",
+              "PHASE3"
+            ],
+            "designInfo": {
+              "allocation": "RANDOMIZED",
+              "interventionModel": "PARALLEL",
+              "primaryPurpose": "TREATMENT",
+              "maskingInfo": {
+                "masking": "TRIPLE",
+                "whoMasked": [
+                  "PARTICIPANT",
+                  "CARE_PROVIDER",
+                  "INVESTIGATOR"
+                ]
+              }
+            },
+            "enrollmentInfo": {
+              "count": 62,
+              "type": "ACTUAL"
+            }
+          },
+          "elegibilidade": {
+            "eligibilityCriteria": "Inclusion Criteria:\n\nIn good health, without severe systemic illness (i.e., renal, liver, cardiac or lung disease, cancer, insulin dependent diabetes)\n\n* Male between the ages of 25 and 55 years old\n* Able to understand and comply with protocol instructions and requirements\n* International Prostate Symptom Score (IPSS) \\<11\n* Agrees to not donate blood during the study\n* Normal serum total T, LH, FSH, urine analysis, COMP, CBC and sperm count\n\nExclusion Criteria:\n\n* History of, or current breast cancer or prostate cancer\n* Clinically significant findings on digital rectal exam such as nodules, areas of induration or any other malignancy or abnormal prostate ultrasound\n* History of invasive therapy for BPH\n* Current or past treatment with a 5α-reductase inhibitor\n* History of drug or alcohol abuse within the past 12 months\n* History of a bleeding disorder or anticoagulation\n* Skin disease that might interfere with T-gel absorption\n* Participation in another drug study in the past 3 months\n* A first-degree relative (i.e. father, brother) with a history of prostate cancer\n* History of infertility or desire for fertility within 6 months, or current pregnant female partner\n* Weight \\>320 pounds or BMI \\> 40\n* PSA Level \\> 2.1",
+            "healthyVolunteers": true,
+            "sex": "MALE",
+            "minimumAge": "25 Years",
+            "maximumAge": "55 Years",
+            "stdAges": [
+              "ADULT"
+            ]
+          },
+          "intervencoes_originais": [
+            {
+              "type": "OTHER",
+              "name": "placebo acyline",
+              "description": "Placebo acyline subcutaneous injection every 2 weeks",
+              "armGroupLabels": [
+                "Arm 1: Placebo"
+              ],
+              "otherNames": [
+                "placebo"
+              ]
+            },
+            {
+              "type": "OTHER",
+              "name": "placebo gel",
+              "description": "daily placebo testosterone gel applied transdermally x 12 weeks",
+              "armGroupLabels": [
+                "Arm 1: Placebo"
+              ],
+              "otherNames": [
+                "placebo"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Testosterone 1% gel 1.25 g",
+              "description": "testosterone 1% gel 1.25 g daily applied transdermally x 12 weeks",
+              "armGroupLabels": [
+                "Arm 2:1.25g Testosterone"
+              ],
+              "otherNames": [
+                "Androgel"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Testosterone 1% gel 2.5 g",
+              "description": "Testosterone 1% gel 2.5 g daily applied transdermally x 12 weeks",
+              "armGroupLabels": [
+                "Arm 3: 2.5g Testosterone"
+              ],
+              "otherNames": [
+                "Androgel"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Testosterone 1% gel 5.0 g",
+              "description": "Testosterone 1% gel 5.0 g daily applied transdermally x 12 weeks",
+              "armGroupLabels": [
+                "Arm 4: 5g Testosterone"
+              ],
+              "otherNames": [
+                "Androgel"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "testosterone 1% gel 10 g",
+              "description": "Testosterone 1% gel 10 g daily applied transdermally x 12 weeks",
+              "armGroupLabels": [
+                "Arm 5: 10g Testosterone"
+              ],
+              "otherNames": [
+                "Androgel"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "testosterone 1% gel 15 g",
+              "description": "Testosterone 1% gel 15 g daily applied transdermally x 12 weeks",
+              "armGroupLabels": [
+                "Arm 6: 15g Testosterone"
+              ],
+              "otherNames": [
+                "Androgel"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Acyline",
+              "description": "300 ug/kg subcutaneous injection every 2 weeks",
+              "armGroupLabels": [
+                "Arm 2:1.25g Testosterone",
+                "Arm 3: 2.5g Testosterone",
+                "Arm 4: 5g Testosterone",
+                "Arm 5: 10g Testosterone",
+                "Arm 6: 15g Testosterone"
+              ],
+              "otherNames": [
+                "GNRH antagonist"
+              ]
+            }
+          ],
+          "atualizado_em": "2017-10-05",
+          "texto_sugerido": "No estudo NCT01327495, os resultados registrados para os desfechos primários estão organizados abaixo por grupo e período. Confira população, intervenções, análises e limitações na fonte antes de redigir qualquer conclusão.",
+          "desfechos_originais": [
+            {
+              "title": "Prostate Tissue DHT Concentrations After Treatment",
+              "description": "To measure intraprostatic dihydrotestosterone \\[DHT\\] levels",
+              "timeFrame": "12 weeks",
+              "unitOfMeasure": "ng/g",
+              "paramType": "MEDIAN",
+              "dispersionType": "Inter-Quartile Range",
+              "groups": [
+                {
+                  "id": "OG000",
+                  "title": "Arm 1/Placebo Acyline Inject & Placebo Testosterone Gel",
+                  "description": "Placebo acyline subcutaneous injection every 2 weeks for 12 weeks \\& daily placebo testosterone (T) gel applied transdermally for 12 weeks."
+                },
+                {
+                  "id": "OG001",
+                  "title": "Arm 2 Acyline Inject Every 2 Weeks & Daily T 1% Gel 1.25g",
+                  "description": "Acyline (300ug/kg) subcutaneous injection every 2 weeks for 12 weeks \\& daily 1% testosterone (T) gel 1.25g applied transdermally for 12 weeks."
+                },
+                {
+                  "id": "OG002",
+                  "title": "Arm 3 Acyline Inject Every 2 Weeks & Daily T 1% Gel 2.5",
+                  "description": "Acyline (300ug/kg) subcutaneous injection every 2 weeks for 12 weeks \\& daily 1% testosterone (T) gel 2.5g applied transdermally for 12 weeks."
+                },
+                {
+                  "id": "OG003",
+                  "title": "Acyline Inject Every 2 Weeks & Daily T 1% Gel 5g",
+                  "description": "Acyline (300ug/kg) subcutaneous injection every 2 weeks for 12 weeks \\& daily 1% testosterone (T) gel 5g applied transdermally for 12 weeks."
+                },
+                {
+                  "id": "OG004",
+                  "title": "Acyline Inject Every 2 Weeks & Daily T 1% Gel 10g",
+                  "description": "Acyline (300ug/kg) subcutaneous injection every 2 weeks for 12 weeks \\& daily 1% testosterone (T) gel 10g applied transdermally for 12 weeks."
+                },
+                {
+                  "id": "OG005",
+                  "title": "Acyline Inject Every 2 Weeks & Daily T 1% Gel 15g",
+                  "description": "Acyline (300ug/kg) subcutaneous injection every 2 weeks for 12 weeks \\& daily 1% testosterone (T) gel 15g applied transdermally for 12 weeks."
+                }
+              ],
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "8"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "9"
+                    },
+                    {
+                      "groupId": "OG002",
+                      "value": "8"
+                    },
+                    {
+                      "groupId": "OG003",
+                      "value": "9"
+                    },
+                    {
+                      "groupId": "OG004",
+                      "value": "8"
+                    },
+                    {
+                      "groupId": "OG005",
+                      "value": "9"
+                    }
+                  ]
+                }
+              ],
+              "classes": [
+                {
+                  "categories": [
+                    {
+                      "measurements": [
+                        {
+                          "groupId": "OG000",
+                          "value": "4.05",
+                          "lowerLimit": "3.75",
+                          "upperLimit": "4.62"
+                        },
+                        {
+                          "groupId": "OG001",
+                          "value": "4.26",
+                          "lowerLimit": "2.7",
+                          "upperLimit": "5.57"
+                        },
+                        {
+                          "groupId": "OG002",
+                          "value": "2.99",
+                          "lowerLimit": "2.57",
+                          "upperLimit": "3.79"
+                        },
+                        {
+                          "groupId": "OG003",
+                          "value": "3.88",
+                          "lowerLimit": "3.61",
+                          "upperLimit": "4.476"
+                        },
+                        {
+                          "groupId": "OG004",
+                          "value": "4.12",
+                          "lowerLimit": "2.04",
+                          "upperLimit": "6.30"
+                        },
+                        {
+                          "groupId": "OG005",
+                          "value": "5.11",
+                          "lowerLimit": "4.4",
+                          "upperLimit": "8.69"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "texto_sugerido": "Desfecho primário: Prostate Tissue DHT Concentrations After Treatment; período: 12 weeks; medida: MEDIAN; unidade: ng/g. Arm 1/Placebo Acyline Inject & Placebo Testosterone Gel: 4.05; Arm 2 Acyline Inject Every 2 Weeks & Daily T 1% Gel 1.25g: 4.26; Arm 3 Acyline Inject Every 2 Weeks & Daily T 1% Gel 2.5: 2.99; Acyline Inject Every 2 Weeks & Daily T 1% Gel 5g: 3.88; Acyline Inject Every 2 Weeks & Daily T 1% Gel 10g: 4.12; Acyline Inject Every 2 Weeks & Daily T 1% Gel 15g: 5.11"
+            },
+            {
+              "title": "Serum Testosterone",
+              "timeFrame": "12 weeks",
+              "unitOfMeasure": "ng/mL",
+              "paramType": "MEDIAN",
+              "dispersionType": "Inter-Quartile Range",
+              "groups": [
+                {
+                  "id": "OG000",
+                  "title": "Arm 1/Placebo Acyline Inject & Placebo Testosterone Gel",
+                  "description": "Placebo acyline subcutaneous injection every 2 weeks for 12 weeks \\& daily placebo testosterone (T) gel applied transdermally for 12 weeks."
+                },
+                {
+                  "id": "OG001",
+                  "title": "Arm 2 Acyline Inject Every 2 Weeks & Daily T 1% Gel 1.25g",
+                  "description": "Acyline (300ug/kg) subcutaneous injection every 2 weeks for 12 weeks \\& daily 1% testosterone (T) gel 1.25g applied transdermally for 12 weeks."
+                },
+                {
+                  "id": "OG002",
+                  "title": "Arm 3 Acyline Inject Every 2 Weeks & Daily T 1% Gel 2.5",
+                  "description": "Acyline (300ug/kg) subcutaneous injection every 2 weeks for 12 weeks \\& daily 1% testosterone (T) gel 2.5g applied transdermally for 12 weeks."
+                },
+                {
+                  "id": "OG003",
+                  "title": "Acyline Inject Every 2 Weeks & Daily T 1% Gel 5g",
+                  "description": "Acyline (300ug/kg) subcutaneous injection every 2 weeks for 12 weeks \\& daily 1% testosterone (T) gel 5g applied transdermally for 12 weeks."
+                },
+                {
+                  "id": "OG004",
+                  "title": "Acyline Inject Every 2 Weeks & Daily T 1% Gel 10g",
+                  "description": "Acyline (300ug/kg) subcutaneous injection every 2 weeks for 12 weeks \\& daily 1% testosterone (T) gel 10g applied transdermally for 12 weeks."
+                },
+                {
+                  "id": "OG005",
+                  "title": "Acyline Inject Every 2 Weeks & Daily T 1% Gel 15g",
+                  "description": "Acyline (300ug/kg) subcutaneous injection every 2 weeks for 12 weeks \\& daily 1% testosterone (T) gel 15g applied transdermally for 12 weeks."
+                }
+              ],
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "8"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "9"
+                    },
+                    {
+                      "groupId": "OG002",
+                      "value": "8"
+                    },
+                    {
+                      "groupId": "OG003",
+                      "value": "9"
+                    },
+                    {
+                      "groupId": "OG004",
+                      "value": "8"
+                    },
+                    {
+                      "groupId": "OG005",
+                      "value": "9"
+                    }
+                  ]
+                }
+              ],
+              "classes": [
+                {
+                  "categories": [
+                    {
+                      "measurements": [
+                        {
+                          "groupId": "OG000",
+                          "value": "4.6",
+                          "lowerLimit": "3.1",
+                          "upperLimit": "5.0"
+                        },
+                        {
+                          "groupId": "OG001",
+                          "value": "1.9",
+                          "lowerLimit": "1.3",
+                          "upperLimit": "3.8"
+                        },
+                        {
+                          "groupId": "OG002",
+                          "value": "3.4",
+                          "lowerLimit": "2.5",
+                          "upperLimit": "4.4"
+                        },
+                        {
+                          "groupId": "OG003",
+                          "value": "3.5",
+                          "lowerLimit": "2.9",
+                          "upperLimit": "6.4"
+                        },
+                        {
+                          "groupId": "OG004",
+                          "value": "6.1",
+                          "lowerLimit": "2.7",
+                          "upperLimit": "9.9"
+                        },
+                        {
+                          "groupId": "OG005",
+                          "value": "7.7",
+                          "lowerLimit": "5.3",
+                          "upperLimit": "10.9"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "texto_sugerido": "Desfecho primário: Serum Testosterone; período: 12 weeks; medida: MEDIAN; unidade: ng/mL. Arm 1/Placebo Acyline Inject & Placebo Testosterone Gel: 4.6; Arm 2 Acyline Inject Every 2 Weeks & Daily T 1% Gel 1.25g: 1.9; Arm 3 Acyline Inject Every 2 Weeks & Daily T 1% Gel 2.5: 3.4; Acyline Inject Every 2 Weeks & Daily T 1% Gel 5g: 3.5; Acyline Inject Every 2 Weeks & Daily T 1% Gel 10g: 6.1; Acyline Inject Every 2 Weeks & Daily T 1% Gel 15g: 7.7"
+            },
+            {
+              "title": "Dihydrotestosterone (DHT)",
+              "timeFrame": "12 weeks",
+              "unitOfMeasure": "ng/mL",
+              "paramType": "MEDIAN",
+              "dispersionType": "Inter-Quartile Range",
+              "groups": [
+                {
+                  "id": "OG000",
+                  "title": "Arm 1/Placebo Acyline Inject & Placebo Testosterone Gel",
+                  "description": "Placebo acyline subcutaneous injection every 2 weeks for 12 weeks \\& daily placebo testosterone (T) gel applied transdermally for 12 weeks."
+                },
+                {
+                  "id": "OG001",
+                  "title": "Arm 2 Acyline Inject Every 2 Weeks & Daily T 1% Gel 1.25g",
+                  "description": "Acyline (300ug/kg) subcutaneous injection every 2 weeks for 12 weeks \\& daily 1% testosterone (T) gel 1.25g applied transdermally for 12 weeks."
+                },
+                {
+                  "id": "OG002",
+                  "title": "Arm 3 Acyline Inject Every 2 Weeks & Daily T 1% Gel 2.5",
+                  "description": "Acyline (300ug/kg) subcutaneous injection every 2 weeks for 12 weeks \\& daily 1% testosterone (T) gel 2.5g applied transdermally for 12 weeks."
+                },
+                {
+                  "id": "OG003",
+                  "title": "Acyline Inject Every 2 Weeks & Daily T 1% Gel 5g",
+                  "description": "Acyline (300ug/kg) subcutaneous injection every 2 weeks for 12 weeks \\& daily 1% testosterone (T) gel 5g applied transdermally for 12 weeks."
+                },
+                {
+                  "id": "OG004",
+                  "title": "Acyline Inject Every 2 Weeks & Daily T 1% Gel 10g",
+                  "description": "Acyline (300ug/kg) subcutaneous injection every 2 weeks for 12 weeks \\& daily 1% testosterone (T) gel 10g applied transdermally for 12 weeks."
+                },
+                {
+                  "id": "OG005",
+                  "title": "Acyline Inject Every 2 Weeks & Daily T 1% Gel 15g",
+                  "description": "Acyline (300ug/kg) subcutaneous injection every 2 weeks for 12 weeks \\& daily 1% testosterone (T) gel 15g applied transdermally for 12 weeks."
+                }
+              ],
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "8"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "9"
+                    },
+                    {
+                      "groupId": "OG002",
+                      "value": "8"
+                    },
+                    {
+                      "groupId": "OG003",
+                      "value": "9"
+                    },
+                    {
+                      "groupId": "OG004",
+                      "value": "8"
+                    },
+                    {
+                      "groupId": "OG005",
+                      "value": "9"
+                    }
+                  ]
+                }
+              ],
+              "classes": [
+                {
+                  "categories": [
+                    {
+                      "measurements": [
+                        {
+                          "groupId": "OG000",
+                          "value": "0.3",
+                          "lowerLimit": "0.3",
+                          "upperLimit": "0.5"
+                        },
+                        {
+                          "groupId": "OG001",
+                          "value": "0.6",
+                          "lowerLimit": "0.3",
+                          "upperLimit": "0.7"
+                        },
+                        {
+                          "groupId": "OG002",
+                          "value": "0.9",
+                          "lowerLimit": "0.5",
+                          "upperLimit": "1.2"
+                        },
+                        {
+                          "groupId": "OG003",
+                          "value": "1.0",
+                          "lowerLimit": "0.7",
+                          "upperLimit": "1.2"
+                        },
+                        {
+                          "groupId": "OG004",
+                          "value": "1.5",
+                          "lowerLimit": "0.6",
+                          "upperLimit": "2.5"
+                        },
+                        {
+                          "groupId": "OG005",
+                          "value": "1.8",
+                          "lowerLimit": "1.0",
+                          "upperLimit": "3.6"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "texto_sugerido": "Desfecho primário: Dihydrotestosterone (DHT); período: 12 weeks; medida: MEDIAN; unidade: ng/mL. Arm 1/Placebo Acyline Inject & Placebo Testosterone Gel: 0.3; Arm 2 Acyline Inject Every 2 Weeks & Daily T 1% Gel 1.25g: 0.6; Arm 3 Acyline Inject Every 2 Weeks & Daily T 1% Gel 2.5: 0.9; Acyline Inject Every 2 Weeks & Daily T 1% Gel 5g: 1.0; Acyline Inject Every 2 Weeks & Daily T 1% Gel 10g: 1.5; Acyline Inject Every 2 Weeks & Daily T 1% Gel 15g: 1.8"
+            },
+            {
+              "title": "Prostate Tissue Testosterone Concentrations After Treatment",
+              "description": "To measure intraprostatic testosterone levels",
+              "timeFrame": "12 weeks",
+              "unitOfMeasure": "ng/g",
+              "paramType": "MEDIAN",
+              "dispersionType": "Inter-Quartile Range",
+              "groups": [
+                {
+                  "id": "OG000",
+                  "title": "Arm 1/Placebo Acyline Inject & Placebo Testosterone Gel",
+                  "description": "Placebo acyline subcutaneous injection every 2 weeks for 12 weeks \\& daily placebo testosterone (T) gel applied transdermally for 12 weeks."
+                },
+                {
+                  "id": "OG001",
+                  "title": "Arm 2 Acyline Inject Every 2 Weeks & Daily T 1% Gel 1.25g",
+                  "description": "Acyline (300ug/kg) subcutaneous injection every 2 weeks for 12 weeks \\& daily 1% testosterone (T) gel 1.25g applied transdermally for 12 weeks."
+                },
+                {
+                  "id": "OG002",
+                  "title": "Arm 3 Acyline Inject Every 2 Weeks & Daily T 1% Gel 2.5",
+                  "description": "Acyline (300ug/kg) subcutaneous injection every 2 weeks for 12 weeks \\& daily 1% testosterone (T) gel 2.5g applied transdermally for 12 weeks."
+                },
+                {
+                  "id": "OG003",
+                  "title": "Acyline Inject Every 2 Weeks & Daily T 1% Gel 5g",
+                  "description": "Acyline (300ug/kg) subcutaneous injection every 2 weeks for 12 weeks \\& daily 1% testosterone (T) gel 5g applied transdermally for 12 weeks."
+                },
+                {
+                  "id": "OG004",
+                  "title": "Acyline Inject Every 2 Weeks & Daily T 1% Gel 10g",
+                  "description": "Acyline (300ug/kg) subcutaneous injection every 2 weeks for 12 weeks \\& daily 1% testosterone (T) gel 10g applied transdermally for 12 weeks."
+                },
+                {
+                  "id": "OG005",
+                  "title": "Acyline Inject Every 2 Weeks & Daily T 1% Gel 15g",
+                  "description": "Acyline (300ug/kg) subcutaneous injection every 2 weeks for 12 weeks \\& daily 1% testosterone (T) gel 15g applied transdermally for 12 weeks."
+                }
+              ],
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "8"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "9"
+                    },
+                    {
+                      "groupId": "OG002",
+                      "value": "8"
+                    },
+                    {
+                      "groupId": "OG003",
+                      "value": "9"
+                    },
+                    {
+                      "groupId": "OG004",
+                      "value": "8"
+                    },
+                    {
+                      "groupId": "OG005",
+                      "value": "9"
+                    }
+                  ]
+                }
+              ],
+              "classes": [
+                {
+                  "categories": [
+                    {
+                      "measurements": [
+                        {
+                          "groupId": "OG000",
+                          "value": "0.3",
+                          "lowerLimit": "0.2275",
+                          "upperLimit": "0.535"
+                        },
+                        {
+                          "groupId": "OG001",
+                          "value": "0.13",
+                          "lowerLimit": "0.11",
+                          "upperLimit": "0.24"
+                        },
+                        {
+                          "groupId": "OG002",
+                          "value": "0.125",
+                          "lowerLimit": "0.1075",
+                          "upperLimit": "0.165"
+                        },
+                        {
+                          "groupId": "OG003",
+                          "value": "0.18",
+                          "lowerLimit": "0.15",
+                          "upperLimit": "0.35"
+                        },
+                        {
+                          "groupId": "OG004",
+                          "value": "0.195",
+                          "lowerLimit": "0.1275",
+                          "upperLimit": "0.77"
+                        },
+                        {
+                          "groupId": "OG005",
+                          "value": "0.3",
+                          "lowerLimit": "0.22",
+                          "upperLimit": "1.72"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "texto_sugerido": "Desfecho primário: Prostate Tissue Testosterone Concentrations After Treatment; período: 12 weeks; medida: MEDIAN; unidade: ng/g. Arm 1/Placebo Acyline Inject & Placebo Testosterone Gel: 0.3; Arm 2 Acyline Inject Every 2 Weeks & Daily T 1% Gel 1.25g: 0.13; Arm 3 Acyline Inject Every 2 Weeks & Daily T 1% Gel 2.5: 0.125; Acyline Inject Every 2 Weeks & Daily T 1% Gel 5g: 0.18; Acyline Inject Every 2 Weeks & Daily T 1% Gel 10g: 0.195; Acyline Inject Every 2 Weeks & Daily T 1% Gel 15g: 0.3"
+            }
+          ]
+        },
+        {
+          "fonte": "https://clinicaltrials.gov/study/NCT00839319",
+          "nct": "NCT00839319",
+          "titulo_original": "HOP-3 Manipulation of the Intratesticular Hormonal Milieu With Exogenous Testosterone",
+          "condicoes_originais": [
+            "Healthy Males"
+          ],
+          "desenho": {
+            "studyType": "INTERVENTIONAL",
+            "phases": [
+              "PHASE1",
+              "PHASE2"
+            ],
+            "designInfo": {
+              "allocation": "RANDOMIZED",
+              "interventionModel": "PARALLEL",
+              "primaryPurpose": "TREATMENT",
+              "maskingInfo": {
+                "masking": "NONE"
+              }
+            },
+            "enrollmentInfo": {
+              "count": 59,
+              "type": "ACTUAL"
+            }
+          },
+          "elegibilidade": {
+            "eligibilityCriteria": "Inclusion Criteria:\n\n* Males age 18-50\n* Normal serum testosterone, LH and FSH\n* PSA \\< 4.0\n* Agrees not to donate blood or participate in another research study during the study\n* Informed consent\n* In general good health based on normal screening evaluation (consisting of a medical history, physical exam, normal sperm count, normal serum chemistry and hematology)\n* Must be willing to use a reliable form of contraception during the study\n\nExclusion Criteria:\n\n* Oligospermia (sperm count \\< 15 million/mL after 48 hours of abstinence) and/or abnormal motility or morphology.\n* Participation in a long-term male contraceptive study within the past three months\n* History of testosterone or anabolic steroid abuse in the past\n* Poor general health with significantly abnormal blood results\n* History of or current testicular disease\n* History of a bleeding disorder or need for anticoagulation\n* History of sleep apnea and/or major psychiatric problems\n* BMI \\> 32\n* Subjects with a skin condition that might interfere or be exacerbated by testosterone gel use\n* Subject's with alcohol or drug use",
+            "healthyVolunteers": true,
+            "sex": "MALE",
+            "minimumAge": "18 Years",
+            "maximumAge": "50 Years",
+            "stdAges": [
+              "ADULT"
+            ]
+          },
+          "intervencoes_originais": [
+            {
+              "type": "DRUG",
+              "name": "Acyline",
+              "description": "300 ug/kg subcutaneous injections on Day 1.",
+              "armGroupLabels": [
+                "Acyline plus 125 IU hCG",
+                "Acyline plus 15 IU hCG",
+                "Acyline plus 60 IU hCG",
+                "Acyline plus Placebo",
+                "Acyline plus Testosterone gel"
+              ],
+              "otherNames": [
+                "Acyline GhRH antagonist"
+              ]
+            },
+            {
+              "type": "OTHER",
+              "name": "placebo hCG (no active ingredient)",
+              "description": "placebo hCG",
+              "armGroupLabels": [
+                "Acyline plus Placebo"
+              ],
+              "otherNames": [
+                "placebo drug"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "hCG (human chorionic gonadotropin)",
+              "description": "15 IU subcutaneous injection every other day for 10 days (5 doses)",
+              "armGroupLabels": [
+                "Acyline plus 15 IU hCG"
+              ],
+              "otherNames": [
+                "Pregnyl"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "hCG (human chorionic gonadotropin)",
+              "description": "60 IU subcutaneous injection",
+              "armGroupLabels": [
+                "Acyline plus 60 IU hCG"
+              ],
+              "otherNames": [
+                "Pregnyl"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "hCG (human chorionic gonadotropin)",
+              "description": "125 IU subcutaneous injection",
+              "armGroupLabels": [
+                "Acyline plus 125 IU hCG"
+              ],
+              "otherNames": [
+                "Pregnyl"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Testosterone gel",
+              "description": "75 mg testosterone gel applied transdermally for 10 days",
+              "armGroupLabels": [
+                "Acyline plus Testosterone gel"
+              ],
+              "otherNames": [
+                "Testim"
+              ]
+            }
+          ],
+          "atualizado_em": "2016-01-11",
+          "texto_sugerido": "No estudo NCT00839319, os resultados registrados para os desfechos primários estão organizados abaixo por grupo e período. Confira população, intervenções, análises e limitações na fonte antes de redigir qualquer conclusão.",
+          "desfechos_originais": [
+            {
+              "title": "Serum Testosterone (T)",
+              "populationDescription": "Analysis per protocol. Due to nonnormality, the data were expressed as medians and 25th and 75 percentiles. Analysis of both baseline and end of treatment hormone concentrations performed on 31 subjects who completed all study procedures and who suppressed serum LH below the lower limit of normal at end of treatment.",
+              "timeFrame": "10 days",
+              "unitOfMeasure": "nmol/liter",
+              "paramType": "MEDIAN",
+              "dispersionType": "Inter-Quartile Range",
+              "groups": [
+                {
+                  "id": "OG000",
+                  "title": "Acyline Plus Placebo",
+                  "description": "Acyline (ACY) 300 ug/kg subcutaneous (SQ) injections on Day 1 plus SQ placebo hCG every other day(q.o.d) (5 doses) for 10 days"
+                },
+                {
+                  "id": "OG001",
+                  "title": "Acyline Plus 15 IU hCG",
+                  "description": "ACY 300 ug/kg SQ on Day 1 plus SQ 15 IU hCG q.o.d (5 doses) for 10 days"
+                },
+                {
+                  "id": "OG002",
+                  "title": "Acyline Plus 60 IU hCG",
+                  "description": "ACY 300 ug/kg SQ Day 1 + 60 IU hCG SQ q.o.d (5 doses) for 10 days"
+                },
+                {
+                  "id": "OG003",
+                  "title": "Acyline Plus 125 IU hCG",
+                  "description": "ACY 300 ug/kg SQ Day 1 + 125 IU hCG SQ q.o.d (5 doses) for 10 days"
+                },
+                {
+                  "id": "OG004",
+                  "title": "Acyline Plus Testosterone Gel",
+                  "description": "ACY 300 ug/kg SQ on Day 1 + Testosterone gel 75 mg/day daily for 10 days"
+                }
+              ],
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "6"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "7"
+                    },
+                    {
+                      "groupId": "OG002",
+                      "value": "5"
+                    },
+                    {
+                      "groupId": "OG003",
+                      "value": "5"
+                    },
+                    {
+                      "groupId": "OG004",
+                      "value": "8"
+                    }
+                  ]
+                }
+              ],
+              "classes": [
+                {
+                  "categories": [
+                    {
+                      "measurements": [
+                        {
+                          "groupId": "OG000",
+                          "value": "0.43",
+                          "lowerLimit": "0.35",
+                          "upperLimit": "0.76"
+                        },
+                        {
+                          "groupId": "OG001",
+                          "value": "1.5",
+                          "lowerLimit": "0.79",
+                          "upperLimit": "4.9"
+                        },
+                        {
+                          "groupId": "OG002",
+                          "value": "3.7",
+                          "lowerLimit": "1",
+                          "upperLimit": "8.5"
+                        },
+                        {
+                          "groupId": "OG003",
+                          "value": "8.4",
+                          "lowerLimit": "4.9",
+                          "upperLimit": "11"
+                        },
+                        {
+                          "groupId": "OG004",
+                          "value": "16",
+                          "lowerLimit": "13",
+                          "upperLimit": "20"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "analyses": [
+                {
+                  "groupIds": [
+                    "OG000",
+                    "OG001",
+                    "OG002",
+                    "OG003"
+                  ],
+                  "testedNonInferiority": false,
+                  "nonInferiorityType": "SUPERIORITY_OR_OTHER",
+                  "pValue": "<0.05",
+                  "statisticalMethod": "ANOVA",
+                  "statisticalComment": "Correlations between serum hormone levels and IT hormones, and between IT hormones were performed on 23 subjects in 4 groups using Spearmen technique.",
+                  "ciPctValue": "95"
+                }
+              ],
+              "texto_sugerido": "Desfecho primário: Serum Testosterone (T); período: 10 days; medida: MEDIAN; unidade: nmol/liter. Acyline Plus Placebo: 0.43; Acyline Plus 15 IU hCG: 1.5; Acyline Plus 60 IU hCG: 3.7; Acyline Plus 125 IU hCG: 8.4; Acyline Plus Testosterone Gel: 16"
+            },
+            {
+              "title": "Serum Luteinizing Hormone (LH)",
+              "timeFrame": "10 days",
+              "unitOfMeasure": "IU/L",
+              "paramType": "MEDIAN",
+              "dispersionType": "Inter-Quartile Range",
+              "groups": [
+                {
+                  "id": "OG000",
+                  "title": "Acyline Plus Placebo",
+                  "description": "Acyline (ACY) 300 ug/kg subcutaneous (SQ) injections on Day 1 plus SQ placebo hCG every other day(q.o.d) (5 doses) for 10 days"
+                },
+                {
+                  "id": "OG001",
+                  "title": "Acyline Plus 15 IU hCG",
+                  "description": "ACY 300 ug/kg SQ on Day 1 plus SQ 15 IU hCG q.o.d (5 doses) for 10 days"
+                },
+                {
+                  "id": "OG002",
+                  "title": "Acyline Plus 60 IU hCG",
+                  "description": "ACY 300 ug/kg SQ Day 1 + 60 IU hCG SQ q.o.d (5 doses) for 10 days"
+                },
+                {
+                  "id": "OG003",
+                  "title": "Acyline Plus 125 IU hCG",
+                  "description": "ACY 300 ug/kg SQ Day 1 + 125 IU hCG SQ q.o.d (5 doses) for 10 days"
+                },
+                {
+                  "id": "OG004",
+                  "title": "Acyline Plus Testosterone Gel",
+                  "description": "ACY 300 ug/kg SQ on Day 1 + Testosterone gel 75 mg/day daily for 10 days"
+                }
+              ],
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "6"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "7"
+                    },
+                    {
+                      "groupId": "OG002",
+                      "value": "5"
+                    },
+                    {
+                      "groupId": "OG003",
+                      "value": "5"
+                    },
+                    {
+                      "groupId": "OG004",
+                      "value": "8"
+                    }
+                  ]
+                }
+              ],
+              "classes": [
+                {
+                  "categories": [
+                    {
+                      "measurements": [
+                        {
+                          "groupId": "OG000",
+                          "value": "0.13",
+                          "lowerLimit": "0.07",
+                          "upperLimit": "0.23"
+                        },
+                        {
+                          "groupId": "OG001",
+                          "value": "0.28",
+                          "lowerLimit": "0.2",
+                          "upperLimit": "1.63"
+                        },
+                        {
+                          "groupId": "OG002",
+                          "value": "0.49",
+                          "lowerLimit": "0.16",
+                          "upperLimit": "1.3"
+                        },
+                        {
+                          "groupId": "OG003",
+                          "value": "0.39",
+                          "lowerLimit": "0.28",
+                          "upperLimit": "1.7"
+                        },
+                        {
+                          "groupId": "OG004",
+                          "value": "0.14",
+                          "lowerLimit": "0.05",
+                          "upperLimit": "0.62"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "texto_sugerido": "Desfecho primário: Serum Luteinizing Hormone (LH); período: 10 days; medida: MEDIAN; unidade: IU/L. Acyline Plus Placebo: 0.13; Acyline Plus 15 IU hCG: 0.28; Acyline Plus 60 IU hCG: 0.49; Acyline Plus 125 IU hCG: 0.39; Acyline Plus Testosterone Gel: 0.14"
+            },
+            {
+              "title": "Serum Follicle Stimulating Hormone (FSH)",
+              "timeFrame": "10 days",
+              "unitOfMeasure": "IU/L",
+              "paramType": "MEDIAN",
+              "dispersionType": "Inter-Quartile Range",
+              "groups": [
+                {
+                  "id": "OG000",
+                  "title": "Acyline Plus Placebo",
+                  "description": "Acyline (ACY) 300 ug/kg subcutaneous (SQ) injections on Day 1 plus SQ placebo hCG every other day(q.o.d) (5 doses) for 10 days"
+                },
+                {
+                  "id": "OG001",
+                  "title": "Acyline Plus 15 IU hCG",
+                  "description": "ACY 300 ug/kg SQ on Day 1 plus SQ 15 IU hCG q.o.d (5 doses) for 10 days"
+                },
+                {
+                  "id": "OG002",
+                  "title": "Acyline Plus 60 IU hCG",
+                  "description": "ACY 300 ug/kg SQ Day 1 + 60 IU hCG SQ q.o.d (5 doses) for 10 days"
+                },
+                {
+                  "id": "OG003",
+                  "title": "Acyline Plus 125 IU hCG",
+                  "description": "ACY 300 ug/kg SQ Day 1 + 125 IU hCG SQ q.o.d (5 doses) for 10 days"
+                },
+                {
+                  "id": "OG004",
+                  "title": "Acyline Plus Testosterone Gel",
+                  "description": "ACY 300 ug/kg SQ on Day 1 + Testosterone gel 75 mg/day daily for 10 days"
+                }
+              ],
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "6"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "7"
+                    },
+                    {
+                      "groupId": "OG002",
+                      "value": "5"
+                    },
+                    {
+                      "groupId": "OG003",
+                      "value": "5"
+                    },
+                    {
+                      "groupId": "OG004",
+                      "value": "8"
+                    }
+                  ]
+                }
+              ],
+              "classes": [
+                {
+                  "categories": [
+                    {
+                      "measurements": [
+                        {
+                          "groupId": "OG000",
+                          "value": "0.41",
+                          "lowerLimit": "0.17",
+                          "upperLimit": "0.46"
+                        },
+                        {
+                          "groupId": "OG001",
+                          "value": "0.41",
+                          "lowerLimit": "0.27",
+                          "upperLimit": "0.6"
+                        },
+                        {
+                          "groupId": "OG002",
+                          "value": "0.29",
+                          "lowerLimit": "0.24",
+                          "upperLimit": "1.0"
+                        },
+                        {
+                          "groupId": "OG003",
+                          "value": "0.28",
+                          "lowerLimit": "0.25",
+                          "upperLimit": "1.1"
+                        },
+                        {
+                          "groupId": "OG004",
+                          "value": "0.21",
+                          "lowerLimit": "0.18",
+                          "upperLimit": "0.27"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "texto_sugerido": "Desfecho primário: Serum Follicle Stimulating Hormone (FSH); período: 10 days; medida: MEDIAN; unidade: IU/L. Acyline Plus Placebo: 0.41; Acyline Plus 15 IU hCG: 0.41; Acyline Plus 60 IU hCG: 0.29; Acyline Plus 125 IU hCG: 0.28; Acyline Plus Testosterone Gel: 0.21"
+            },
+            {
+              "title": "Intratesticular Testosterone (ITT-T)",
+              "timeFrame": "10 days",
+              "unitOfMeasure": "IU/L",
+              "paramType": "MEDIAN",
+              "dispersionType": "Inter-Quartile Range",
+              "groups": [
+                {
+                  "id": "OG000",
+                  "title": "Acyline Plus Placebo",
+                  "description": "Acyline (ACY) 300 ug/kg subcutaneous (SQ) injections on Day 1 plus SQ placebo hCG every other day(q.o.d) (5 doses) for 10 days"
+                },
+                {
+                  "id": "OG001",
+                  "title": "Acyline Plus 15 IU hCG",
+                  "description": "ACY 300 ug/kg SQ on Day 1 plus SQ 15 IU hCG q.o.d (5 doses) for 10 days"
+                },
+                {
+                  "id": "OG002",
+                  "title": "Acyline Plus 60 IU hCG",
+                  "description": "ACY 300 ug/kg SQ Day 1 + 60 IU hCG SQ q.o.d (5 doses) for 10 days"
+                },
+                {
+                  "id": "OG003",
+                  "title": "Acyline Plus 125 IU hCG",
+                  "description": "ACY 300 ug/kg SQ Day 1 + 125 IU hCG SQ q.o.d (5 doses) for 10 days"
+                },
+                {
+                  "id": "OG004",
+                  "title": "Acyline Plus Testosterone Gel",
+                  "description": "ACY 300 ug/kg SQ on Day 1 + Testosterone gel 75 mg/day daily for 10 days"
+                }
+              ],
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "6"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "7"
+                    },
+                    {
+                      "groupId": "OG002",
+                      "value": "5"
+                    },
+                    {
+                      "groupId": "OG003",
+                      "value": "5"
+                    },
+                    {
+                      "groupId": "OG004",
+                      "value": "8"
+                    }
+                  ]
+                }
+              ],
+              "classes": [
+                {
+                  "categories": [
+                    {
+                      "measurements": [
+                        {
+                          "groupId": "OG000",
+                          "value": "77",
+                          "lowerLimit": "40",
+                          "upperLimit": "223"
+                        },
+                        {
+                          "groupId": "OG001",
+                          "value": "136",
+                          "lowerLimit": "79",
+                          "upperLimit": "258"
+                        },
+                        {
+                          "groupId": "OG002",
+                          "value": "319",
+                          "lowerLimit": "139",
+                          "upperLimit": "2455"
+                        },
+                        {
+                          "groupId": "OG003",
+                          "value": "987",
+                          "lowerLimit": "895",
+                          "upperLimit": "1250"
+                        },
+                        {
+                          "groupId": "OG004",
+                          "value": "73",
+                          "lowerLimit": "34",
+                          "upperLimit": "264"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "texto_sugerido": "Desfecho primário: Intratesticular Testosterone (ITT-T); período: 10 days; medida: MEDIAN; unidade: IU/L. Acyline Plus Placebo: 77; Acyline Plus 15 IU hCG: 136; Acyline Plus 60 IU hCG: 319; Acyline Plus 125 IU hCG: 987; Acyline Plus Testosterone Gel: 73"
+            }
+          ]
+        },
+        {
+          "fonte": "https://clinicaltrials.gov/study/NCT01686828",
+          "nct": "NCT01686828",
+          "titulo_original": "T-IR- Study to Understand the Effects of Testosterone and Estrogen on the Body's Response to the Hormone Insulin",
+          "condicoes_originais": [
+            "Insulin Resistance",
+            "Type 2 Diabetes Mellitus",
+            "Obesity",
+            "Androgen Deficiency",
+            "Metabolic Disease"
+          ],
+          "desenho": {
+            "studyType": "INTERVENTIONAL",
+            "phases": [
+              "PHASE1",
+              "PHASE2"
+            ],
+            "designInfo": {
+              "allocation": "RANDOMIZED",
+              "interventionModel": "PARALLEL",
+              "primaryPurpose": "TREATMENT",
+              "maskingInfo": {
+                "masking": "DOUBLE",
+                "whoMasked": [
+                  "PARTICIPANT",
+                  "INVESTIGATOR"
+                ]
+              }
+            },
+            "enrollmentInfo": {
+              "count": 53,
+              "type": "ACTUAL"
+            }
+          },
+          "elegibilidade": {
+            "eligibilityCriteria": "Inclusion Criteria:\n\n* Prostate-specific antigen (PSA) ≤ 3 ng/mL\n* Age 25-55 years\n* Ability to understand the study, study procedures and provide informed consent\n* Serum total T \\> 300 ng/dL\n* Normal reproductive history and exam\n* International Prostate Symptom Score (IPSS) \\< 11\n\nExclusion Criteria:\n\n* A history of prostate cancer including suspicious digital rectal exam (DRE) or history of highgrade prostatic intraepithelial neoplasia (PIN) on prostate biopsy\n* Invasive therapy for benign prostatic hyperplasia (BPH) in the past\n* History of acute urinary retention in the previous 3 months\n* Current or recent past use of androgenic or anti-androgenic drugs, steroids or drugs which interfere with steroid metabolism (within the last 3 months)\n* Current use of statins or glucocorticoids\n* Severe systemic illness (renal, liver, cardiac, lung disease, cancer, diabetes mellitus) or skin disease\n* A history of or current breast cancer\n* Known, untreated obstructive sleep apnea\n* Hematocrit \\> 50 or \\< 34\n* Hypersensitivity to any of the drugs used in the study\n* History of a bleeding disorder or anticoagulation\n* Participation in any other drug study within past 90 days\n* History of drug or alcohol abuse within the last 12 months\n* Weight \\> 280 lbs. or BMI ≥ 33\n* Desire for fertility in the next 6 months or current pregnant partner\n* Sperm concentration \\<14 million/ml\n* Significant, uncontrolled hypertension (BP \\>160/100 mmHg); subjects with well-controlled BP on medical therapy will be eligible to participate",
+            "healthyVolunteers": true,
+            "sex": "MALE",
+            "minimumAge": "25 Years",
+            "maximumAge": "55 Years",
+            "stdAges": [
+              "ADULT"
+            ]
+          },
+          "intervencoes_originais": [
+            {
+              "type": "DRUG",
+              "name": "Acyline",
+              "description": "300 mcg/mL administered subcutaneously (at Day 0, Week 2)",
+              "armGroupLabels": [
+                "Acyline & Testosterone & Letrozole",
+                "Acyline & Testosterone 1.25g & placebo pill",
+                "Acyline & Testosterone 5g & placebo pill",
+                "Acyline & placebo gel & placebo pill"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Testosterone 1.62% gel",
+              "description": "Transdermal Testosterone Gel (either 1.25g or 5g/d) for 4 weeks",
+              "armGroupLabels": [
+                "Acyline & Testosterone & Letrozole",
+                "Acyline & Testosterone 1.25g & placebo pill",
+                "Acyline & Testosterone 5g & placebo pill"
+              ],
+              "otherNames": [
+                "Androgel"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Letrozole",
+              "description": "Letrozole oral aromatase inhibitor 5mg daily for 4 weeks",
+              "armGroupLabels": [
+                "Acyline & Testosterone & Letrozole"
+              ],
+              "otherNames": [
+                "Femara"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Placebo gel (for Testosterone 1.62% gel)",
+              "description": "placebo gel manufactured to mimic Testosterone 1.62% gel",
+              "armGroupLabels": [
+                "Acyline & placebo gel & placebo pill"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Placebo pill (for Letrozole)",
+              "description": "Oral placebo aromatase inhibitor to mimic Letrozole 5mg/d",
+              "armGroupLabels": [
+                "Acyline & Testosterone 1.25g & placebo pill",
+                "Acyline & Testosterone 5g & placebo pill",
+                "Acyline & placebo gel & placebo pill"
+              ]
+            }
+          ],
+          "atualizado_em": "2018-05-08",
+          "texto_sugerido": "No estudo NCT01686828, os resultados registrados para os desfechos primários estão organizados abaixo por grupo e período. Confira população, intervenções, análises e limitações na fonte antes de redigir qualquer conclusão.",
+          "desfechos_originais": [
+            {
+              "title": "Insulin Sensitivity Quantified by Matsuda Index",
+              "description": "Whole body insulin sensitivity as quantified by Matsuda Index at the end of the treatment period, calculated by the following equation: 10,000/square root of(FPG\\*FI)\\*(FPG+PG30\\*2+PG60\\*2+PG90\\*2+PG120)/8\\*(FPI+PI30\\*2+PI60\\*2+PI90\\*2+PI)/8). FPG=fasting plasma glucose level; FPI=fasting plasma insulin level; PG30,60,90, and 120=plasma glucose levels sampled at 30,60,90, and 120 minutes after oral glucose load; PI30,60,90, and 120=plasma insulin levels sampled at 30,60,90, and 120 minutes after the oral glucose load",
+              "populationDescription": "Of the 53 subjects who attended the baseline study visit, 2 withdrew from the study and 1 was discontinued due to a protocol violation. 50 subjects completed the week 10 study visit. Of these, 5 subjects were excluded from the final analyses; 1 was found to have undiagnosed diabetes, and 4 subjects were excluded due to study drug non-adherence.",
+              "timeFrame": "4 weeks",
+              "unitOfMeasure": "units on a scale",
+              "paramType": "MEDIAN",
+              "dispersionType": "Inter-Quartile Range",
+              "groups": [
+                {
+                  "id": "OG000",
+                  "title": "Acyline & Placebo Gel & Placebo Pill",
+                  "description": "Acyline (300mcg/kg at Day 0 \\& week 2, by injections) + placebo transdermal gel + placebo aromatase inhibitor daily for 4 weeks\n\nAcyline: 300 mcg/mL administered subcutaneously (at Day 0, Week 2)\n\nPlacebo gel (for Testosterone 1.62% gel): placebo gel manufactured to mimic Testosterone 1.62% gel\n\nPlacebo pill (for Letrozole): Oral placebo aromatase inhibitor to mimic Letrozole 5mg/d"
+                },
+                {
+                  "id": "OG001",
+                  "title": "Acyline & Testosterone Gel 1.25g/d & Placebo Pill",
+                  "description": "Acyline (300mcg/kg at Day 0 \\& week 2, by injections) + Testosterone 1.62% gel (1.25g) daily + placebo aromatase inhibitor pill daily for 4 weeks\n\nAcyline: 300 mcg/mL administered subcutaneously (at Day 0, Week 2)\n\nTestosterone 1.62% gel: Transdermal Testosterone Gel (either 3.75g or 5g/d) for 4 weeks\n\nPlacebo pill (for Letrozole): Oral placebo aromatase inhibitor to mimic Letrozole 5mg/d"
+                },
+                {
+                  "id": "OG002",
+                  "title": "Acyline & Testosterone Gel 5g/d & Placebo Pill",
+                  "description": "Acyline (300mcg/kg every 2 weeks, by injections) + Testosterone 1.62% gel (5g) daily + placebo aromatase inhibitor pill daily for 4 weeks\n\nAcyline: 300 mcg/mL administered subcutaneously (at Day 0, Week 2)\n\nTestosterone 1.62% gel: Transdermal Testosterone Gel (either 3.75g or 5g/d) for 4 weeks\n\nPlacebo pill (for Letrozole): Oral placebo aromatase inhibitor to mimic Letrozole 5mg/d"
+                },
+                {
+                  "id": "OG003",
+                  "title": "Acyline & Testosterone Gel & Letrozole",
+                  "description": "Acyline (300mcg/kg at Day 0 \\& week 2, by injections) + Testosterone transdermal 1.62% gel (5g) daily + letrozole (5mg) aromatase inhibitor pill daily for 4 weeks\n\nAcyline: 300 mcg/mL administered subcutaneously (at Day 0, Week 2)\n\nTestosterone 1.62% gel: Transdermal Testosterone Gel (either 3.75g or 5g/d) for 4 weeks\n\nLetrozole: Letrozole oral aromatase inhibitor 5mg daily for 4 weeks"
+                }
+              ],
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "10"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "11"
+                    },
+                    {
+                      "groupId": "OG002",
+                      "value": "11"
+                    },
+                    {
+                      "groupId": "OG003",
+                      "value": "13"
+                    }
+                  ]
+                }
+              ],
+              "classes": [
+                {
+                  "categories": [
+                    {
+                      "measurements": [
+                        {
+                          "groupId": "OG000",
+                          "value": "5.0",
+                          "lowerLimit": "3.9",
+                          "upperLimit": "6.3"
+                        },
+                        {
+                          "groupId": "OG001",
+                          "value": "9.4",
+                          "lowerLimit": "4.5",
+                          "upperLimit": "14.0"
+                        },
+                        {
+                          "groupId": "OG002",
+                          "value": "7.2",
+                          "lowerLimit": "4.6",
+                          "upperLimit": "15.0"
+                        },
+                        {
+                          "groupId": "OG003",
+                          "value": "7.3",
+                          "lowerLimit": "5.9",
+                          "upperLimit": "10.0"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "analyses": [
+                {
+                  "groupIds": [
+                    "OG000",
+                    "OG001",
+                    "OG002",
+                    "OG003"
+                  ],
+                  "nonInferiorityType": "SUPERIORITY_OR_OTHER",
+                  "pValue": "0.164",
+                  "pValueComment": "The a prior threshold for statistical significance was p\\<0.05.",
+                  "statisticalMethod": "RM-ANOVA"
+                }
+              ],
+              "texto_sugerido": "Desfecho primário: Insulin Sensitivity Quantified by Matsuda Index; período: 4 weeks; medida: MEDIAN; unidade: units on a scale. Acyline & Placebo Gel & Placebo Pill: 5.0; Acyline & Testosterone Gel 1.25g/d & Placebo Pill: 9.4; Acyline & Testosterone Gel 5g/d & Placebo Pill: 7.2; Acyline & Testosterone Gel & Letrozole: 7.3"
+            }
+          ]
+        }
+      ]
+    },
+    "adrenalina-epinefrina": {
+      "nome": "Adrenalina (epinefrina)",
+      "consultado_em": "2026-12-03T21:47:56.717982+00:00",
+      "sugestoes": []
+    },
+    "afamelanotida": {
+      "nome": "Afamelanotida",
+      "consultado_em": "2026-12-03T21:47:57.097999+00:00",
+      "sugestoes": [
+        {
+          "fonte": "https://clinicaltrials.gov/study/NCT04053270",
+          "nct": "NCT04053270",
+          "titulo_original": "Multicentre Phase III Erythropoietic Protoporphyria Study",
+          "condicoes_originais": [
+            "Erythropoietic Protoporphyria"
+          ],
+          "desenho": {
+            "studyType": "INTERVENTIONAL",
+            "phases": [
+              "PHASE3"
+            ],
+            "designInfo": {
+              "allocation": "RANDOMIZED",
+              "interventionModel": "CROSSOVER",
+              "primaryPurpose": "TREATMENT",
+              "maskingInfo": {
+                "masking": "QUADRUPLE",
+                "whoMasked": [
+                  "PARTICIPANT",
+                  "CARE_PROVIDER",
+                  "INVESTIGATOR",
+                  "OUTCOMES_ASSESSOR"
+                ]
+              }
+            },
+            "enrollmentInfo": {
+              "count": 100,
+              "type": "ACTUAL"
+            }
+          },
+          "elegibilidade": {
+            "eligibilityCriteria": "Inclusion Criteria:\n\n* Male or female patients with a diagnosis of EPP (confirmed by elevated free protoporphyrin in peripheral erythrocytes) of sufficient severity that they have requested treatment to alleviate their symptoms.\n* Aged 18-70 years.\n* Written informed consent prior to the performance of any study-specific procedure.\n\nExclusion Criteria:\n\n* Any allergy to afamelanotide or the polymer contained in the implant or to lignocaine or other local anaesthetic used during the administration of study medication.\n* EPP patients with significant hepatic involvement.\n* Personal history of melanoma or dysplastic nevus syndrome.\n* Current Bowen's disease, basal cell carcinoma, squamous cell carcinoma, or other malignant or premalignant skin lesions.\n* Any other photodermatosis such as PLE, DLE or solar urticaria.\n* Diagnosed with HIV/AIDS or hepatitis.\n* Any evidence of clinically significant organ dysfunction or any clinically significant deviation from normal in the clinical or laboratory determinations.\n* Acute history of drug or alcohol abuse (in the last 12 months).\n* History of disorders of the gastrointestinal, hepatic, renal, cardiovascular, respiratory, endocrine (including diabetes, Cushing's syndrome, Addison's disease, Peutz-Jeagher syndrome), neurological (including seizures), haematological (especially anaemia of less than 10 g/100 mL) or systemic disease judged to be clinically significant by the Investigator.\n* Major medical or psychiatric illness\n* Patient assessed as not suitable for the study in the opinion of the investigator (e.g. noncompliance history allergic to local anaesthetics, faints when given injections or giving blood).\n* Female who was pregnant (confirmed by positive serum β-HCG pregnancy test prior to baseline) or lactating.\n* Females of child-bearing potential (pre-menopausal, not surgically sterile) not using adequate contraceptive measures (i.e. oral contraceptives, diaphragm plus spermicide, intrauterine device).\n* Participation in a clinical trial of an investigational agent within 30 days prior to the screening visit.\n* Use of regular medications as specified in protocol Section 5.4 Prior and Concomitant Therapy.\n* Any factors that may affect skin reflectance measurements.",
+            "healthyVolunteers": false,
+            "sex": "ALL",
+            "minimumAge": "18 Years",
+            "maximumAge": "70 Years",
+            "stdAges": [
+              "ADULT",
+              "OLDER_ADULT"
+            ]
+          },
+          "intervencoes_originais": [
+            {
+              "type": "DRUG",
+              "name": "Afamelanotide",
+              "description": "16mg subcutaneous implant",
+              "armGroupLabels": [
+                "Group A",
+                "Group B"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Placebo",
+              "description": "Placebo subcutaneous implant",
+              "armGroupLabels": [
+                "Group A",
+                "Group B"
+              ]
+            }
+          ],
+          "atualizado_em": "2019-10-10",
+          "texto_sugerido": "No estudo NCT04053270, os resultados registrados para os desfechos primários estão organizados abaixo por grupo e período. Confira população, intervenções, análises e limitações na fonte antes de redigir qualquer conclusão.",
+          "desfechos_originais": [
+            {
+              "title": "Cumulative Number of Days of Phototoxic Reactions (Study Efficacy Population)",
+              "description": "The cumulative number of days where a phototoxic reaction occurred was recorded in the patient diary. The reported data represent a cumulative total for days of phototoxic reactions.\n\nThe participant scored the level of pain using an 11-point Likert pain scale, with minimum of 0 and maximum of 10. The 11-point Likert Pain scale with a value of 0 represents no pain and 10 represents worst imaginable pain.\n\nThe primary analysis population for efficacy was revised, to analyze only participants who reported cumulative total Likert pain scores of at least 26 during the study (0-360 days). This population, which was comprised of 60 patients, is identified as the Efficacy population. Participants with less than 26 Likert pain scores were not included in the analysis.",
+              "populationDescription": "Participants who reported a cumulative total Likert pain score of at least 26 during the study (0-360 days), which was comprised of 60 patients, is identified as the Efficacy population.",
+              "timeFrame": "0-360 days or Early Termination",
+              "unitOfMeasure": "Days",
+              "paramType": "NUMBER",
+              "groups": [
+                {
+                  "id": "OG000",
+                  "title": "Afamelanotide",
+                  "description": "Afamelanotide: 16mg subcutaneous implant"
+                },
+                {
+                  "id": "OG001",
+                  "title": "Placebo",
+                  "description": "Placebo: Placebo subcutaneous implant."
+                }
+              ],
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "60"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "60"
+                    }
+                  ]
+                }
+              ],
+              "classes": [
+                {
+                  "title": "Severe Pain",
+                  "categories": [
+                    {
+                      "measurements": [
+                        {
+                          "groupId": "OG000",
+                          "value": "39"
+                        },
+                        {
+                          "groupId": "OG001",
+                          "value": "45"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "title": "Moderate Pain",
+                  "categories": [
+                    {
+                      "measurements": [
+                        {
+                          "groupId": "OG000",
+                          "value": "129"
+                        },
+                        {
+                          "groupId": "OG001",
+                          "value": "179"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "title": "Mild Pain",
+                  "categories": [
+                    {
+                      "measurements": [
+                        {
+                          "groupId": "OG000",
+                          "value": "1126"
+                        },
+                        {
+                          "groupId": "OG001",
+                          "value": "1237"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "title": "No Pain",
+                  "categories": [
+                    {
+                      "measurements": [
+                        {
+                          "groupId": "OG000",
+                          "value": "8650"
+                        },
+                        {
+                          "groupId": "OG001",
+                          "value": "8484"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "texto_sugerido": "Desfecho primário: Cumulative Number of Days of Phototoxic Reactions (Study Efficacy Population); período: 0-360 days or Early Termination; medida: NUMBER; unidade: Days. Severe Pain: Afamelanotide: 39; Placebo: 45 | Moderate Pain: Afamelanotide: 129; Placebo: 179 | Mild Pain: Afamelanotide: 1126; Placebo: 1237 | No Pain: Afamelanotide: 8650; Placebo: 8484"
+            },
+            {
+              "title": "The Mean Number of Phototoxic Reactions (Study Efficacy Population)",
+              "description": "The mean number of phototoxic reactions that occurred whilst patients were on active compared with placebo implants.\n\nThe days on which the participant experienced pain as a result of phototoxic reactions (caused by exposure to natural light) was recorded in a study diary. On each day such a reaction occurred, the participant scored the level of pain using an 11-point Likert pain scale, with minimum of 0 and maximum of 10. The 11-point Likert pain scale with a value of 0 represents no pain and 10 represents worst imaginable pain.\n\nThe primary analysis population for efficacy was revised, to analyze only participants who reported a cumulative total Likert pain score of at least 26 during the study (0-360 days). This population, which was comprised of 60 patients, is identified as the Efficacy population.\n\nParticipants with less than 26 Likert pain scores were not included in the analysis.",
+              "populationDescription": "The result is reported in a \"per sequence\" format with the different time points at which the interventions were switched.\n\nTotal of 60 Participants: 32 participants in Group A and 28 participants in Group B.",
+              "timeFrame": "0-360 days or Early Termination",
+              "unitOfMeasure": "counts of episodes",
+              "paramType": "MEAN",
+              "dispersionType": "Standard Deviation",
+              "groups": [
+                {
+                  "id": "OG000",
+                  "title": "Group A",
+                  "description": "Afamelanotide: 16mg subcutaneous implant\n\nOf the 60 participants, 32 were in treatment Group A (active implants on Days 0, 120, 240 and placebo implants on Days 60, 180, 300) and 28 in treatment Group B (placebo implants on Days 0, 120, 240 and active implants on Days 60, 180, 300)."
+                },
+                {
+                  "id": "OG001",
+                  "title": "Group B",
+                  "description": "Placebo: Placebo subcutaneous implant.\n\nOf the 60 participants, 32 were in treatment Group A (active implants on Days 0, 120, 240 and placebo implants on Days 60, 180, 300) and 28 in treatment Group B (placebo implants on Days 0, 120, 240 and active implants on Days 60, 180, 300)."
+                }
+              ],
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "32"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "28"
+                    }
+                  ]
+                }
+              ],
+              "classes": [
+                {
+                  "title": "Day 0",
+                  "categories": [
+                    {
+                      "measurements": [
+                        {
+                          "groupId": "OG000",
+                          "value": "1.44",
+                          "spread": "3.25"
+                        },
+                        {
+                          "groupId": "OG001",
+                          "value": "2.64",
+                          "spread": "5.33"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "title": "Day 60",
+                  "categories": [
+                    {
+                      "measurements": [
+                        {
+                          "groupId": "OG000",
+                          "value": "0.56",
+                          "spread": "1.87"
+                        },
+                        {
+                          "groupId": "OG001",
+                          "value": "0.11",
+                          "spread": "0.31"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "title": "Day 120",
+                  "categories": [
+                    {
+                      "measurements": [
+                        {
+                          "groupId": "OG000",
+                          "value": "1.09",
+                          "spread": "2.08"
+                        },
+                        {
+                          "groupId": "OG001",
+                          "value": "0.79",
+                          "spread": "2.25"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "title": "Day 180",
+                  "categories": [
+                    {
+                      "measurements": [
+                        {
+                          "groupId": "OG000",
+                          "value": "0.32",
+                          "spread": "2.07"
+                        },
+                        {
+                          "groupId": "OG001",
+                          "value": "0.78",
+                          "spread": "0.61"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "title": "Day 240",
+                  "categories": [
+                    {
+                      "measurements": [
+                        {
+                          "groupId": "OG000",
+                          "value": "0.63",
+                          "spread": "1.52"
+                        },
+                        {
+                          "groupId": "OG001",
+                          "value": "2.21",
+                          "spread": "3.57"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "title": "Day 300",
+                  "categories": [
+                    {
+                      "measurements": [
+                        {
+                          "groupId": "OG000",
+                          "value": "0.72",
+                          "spread": "1.42"
+                        },
+                        {
+                          "groupId": "OG001",
+                          "value": "1.96",
+                          "spread": "4.53"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "texto_sugerido": "Desfecho primário: The Mean Number of Phototoxic Reactions (Study Efficacy Population); período: 0-360 days or Early Termination; medida: MEAN; unidade: counts of episodes. Day 0: Group A: 1.44; Group B: 2.64 | Day 60: Group A: 0.56; Group B: 0.11 | Day 120: Group A: 1.09; Group B: 0.79 | Day 180: Group A: 0.32; Group B: 0.78 | Day 240: Group A: 0.63; Group B: 2.21 | Day 300: Group A: 0.72; Group B: 1.96"
+            }
+          ]
+        },
+        {
+          "fonte": "https://clinicaltrials.gov/study/NCT01605136",
+          "nct": "NCT01605136",
+          "titulo_original": "Phase III Confirmatory Study in Erythropoietic Protoporphyria",
+          "condicoes_originais": [
+            "Erythropoietic Protoporphyria"
+          ],
+          "desenho": {
+            "studyType": "INTERVENTIONAL",
+            "phases": [
+              "PHASE3"
+            ],
+            "designInfo": {
+              "allocation": "RANDOMIZED",
+              "interventionModel": "PARALLEL",
+              "primaryPurpose": "TREATMENT",
+              "maskingInfo": {
+                "masking": "QUADRUPLE",
+                "whoMasked": [
+                  "PARTICIPANT",
+                  "CARE_PROVIDER",
+                  "INVESTIGATOR",
+                  "OUTCOMES_ASSESSOR"
+                ]
+              }
+            },
+            "enrollmentInfo": {
+              "count": 93,
+              "type": "ACTUAL"
+            }
+          },
+          "elegibilidade": {
+            "eligibilityCriteria": "Inclusion Criteria:\n\n* Male or female subjects with characteristic symptoms of EPP phototoxicity and a biochemically-confirmed diagnosis of EPP.\n* Aged 18 years old and above (inclusive).\n* Able to understand and sign the written Informed Consent Form.\n* Willing to take precautions to prevent pregnancy until completion of the study (Day 180).\n\nExclusion Criteria:\n\n* Any allergy to afamelanotide or the polymer contained in the implant or to lidocaine or other local anesthetic to be used during the administration of the study medication\n* EPP patients with significant hepatic involvement\n* Personal history of melanoma or dysplastic nevus syndrome.\n* Current Bowen's disease, basal cell carcinoma, squamous cell carcinoma, or other malignant or premalignant skin lesions.\n* Any other photodermatosis such as polymorphic light eruption, actinic prurigo, discoid lupus erythematosus, chronic actinic dermatitis or solar urticaria.\n* Any evidence of clinically significant organ dysfunction or any clinically significant deviation from normal in the clinical or laboratory determinations.\n* Acute history of drug or alcohol abuse (in the last 6 months).\n* Patient assessed as not suitable for the study in the opinion of the Investigator (e.g. noncompliance history, allergic to local anesthetics, faints when given injections or giving blood).\n* Participation in a clinical trial for an investigational agent within 30 days prior to the screening visit.\n* Prior and concomitant therapy with medications which may interfere with the objectives of the study, including drugs that cause photosensitivity or skin pigmentation.\n* Female who is pregnant (confirmed by positive serum β-HCG pregnancy test prior to baseline) or lactating.\n* Females of child-bearing potential (pre-menopausal, not surgically sterile) not using adequate contraceptive measures (i.e. oral contraceptives, diaphragm plus spermicide, intrauterine device).",
+            "healthyVolunteers": false,
+            "sex": "ALL",
+            "minimumAge": "18 Years",
+            "stdAges": [
+              "ADULT",
+              "OLDER_ADULT"
+            ]
+          },
+          "intervencoes_originais": [
+            {
+              "type": "DRUG",
+              "name": "Afamelanotide",
+              "description": "One 16mg subcutaneous implant every 2 months for 6 months.",
+              "armGroupLabels": [
+                "Afamelanotide"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Placebo",
+              "description": "One placebo subcutaneous implant every 2 months for 6 months",
+              "armGroupLabels": [
+                "Placebo"
+              ]
+            }
+          ],
+          "atualizado_em": "2019-09-19",
+          "texto_sugerido": "No estudo NCT01605136, os resultados registrados para os desfechos primários estão organizados abaixo por grupo e período. Confira população, intervenções, análises e limitações na fonte antes de redigir qualquer conclusão.",
+          "desfechos_originais": [
+            {
+              "title": "Duration of Direct Sunlight Exposure Between 10:00 and 18:00 Hours on Days When no Pain Was Experienced (Pain Score of 0).",
+              "description": "The amount of direct sunlight exposure between 10:00 and 18:00 hours on days when no pain was experienced (e.g.11-point Likert pain score of 0). Time was recorded in a patient diary using 15 minute time blocks.\n\nThe pain score is measured by the 11-point Likert Pain scale with minimum of 0 and maximum of 10.\n\nLikert Pain scale of 0 represents no pain and 10 represents worst imaginable pain.",
+              "populationDescription": "Number of subjects (ITT population, from Patient Diary Card)",
+              "timeFrame": "Daily for 6 months",
+              "unitOfMeasure": "hours",
+              "paramType": "MEDIAN",
+              "dispersionType": "Full Range",
+              "groups": [
+                {
+                  "id": "OG000",
+                  "title": "Afamelanotide",
+                  "description": "Afamelanotide: One 16mg subcutaneous implant every 2 months for 6 months."
+                },
+                {
+                  "id": "OG001",
+                  "title": "Placebo",
+                  "description": "Placebo: One placebo subcutaneous implant every 2 months for 6 months"
+                }
+              ],
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "46"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "43"
+                    }
+                  ]
+                }
+              ],
+              "classes": [
+                {
+                  "categories": [
+                    {
+                      "measurements": [
+                        {
+                          "groupId": "OG000",
+                          "value": "69.4",
+                          "lowerLimit": "0",
+                          "upperLimit": "650.50"
+                        },
+                        {
+                          "groupId": "OG001",
+                          "value": "40.8",
+                          "lowerLimit": "0.25",
+                          "upperLimit": "224.00"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "texto_sugerido": "Desfecho primário: Duration of Direct Sunlight Exposure Between 10:00 and 18:00 Hours on Days When no Pain Was Experienced (Pain Score of 0).; período: Daily for 6 months; medida: MEDIAN; unidade: hours. Afamelanotide: 69.4; Placebo: 40.8"
+            }
+          ]
+        }
+      ]
+    },
+    "aflibercept": {
+      "nome": "Aflibercept",
+      "consultado_em": "2026-12-03T21:47:57.511507+00:00",
+      "sugestoes": []
+    },
+    "albumin": {
+      "nome": "Albumin",
+      "consultado_em": "2026-12-03T21:47:57.865094+00:00",
+      "sugestoes": []
+    },
+    "albuvirtide": {
+      "nome": "Albuvirtide",
+      "consultado_em": "2026-12-03T21:47:58.088156+00:00",
+      "sugestoes": []
+    },
+    "aldesleukin": {
+      "nome": "Aldesleukin",
+      "consultado_em": "2026-12-03T21:47:58.377551+00:00",
+      "sugestoes": [
+        {
+          "fonte": "https://clinicaltrials.gov/study/NCT00924326",
+          "nct": "NCT00924326",
+          "titulo_original": "CAR T Cell Receptor Immunotherapy for Patients With B-cell Lymphoma",
+          "condicoes_originais": [
+            "Primary Mediastinal B-cell Lymphoma",
+            "Diffuse, Large B-cell Lymphoma",
+            "Diffuse Large B-Cell Lymphoma Transformed From Follicular Lymphoma",
+            "Mantle Cell"
+          ],
+          "desenho": {
+            "studyType": "INTERVENTIONAL",
+            "phases": [
+              "PHASE1",
+              "PHASE2"
+            ],
+            "designInfo": {
+              "allocation": "NON_RANDOMIZED",
+              "interventionModel": "SEQUENTIAL",
+              "primaryPurpose": "TREATMENT",
+              "maskingInfo": {
+                "masking": "NONE"
+              }
+            },
+            "enrollmentInfo": {
+              "count": 43,
+              "type": "ACTUAL"
+            }
+          },
+          "elegibilidade": {
+            "eligibilityCriteria": "* INCLUSION CRITERIA:\n\n  1. Patient must have a cluster of differentiation 19 (CD19)-expressing B-cell lymphoma. Patients with diffuse large B-cell lymphoma, primary mediastinal B-cell lymphoma, and diffuse large B-cell lymphoma transformed from follicular lymphoma must have measurable disease after at least two prior chemotherapy regimens one of which must have contained doxorubicin and rituximab.\n  2. Confirmation of diagnosis of B-cell malignancy and positivity for CD19 confirmed by the Laboratory of Pathology of the National Cancer Institute (NCI). The choice of whether to use flow cytometry or immunohistochemistry will be determined by what is the most easily available tissue sample in each patient. Immunohistochemistry will be used for lymph node biopsies, flow cytometry will be used for peripheral blood, fine needle aspirates and bone marrow samples.\n  3. Patients must have indications for treatment for their B-cell malignancy at the time of enrollment on this trial.\n  4. Greater than or equal to 18 years of age and less than or equal to age 70.\n  5. Willing to sign a durable power of attorney.\n  6. Able to understand and sign the Informed Consent Document.\n  7. Clinical performance status of Eastern Cooperative Oncology Group (ECOG) 0 or 1.\n  8. Life expectancy of greater than three months.\n  9. Patients of both genders must be willing to practice birth control from the time of enrollment on this study and for four months after treatment.\n  10. Women of child bearing potential must have a negative pregnancy test because of the potentially dangerous effects of the treatment on the fetus.\n  11. Serology:\n\n      * Seronegative for human immunodeficiency virus (HIV) antibody. (The experimental treatment being evaluated in this protocol depends on an intact immune system. Patients who are HIV seropositive can have decreased immune -competence and thus be less responsive to the experimental treatment and more susceptible to its toxicities.).\n      * Seronegative for hepatitis B antigen and hepatitis C antibody unless antigen negative. If hepatitis C antibody test is positive. Then patients must be tested for the presence of antigen by reverse transcription-polymerase chain reaction (RT-PCR) and be hepatitis C virus ribonucleic acid (HCV RNA) negative.\n  12. Hematology:\n\n      * Absolute neutrophil count greater than or equal to 1000/mm\\^3 without the support of filgrastim.\n      * Platelet count greater than or equal to 50,000/mm\\^3.\n      * Hemoglobin greater than 8.0 g/dl.\n      * Lymphocyte count less than or equal to 4,000/ mm\\^3\n  13. Chemistry:\n\n      * Serum alanine aminotransferase (ALT)/aspartate aminotransferase (AST) less or equal to 5 times the upper limit of normal.\n      * Serum creatinine less than or equal to 1.6 mg/dl\n      * Total bilirubin less than or equal to 1.5 mg/dl, except in patients with Gilbert's Syndrome who must have a total bilirubin less than 3.0 mg/dl\n  14. More than three weeks must have elapsed since any prior systemic therapy at the time the patient receives the preparative regimen, and patient toxicities must have recovered to a grade 1 or less (except for toxicities such as alopecia or vitiligo).\n  15. Normal cardiac ejection fraction and no evidence of pericardial effusion as determined by an echocardiogram.\n\nEXCLUSION CRITERIA:\n\n1. Patients that require urgent therapy due to tumor mass effects such as bowel obstruction or blood vessel compression.\n2. Patients that have active hemolytic anemia.\n3. Patients with active brain metastases, or with a history of any central nervous system (CNS) metastases or cerebrospinal fluid malignant cells.\n\n   Note: patients who are asymptomatic but are found to have malignant cells in the cerebrospinal fluid (CSF) on lumbar puncture prior to treatment will be considered eligible.\n4. Women of child-bearing potential who are pregnant or breastfeeding because of the potentially dangerous effects of the treatment on the fetus or infant.\n5. Active systemic infections, coagulation disorders or other major medical illnesses of the cardiovascular, respiratory or immune system, myocardial infarction, cardiac arrhythmias, obstructive or restrictive pulmonary disease.\n6. Any form of primary immunodeficiency (such as Severe Combined Immunodeficiency Disease).\n7. Concurrent opportunistic infections (The experimental treatment being evaluated in this protocol depends on an intact immune system. Patients who have decreased immune competence may be less responsive to the experimental treatment and more susceptible to its toxicities).\n8. Concurrent systemic steroid therapy.\n9. History of severe immediate hypersensitivity reaction to any of the agents used in this study.\n10. History of allogeneic stem cell transplantation\n11. Patients with cardiac atrial or cardiac ventricular lymphoma involvement.\n\nScreening Evaluation:\n\nWithin 4 weeks prior to starting the chemotherapy regimen:\n\n1. Complete history and physical examination, including, weight and vital signs, noting in detail the exact size and location of any lesions that exist. (Note: patient history may be obtained within 8 weeks.)\n2. Chest x-ray\n3. Electrocardiography (EKG)\n4. Baseline computed tomography (CT) of the chest, abdomen and pelvis, positron emission tomography (PET) scan, and brain magnetic resonance imaging (MRI) to evaluate the status of disease. Additional scans and x-rays may be performed if clinically indicated based on patient signs and symptoms.\n5. HIV antibody titer and Hepatitis B surface antigen (HbsAG) determination, and anti HCV, (Note: May be performed within 3 months of the chemotherapy start date).\n6. Anti cytomegalovirus (CMV) antibody titer, herpes simplex virus (HSV) serology, and Epstein-Barr virus (EBV) panel (Note: patients who are known to be positive for any of the above do not need to be retested; may be performed within 3 months of chemotherapy start date)\n7. Patients with a left ventricular ejection fraction (LVEF) of less than or equal to 55% will not proceed to treatment (Note: may be performed within 8 weeks of treatment).\n8. Cluster of differentiation 19 (CD19) staining of malignant cells by immunohistochemistry or flow cytometry (testing is permitted to be conducted at any time prior to this point).\n9. All patients must have a T cells, B cells, and natural killer cells (TBNK) for Peripheral blood cluster of differentiation 3 (CD3) count and CD19#.\n10. Patients with a history of leptomeningeal disease, or signs/symptoms suggestive of leptomeningeal involvement, or with symptoms of central nervous system malignancy such as new onset severe headaches, neck stiffness, or any focal neurologic findings on physical exam will have lumbar puncture for examination of cerebral spinal fluid.\n11. Patients may undergo lumbar puncture (LP) for flow cytometry of the CSF in order to assess the presence of CD19 positive lymphocytes for potential correlation with neurologic toxicity. Patients who have no neurologic symptoms at the time of LP will be eligible for enrollment regardless of the results of the flow cytometry.\n\n    Within 14 days prior to starting the chemotherapy regimen:\n12. Chem 20: (Sodium (Na), Potassium (K), Chloride (Cl), Total carbon dioxide (CO2) (bicarbonate), Creatinine, Glucose, Urea nitrogen (BUN), Albumin, Calcium total, Magnesium total (Mg), Inorganic Phosphorus, Alkaline Phosphatase, ALT/glutamic pyruvic transaminase (GPT), AST/glutamic oxaloacetic (GOT), Total Bilirubin, Direct Bilirubin, lactate hydrogenase (LD), Total Protein, Total creatine kinase (CK), Uric Acid)\n13. Thyroid panel\n14. Complete blood count (CBC) with differential and platelet count\n15. Prothrombin time (PT)/partial thromboplastin time (PTT)\n16. Urinalysis and culture, if indicated\n\n    Within 7 days prior to starting the chemotherapy regimen:\n17. Beta-human chorionic gonadotropin (βHCG) pregnancy test (serum or urine) on all women of child-bearing potential\n18. ECOG performance status of 0 or 1",
+            "healthyVolunteers": false,
+            "sex": "ALL",
+            "minimumAge": "18 Years",
+            "maximumAge": "70 Years",
+            "stdAges": [
+              "ADULT",
+              "OLDER_ADULT"
+            ]
+          },
+          "intervencoes_originais": [
+            {
+              "type": "DRUG",
+              "name": "Fludarabine",
+              "description": "Days -5 to -1 (after administration of cyclophosphamide): 25 mg/m\\^2 intravenous (IV) over 30 minutes",
+              "armGroupLabels": [
+                "0.5x10^7 cells/kg",
+                "1.0x10^6 cells/kg",
+                "1x10^9-1x10^10 + high dose Retreat",
+                "1x10^9-1x10^10+ high dose Interleukin-2",
+                "2.5x10^6 cells/kg"
+              ],
+              "otherNames": [
+                "Fludara"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Cyclophosphamide",
+              "description": "Days -5 to -4: 60mg/kg intravenous (IV) over 60 minutes",
+              "armGroupLabels": [
+                "0.5x10^7 cells/kg",
+                "1.0x10^6 cells/kg",
+                "1x10^9-1x10^10 + high dose Retreat",
+                "1x10^9-1x10^10+ high dose Interleukin-2",
+                "2.5x10^6 cells/kg"
+              ],
+              "otherNames": [
+                "Cytoxan"
+              ]
+            },
+            {
+              "type": "BIOLOGICAL",
+              "name": "Anti-cluster of differentiation 19 (CD19)-CAR PBL",
+              "description": "Anti-cluster of differentiation 19 (CD19) chimeric antigen receptor (CAR) peripheral blood lymphocytes ( PBL).\n\nDay 0 (two to four days after the last dose of fludarabine); Cells will be infused via intravenous (IV) on the Patient Care Unit over 20-30 minutes.",
+              "armGroupLabels": [
+                "0.5x10^7 cells/kg",
+                "1.0x10^6 cells/kg",
+                "1.0x10^6 cells/kg (Reduced chemo)",
+                "1x10^9-1x10^10 + high dose Retreat",
+                "1x10^9-1x10^10+ high dose Interleukin-2",
+                "2.0x10^6 cells/kg (9-12 days culture)",
+                "2.0x10^6 cells/kg (Moderate chemo)",
+                "2.0x10^6 cells/kg (Reduced chemo)",
+                "2.5x10^6 cells/kg",
+                "6.0x10^6 cells/kg (Reduced chemo)"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Aldesleukin",
+              "description": "Day 0: 720,000 IU/kg intravenously (IV) every 8 hours for a maximum of 15 doses.",
+              "armGroupLabels": [
+                "1x10^9-1x10^10 + high dose Retreat",
+                "1x10^9-1x10^10+ high dose Interleukin-2"
+              ],
+              "otherNames": [
+                "Interleukin-2",
+                "IL-2"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Fludarabine",
+              "description": "Days -5 to -3 (after administration of cyclophosphamide): 30 mg/m\\^2 intravenous (IV) over 30 minutes",
+              "armGroupLabels": [
+                "1.0x10^6 cells/kg (Reduced chemo)",
+                "2.0x10^6 cells/kg (9-12 days culture)",
+                "2.0x10^6 cells/kg (Moderate chemo)",
+                "2.0x10^6 cells/kg (Reduced chemo)",
+                "6.0x10^6 cells/kg (Reduced chemo)"
+              ],
+              "otherNames": [
+                "Fludara"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Cyclophosphamide",
+              "description": "Days -5 to -3: 300mg/m\\^2 intravenous (IV) over 60 minutes",
+              "armGroupLabels": [
+                "1.0x10^6 cells/kg (Reduced chemo)",
+                "2.0x10^6 cells/kg (9-12 days culture)",
+                "2.0x10^6 cells/kg (Moderate chemo)",
+                "2.0x10^6 cells/kg (Reduced chemo)",
+                "6.0x10^6 cells/kg (Reduced chemo)"
+              ],
+              "otherNames": [
+                "Cytoxan"
+              ]
+            }
+          ],
+          "atualizado_em": "2022-01-12",
+          "texto_sugerido": "No estudo NCT00924326, os resultados registrados para os desfechos primários estão organizados abaixo por grupo e período. Confira população, intervenções, análises e limitações na fonte antes de redigir qualquer conclusão.",
+          "desfechos_originais": [
+            {
+              "title": "Number of Participants With a Response Assessed by the Response Criteria for Malignant Lymphoma",
+              "description": "Participants were assessed by the Response Criteria for Malignant Lymphoma. Complete Remission (CR) is complete disappearance of all detectable evidence of disease and disease-related symptoms if present before therapy. Partial Remission (PR) requires ≥50% decrease in sum of the product of the diameters (SPD) of up to 6 of the largest dominant nodes or nodal masses; no increase in size of nodes, liver or spleen and no new sites of disease. Progressive disease (PD) is defined by ≥50% increase from nadir in the sum of the products of at least two lymph nodes, or if a single node is involved at least a 50% increase in the product of the diameters of this one node; and appearance of a new lesion greater than 1.5 cm in any axis even if other lesions are decreasing in size. Stable disease (SD) is neither sufficient shrinkage to qualify for PR nor sufficient increase to qualify for PD.",
+              "populationDescription": "1x10\\^9-1x10\\^10 Cells/kg + High-dose Interleukin-2 Retreat Arm/Group: \"3 participants in group 1 (1x10e9-1x10e10 cells/kg + high-dose IL2)) initially responded but were then retreated in group 2 after progression.\"",
+              "timeFrame": "Scans performed at 6 weeks, 12 weeks and every 3-6 months for approximately 2 years",
+              "unitOfMeasure": "Participants",
+              "paramType": "COUNT_OF_PARTICIPANTS",
+              "groups": [
+                {
+                  "id": "OG000",
+                  "title": "1x10^9-1x10^10 Cells/kg + High-dose Interleukin-2",
+                  "description": "Cyclophosphamide (Days -5 to -4): 60mg/kg intravenous (IV) over 60 minutes\n\nFludarabine (Days -5 to -1 after administration of cyclophosphamide): 25 mg/m\\^2 intravenous (IV) over 30 minutes\n\nAnti-CD19 CAR PBL (Day 0 two to four days after the last dose of fludarabine); Cells will be infused via intravenous (IV) on the Patient Care Unit over 20-30 minutes.\n\nAldesleukin (Day 0): 720,000 IU/kg intravenously (IV) every 8 hours for a maximum of 15 doses."
+                },
+                {
+                  "id": "OG001",
+                  "title": "1x10^9-1x10^10 Cells/kg + High-dose Interleukin-2 Retreat",
+                  "description": "Cyclophosphamide (Days -5 to -4): 60mg/kg intravenous (IV) over 60 minutes\n\nFludarabine (Days -5 to -1 after administration of cyclophosphamide): 25 mg/m\\^2 intravenous (IV) over 30 minutes\n\nAnti-CD19 CAR PBL (Day 0 two to four days after the last dose of fludarabine); Cells will be infused via intravenous (IV) on the Patient Care Unit over 20-30 minutes.\n\nAldesleukin (Day 0): 720,000 IU/kg intravenously (IV) every 8 hours for a maximum of 15 doses."
+                },
+                {
+                  "id": "OG002",
+                  "title": "0.5x10^7 Cells/kg",
+                  "description": "Cyclophosphamide (Days -5 to -4): 60mg/kg intravenous (IV) over 60 minutes\n\nFludarabine (Days -5 to -1 after administration of cyclophosphamide): 25 mg/m\\^2 intravenous (IV) over 30 minutes\n\nAnti-CD19 CAR PBL (Day 0 two to four days after the last dose of fludarabine); Cells will be infused via intravenous (IV) on the Patient Care Unit over 20-30 minutes."
+                },
+                {
+                  "id": "OG003",
+                  "title": "2.5x10^6 Cells/kg",
+                  "description": "Cyclophosphamide (Days -5 to -4): 60mg/kg intravenous (IV) over 60 minutes\n\nFludarabine (Days -5 to -1 after administration of cyclophosphamide): 25 mg/m\\^2 intravenous (IV) over 30 minutes\n\nAnti-CD19 CAR PBL (Day 0 two to four days after the last dose of fludarabine); Cells will be infused via intravenous (IV) on the Patient Care Unit over 20-30 minutes."
+                },
+                {
+                  "id": "OG004",
+                  "title": "1.0x10^6 Cells/kg",
+                  "description": "Cyclophosphamide (Days -5 to -4): 60mg/kg intravenous (IV) over 60 minutes\n\nFludarabine (Days -5 to -1 after administration of cyclophosphamide): 25 mg/m\\^2 intravenous (IV) over 30 minutes\n\nAnti-CD19 CAR PBL (Day 0 two to four days after the last dose of fludarabine); Cells will be infused via intravenous (IV) on the Patient Care Unit over 20-30 minutes."
+                },
+                {
+                  "id": "OG005",
+                  "title": "1.0x10^6 Cells/kg (Reduced Chemo)",
+                  "description": "Cyclophosphamide (Days -5 to -3): 300mg/m\\^2 intravenous (IV) over 60 minutes\n\nFludarabine (Days -5 to -3: after administration of cyclophosphamide): 30 mg/m\\^2 intravenous (IV) over 30 minutes\n\nAnti-CD19 CAR PBL (Day 0, two to four days after the last dose of fludarabine): Cells will be infused via intravenous (IV) on the Patient Care Unit over 20-30 minutes."
+                },
+                {
+                  "id": "OG006",
+                  "title": "2.0x10^6 Cells/kg (Reduced Chemo)",
+                  "description": "Cyclophosphamide (Days -5 to -3): 300mg/m\\^2 intravenous (IV) over 60 minutes\n\nFludarabine (Days -5 to -3: after administration of cyclophosphamide): 30 mg/m\\^2 intravenous (IV) over 30 minutes\n\nAnti-CD19 CAR PBL (Day 0, two to four days after the last dose of fludarabine): Cells will be infused via intravenous (IV) on the Patient Care Unit over 20-30 minutes."
+                },
+                {
+                  "id": "OG007",
+                  "title": "6.0x10^6 Cells/kg (Reduced Chemo)",
+                  "description": "Cyclophosphamide (Days -5 to -3): 300mg/m\\^2 intravenous (IV) over 60 minutes\n\nFludarabine (Days -5 to -3: after administration of cyclophosphamide): 30 mg/m\\^2 intravenous (IV) over 30 minutes\n\nAnti-CD19 CAR PBL (Day 0, two to four days after the last dose of fludarabine): Cells will be infused via intravenous (IV) on the Patient Care Unit over 20-30 minutes."
+                },
+                {
+                  "id": "OG008",
+                  "title": "2.0x10^6 Cells/kg (Moderate Chemo)",
+                  "description": "Cyclophosphamide (Days -5 to -3): 300mg/m\\^2 intravenous (IV) over 60 minutes\n\nFludarabine (Days -5 to -3: after administration of cyclophosphamide): 30 mg/m\\^2 intravenous (IV) over 30 minutes\n\nAnti-CD19 CAR PBL (Day 0, two to four days after the last dose of fludarabine): Cells will be infused via intravenous (IV) on the Patient Care Unit over 20-30 minutes."
+                },
+                {
+                  "id": "OG009",
+                  "title": "2.0x10^6 Cells/kg (9-12 Days Culture)",
+                  "description": "Cyclophosphamide (Days -5 to -3): 300mg/m\\^2 intravenous (IV) over 60 minutes\n\nFludarabine (Days -5 to -3: after administration of cyclophosphamide): 30 mg/m\\^2 intravenous (IV) over 30 minutes\n\nAnti-CD19 CAR PBL (Day 0, two to four days after the last dose of fludarabine): Cells will be infused via intravenous (IV) on the Patient Care Unit over 20-30 minutes."
+                }
+              ],
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "8"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "3"
+                    },
+                    {
+                      "groupId": "OG002",
+                      "value": "2"
+                    },
+                    {
+                      "groupId": "OG003",
+                      "value": "5"
+                    },
+                    {
+                      "groupId": "OG004",
+                      "value": "6"
+                    },
+                    {
+                      "groupId": "OG005",
+                      "value": "7"
+                    },
+                    {
+                      "groupId": "OG006",
+                      "value": "10"
+                    },
+                    {
+                      "groupId": "OG007",
+                      "value": "1"
+                    },
+                    {
+                      "groupId": "OG008",
+                      "value": "2"
+                    },
+                    {
+                      "groupId": "OG009",
+                      "value": "2"
+                    }
+                  ]
+                }
+              ],
+              "classes": [
+                {
+                  "title": "Complete Remission",
+                  "categories": [
+                    {
+                      "measurements": [
+                        {
+                          "groupId": "OG000",
+                          "value": "2"
+                        },
+                        {
+                          "groupId": "OG001",
+                          "value": "3"
+                        },
+                        {
+                          "groupId": "OG002",
+                          "value": "2"
+                        },
+                        {
+                          "groupId": "OG003",
+                          "value": "3"
+                        },
+                        {
+                          "groupId": "OG004",
+                          "value": "3"
+                        },
+                        {
+                          "groupId": "OG005",
+                          "value": "2"
+                        },
+                        {
+                          "groupId": "OG006",
+                          "value": "6"
+                        },
+                        {
+                          "groupId": "OG007",
+                          "value": "0"
+                        },
+                        {
+                          "groupId": "OG008",
+                          "value": "2"
+                        },
+                        {
+                          "groupId": "OG009",
+                          "value": "2"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "title": "Partial Remission",
+                  "categories": [
+                    {
+                      "measurements": [
+                        {
+                          "groupId": "OG000",
+                          "value": "4"
+                        },
+                        {
+                          "groupId": "OG001",
+                          "value": "0"
+                        },
+                        {
+                          "groupId": "OG002",
+                          "value": "0"
+                        },
+                        {
+                          "groupId": "OG003",
+                          "value": "0"
+                        },
+                        {
+                          "groupId": "OG004",
+                          "value": "2"
+                        },
+                        {
+                          "groupId": "OG005",
+                          "value": "3"
+                        },
+                        {
+                          "groupId": "OG006",
+                          "value": "1"
+                        },
+                        {
+                          "groupId": "OG007",
+                          "value": "0"
+                        },
+                        {
+                          "groupId": "OG008",
+                          "value": "0"
+                        },
+                        {
+                          "groupId": "OG009",
+                          "value": "0"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "title": "Stable Disease",
+                  "categories": [
+                    {
+                      "measurements": [
+                        {
+                          "groupId": "OG000",
+                          "value": "1"
+                        },
+                        {
+                          "groupId": "OG001",
+                          "value": "0"
+                        },
+                        {
+                          "groupId": "OG002",
+                          "value": "0"
+                        },
+                        {
+                          "groupId": "OG003",
+                          "value": "0"
+                        },
+                        {
+                          "groupId": "OG004",
+                          "value": "0"
+                        },
+                        {
+                          "groupId": "OG005",
+                          "value": "0"
+                        },
+                        {
+                          "groupId": "OG006",
+                          "value": "1"
+                        },
+                        {
+                          "groupId": "OG007",
+                          "value": "0"
+                        },
+                        {
+                          "groupId": "OG008",
+                          "value": "0"
+                        },
+                        {
+                          "groupId": "OG009",
+                          "value": "0"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "title": "Progressive Disease",
+                  "categories": [
+                    {
+                      "measurements": [
+                        {
+                          "groupId": "OG000",
+                          "value": "0"
+                        },
+                        {
+                          "groupId": "OG001",
+                          "value": "0"
+                        },
+                        {
+                          "groupId": "OG002",
+                          "value": "0"
+                        },
+                        {
+                          "groupId": "OG003",
+                          "value": "1"
+                        },
+                        {
+                          "groupId": "OG004",
+                          "value": "0"
+                        },
+                        {
+                          "groupId": "OG005",
+                          "value": "2"
+                        },
+                        {
+                          "groupId": "OG006",
+                          "value": "2"
+                        },
+                        {
+                          "groupId": "OG007",
+                          "value": "1"
+                        },
+                        {
+                          "groupId": "OG008",
+                          "value": "0"
+                        },
+                        {
+                          "groupId": "OG009",
+                          "value": "0"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "title": "Not Evaluable",
+                  "categories": [
+                    {
+                      "measurements": [
+                        {
+                          "groupId": "OG000",
+                          "value": "1"
+                        },
+                        {
+                          "groupId": "OG001",
+                          "value": "0"
+                        },
+                        {
+                          "groupId": "OG002",
+                          "value": "0"
+                        },
+                        {
+                          "groupId": "OG003",
+                          "value": "1"
+                        },
+                        {
+                          "groupId": "OG004",
+                          "value": "1"
+                        },
+                        {
+                          "groupId": "OG005",
+                          "value": "0"
+                        },
+                        {
+                          "groupId": "OG006",
+                          "value": "0"
+                        },
+                        {
+                          "groupId": "OG007",
+                          "value": "0"
+                        },
+                        {
+                          "groupId": "OG008",
+                          "value": "0"
+                        },
+                        {
+                          "groupId": "OG009",
+                          "value": "0"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "texto_sugerido": "Desfecho primário: Number of Participants With a Response Assessed by the Response Criteria for Malignant Lymphoma; período: Scans performed at 6 weeks, 12 weeks and every 3-6 months for approximately 2 years; medida: COUNT_OF_PARTICIPANTS; unidade: Participants. Complete Remission: 1x10^9-1x10^10 Cells/kg + High-dose Interleukin-2: 2; 1x10^9-1x10^10 Cells/kg + High-dose Interleukin-2 Retreat: 3; 0.5x10^7 Cells/kg: 2; 2.5x10^6 Cells/kg: 3; 1.0x10^6 Cells/kg: 3; 1.0x10^6 Cells/kg (Reduced Chemo): 2; 2.0x10^6 Cells/kg (Reduced Chemo): 6; 6.0x10^6 Cells/kg (Reduced Chemo): 0; 2.0x10^6 Cells/kg (Moderate Chemo): 2; 2.0x10^6 Cells/kg (9-12 Days Culture): 2 | Partial Remission: 1x10^9-1x10^10 Cells/kg + High-dose Interleukin-2: 4; 1x10^9-1x10^10 Cells/kg + High-dose Interleukin-2 Retreat: 0; 0.5x10^7 Cells/kg: 0; 2.5x10^6 Cells/kg: 0; 1.0x10^6 Cells/kg: 2; 1.0x10^6 Cells/kg (Reduced Chemo): 3; 2.0x10^6 Cells/kg (Reduced Chemo): 1; 6.0x10^6 Cells/kg (Reduced Chemo): 0; 2.0x10^6 Cells/kg (Moderate Chemo): 0; 2.0x10^6 Cells/kg (9-12 Days Culture): 0 | Stable Disease: 1x10^9-1x10^10 Cells/kg + High-dose Interleukin-2: 1; 1x10^9-1x10^10 Cells/kg + High-dose Interleukin-2 Retreat: 0; 0.5x10^7 Cells/kg: 0; 2.5x10^6 Cells/kg: 0; 1.0x10^6 Cells/kg: 0; 1.0x10^6 Cells/kg (Reduced Chemo): 0; 2.0x10^6 Cells/kg (Reduced Chemo): 1; 6.0x10^6 Cells/kg (Reduced Chemo): 0; 2.0x10^6 Cells/kg (Moderate Chemo): 0; 2.0x10^6 Cells/kg (9-12 Days Culture): 0 | Progressive Disease: 1x10^9-1x10^10 Cells/kg + High-dose Interleukin-2: 0; 1x10^9-1x10^10 Cells/kg + High-dose Interleukin-2 Retreat: 0; 0.5x10^7 Cells/kg: 0; 2.5x10^6 Cells/kg: 1; 1.0x10^6 Cells/kg: 0; 1.0x10^6 Cells/kg (Reduced Chemo): 2; 2.0x10^6 Cells/kg (Reduced Chemo): 2; 6.0x10^6 Cells/kg (Reduced Chemo): 1; 2.0x10^6 Cells/kg (Moderate Chemo): 0; 2.0x10^6 Cells/kg (9-12 Days Culture): 0 | Not Evaluable: 1x10^9-1x10^10 Cells/kg + High-dose Interleukin-2: 1; 1x10^9-1x10^10 Cells/kg + High-dose Interleukin-2 Retreat: 0; 0.5x10^7 Cells/kg: 0; 2.5x10^6 Cells/kg: 1; 1.0x10^6 Cells/kg: 1; 1.0x10^6 Cells/kg (Reduced Chemo): 0; 2.0x10^6 Cells/kg (Reduced Chemo): 0; 6.0x10^6 Cells/kg (Reduced Chemo): 0; 2.0x10^6 Cells/kg (Moderate Chemo): 0; 2.0x10^6 Cells/kg (9-12 Days Culture): 0"
+            }
+          ]
+        }
+      ]
+    },
+    "alefacept": {
+      "nome": "Alefacept",
+      "consultado_em": "2026-12-03T21:47:58.736924+00:00",
+      "sugestoes": [
+        {
+          "fonte": "https://clinicaltrials.gov/study/NCT00543569",
+          "nct": "NCT00543569",
+          "titulo_original": "A Study to Assess the Safety and Efficacy of Alefacept in Kidney Transplant Recipients",
+          "condicoes_originais": [
+            "Kidney Transplantation"
+          ],
+          "desenho": {
+            "studyType": "INTERVENTIONAL",
+            "phases": [
+              "PHASE2"
+            ],
+            "designInfo": {
+              "allocation": "RANDOMIZED",
+              "interventionModel": "PARALLEL",
+              "primaryPurpose": "TREATMENT",
+              "maskingInfo": {
+                "masking": "NONE"
+              }
+            },
+            "enrollmentInfo": {
+              "count": 323,
+              "type": "ACTUAL"
+            }
+          },
+          "elegibilidade": {
+            "eligibilityCriteria": "Inclusion Criteria:\n\n* Subject is anticipated to receive first oral dose of tacrolimus within 48 hours of transplant procedure\n* Subject is a recipient of a de novo kidney transplant\n* Subject is a recipient of a kidney from a non-human leukocyte antigen (HLA) identical related living donor, a non-related living donor, or a deceased donor\n\nExclusion Criteria:\n\n* Subject has a screening (pre-operative)estimated cluster of differentiation (CD) 4+ T-cell count of \\< 250 cells/µL\n* Subject will receive a kidney with an anticipated cold ischemia time (CIT) of \\> 30 hours\n* Recipient has a positive T or B-cell cross match by investigational site's standard method of determination\n* Subject will receive a kidney from a 50-65 year old deceased donor with one of the following:\n\n  * History of hypertension and a terminal serum creatinine \\> 1.5 mg/dL\n  * Cerebrovascular accident as cause of death and a terminal serum creatinine \\> 1.5 mg/dL\n  * History of hypertension and cerebrovascular accident as cause of death and a terminal serum creatinine \\> 1.5 mg/dL",
+            "healthyVolunteers": false,
+            "sex": "ALL",
+            "minimumAge": "18 Years",
+            "stdAges": [
+              "ADULT",
+              "OLDER_ADULT"
+            ]
+          },
+          "intervencoes_originais": [
+            {
+              "type": "DRUG",
+              "name": "Alefacept",
+              "description": "Administered as a 7.5 mg intravenous bolus on day 0 (intraoperatively, prior to kidney revascularization) and Day 3; subsequently administered subcutaneously either weekly or every 2 weeks.",
+              "armGroupLabels": [
+                "Alefacept QOW/Tacrolimus/MMF",
+                "Alefacept QW/Tacrolimus",
+                "Alefacept QW/Tacrolimus/MMF"
+              ],
+              "otherNames": [
+                "Amevive, ASP0485"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "tacrolimus",
+              "description": "The initial dose of tacrolimus was administered orally within 48 hours post-transplant. Subsequent doses were to be adjusted to achieve target whole blood trough concentrations.",
+              "armGroupLabels": [
+                "Alefacept QOW/Tacrolimus/MMF",
+                "Alefacept QW/Tacrolimus",
+                "Alefacept QW/Tacrolimus/MMF",
+                "Tacrolimus/MMF/Basiliximab"
+              ],
+              "otherNames": [
+                "Prograf, FK506"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "basiliximab",
+              "description": "Administered as a 20 mg bolus injection within 2 hours prior to transplantation and a 20 mg bolus injection on Day 3.",
+              "armGroupLabels": [
+                "Tacrolimus/MMF/Basiliximab"
+              ],
+              "otherNames": [
+                "Simulect"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "mycophenolate mofetil",
+              "description": "Administered at 750 mg twice per day orally or intravenously for patients enrolled under Amendment 6 or earlier and at 1000 mg twice per day orally or intravenously for patients enrolled under Amendment 7. The dose of MMF could be adjusted based on clinical symptoms.",
+              "armGroupLabels": [
+                "Alefacept QOW/Tacrolimus/MMF",
+                "Alefacept QW/Tacrolimus/MMF",
+                "Tacrolimus/MMF/Basiliximab"
+              ],
+              "otherNames": [
+                "CellCept, MMF"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Corticosteroids",
+              "description": "Corticosteroids were administered as a 500 to 1000 mg intravenous bolus on Day 0 and a 125 to 250 mg methylprednisone (or equivalent oral/intravenous corticosteroid dose) on Day 1. Oral prednisone was to be tapered per protocol.",
+              "armGroupLabels": [
+                "Alefacept QOW/Tacrolimus/MMF",
+                "Alefacept QW/Tacrolimus",
+                "Alefacept QW/Tacrolimus/MMF",
+                "Tacrolimus/MMF/Basiliximab"
+              ]
+            }
+          ],
+          "atualizado_em": "2015-12-11",
+          "texto_sugerido": "No estudo NCT00543569, os resultados registrados para os desfechos primários estão organizados abaixo por grupo e período. Confira população, intervenções, análises e limitações na fonte antes de redigir qualquer conclusão.",
+          "desfechos_originais": [
+            {
+              "title": "Percentage of Participants With Biopsy-confirmed Acute Rejection (BCAR) at Month 6 Assessed by Local Review",
+              "description": "Rejection episodes were confirmed by biopsy by the clinical site pathologist. Biopsies were graded according to the 2005 Banff criteria. All biopsies (T-cell and/or antibody mediated) of grade 1 or higher were considered a BCAR.\n\nThe Kaplan-Meier estimates at Day 182 was used for the analyses at 6 months. Lost to follow-up or patients with missing outcomes were censored at their last follow up visit.",
+              "populationDescription": "Full analysis set",
+              "timeFrame": "6 months",
+              "unitOfMeasure": "percentage of participants",
+              "paramType": "NUMBER",
+              "dispersionType": "90% Confidence Interval",
+              "groups": [
+                {
+                  "id": "OG000",
+                  "title": "Tacrolimus/MMF/Basiliximab",
+                  "description": "Participants received tacrolimus at a starting dose of 0.20 mg/kg/day, mycophenolate mofetil (MMF) 750 or 1000 mg twice daily (BID), basiliximab administered as a 20 mg bolus injection 2 hours prior to transplantation on Day 0 and a 20 mg bolus injection on Day 3 and tapered corticosteroids for 6 months."
+                },
+                {
+                  "id": "OG001",
+                  "title": "Alefacept QW/Tacrolimus/MMF",
+                  "description": "Participants received alefacept administered as a 7.5 mg intravenous (IV) bolus on Days 0 and 3; 15 mg subcutaneously on Day 7 then weekly (QW) for 12 weeks, then 15 mg subcutaneously monthly until the end of month 6, in addition to tacrolimus at a starting dose of 0.10 mg/kg/day, MMF 750 or 1000 mg BID and tapered corticosteroids for 6 months."
+                },
+                {
+                  "id": "OG002",
+                  "title": "Alefacept QW/Tacrolimus",
+                  "description": "Participants received alefacept administered as a 7.5 mg IV bolus on Days 0 and 3; 15 mg subcutaneously on Day 7 then weekly for 12 weeks, then 15 mg subcutaneously monthly until the end of month 6, in addition to tacrolimus at a starting dose of 0.20 mg/kg/day, and tapered corticosteroids for 6 months."
+                },
+                {
+                  "id": "OG003",
+                  "title": "Alefacept QOW/Tacrolimus/MMF",
+                  "description": "Participants received alefacept administered as a 7.5 mg IV bolus on Days 0 and 3; 30 mg subcutaneously on Day 7 then weekly for 12 weeks, then 15 mg subcutaneously monthly until the end of month 6, in addition to tacrolimus at a starting dose of 0.10 mg/kg/day, MMF 750 or 1000 mg BID, and tapered corticosteroids for 6 months."
+                }
+              ],
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "79"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "77"
+                    },
+                    {
+                      "groupId": "OG002",
+                      "value": "75"
+                    },
+                    {
+                      "groupId": "OG003",
+                      "value": "78"
+                    }
+                  ]
+                }
+              ],
+              "classes": [
+                {
+                  "categories": [
+                    {
+                      "measurements": [
+                        {
+                          "groupId": "OG000",
+                          "value": "12.7",
+                          "lowerLimit": "6.5",
+                          "upperLimit": "18.9"
+                        },
+                        {
+                          "groupId": "OG001",
+                          "value": "26.3",
+                          "lowerLimit": "18.0",
+                          "upperLimit": "34.6"
+                        },
+                        {
+                          "groupId": "OG002",
+                          "value": "18.8",
+                          "lowerLimit": "11.4",
+                          "upperLimit": "26.3"
+                        },
+                        {
+                          "groupId": "OG003",
+                          "value": "16.7",
+                          "lowerLimit": "9.8",
+                          "upperLimit": "23.7"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "analyses": [
+                {
+                  "groupIds": [
+                    "OG000",
+                    "OG001"
+                  ],
+                  "testedNonInferiority": true,
+                  "nonInferiorityType": "NON_INFERIORITY_OR_EQUIVALENCE",
+                  "nonInferiorityComment": "The aim of this study was to assess the non-inferiority of each experimental arm (Arms 2-4) to a comparator regimen (Arm 1) over a non-inferiority margin of 10%. If the upper bound of the 90% confidence interval was less than the margin, i.e., 10%, then the test treatment was considered to be non-inferior to the comparator regimen.",
+                  "paramType": "Difference",
+                  "paramValue": "13.6",
+                  "ciPctValue": "90",
+                  "ciNumSides": "TWO_SIDED",
+                  "ciLowerLimit": "3.2",
+                  "ciUpperLimit": "23.9",
+                  "estimateComment": "A positive difference indicates a higher failure rate in the experimental arm as compared to the comparator arm (Arm 1)."
+                },
+                {
+                  "groupIds": [
+                    "OG000",
+                    "OG002"
+                  ],
+                  "testedNonInferiority": true,
+                  "nonInferiorityType": "NON_INFERIORITY_OR_EQUIVALENCE",
+                  "nonInferiorityComment": "The aim of this study was to assess the non-inferiority of each experimental arm (Arms 2-4) to a comparator regimen (Arm 1) over a non-inferiority margin of 10%. If the upper bound of the 90% confidence interval was less than the margin, i.e., 10%, then the test treatment was considered to be non-inferior to the comparator regimen.",
+                  "paramType": "Difference",
+                  "paramValue": "6.1",
+                  "ciPctValue": "90",
+                  "ciNumSides": "TWO_SIDED",
+                  "ciLowerLimit": "-3.6",
+                  "ciUpperLimit": "15.8",
+                  "estimateComment": "A positive difference indicates a higher failure rate in the experimental arm as compared to the comparator arm (Arm 1)."
+                },
+                {
+                  "groupIds": [
+                    "OG000",
+                    "OG003"
+                  ],
+                  "testedNonInferiority": true,
+                  "nonInferiorityType": "NON_INFERIORITY_OR_EQUIVALENCE",
+                  "nonInferiorityComment": "The aim of this study was to assess the non-inferiority of each experimental arm (Arms 2-4) to a comparator regimen (Arm 1) over a non-inferiority margin of 10%. If the upper bound of the 90% confidence interval was less than the margin, i.e., 10%, then the test treatment was considered to be non-inferior to the comparator regimen.",
+                  "paramType": "Difference",
+                  "paramValue": "4.0",
+                  "ciPctValue": "90",
+                  "ciNumSides": "TWO_SIDED",
+                  "ciLowerLimit": "-5.3",
+                  "ciUpperLimit": "13.3",
+                  "estimateComment": "A positive difference indicated a higher failure rate in the experimental arm as compared to the comparator arm (Arm 1)."
+                }
+              ],
+              "texto_sugerido": "Desfecho primário: Percentage of Participants With Biopsy-confirmed Acute Rejection (BCAR) at Month 6 Assessed by Local Review; período: 6 months; medida: NUMBER; unidade: percentage of participants. Tacrolimus/MMF/Basiliximab: 12.7; Alefacept QW/Tacrolimus/MMF: 26.3; Alefacept QW/Tacrolimus: 18.8; Alefacept QOW/Tacrolimus/MMF: 16.7"
+            }
+          ]
+        },
+        {
+          "fonte": "https://clinicaltrials.gov/study/NCT00617604",
+          "nct": "NCT00617604",
+          "titulo_original": "A Study to Assess the Efficacy and Safety of Alefacept in Kidney Transplant Recipients",
+          "condicoes_originais": [
+            "De Novo Kidney Transplantation"
+          ],
+          "desenho": {
+            "studyType": "INTERVENTIONAL",
+            "phases": [
+              "PHASE2"
+            ],
+            "designInfo": {
+              "allocation": "RANDOMIZED",
+              "interventionModel": "PARALLEL",
+              "primaryPurpose": "PREVENTION",
+              "maskingInfo": {
+                "masking": "QUADRUPLE",
+                "whoMasked": [
+                  "PARTICIPANT",
+                  "CARE_PROVIDER",
+                  "INVESTIGATOR",
+                  "OUTCOMES_ASSESSOR"
+                ]
+              }
+            },
+            "enrollmentInfo": {
+              "count": 218,
+              "type": "ACTUAL"
+            }
+          },
+          "elegibilidade": {
+            "eligibilityCriteria": "Inclusion Criteria:\n\n* Subject with end stage kidney disease who is a suitable candidate for primary kidney transplantation or retransplantation\n* Male or female subject at least 18 years of age and younger than 65 years\n* Subject receiving a kidney transplant from a non-human leucocyte antigen (HLA) identical living donor or deceased HLA identical/non-HLA identical donor between 5 and 59 years of age with compatible ABO blood type (Blood group system A, B, AB and 0)\n\nExclusion Criteria:\n\n* Subject has a panel reactivity antibody grade \\> 20% in the previous 6 months and/or had had a previous graft survival shorter than 1 year due to immunological reasons\n* Subject received a kidney transplant from a non-heart beating donor\n* Subject has received a kidney transplant from a 50 - 59 year old donor with two of the following three factors: history of hypertension, cerebrovascular accident as cause of death, final pre-procurement serum creatinine \\> 1.5 mg/dL (united network for organ sharing \\[UNOS\\] expanded criteria donor)\n* Cold ischemia time of the donor kidney is ≥ 30 hours",
+            "healthyVolunteers": false,
+            "sex": "ALL",
+            "minimumAge": "18 Years",
+            "maximumAge": "64 Years",
+            "stdAges": [
+              "ADULT"
+            ]
+          },
+          "intervencoes_originais": [
+            {
+              "type": "DRUG",
+              "name": "Alefacept",
+              "description": "IV and subcutaneous injection",
+              "armGroupLabels": [
+                "Alefacept"
+              ],
+              "otherNames": [
+                "Amevive"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "placebo",
+              "description": "IV and subcutaneous injection",
+              "armGroupLabels": [
+                "Placebo"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Tacrolimus",
+              "description": "The initial daily dose was 0.2 mg/kg orally given in 2 doses commencing 24 hours after completion of surgery.",
+              "armGroupLabels": [
+                "Alefacept",
+                "Placebo"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Mycophenolate Mofetil",
+              "description": "Mycophenolic mofetil was administered as 750 mg twice per day orally",
+              "armGroupLabels": [
+                "Alefacept",
+                "Placebo"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Steroids",
+              "description": "Methylprednisolone or equivalent:\n\nDay 0: 500 - 1000 mg IV bolus Day 1: 125 - 250 mg IV bolus\n\nPrednisone or equivalent:\n\nDays 2 - 14: 20 - 30 mg orally Days 15 - 28: 10 - 20 mg orally Days 29 - 60: 10 - 15 mg orally Days 61 onwards: 5 - 10 mg orally",
+              "armGroupLabels": [
+                "Alefacept",
+                "Placebo"
+              ]
+            }
+          ],
+          "atualizado_em": "2016-02-04",
+          "texto_sugerido": "No estudo NCT00617604, os resultados registrados para os desfechos primários estão organizados abaixo por grupo e período. Confira população, intervenções, análises e limitações na fonte antes de redigir qualquer conclusão.",
+          "desfechos_originais": [
+            {
+              "title": "Percentage of Participants With Biopsy-confirmed Acute T-cell Mediated Rejection at Month 6 Assessed by Local Review",
+              "description": "Biopsies were graded by the clinical site pathologist.according to the Banff 97/05 updated histological classification:\n\n* Grade IA: significant interstitial infiltration (\\>25% parenchyma affected) and foci of moderate tubulitis;\n* Grade IB: significant interstitial infiltration (\\>25% parenchyma affected) and foci of severe tubulitis;\n* Grade IIA: mild to moderate intimal arteritis;\n* Grade IIB: severe intimal arteritis comprising \\>25% of the luminal area;\n* Grade III: \"transmural\" arteritis and/or arterial fibrinoid change and necrosis of medial smooth muscle cells with accompanying lymphocyte inflammation.\n\nA biopsy confirmed acute rejection was an event of suspected acute rejection confirmed by a graft biopsy result of Banff grade ≥ 1.\n\nThe Kaplan-Meier estimate of biopsy-confirmed acute T-cell mediated rejection within the first 6 months following transplantation is reported. Participants lost to follow-up or with missing outcomes were censored at their last follow up visit.",
+              "populationDescription": "Full analysis set (all randomized and transplanted participants who received at least 1 dose of study drug)",
+              "timeFrame": "6 months",
+              "unitOfMeasure": "percentage of participants",
+              "paramType": "NUMBER",
+              "dispersionType": "90% Confidence Interval",
+              "groups": [
+                {
+                  "id": "OG000",
+                  "title": "Placebo",
+                  "description": "Participants received placebo administered intra-operatively as an intravenous (IV) bolus on Day 0, another IV bolus on Day 3 and weekly subcutaneous injections thereafter for 12 weeks. Participants also received tacrolimus, mycophenolate mofetil (MMF) and steroid treatment."
+                },
+                {
+                  "id": "OG001",
+                  "title": "Alefacept",
+                  "description": "Participants received 7.5 mg alefacept administered intra-operatively as an IV bolus on Day 0, another 7.5 mg IV bolus on Day 3, and weekly subcutaneous injections of 15 mg alefacept thereafter for 12 weeks. Participants also received tacrolimus, MMF and steroid treatment."
+                }
+              ],
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "107"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "105"
+                    }
+                  ]
+                }
+              ],
+              "classes": [
+                {
+                  "categories": [
+                    {
+                      "measurements": [
+                        {
+                          "groupId": "OG000",
+                          "value": "6.7",
+                          "lowerLimit": "2.7",
+                          "upperLimit": "10.7"
+                        },
+                        {
+                          "groupId": "OG001",
+                          "value": "10.6",
+                          "lowerLimit": "5.6",
+                          "upperLimit": "15.6"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "analyses": [
+                {
+                  "groupIds": [
+                    "OG000",
+                    "OG001"
+                  ],
+                  "testedNonInferiority": false,
+                  "nonInferiorityType": "SUPERIORITY_OR_OTHER",
+                  "paramType": "Difference",
+                  "paramValue": "3.9",
+                  "ciPctValue": "90",
+                  "ciNumSides": "TWO_SIDED",
+                  "ciLowerLimit": "-2.5",
+                  "ciUpperLimit": "10.3"
+                }
+              ],
+              "texto_sugerido": "Desfecho primário: Percentage of Participants With Biopsy-confirmed Acute T-cell Mediated Rejection at Month 6 Assessed by Local Review; período: 6 months; medida: NUMBER; unidade: percentage of participants. Placebo: 6.7; Alefacept: 10.6"
+            }
+          ]
+        }
+      ]
+    },
+    "alisporivir": {
+      "nome": "Alisporivir",
+      "consultado_em": "2026-12-03T21:47:59.147297+00:00",
+      "sugestoes": [
+        {
+          "fonte": "https://clinicaltrials.gov/study/NCT01318694",
+          "nct": "NCT01318694",
+          "titulo_original": "Efficacy and Safety of Alisporivir Triple Therapy in Chronic Hepatitis C Genotype 1 Treatment-naïve Participants",
+          "condicoes_originais": [
+            "Hepatitis C"
+          ],
+          "desenho": {
+            "studyType": "INTERVENTIONAL",
+            "phases": [
+              "PHASE3"
+            ],
+            "designInfo": {
+              "allocation": "RANDOMIZED",
+              "interventionModel": "PARALLEL",
+              "primaryPurpose": "TREATMENT",
+              "maskingInfo": {
+                "masking": "DOUBLE",
+                "whoMasked": [
+                  "PARTICIPANT",
+                  "INVESTIGATOR"
+                ]
+              }
+            },
+            "enrollmentInfo": {
+              "count": 1081,
+              "type": "ACTUAL"
+            }
+          },
+          "elegibilidade": {
+            "eligibilityCriteria": "Inclusion criteria:\n\n* Chronic HCV infection\n* HCV genotype 1\n* No previous treatment for hepatitis C infection\n* Serum HCV RNA level ≥ 1000 IU/ml assessed by quantitative polymerase chain reaction or equivalent at screening, no upper limit\n* Liver evaluation prior to baseline: liver biopsy within 3 years or Fibroscan within 6 months\n\nExclusion criteria:\n\n* HCV genotype different from genotype 1 or co-infection with other HCV genotype\n* Co-infection with Hepatitis B or HIV\n* Any other cause of relevant liver disease other than HCV\n* Presence or history of hepatic decompensation\n* Alanine aminotransferase (ALT) ≥ 10 times upper limit of normal (ULN), more than 1 episode of elevated bilirubin (\\> ULN) in past 6 months\n\nOther protocol-defined inclusion/exclusion criteria may apply.",
+            "healthyVolunteers": false,
+            "sex": "ALL",
+            "minimumAge": "18 Years",
+            "maximumAge": "70 Years",
+            "stdAges": [
+              "ADULT",
+              "OLDER_ADULT"
+            ]
+          },
+          "intervencoes_originais": [
+            {
+              "type": "DRUG",
+              "name": "Alisporivir",
+              "description": "ALV 200 mg soft gel capsules administered orally",
+              "armGroupLabels": [
+                "Treatment Arm A",
+                "Treatment Arm B",
+                "Treatment Arm C"
+              ],
+              "otherNames": [
+                "DEB025",
+                "ALV"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Peginterferon alfa-2a",
+              "description": "PEG 180 μg administered via subcutaneous (s.c.) injection once weekly",
+              "armGroupLabels": [
+                "Treatment Arm A",
+                "Treatment Arm B",
+                "Treatment Arm C",
+                "Treatment Arm D"
+              ],
+              "otherNames": [
+                "Pegasys®",
+                "PEG"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Ribavirin",
+              "description": "RBV 200 mg tablets (weight-based dose: \\< 75 mg = 1000 mg/day; ≥ 75 kg = 1200 mg/day) administered orally in a divided daily dose",
+              "armGroupLabels": [
+                "Treatment Arm A",
+                "Treatment Arm B",
+                "Treatment Arm C",
+                "Treatment Arm D"
+              ],
+              "otherNames": [
+                "Copegus®",
+                "RBV"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "ALV Placebo",
+              "description": "ALV placebo soft gel capsules administered orally",
+              "armGroupLabels": [
+                "Treatment Arm D"
+              ],
+              "otherNames": [
+                "Placebo"
+              ]
+            }
+          ],
+          "atualizado_em": "2016-09-30",
+          "texto_sugerido": "No estudo NCT01318694, os resultados registrados para os desfechos primários estão organizados abaixo por grupo e período. Confira população, intervenções, análises e limitações na fonte antes de redigir qualquer conclusão.",
+          "desfechos_originais": [
+            {
+              "title": "Percentage of Participants Who Achieved Sustained Virologic Response (SVR) 12 Weeks After the End of Treatment (SVR12)",
+              "description": "SVR12 was defined as hepatitis C virus (HCV) RNA laboratory value below the level of quantification (\\< LOQ; i.e., 25 IU/ml) 12 weeks after the end of treatment.",
+              "populationDescription": "Full Analysis Set",
+              "timeFrame": "12 weeks after the end of treatment",
+              "unitOfMeasure": "percentage of participants",
+              "paramType": "NUMBER",
+              "groups": [
+                {
+                  "id": "OG000",
+                  "title": "Treatment Arm A",
+                  "description": "Alisporivir (ALV) 600 mg BID with PEG and RBV for 1 week, followed by an additional 23 or 47 weeks according to RGT"
+                },
+                {
+                  "id": "OG001",
+                  "title": "Treatment Arm B",
+                  "description": "Alisporivir (ALV) 400 mg BID with PEG and RBV for 24 or 48 weeks according to RGT"
+                },
+                {
+                  "id": "OG002",
+                  "title": "Treatment Arm C",
+                  "description": "Alisporivir (ALV) 600 mg BID with PEG and RBV for 1 week, followed by 600 mg QD for 47 weeks"
+                },
+                {
+                  "id": "OG003",
+                  "title": "Treatment Arm D",
+                  "description": "ALV Placebo with PEG and RBV for 48 weeks"
+                }
+              ],
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "274"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "270"
+                    },
+                    {
+                      "groupId": "OG002",
+                      "value": "265"
+                    },
+                    {
+                      "groupId": "OG003",
+                      "value": "268"
+                    }
+                  ]
+                }
+              ],
+              "classes": [
+                {
+                  "categories": [
+                    {
+                      "measurements": [
+                        {
+                          "groupId": "OG000",
+                          "value": "68.6"
+                        },
+                        {
+                          "groupId": "OG001",
+                          "value": "68.9"
+                        },
+                        {
+                          "groupId": "OG002",
+                          "value": "69.4"
+                        },
+                        {
+                          "groupId": "OG003",
+                          "value": "52.5"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "texto_sugerido": "Desfecho primário: Percentage of Participants Who Achieved Sustained Virologic Response (SVR) 12 Weeks After the End of Treatment (SVR12); período: 12 weeks after the end of treatment; medida: NUMBER; unidade: percentage of participants. Treatment Arm A: 68.6; Treatment Arm B: 68.9; Treatment Arm C: 69.4; Treatment Arm D: 52.5"
+            }
+          ]
+        },
+        {
+          "fonte": "https://clinicaltrials.gov/study/NCT01183169",
+          "nct": "NCT01183169",
+          "titulo_original": "Efficacy and Safety of Adding Alisporivir (DEB025) to Peginterferon (IFN) Alfa-2a (Peg-IFN Alfa-2a) and Ribavirin in Chronic HCV Genotype 1 Patients Who Relapsed or Did Not Respond to Previous Treatment",
+          "condicoes_originais": [
+            "Hepatitis C"
+          ],
+          "desenho": {
+            "studyType": "INTERVENTIONAL",
+            "phases": [
+              "PHASE2"
+            ],
+            "designInfo": {
+              "allocation": "RANDOMIZED",
+              "interventionModel": "PARALLEL",
+              "primaryPurpose": "TREATMENT",
+              "maskingInfo": {
+                "masking": "DOUBLE",
+                "whoMasked": [
+                  "PARTICIPANT",
+                  "INVESTIGATOR"
+                ]
+              }
+            },
+            "enrollmentInfo": {
+              "count": 459,
+              "type": "ACTUAL"
+            }
+          },
+          "elegibilidade": {
+            "eligibilityCriteria": "Inclusion criteria:\n\n* Chronic HCV genotype 1 viral infection\n* HCV RNA ≥ 1,000 IU/ml assessed by quantitative polymerase chain reaction (qPCR) or equivalent at screening\n* Previous non-responders/relapsers to PEG and RBV after treatment for at least 12 weeks\n\nExclusion criteria:\n\n* Treatment with any anti-HCV drug (whether approved or investigational) within 3 months prior to screening\n* Women of child-bearing potential unless using highly effective\n* Any other cause of relevant liver disease other than HCV\n* Other protocol-defined inclusion/exclusion criteria may apply",
+            "healthyVolunteers": false,
+            "sex": "ALL",
+            "minimumAge": "18 Years",
+            "maximumAge": "70 Years",
+            "stdAges": [
+              "ADULT",
+              "OLDER_ADULT"
+            ]
+          },
+          "intervencoes_originais": [
+            {
+              "type": "DRUG",
+              "name": "Alisporivir",
+              "description": "ALV 200 mg soft gel capsules administered orally",
+              "armGroupLabels": [
+                "Treatment A: ALV 600 mg QD",
+                "Treatment B: ALV 800 mg QD",
+                "Treatment C1: ALV Placebo - 600 mg QD",
+                "Treatment C2: ALV Placebo - 400 mg BID",
+                "Treatment D: ALV 400 mg BID"
+              ],
+              "otherNames": [
+                "DEB025",
+                "ALV"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Peginterferon alfa-2a",
+              "description": "PEG 180 μg administered via subcutaneous (s.c.) injection once weekly",
+              "armGroupLabels": [
+                "Treatment A: ALV 600 mg QD",
+                "Treatment B: ALV 800 mg QD",
+                "Treatment C1: ALV Placebo - 600 mg QD",
+                "Treatment C2: ALV Placebo - 400 mg BID",
+                "Treatment D: ALV 400 mg BID"
+              ],
+              "otherNames": [
+                "Pegasys®",
+                "PEG"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Ribavirin",
+              "description": "RBV 200 mg tablets (weight-based dose: \\< 75 mg = 1000 mg/day; ≥ 75 kg = 1200 mg/day) administered orally in a divided daily dose",
+              "armGroupLabels": [
+                "Treatment A: ALV 600 mg QD",
+                "Treatment B: ALV 800 mg QD",
+                "Treatment C1: ALV Placebo - 600 mg QD",
+                "Treatment C2: ALV Placebo - 400 mg BID",
+                "Treatment D: ALV 400 mg BID"
+              ],
+              "otherNames": [
+                "Copegus®",
+                "RBV"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Placebo",
+              "description": "ALV placebo soft gel capsules administered orally",
+              "armGroupLabels": [
+                "Treatment C1: ALV Placebo - 600 mg QD",
+                "Treatment C2: ALV Placebo - 400 mg BID"
+              ],
+              "otherNames": [
+                "ALV Placebo"
+              ]
+            }
+          ],
+          "atualizado_em": "2016-08-25",
+          "texto_sugerido": "No estudo NCT01183169, os resultados registrados para os desfechos primários estão organizados abaixo por grupo e período. Confira população, intervenções, análises e limitações na fonte antes de redigir qualquer conclusão.",
+          "desfechos_originais": [
+            {
+              "title": "Percentage of Participants With Complete Early Viral Response Below the Limit of Quantification (cEVR-LOQ)",
+              "description": "cEVR-LOQ was defined as serum HCV RNA below the limit of quantification (\\< LOQ; i.e., 25 IU/mL) after 12 weeks of treatment. Post-switch groups were assessed 12 weeks after the switch.",
+              "populationDescription": "Full Analysis Set (FAS) For Efficacy, defined as all randomized participants who were randomized after the 2nd protocol amendment",
+              "timeFrame": "after 12 weeks of treatment",
+              "unitOfMeasure": "percentage of participants",
+              "paramType": "NUMBER",
+              "groups": [
+                {
+                  "id": "OG000",
+                  "title": "Treatment A",
+                  "description": "ALV 600 mg QD with PEG and RBV for up to 48 weeks."
+                },
+                {
+                  "id": "OG001",
+                  "title": "Treatment B",
+                  "description": "ALV 800 mg QD with PEG and RBV for up to 48 weeks."
+                },
+                {
+                  "id": "OG002",
+                  "title": "Treatment C",
+                  "description": "ALV placebo with PEG and RBV for up to 48 weeks; participants not achieving cEVR could switch to active ALV."
+                },
+                {
+                  "id": "OG003",
+                  "title": "Treatment D",
+                  "description": "ALV 400 mg BID with PEG and RBV for up to 48 weeks."
+                },
+                {
+                  "id": "OG004",
+                  "title": "Treatment C1A",
+                  "description": "ALV 600 mg QD with PEG and RBV in participants not achieving cEVR in Treatment C subset C1."
+                },
+                {
+                  "id": "OG005",
+                  "title": "Treatment C2A",
+                  "description": "ALV 400 mg BID with PEG and RBV in participants not achieving cEVR in Treatment C subset C2."
+                }
+              ],
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "110"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "108"
+                    },
+                    {
+                      "groupId": "OG002",
+                      "value": "110"
+                    },
+                    {
+                      "groupId": "OG003",
+                      "value": "109"
+                    },
+                    {
+                      "groupId": "OG004",
+                      "value": "33"
+                    },
+                    {
+                      "groupId": "OG005",
+                      "value": "30"
+                    }
+                  ]
+                }
+              ],
+              "classes": [
+                {
+                  "categories": [
+                    {
+                      "measurements": [
+                        {
+                          "groupId": "OG000",
+                          "value": "48.2"
+                        },
+                        {
+                          "groupId": "OG001",
+                          "value": "61.1"
+                        },
+                        {
+                          "groupId": "OG002",
+                          "value": "35.5"
+                        },
+                        {
+                          "groupId": "OG003",
+                          "value": "74.3"
+                        },
+                        {
+                          "groupId": "OG004",
+                          "value": "45.5"
+                        },
+                        {
+                          "groupId": "OG005",
+                          "value": "80.0"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "texto_sugerido": "Desfecho primário: Percentage of Participants With Complete Early Viral Response Below the Limit of Quantification (cEVR-LOQ); período: after 12 weeks of treatment; medida: NUMBER; unidade: percentage of participants. Treatment A: 48.2; Treatment B: 61.1; Treatment C: 35.5; Treatment D: 74.3; Treatment C1A: 45.5; Treatment C2A: 80.0"
+            }
+          ]
+        },
+        {
+          "fonte": "https://clinicaltrials.gov/study/NCT01215643",
+          "nct": "NCT01215643",
+          "titulo_original": "Efficacy and Safety of Alisporivir Alone or Combined With RBV or PEG in Chronic Hepatitis C Genotype 2 and 3 Treatment-naïve Participants",
+          "condicoes_originais": [
+            "Hepatitis C",
+            "Chronic Pain"
+          ],
+          "desenho": {
+            "studyType": "INTERVENTIONAL",
+            "phases": [
+              "PHASE2"
+            ],
+            "designInfo": {
+              "allocation": "RANDOMIZED",
+              "interventionModel": "PARALLEL",
+              "primaryPurpose": "TREATMENT",
+              "maskingInfo": {
+                "masking": "NONE"
+              }
+            },
+            "enrollmentInfo": {
+              "count": 340,
+              "type": "ACTUAL"
+            }
+          },
+          "elegibilidade": {
+            "eligibilityCriteria": "Inclusion criteria:\n\n* Chronic hepatitis C viral infection\n* Plasma HCV RNA level lower limit ≥ 10,000 IU/ml assessed by quantitative polymerase chain reaction (qPCR) or equivalent at screening (no upper limit)\n* HCV genotype 2 or 3\n* No previous treatment for hepatitis C infection\n\nExclusion criteria:\n\n* Evidence of cirrhosis at the time of screening\n* Evidence of hepatocellular carcinoma at the time of screening\n* Any other cause of relevant liver disease other than HCV\n* Alanine aminotransferase (ALT) ≥ 10 times upper limit of normal (ULN)\n* Other protocol-defined inclusion/exclusion criteria may apply",
+            "healthyVolunteers": false,
+            "sex": "ALL",
+            "minimumAge": "18 Years",
+            "maximumAge": "70 Years",
+            "stdAges": [
+              "ADULT",
+              "OLDER_ADULT"
+            ]
+          },
+          "intervencoes_originais": [
+            {
+              "type": "DRUG",
+              "name": "Alisporivir",
+              "description": "ALV 200 mg soft gel capsules administered orally",
+              "armGroupLabels": [
+                "ALV 1000 mg",
+                "ALV 600 mg+PEG",
+                "ALV 600 mg+RBV",
+                "ALV 800 mg+RBV"
+              ],
+              "otherNames": [
+                "DEB025",
+                "ALV"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Peginterferon alfa-2a",
+              "description": "PEG 180 μg administered via subcutaneous (s.c.) injection once weekly",
+              "armGroupLabels": [
+                "ALV 600 mg+PEG",
+                "PEG+RBV"
+              ],
+              "otherNames": [
+                "Pegasys®",
+                "PEG"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Ribavirin",
+              "description": "RBV 400 mg (2 x 200 mg tablets) administered orally twice daily (BID)",
+              "armGroupLabels": [
+                "ALV 600 mg+RBV",
+                "ALV 800 mg+RBV",
+                "PEG+RBV"
+              ],
+              "otherNames": [
+                "Copegus®",
+                "RBV"
+              ]
+            }
+          ],
+          "atualizado_em": "2016-08-30",
+          "texto_sugerido": "No estudo NCT01215643, os resultados registrados para os desfechos primários estão organizados abaixo por grupo e período. Confira população, intervenções, análises e limitações na fonte antes de redigir qualquer conclusão.",
+          "desfechos_originais": [
+            {
+              "title": "Percentage of Participants With Rapid Viral Response (RVR) After 4 Weeks of Treatment < the Limit of Quantification (RVR4LOQ)",
+              "description": "RVR4LOQ was defined as RVR \\[serum hepatitis C virus (HCV) ribonucleic acid (RNA) \\< the limit of quantification (LOQ), i.e., \\< 25 IU/mL\\], after 4 weeks of treatment.",
+              "populationDescription": "Full Analysis Set (FAS), defined as all participants to whom study treatment was correctly assigned.",
+              "timeFrame": "after 4 weeks of treatment",
+              "unitOfMeasure": "percentage of participants",
+              "paramType": "NUMBER",
+              "groups": [
+                {
+                  "id": "OG000",
+                  "title": "ALV 1000 mg",
+                  "description": "ALV 600 mg BID for 1 week, followed by ALV 1000 mg QD during Weeks 2 to 24."
+                },
+                {
+                  "id": "OG001",
+                  "title": "ALV 600 mg+RBV",
+                  "description": "ALV 600 mg BID with RBV for 1 week, followed by ALV 600 mg QD with RBV during Weeks 2 to 24."
+                },
+                {
+                  "id": "OG002",
+                  "title": "ALV 800 mg+RBV",
+                  "description": "ALV 600 mg BID with RBV for 1 week, followed by ALV 800 mg QD with RBV during Weeks 2 to 24."
+                },
+                {
+                  "id": "OG003",
+                  "title": "ALV 600 mg+PEG",
+                  "description": "ALV 600 mg BID with PEG for 1 week, followed by ALV 600 mg QD with PEG during Weeks 2 to 24."
+                },
+                {
+                  "id": "OG004",
+                  "title": "PEG+RBV",
+                  "description": "PEG and RBV during Weeks 1 to 24."
+                }
+              ],
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "81"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "84"
+                    },
+                    {
+                      "groupId": "OG002",
+                      "value": "93"
+                    },
+                    {
+                      "groupId": "OG003",
+                      "value": "39"
+                    },
+                    {
+                      "groupId": "OG004",
+                      "value": "40"
+                    }
+                  ]
+                }
+              ],
+              "classes": [
+                {
+                  "categories": [
+                    {
+                      "measurements": [
+                        {
+                          "groupId": "OG000",
+                          "value": "28.4"
+                        },
+                        {
+                          "groupId": "OG001",
+                          "value": "36.9"
+                        },
+                        {
+                          "groupId": "OG002",
+                          "value": "41.9"
+                        },
+                        {
+                          "groupId": "OG003",
+                          "value": "84.6"
+                        },
+                        {
+                          "groupId": "OG004",
+                          "value": "72.5"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "texto_sugerido": "Desfecho primário: Percentage of Participants With Rapid Viral Response (RVR) After 4 Weeks of Treatment < the Limit of Quantification (RVR4LOQ); período: after 4 weeks of treatment; medida: NUMBER; unidade: percentage of participants. ALV 1000 mg: 28.4; ALV 600 mg+RBV: 36.9; ALV 800 mg+RBV: 41.9; ALV 600 mg+PEG: 84.6; PEG+RBV: 72.5"
+            }
+          ]
+        }
+      ]
+    },
+    "anakinra": {
+      "nome": "Anakinra",
+      "consultado_em": "2026-12-03T21:47:59.539936+00:00",
+      "sugestoes": []
+    },
+    "anamorelina": {
+      "nome": "Anamorelina",
+      "consultado_em": "2026-12-03T21:47:59.898131+00:00",
+      "sugestoes": []
+    },
+    "anastrozol": {
+      "nome": "Anastrozol",
+      "consultado_em": "2026-12-03T21:48:00.329764+00:00",
+      "sugestoes": [
+        {
+          "fonte": "https://clinicaltrials.gov/study/NCT00066573",
+          "nct": "NCT00066573",
+          "titulo_original": "Exemestane or Anastrozole in Treating Postmenopausal Women Who Have Undergone Surgery for Primary Breast Cancer",
+          "condicoes_originais": [
+            "Breast Cancer"
+          ],
+          "desenho": {
+            "studyType": "INTERVENTIONAL",
+            "phases": [
+              "PHASE3"
+            ],
+            "designInfo": {
+              "allocation": "RANDOMIZED",
+              "interventionModel": "PARALLEL",
+              "primaryPurpose": "TREATMENT",
+              "maskingInfo": {
+                "masking": "QUADRUPLE",
+                "whoMasked": [
+                  "PARTICIPANT",
+                  "CARE_PROVIDER",
+                  "INVESTIGATOR",
+                  "OUTCOMES_ASSESSOR"
+                ]
+              }
+            },
+            "enrollmentInfo": {
+              "count": 7576,
+              "type": "ACTUAL"
+            }
+          },
+          "elegibilidade": {
+            "eligibilityCriteria": "DISEASE CHARACTERISTICS:\n\n* Histologically confirmed invasive breast cancer\n\n  * pT1-3; pNX, pN0-2 or pN3\\*; M0\n  * Neoadjuvant patients are eligible no earlier than 3 weeks or later than 3 months after excisional surgery, provided both the clinical-diagnostic staging of cancer and postsurgical resection-pathologic staging of cancer meet the requirements for primary tumor, regional lymph nodes, and distant metastasis classification NOTE: \\*Only when the sole basis for this classification is the presence of 10 or more involved axillary lymph nodes\n* Completely resected disease\n\n  * Primary surgery performed at least 3 weeks but no more than 3 months before study entry (if no chemotherapy was given)\n\n    * Primary surgery is defined as the last surgery at which histologic evidence of invasive or in situ disease was present in the pathology specimen\n  * Patients with positive sentinel lymph node biopsy are eligible provided they have had a subsequent axillary lymph node dissection\n* No metachronous breast cancer\n* Bilateral mammogram within the past 12 months unless initial surgery was a total mastectomy, in which case only a mammogram of the remaining breast is required\n* No metastases confirmed by 1 of the following methods:\n\n  * Bone scan\\* (required only if alkaline phosphatase is at least 2 times normal and/or there are symptoms of metastatic disease)\n  * Abdominal ultrasound or CT scan (required only if AST/ALT or alkaline phosphatase is at least 2 times normal, unless the elevation is in the bone fraction)\n  * Chest x-ray NOTE: \\*Confirmatory x-ray, CT scan, or MRI required if the bone scan results are questionable\n* No locally recurrent disease\n* No prior or concurrent carcinoma in situ of the contralateral breast treated with partial mastectomy and/or hormonal therapy\n\n  * Patients with prior or concurrent carcinoma in situ of the ipsilateral breast are eligible provided the tumor was completely excised AND they have not received prior hormonal therapy\n* Hormone receptor status:\n\n  * Estrogen receptor- and/or progesterone receptor-positive by immunohistochemistry or tumor receptor content ≥ 10 fmol/mg protein\n\nPATIENT CHARACTERISTICS:\n\nAge\n\n* Postmenopausal\n\nSex\n\n* Female\n\nMenopausal status\n\n* Postmenopausal prior to chemotherapy, defined as 1 of the following:\n\n  * Over 60 years of age\n  * Age 45-59 with spontaneous cessation of menses for more than 1 year prior to study entry\n  * Age 45-59 with menses ceasing (secondary to hysterectomy or spontaneously) within the past year AND a follicle-stimulating hormone (FSH) level prior to study entry in the postmenopausal range\\*\n  * Age 45-59, previously on hormone replacement therapy (HRT) and have discontinued HRT upon diagnosis of this malignancy AND has an FSH level prior to study entry in the postmenopausal range\\*\n  * Has undergone bilateral oophorectomy NOTE: \\*By institutional standards OR \\> 34.4 IU/L if institutional range is not available)\n\nPerformance status\n\n* ECOG 0-2\n\nLife expectancy\n\n* At least 5 years\n\nHematopoietic\n\n* WBC at least 3,000/mm\\^3 OR\n* Granulocyte count at least 1,500/mm\\^3 AND\n* Platelet count at least 100,000/mm\\^3\n\nHepatic\n\n* See Disease Characteristics\n* AST and/or ALT less than 2 times upper limit of normal (ULN)\\*\n* Alkaline phosphatase less than 2 times ULN\\* NOTE: \\*Unless imaging examinations have ruled out metastatic disease\n\nRenal\n\n* Not specified\n\nOther\n\n* Able to swallow study medication and have adequate unassisted oral intake in order to maintain reasonable nutrition status\n* No other non-breast malignancy within the past 5 years except adequately treated nonmelanoma skin cancer, curatively treated carcinoma in situ of the cervix, or other curatively treated solid tumors with no evidence of disease for at least 5 years\n* No other concurrent medical or psychiatric condition that would preclude study participation and/or interfere with results\n\nPRIOR CONCURRENT THERAPY:\n\nBiologic therapy\n\n* Prior and concurrent trastuzumab (Herceptin®) allowed\n\nChemotherapy\n\n* See Disease Characteristics\n* At least 3 weeks but no more than 3 months since prior chemotherapy\n* Prior adjuvant chemotherapy allowed\n\nEndocrine therapy\n\n* See Disease Characteristics\n* No prior aromatase inhibitor\n* No prior tamoxifen or other selective estrogen receptor modulators (SERMs) except raloxifene\n\n  * At least 3 weeks since prior raloxifene\n* At least 3 weeks since prior and no concurrent over-the-counter products or supplements considered to have an estrogenic effect, including any of the following:\n\n  * Ginseng\n  * Ginkgo biloba\n  * Black cohosh\n  * Dong quai\n  * Fortified soy supplements (e.g., phytoestrogen preparations)\n* At least 3 weeks since other prior hormonal therapy or steroids considered to have an estrogenic effect\n* No concurrent estrogens, progesterones, androgens, or SERMs\n\n  * Concurrent intermittent vaginal estrogens (e.g., vagifem, estrogen vaginal cream, testosterone, estradiol vaginal gel, or Estring) allowed if other local measures for intractable vaginal atrophy are insufficient\n* No other concurrent therapy that would have an estrogenic effect, including endocrine therapy, hormonal therapy, or steroid therapy\n\nRadiotherapy\n\n* See Disease Characteristics\n* Prior adjuvant radiotherapy allowed\n* Concurrent radiotherapy allowed\n\nSurgery\n\n* See Disease Characteristics",
+            "healthyVolunteers": false,
+            "sex": "FEMALE",
+            "minimumAge": "18 Years",
+            "maximumAge": "120 Years",
+            "stdAges": [
+              "ADULT",
+              "OLDER_ADULT"
+            ]
+          },
+          "intervencoes_originais": [
+            {
+              "type": "DRUG",
+              "name": "anastrozole",
+              "description": "Given orally",
+              "armGroupLabels": [
+                "Anastrozole"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "exemestane",
+              "description": "Given orally",
+              "armGroupLabels": [
+                "Exemestane"
+              ]
+            }
+          ],
+          "atualizado_em": "2023-08-25",
+          "texto_sugerido": "No estudo NCT00066573, os resultados registrados para os desfechos primários estão organizados abaixo por grupo e período. Confira população, intervenções, análises e limitações na fonte antes de redigir qualquer conclusão.",
+          "desfechos_originais": [
+            {
+              "title": "Event-free Survival",
+              "description": "Event free survival, the primary endpoint of this study, is defined as the time from randomization to the time of documented locoregional or distant recurrence, new primary breast cancer, or death from any cause.",
+              "timeFrame": "5 years",
+              "unitOfMeasure": "percentage of participants",
+              "paramType": "NUMBER",
+              "dispersionType": "95% Confidence Interval",
+              "groups": [
+                {
+                  "id": "OG000",
+                  "title": "Exemestane",
+                  "description": "Patients receive oral exemestane (25 mg) once daily for 5 years.\n\nexemestane: Given orally"
+                },
+                {
+                  "id": "OG001",
+                  "title": "Anastrozole",
+                  "description": "Patients receive oral anastrozole (1 mg) once daily for 5 years.\n\nanastrozole: Given orally"
+                }
+              ],
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "3789"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "3787"
+                    }
+                  ]
+                }
+              ],
+              "classes": [
+                {
+                  "categories": [
+                    {
+                      "measurements": [
+                        {
+                          "groupId": "OG000",
+                          "value": "88",
+                          "lowerLimit": "87",
+                          "upperLimit": "89"
+                        },
+                        {
+                          "groupId": "OG001",
+                          "value": "89",
+                          "lowerLimit": "88",
+                          "upperLimit": "90"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "analyses": [
+                {
+                  "groupIds": [
+                    "OG000",
+                    "OG001"
+                  ],
+                  "nonInferiorityType": "SUPERIORITY",
+                  "nonInferiorityComment": "To detect a hazard ratio (HR) of 0.80 between exemestane and anastrozole (ie, an improvement in 5-year EFS from 87.5% to 89.9%, with a two-sided 5% level test and 80% power, 6,840 patients and 630 events were needed for final analysis.",
+                  "pValue": "0.85",
+                  "statisticalMethod": "Log Rank",
+                  "paramType": "Hazard Ratio (HR)",
+                  "paramValue": "1.02",
+                  "ciPctValue": "95",
+                  "ciNumSides": "TWO_SIDED",
+                  "ciLowerLimit": "0.87",
+                  "ciUpperLimit": "1.18"
+                }
+              ],
+              "texto_sugerido": "Desfecho primário: Event-free Survival; período: 5 years; medida: NUMBER; unidade: percentage of participants. Exemestane: 88; Anastrozole: 89"
+            }
+          ]
+        },
+        {
+          "fonte": "https://clinicaltrials.gov/study/NCT00248170",
+          "nct": "NCT00248170",
+          "titulo_original": "Comparison Trial of Letrozole to Anastrozole in the Adjuvant Treatment of Postmenopausal Women With Hormone Receptor and Node Positive Breast Cancer",
+          "condicoes_originais": [
+            "Breast Cancer"
+          ],
+          "desenho": {
+            "studyType": "INTERVENTIONAL",
+            "phases": [
+              "PHASE3"
+            ],
+            "designInfo": {
+              "allocation": "RANDOMIZED",
+              "interventionModel": "PARALLEL",
+              "primaryPurpose": "TREATMENT",
+              "maskingInfo": {
+                "masking": "NONE"
+              }
+            },
+            "enrollmentInfo": {
+              "count": 4172,
+              "type": "ACTUAL"
+            }
+          },
+          "elegibilidade": {
+            "eligibilityCriteria": "Inclusion Criteria:\n\n* Recent primary surgery for breast cancer\n* Early stage breast cancer\n* Postmenopausal\n* Hormone receptor positive\n* Positive lymph node involvement\n\nExclusion Criteria:\n\n* Metastatic disease\n* Presence of contralateral breast cancer including DCIS\n* Progression\n\nOther protocol-defined inclusion/exclusion criteria may apply.",
+            "healthyVolunteers": false,
+            "sex": "FEMALE",
+            "minimumAge": "33 Years",
+            "maximumAge": "96 Years",
+            "stdAges": [
+              "ADULT",
+              "OLDER_ADULT"
+            ]
+          },
+          "intervencoes_originais": [
+            {
+              "type": "DRUG",
+              "name": "Letrozole",
+              "description": "2.5 mg tablets",
+              "armGroupLabels": [
+                "Letrozole"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Anastrozole",
+              "description": "1 mg tablets",
+              "armGroupLabels": [
+                "Anastrozole"
+              ]
+            }
+          ],
+          "atualizado_em": "2016-04-19",
+          "texto_sugerido": "No estudo NCT00248170, os resultados registrados para os desfechos primários estão organizados abaixo por grupo e período. Confira população, intervenções, análises e limitações na fonte antes de redigir qualquer conclusão.",
+          "desfechos_originais": [
+            {
+              "title": "Disease Free Survival",
+              "description": "Disease-free survival was defined as the time from the date of randomization to the date of the first documentation of re-occurrence of invasive breast cancer in local, regional or distant sites, new invasive breast cancer in the contra-lateral breast, or death from any cause.",
+              "populationDescription": "Intent-to-treat (ITT) - the ITT contained randomized participants who had no protocol deviations.",
+              "timeFrame": "84 months",
+              "unitOfMeasure": "Months",
+              "paramType": "MEDIAN",
+              "dispersionType": "95% Confidence Interval",
+              "groups": [
+                {
+                  "id": "OG000",
+                  "title": "Letrozole",
+                  "description": "2.5 mg by mouth (p.o.) once daily"
+                },
+                {
+                  "id": "OG001",
+                  "title": "Anastrozole",
+                  "description": "1 mg p.o. once daily"
+                }
+              ],
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "2061"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "2075"
+                    }
+                  ]
+                }
+              ],
+              "classes": [
+                {
+                  "categories": [
+                    {
+                      "measurements": [
+                        {
+                          "groupId": "OG000",
+                          "value": "NA",
+                          "lowerLimit": "84.14",
+                          "upperLimit": "NA",
+                          "comment": "The median was not reached and therefore, could not be calculated."
+                        },
+                        {
+                          "groupId": "OG001",
+                          "value": "NA",
+                          "lowerLimit": "NA",
+                          "upperLimit": "NA",
+                          "comment": "The median was not reached and therefore, could not be calculated."
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "analyses": [
+                {
+                  "groupIds": [
+                    "OG000",
+                    "OG001"
+                  ],
+                  "testedNonInferiority": false,
+                  "nonInferiorityType": "SUPERIORITY_OR_OTHER",
+                  "pValue": "0.3150",
+                  "statisticalMethod": "Log Rank"
+                }
+              ],
+              "texto_sugerido": "Desfecho primário: Disease Free Survival; período: 84 months; medida: MEDIAN; unidade: Months. Letrozole: NA; Anastrozole: NA"
+            }
+          ]
+        },
+        {
+          "fonte": "https://clinicaltrials.gov/study/NCT00295620",
+          "nct": "NCT00295620",
+          "titulo_original": "Secondary Adjuvant Long Term Study With Arimidex",
+          "condicoes_originais": [
+            "Breast Cancer"
+          ],
+          "desenho": {
+            "studyType": "INTERVENTIONAL",
+            "phases": [
+              "PHASE3"
+            ],
+            "designInfo": {
+              "allocation": "RANDOMIZED",
+              "interventionModel": "PARALLEL",
+              "primaryPurpose": "TREATMENT",
+              "maskingInfo": {
+                "masking": "NONE"
+              }
+            },
+            "enrollmentInfo": {
+              "count": 3484,
+              "type": "ACTUAL"
+            }
+          },
+          "elegibilidade": {
+            "eligibilityCriteria": "Inclusion criteria:\n\n1. Postmenopausal patients with histologically confirmed, local radically treated invasive or minimal-invasiv Mammacarcinom with or without previous chemotherapie and/or radiotherapie.\n2. No distant metastasis at randomization\n3. No relapse at randomization\n4. TNM- classification at time of diagnosis: T1-3, N0 and N+, M0\n5. Estrogen- and or progesterone positive before the beginningof primary endocrine therapy\n6. Endocrine therapy for 5 years (maximum deviation ±12 months)\n7. Therapy break (from the preliminary therapie) maximum 12 months.\n8. Informed Consent before the randomisation\n\nExclusion criteria:\n\n1. Premenopausal patients or patients with non definable menopausal statusat time of randomisation\n2. Apparent secondary malignant tumor or status after secondary malignant tumor (Exceptions: simultaniously appearing bilateral breast carcinoma, estrogen- and or progesteronereceptor positive on both sides at the time of diagnosis; in situ carcinomaof the cervix and basal cell carcinoma of the skin)\n3. General contraindication respectively hypersensitivity to Anastrozol.\n4. In-situ carcinoma of any size with or without Mb. Paget of the Mamilla respectively T4 tumor at the time of first diagnosis.\n5. Receptor unknown or negative at time of diagnosis respectively at beginning of primary endocrine therapy\n6. Known liver- and/or kidneyinsufficiency\n7. Performance Index \\>2 according to WHO\n8. Regular intake of hormon supplement as well as Hormone Replacement Therapy (HRT) more than 6 months since primary surgery of the mamma carcinoma\n9. Serious accessory disease, that prevents the adjuvant therapy according to protocol and/or the regular follow-up care.\n10. Lacking compliance of the patient\n11. Legal incompetence and/or other circumstances, that prevent the patient from understanding the nature, meaning and consequences of the clinical trial\n12. Existing psychiatrical diseaseaccording to ICD (especially alcohol addiction) et the time of admission into the study",
+            "healthyVolunteers": false,
+            "sex": "FEMALE",
+            "minimumAge": "18 Years",
+            "maximumAge": "80 Years",
+            "stdAges": [
+              "ADULT",
+              "OLDER_ADULT"
+            ]
+          },
+          "intervencoes_originais": [
+            {
+              "type": "DRUG",
+              "name": "Anastrozole",
+              "description": "1mg tablet daily",
+              "armGroupLabels": [
+                "Arm A: Anastrozol",
+                "Arm B: Anastrozol"
+              ],
+              "otherNames": [
+                "Arimidex"
+              ]
+            }
+          ],
+          "atualizado_em": "2019-10-02",
+          "texto_sugerido": "No estudo NCT00295620, os resultados registrados para os desfechos primários estão organizados abaixo por grupo e período. Confira população, intervenções, análises e limitações na fonte antes de redigir qualquer conclusão.",
+          "desfechos_originais": [
+            {
+              "title": "Disease-free Survival After Prolonged Endocrine Treatment",
+              "description": "To determine whether 5 years of additional Anastrozole was more effective than 2 years of additional Anastrozole after 5 years of adjuvant endocrine therapy in terms of disease-free survival.",
+              "populationDescription": "Per-Protocol (PP) Population, defined as all randomized patients who signed the informed consent who complied with the inclusion and exclusion criteria, who had at least one follow-up examination after randomization and who survived without recurrence for two years.",
+              "timeFrame": "DFS was defined as the time from two years after randomization to the earliest occurrence of loco-regional recurrence, distant recurrence, contralateral new breast cancer, second cancer or death from any cause, assessed up to a maximum of 8.5 years",
+              "unitOfMeasure": "Years",
+              "paramType": "MEDIAN",
+              "dispersionType": "Inter-Quartile Range",
+              "groups": [
+                {
+                  "id": "OG000",
+                  "title": "Arm A: Anastrozol",
+                  "description": "1 mg per day for 2 years"
+                },
+                {
+                  "id": "OG001",
+                  "title": "Arm B: Anastrozol",
+                  "description": "1 mg per day for 5 years"
+                }
+              ],
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "1281"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "1323"
+                    }
+                  ]
+                }
+              ],
+              "classes": [
+                {
+                  "categories": [
+                    {
+                      "measurements": [
+                        {
+                          "groupId": "OG000",
+                          "value": "NA",
+                          "lowerLimit": "7.7",
+                          "upperLimit": "NA",
+                          "comment": "NA - Not applicable, estimates cannot be calculated due to too few events."
+                        },
+                        {
+                          "groupId": "OG001",
+                          "value": "NA",
+                          "lowerLimit": "8.1",
+                          "upperLimit": "NA",
+                          "comment": "NA - Not applicable, estimates cannot be calculated due to too few events."
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "analyses": [
+                {
+                  "groupIds": [
+                    "OG000",
+                    "OG001"
+                  ],
+                  "groupDescription": "Arm A: Anastrozole for 2 yerars Arm B: Anastrozole for 5 years Null hypothesis: there is no difference between the two treatment arms in the probability of a DFS event",
+                  "nonInferiorityType": "SUPERIORITY",
+                  "pValue": "0.425",
+                  "statisticalMethod": "Log Rank",
+                  "paramType": "Hazard Ratio (HR)",
+                  "paramValue": "0.93",
+                  "ciPctValue": "95",
+                  "ciNumSides": "TWO_SIDED",
+                  "ciLowerLimit": "0.79",
+                  "ciUpperLimit": "1.11"
+                }
+              ],
+              "texto_sugerido": "Desfecho primário: Disease-free Survival After Prolonged Endocrine Treatment; período: DFS was defined as the time from two years after randomization to the earliest occurrence of loco-regional recurrence, distant recurrence, contralateral new breast cancer, second cancer or death from any cause, assessed up to a maximum of 8.5 years; medida: MEDIAN; unidade: Years. Arm A: Anastrozol: NA; Arm B: Anastrozol: NA"
+            }
+          ]
+        }
+      ]
+    },
+    "andexanet": {
+      "nome": "Andexanet",
+      "consultado_em": "2026-12-03T21:48:00.682142+00:00",
+      "sugestoes": []
+    },
+    "anfibatide": {
+      "nome": "Anfibatide",
+      "consultado_em": "2026-12-03T21:48:00.905111+00:00",
+      "sugestoes": []
+    },
+    "ang1005": {
+      "nome": "Ang1005",
+      "consultado_em": "2026-12-03T21:48:01.144959+00:00",
+      "sugestoes": []
+    },
+    "angiotensin-ii": {
+      "nome": "Angiotensin Ii",
+      "consultado_em": "2026-12-03T21:48:01.393723+00:00",
+      "sugestoes": []
+    },
+    "aniracetam": {
+      "nome": "Aniracetam",
+      "consultado_em": "2026-12-03T21:48:01.515594+00:00",
+      "sugestoes": []
+    },
+    "antithrombin": {
+      "nome": "Antithrombin",
+      "consultado_em": "2026-12-03T21:48:01.862270+00:00",
+      "sugestoes": []
+    },
+    "anx-042": {
+      "nome": "Anx-042",
+      "consultado_em": "2026-12-03T21:48:02.443207+00:00",
+      "sugestoes": []
     }
   }
 }

@@ -1,0 +1,39 @@
+{
+  "consultado_em": "2026-12-03T21:47:58.736924+00:00",
+  "estudos": [
+    {
+      "nct": "NCT00543569",
+      "titulo": "A Study to Assess the Safety and Efficacy of Alefacept in Kidney Transplant Recipients",
+      "atualizado_em": "2015-12-11",
+      "linhas": [
+        "Condições registradas: Kidney Transplantation",
+        "Participantes inscritos: 323. Sexo: ALL; idade mínima: 18 Years; idade máxima: não informada.",
+        "Desfecho primário: Percentage of Participants With Biopsy-confirmed Acute Rejection (BCAR) at Month 6 Assessed by Local Review. Período: 6 months. Medida: NUMBER; unidade: percentage of participants.",
+        "Descrição do desfecho: Rejection episodes were confirmed by biopsy by the clinical site pathologist. Biopsies were graded according to the 2005 Banff criteria. All biopsies (T-cell and/or antibody mediated) of grade 1 or higher were considered a BCAR.\n\nThe Kaplan-Meier estimates at Day 182 was used for the analyses at 6 months. Lost to follow-up or patients with missing outcomes were censored at their last follow up visit.",
+        "População analisada: Full analysis set",
+        "Grupo Tacrolimus/MMF/Basiliximab: Participants received tacrolimus at a starting dose of 0.20 mg/kg/day, mycophenolate mofetil (MMF) 750 or 1000 mg twice daily (BID), basiliximab administered as a 20 mg bolus injection 2 hours prior to transplantation on Day 0 and a 20 mg bolus injection on Day 3 and tapered corticosteroids for 6 months.",
+        "Grupo Alefacept QW/Tacrolimus/MMF: Participants received alefacept administered as a 7.5 mg intravenous (IV) bolus on Days 0 and 3; 15 mg subcutaneously on Day 7 then weekly (QW) for 12 weeks, then 15 mg subcutaneously monthly until the end of month 6, in addition to tacrolimus at a starting dose of 0.10 mg/kg/day, MMF 750 or 1000 mg BID and tapered corticosteroids for 6 months.",
+        "Grupo Alefacept QW/Tacrolimus: Participants received alefacept administered as a 7.5 mg IV bolus on Days 0 and 3; 15 mg subcutaneously on Day 7 then weekly for 12 weeks, then 15 mg subcutaneously monthly until the end of month 6, in addition to tacrolimus at a starting dose of 0.20 mg/kg/day, and tapered corticosteroids for 6 months.",
+        "Grupo Alefacept QOW/Tacrolimus/MMF: Participants received alefacept administered as a 7.5 mg IV bolus on Days 0 and 3; 30 mg subcutaneously on Day 7 then weekly for 12 weeks, then 15 mg subcutaneously monthly until the end of month 6, in addition to tacrolimus at a starting dose of 0.10 mg/kg/day, MMF 750 or 1000 mg BID, and tapered corticosteroids for 6 months.",
+        "Desfecho primário: Percentage of Participants With Biopsy-confirmed Acute Rejection (BCAR) at Month 6 Assessed by Local Review; período: 6 months; medida: NUMBER; unidade: percentage of participants. Tacrolimus/MMF/Basiliximab: 12.7; Alefacept QW/Tacrolimus/MMF: 26.3; Alefacept QW/Tacrolimus: 18.8; Alefacept QOW/Tacrolimus/MMF: 16.7",
+        "Denominadores registrados (grupo, Participants): Tacrolimus/MMF/Basiliximab: 79; Alefacept QW/Tacrolimus/MMF: 77; Alefacept QW/Tacrolimus: 75; Alefacept QOW/Tacrolimus/MMF: 78"
+      ]
+    },
+    {
+      "nct": "NCT00617604",
+      "titulo": "A Study to Assess the Efficacy and Safety of Alefacept in Kidney Transplant Recipients",
+      "atualizado_em": "2016-02-04",
+      "linhas": [
+        "Condições registradas: De Novo Kidney Transplantation",
+        "Participantes inscritos: 218. Sexo: ALL; idade mínima: 18 Years; idade máxima: 64 Years.",
+        "Desfecho primário: Percentage of Participants With Biopsy-confirmed Acute T-cell Mediated Rejection at Month 6 Assessed by Local Review. Período: 6 months. Medida: NUMBER; unidade: percentage of participants.",
+        "Descrição do desfecho: Biopsies were graded by the clinical site pathologist.according to the Banff 97/05 updated histological classification:\n\n* Grade IA: significant interstitial infiltration (\\>25% parenchyma affected) and foci of moderate tubulitis;\n* Grade IB: significant interstitial infiltration (\\>25% parenchyma affected) and foci of severe tubulitis;\n* Grade IIA: mild to moderate intimal arteritis;\n* Grade IIB: severe intimal arteritis comprising \\>25% of the luminal area;\n* Grade III: \"transmural\" arteritis and/or arterial fibrinoid change and necrosis of medial smooth muscle cells with accompanying lymphocyte inflammation.\n\nA biopsy confirmed acute rejection was an event of suspected acute rejection confirmed by a graft biopsy result of Banff grade ≥ 1.\n\nThe Kaplan-Meier estimate of biopsy-confirmed acute T-cell mediated rejection within the first 6 months following transplantation is reported. Participants lost to follow-up or with missing outcomes were censored at their last follow up visit.",
+        "População analisada: Full analysis set (all randomized and transplanted participants who received at least 1 dose of study drug)",
+        "Grupo Placebo: Participants received placebo administered intra-operatively as an intravenous (IV) bolus on Day 0, another IV bolus on Day 3 and weekly subcutaneous injections thereafter for 12 weeks. Participants also received tacrolimus, mycophenolate mofetil (MMF) and steroid treatment.",
+        "Grupo Alefacept: Participants received 7.5 mg alefacept administered intra-operatively as an IV bolus on Day 0, another 7.5 mg IV bolus on Day 3, and weekly subcutaneous injections of 15 mg alefacept thereafter for 12 weeks. Participants also received tacrolimus, MMF and steroid treatment.",
+        "Desfecho primário: Percentage of Participants With Biopsy-confirmed Acute T-cell Mediated Rejection at Month 6 Assessed by Local Review; período: 6 months; medida: NUMBER; unidade: percentage of participants. Placebo: 6.7; Alefacept: 10.6",
+        "Denominadores registrados (grupo, Participants): Placebo: 107; Alefacept: 105"
+      ]
+    }
+  ]
+}

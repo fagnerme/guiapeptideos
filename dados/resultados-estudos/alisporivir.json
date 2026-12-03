@@ -1,0 +1,62 @@
+{
+  "consultado_em": "2026-12-03T21:47:59.147297+00:00",
+  "estudos": [
+    {
+      "nct": "NCT01318694",
+      "titulo": "Efficacy and Safety of Alisporivir Triple Therapy in Chronic Hepatitis C Genotype 1 Treatment-naïve Participants",
+      "atualizado_em": "2016-09-30",
+      "linhas": [
+        "Condições registradas: Hepatitis C",
+        "Participantes inscritos: 1081. Sexo: ALL; idade mínima: 18 Years; idade máxima: 70 Years.",
+        "Desfecho primário: Percentage of Participants Who Achieved Sustained Virologic Response (SVR) 12 Weeks After the End of Treatment (SVR12). Período: 12 weeks after the end of treatment. Medida: NUMBER; unidade: percentage of participants.",
+        "Descrição do desfecho: SVR12 was defined as hepatitis C virus (HCV) RNA laboratory value below the level of quantification (\\< LOQ; i.e., 25 IU/ml) 12 weeks after the end of treatment.",
+        "População analisada: Full Analysis Set",
+        "Grupo Treatment Arm A: Alisporivir (ALV) 600 mg BID with PEG and RBV for 1 week, followed by an additional 23 or 47 weeks according to RGT",
+        "Grupo Treatment Arm B: Alisporivir (ALV) 400 mg BID with PEG and RBV for 24 or 48 weeks according to RGT",
+        "Grupo Treatment Arm C: Alisporivir (ALV) 600 mg BID with PEG and RBV for 1 week, followed by 600 mg QD for 47 weeks",
+        "Grupo Treatment Arm D: ALV Placebo with PEG and RBV for 48 weeks",
+        "Desfecho primário: Percentage of Participants Who Achieved Sustained Virologic Response (SVR) 12 Weeks After the End of Treatment (SVR12); período: 12 weeks after the end of treatment; medida: NUMBER; unidade: percentage of participants. Treatment Arm A: 68.6; Treatment Arm B: 68.9; Treatment Arm C: 69.4; Treatment Arm D: 52.5",
+        "Denominadores registrados (grupo, Participants): Treatment Arm A: 274; Treatment Arm B: 270; Treatment Arm C: 265; Treatment Arm D: 268"
+      ]
+    },
+    {
+      "nct": "NCT01183169",
+      "titulo": "Efficacy and Safety of Adding Alisporivir (DEB025) to Peginterferon (IFN) Alfa-2a (Peg-IFN Alfa-2a) and Ribavirin in Chronic HCV Genotype 1 Patients Who Relapsed or Did Not Respond to Previous Treatment",
+      "atualizado_em": "2016-08-25",
+      "linhas": [
+        "Condições registradas: Hepatitis C",
+        "Participantes inscritos: 459. Sexo: ALL; idade mínima: 18 Years; idade máxima: 70 Years.",
+        "Desfecho primário: Percentage of Participants With Complete Early Viral Response Below the Limit of Quantification (cEVR-LOQ). Período: after 12 weeks of treatment. Medida: NUMBER; unidade: percentage of participants.",
+        "Descrição do desfecho: cEVR-LOQ was defined as serum HCV RNA below the limit of quantification (\\< LOQ; i.e., 25 IU/mL) after 12 weeks of treatment. Post-switch groups were assessed 12 weeks after the switch.",
+        "População analisada: Full Analysis Set (FAS) For Efficacy, defined as all randomized participants who were randomized after the 2nd protocol amendment",
+        "Grupo Treatment A: ALV 600 mg QD with PEG and RBV for up to 48 weeks.",
+        "Grupo Treatment B: ALV 800 mg QD with PEG and RBV for up to 48 weeks.",
+        "Grupo Treatment C: ALV placebo with PEG and RBV for up to 48 weeks; participants not achieving cEVR could switch to active ALV.",
+        "Grupo Treatment D: ALV 400 mg BID with PEG and RBV for up to 48 weeks.",
+        "Grupo Treatment C1A: ALV 600 mg QD with PEG and RBV in participants not achieving cEVR in Treatment C subset C1.",
+        "Grupo Treatment C2A: ALV 400 mg BID with PEG and RBV in participants not achieving cEVR in Treatment C subset C2.",
+        "Desfecho primário: Percentage of Participants With Complete Early Viral Response Below the Limit of Quantification (cEVR-LOQ); período: after 12 weeks of treatment; medida: NUMBER; unidade: percentage of participants. Treatment A: 48.2; Treatment B: 61.1; Treatment C: 35.5; Treatment D: 74.3; Treatment C1A: 45.5; Treatment C2A: 80.0",
+        "Denominadores registrados (grupo, Participants): Treatment A: 110; Treatment B: 108; Treatment C: 110; Treatment D: 109; Treatment C1A: 33; Treatment C2A: 30"
+      ]
+    },
+    {
+      "nct": "NCT01215643",
+      "titulo": "Efficacy and Safety of Alisporivir Alone or Combined With RBV or PEG in Chronic Hepatitis C Genotype 2 and 3 Treatment-naïve Participants",
+      "atualizado_em": "2016-08-30",
+      "linhas": [
+        "Condições registradas: Hepatitis C; Chronic Pain",
+        "Participantes inscritos: 340. Sexo: ALL; idade mínima: 18 Years; idade máxima: 70 Years.",
+        "Desfecho primário: Percentage of Participants With Rapid Viral Response (RVR) After 4 Weeks of Treatment < the Limit of Quantification (RVR4LOQ). Período: after 4 weeks of treatment. Medida: NUMBER; unidade: percentage of participants.",
+        "Descrição do desfecho: RVR4LOQ was defined as RVR \\[serum hepatitis C virus (HCV) ribonucleic acid (RNA) \\< the limit of quantification (LOQ), i.e., \\< 25 IU/mL\\], after 4 weeks of treatment.",
+        "População analisada: Full Analysis Set (FAS), defined as all participants to whom study treatment was correctly assigned.",
+        "Grupo ALV 1000 mg: ALV 600 mg BID for 1 week, followed by ALV 1000 mg QD during Weeks 2 to 24.",
+        "Grupo ALV 600 mg+RBV: ALV 600 mg BID with RBV for 1 week, followed by ALV 600 mg QD with RBV during Weeks 2 to 24.",
+        "Grupo ALV 800 mg+RBV: ALV 600 mg BID with RBV for 1 week, followed by ALV 800 mg QD with RBV during Weeks 2 to 24.",
+        "Grupo ALV 600 mg+PEG: ALV 600 mg BID with PEG for 1 week, followed by ALV 600 mg QD with PEG during Weeks 2 to 24.",
+        "Grupo PEG+RBV: PEG and RBV during Weeks 1 to 24.",
+        "Desfecho primário: Percentage of Participants With Rapid Viral Response (RVR) After 4 Weeks of Treatment < the Limit of Quantification (RVR4LOQ); período: after 4 weeks of treatment; medida: NUMBER; unidade: percentage of participants. ALV 1000 mg: 28.4; ALV 600 mg+RBV: 36.9; ALV 800 mg+RBV: 41.9; ALV 600 mg+PEG: 84.6; PEG+RBV: 72.5",
+        "Denominadores registrados (grupo, Participants): ALV 1000 mg: 81; ALV 600 mg+RBV: 84; ALV 800 mg+RBV: 93; ALV 600 mg+PEG: 39; PEG+RBV: 40"
+      ]
+    }
+  ]
+}
