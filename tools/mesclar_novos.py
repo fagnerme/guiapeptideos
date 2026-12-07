@@ -9,21 +9,13 @@ CATS = {"Hormônio", "Metabolismo", "Vitamina", "Suplemento e metabólito", "Lon
         "Imunomodulador", "Antimicrobiano", "Neuroproteção", "Gastrointestinal", "Mineral", "Cardiovascular",
         "Mitocondrial", "Nootrópico", "NAD e precursores", "Experimental", "Opioide", "Cosmético", "Antioxidante",
         "Mimético de exercício", "Muscular", "Sexual", "Antitumoral"}
-FASES = {"Aprovado", "Fase 1", "Fase 2", "Fase 3", "Em investigação", "Pré-clínico (animais)", "In vitro", "Descontinuado"}
+FASES = {"Aprovado", "Fase 1", "Fase 2", "Fase 3", "Pré-clínico (animais)", "In vitro", "Descontinuado"}
 
 
 def slug(n):
     s = unicodedata.normalize("NFD", n)
     s = "".join(c for c in s if unicodedata.category(c) != "Mn").lower()
     return re.sub(r"[^a-z0-9]+", "-", s).strip("-")
-
-
-def identidade(n):
-    return slug(n).replace("-", "")
-
-
-def nomes_item(it):
-    return [it["nome"], *(it.get("sinonimos") or []), it.get("termo_en") or ""]
 
 
 def js(x):
@@ -58,39 +50,27 @@ def main():
             vistos.add(s)
             itens.append((s, it))
     data = ler("data.js")
-    existentes = {identidade(m) for m in re.findall(r'P\("([^"]+)"', data)}
-    existentes |= {identidade(m) for m in re.findall(r'nome:\s*"([^"]+)"', data)}
-    for bloco in re.findall(r"Object\.assign\(SINONIMOS_AUTO,\s*(\{[^\n]*\})\);", ler("data-extra.js")):
-        existentes.update(identidade(nome) for aliases in json.loads(bloco).values() for nome in aliases)
-    core = ler("core.js")
-    termos = re.search(r"const TERMO_EN = \{(.*?)\n\};", core, re.S)
-    if termos:
-        existentes.update(identidade(valor) for _, valor in re.findall(r'"([^"]+)":\s*"([^"]+)"', termos.group(1)))
-    for bloco in re.findall(r"Object\.assign\(TERMO_EN,\s*(\{[^\n]*\})\);", core):
-        existentes.update(identidade(valor) for valor in json.loads(bloco).values())
+    existentes = {slug(m) for m in re.findall(r'P\("([^"]+)"', data)}
+    existentes |= {slug(m) for m in re.findall(r'nome:\s*"([^"]+)"', data)}
     mecs = ler("data-mecanismos.js")
     alvos = ler("data-alvos.js")
     ids_fam = set(re.findall(r'id:\s*"([^"]+)"', mecs))
     chaves_alvo = set(re.findall(r'^\s*([a-z0-9_]+):\s*\{\s*nome', alvos, re.M))
     novos = []
     for s, it in itens:
-        chaves = {identidade(n) for n in nomes_item(it) if n}
-        if chaves & existentes:
-            print("pulado (nome ou sinonimo ja existe):", it["nome"])
+        if s in existentes:
+            print("pulado (ja existe):", it["nome"])
             continue
         if it.get("categoria") not in CATS:
             print("categoria invalida", it["nome"], it.get("categoria")); continue
         if it.get("fase") not in FASES:
             print("fase invalida", it["nome"], it.get("fase")); continue
-        if it.get("familia") not in ids_fam and not (it.get("auto") in {"ctgov", "chembl_lab", "chembl_animais"} and it.get("familia") is None):
+        if it.get("familia") not in ids_fam:
             print("familia invalida", it["nome"], it.get("familia")); continue
-        if it.get("tipo") and it["tipo"] not in {"desconhecido"}:
-            print("tipo invalido", it["nome"], it["tipo"]); continue
         novos.append((s, it))
-        existentes.update(chaves)
     if not novos:
         print("nada a mesclar"); return
-    ps, extra, det, vias, farm, tl, ten, alv, sinonimos, tipos = [], [], [], [], [], [], [], [], {}, {}
+    ps, extra, det, vias, farm, tl, ten, alv = [], [], [], [], [], [], [], []
     for s, it in novos:
         ps.append("P(%s, %s, %s, %s, %s, %s, %s, %s);" % tuple(js(it[k]) for k in (
             "nome", "categoria", "fase", "status", "mecanismo", "evidencia", "riscos", "fontes")))
@@ -106,15 +86,11 @@ def main():
             tl.append("  %s: %s," % (js(it["nome"]), js(it["timeline"])))
         if it.get("termo_en"):
             ten.append("%s: %s" % (js(it["nome"]), js(it["termo_en"])))
-        if it.get("sinonimos"):
-            sinonimos[s] = it["sinonimos"]
-        if it.get("tipo"):
-            tipos[it["nome"]] = it["tipo"]
         for a in it.get("alvos", []):
             if a in chaves_alvo:
                 alv.append('if (ALVOS[%s]) ALVOS[%s].peps.push(%s);' % (js(a), js(a), js(s)))
         # familia
-        m = re.search(r'id:\s*"%s".*?peptideos:\s*\[' % re.escape(it["familia"]), mecs, re.S) if it.get("familia") else None
+        m = re.search(r'id:\s*"%s".*?peptideos:\s*\[' % re.escape(it["familia"]), mecs, re.S)
         if m:
             i, instr = m.end(), False
             while True:
@@ -141,26 +117,15 @@ def main():
     xt = ler("data-extra.js")
     bloco_extra = "\nObject.assign(EXTRA, {\n" + "\n".join(extra) + "\n});\n"
     # o laço que aplica EXTRA às fichas deve rodar depois de todos os blocos
-    xt = xt.replace(ant, bloco_extra + ant, 1) if ant in xt else xt + bloco_extra
-    if sinonimos:
-        xt += "\nObject.assign(SINONIMOS_AUTO, " + js(sinonimos) + ");\n"
-    gravar("data-extra.js", xt)
+    gravar("data-extra.js", xt.replace(ant, bloco_extra + ant, 1) if ant in xt else xt + bloco_extra)
     gravar("data-detalhes.js", ler("data-detalhes.js") + "\nObject.assign(DETALHES, {\n" + "\n".join(det) + "\n});\n")
-    if vias:
-        gravar("data-vias.js", ler("data-vias.js") + "\nObject.assign(VIAS, {\n" + "\n".join(vias) + "\n});\n")
-    if farm:
-        gravar("data-farmaco.js", ler("data-farmaco.js") + "\nObject.assign(FARMACO, {\n" + "\n".join(farm) + "\n});\n")
-    if tl:
-        gravar("data-timeline.js", ler("data-timeline.js") + "\nObject.assign(TIMELINE, {\n" + "\n".join(tl) + "\n});\n")
-    if alv:
-        gravar("data-alvos.js", alvos + "\n" + "\n".join(alv) + "\n")
+    gravar("data-vias.js", ler("data-vias.js") + "\nObject.assign(VIAS, {\n" + "\n".join(vias) + "\n});\n")
+    gravar("data-farmaco.js", ler("data-farmaco.js") + "\nObject.assign(FARMACO, {\n" + "\n".join(farm) + "\n});\n")
+    gravar("data-timeline.js", ler("data-timeline.js") + "\nObject.assign(TIMELINE, {\n" + "\n".join(tl) + "\n});\n")
+    gravar("data-alvos.js", alvos + "\n" + "\n".join(alv) + "\n")
     gravar("core.js", ler("core.js") + "\nObject.assign(TERMO_EN, {" + ", ".join(ten) + "});\n")
-    if tipos:
-        gravar("core.js", ler("core.js") + "\nObject.assign(TIPO_POR_NOME, " + js(tipos) + ");\n")
     feitos |= {s for s, _ in novos}
-    for var, ok in (("AUTO_DADOS", lambda a: a is True), ("DSLD_DADOS", lambda a: a == "dsld"),
-                    ("CTG_DADOS", lambda a: a == "ctgov"), ("CHLAB_DADOS", lambda a: a == "chembl_lab"),
-                    ("CHANIM_DADOS", lambda a: a == "chembl_animais")):
+    for var, ok in (("AUTO_DADOS", lambda a: a is True), ("DSLD_DADOS", lambda a: a == "dsld")):
         autos = [s for s, it in novos if ok(it.get("auto"))]
         if autos:
             gravar("data-extra.js", ler("data-extra.js") + "\nvar %s = (typeof %s !== \"undefined\" ? %s : []).concat(" % (var, var, var) + js(autos) + ");\n")

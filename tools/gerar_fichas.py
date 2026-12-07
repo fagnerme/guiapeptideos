@@ -528,7 +528,6 @@ def gerar(site):
                 blocos.append(html_riscos_auto(atualizado, termo_busca))
         corpo = "".join(blocos)
         fontes = "".join(f'<li><a href="{e(x)}">{e(x)}</a></li>' if x.startswith(("https://doi.org/", "https://clinicaltrials.gov/study/"))
-                         or re.fullmatch(r"https://www\.ebi\.ac\.uk/chembl/(?:assay|compound)_report_card/CHEMBL\d+/?", x)
                          else f"<li>{e(x)}</li>" for x in p.get("fontes", []) or [])
         formas = html_formas_relacionadas(p, slugs_estaticos, itens_por_slug)
         ant = ordenados[i - 1] if i else None

@@ -58,20 +58,6 @@ class Integracoes(unittest.TestCase):
     def tearDown(self):
         self.ctx.close()
 
-    def test_sinonimo_importado_encontra_a_ficha_no_catalogo_e_na_busca_global(self):
-        extra = (RAIZ / "dados" / "data-extra.js").read_text(encoding="utf-8")
-        extra += '\nObject.assign(SINONIMOS_AUTO, {"cbl-514": ["TESTE-ALIAS-987"]});\n'
-        self.ctx.route("**/dados/data-extra.js", lambda rota: rota.fulfill(
-            status=200, content_type="application/javascript; charset=utf-8", body=extra
-        ))
-        self.pg.goto(self.base + "index.html")
-        self.pg.locator("#busca").fill("TESTE ALIAS 987")
-        sugestao = self.pg.locator("#sug-catalogo a").filter(has_text="CBL-514")
-        self.assertGreaterEqual(sugestao.count(), 1)
-        self.pg.goto(self.base + "buscar.html?q=TESTE-ALIAS-987")
-        resultados = self.pg.locator("#resultados")
-        self.assertGreaterEqual(resultados.get_by_role("link", name="CBL-514", exact=True).count(), 1)
-
     def test_ipamorelina_e_cjc_tem_fichas_separadas_e_endereco_antigo_seguro(self):
         casos = (
             ("ipamorelina", "Ipamorelina", "receptor de grelina", "fichas/cjc-1295-com-dac.html"),
@@ -124,6 +110,26 @@ class Integracoes(unittest.TestCase):
         self.assertTrue(sinais)
         self.assertFalse(any(url.endswith("/dados/revisao-pendente.js") for url in requests))
         self.assertIn("Novidades nas fontes", self.pg.locator(".pagina-pep").inner_text())
+
+    def test_cbl_514_tem_ficha_localizada_e_evidencia_contextualizada(self):
+        sem_js = self.navegador.new_context(java_script_enabled=False)
+        try:
+            estatica = sem_js.new_page()
+            for pagina in (estatica, self.pg):
+                resposta = pagina.goto(self.base + "fichas/cbl-514.html")
+                self.assertEqual(200, resposta.status)
+                conteudo = pagina.locator(".pagina-pep")
+                texto = conteudo.text_content()
+                self.assertIn("23 de 30", texto)
+                self.assertIn("7 de 37", texto)
+                self.assertIn("parte dos participantes", texto)
+                self.assertIn("não é um peptídeo", texto)
+                self.assertGreaterEqual(conteudo.locator('a[href="https://doi.org/10.1093/asj/sjag092"]').count(), 1)
+            self.assertEqual("farmaco", self.pg.evaluate("() => chaveTipo(porSlug('cbl-514'))"))
+            self.pg.goto(self.base + "buscar.html?q=CBL-514")
+            self.assertGreaterEqual(self.pg.get_by_role("link", name="CBL-514", exact=True).count(), 1)
+        finally:
+            sem_js.close()
 
     def test_fichas_de_ghrp_e_igf_relacionadas_em_ambos_os_sentidos(self):
         grupos = (
