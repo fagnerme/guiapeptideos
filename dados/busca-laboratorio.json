@@ -1,0 +1,47 @@
+{
+  "offsets": {
+    "metabolismo e obesidade": 30,
+    "hormônios e reprodução": 30,
+    "longevidade e mitocôndrias": 30,
+    "músculos e recuperação": 30,
+    "pele e reparo": 30,
+    "sistema nervoso e dor": 30,
+    "imunidade e infecções": 30,
+    "gastrointestinal": 30,
+    "coração e circulação": 30,
+    "câncer": 30
+  },
+  "ensaios": [
+    {
+      "ensaio": "CHEMBL619982",
+      "tema": "câncer",
+      "offset": 0
+    },
+    {
+      "ensaio": "CHEMBL620031",
+      "tema": "câncer",
+      "offset": 0
+    },
+    {
+      "ensaio": "CHEMBL620032",
+      "tema": "câncer",
+      "offset": 0
+    },
+    {
+      "ensaio": "CHEMBL615183",
+      "tema": "câncer",
+      "offset": 5
+    },
+    {
+      "ensaio": "CHEMBL885343",
+      "tema": "câncer",
+      "offset": 5
+    },
+    {
+      "ensaio": "CHEMBL615188",
+      "tema": "câncer",
+      "offset": 5
+    }
+  ],
+  "fila": []
+}

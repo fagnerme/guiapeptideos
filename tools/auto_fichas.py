@@ -75,7 +75,7 @@ def ficha(x, mol, moas, inds, bio=False):
     if caixa:
         riscos = "O ChEMBL registra alerta de caixa preta (boxed warning) para este composto; leia a bula. " + riscos
     return {
-        "nome": nome, "termo_en": x["nome"].lower(), "categoria": cat_de(moa_txt, ind_txt, fase_n), "fase": fase,
+        "nome": nome, "termo_en": x["nome"].lower(), "sinonimos": x.get("sinonimos", []), "categoria": cat_de(moa_txt, ind_txt, fase_n), "fase": fase,
         "status": status, "mecanismo": mec, "evidencia": ev, "riscos": riscos,
         "fontes": ["ChEMBL %s (https://www.ebi.ac.uk/chembl/compound_report_card/%s/)" % (x["chembl"], x["chembl"]), "ClinicalTrials.gov", "openFDA / EMA"],
         "oque": ("Proteína terapêutica (biológico, molécula grande) catalogada no ChEMBL%s." if bio else "Peptídeo ou composto peptídico catalogado no ChEMBL%s.") % ((", indicada em: %s" % ind_txt) if ind_txt else ""),

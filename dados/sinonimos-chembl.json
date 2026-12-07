@@ -1,0 +1,905 @@
+{
+  "itens": {
+    "semaglutida": {
+      "situacao": "encontrado",
+      "chembl": "CHEMBL2108724",
+      "sinonimos": [
+        "NN-9535",
+        "NN9535",
+        "NNC 0113-0217",
+        "NNC-0113-0217",
+        "Semaglutida",
+        "Semaglutide"
+      ],
+      "tentadoEm": "2026-12-07T18:21:29.570494+00:00"
+    },
+    "cbl-514": {
+      "situacao": "sem_resultado",
+      "tentadoEm": "2026-12-07T18:21:30.832062+00:00"
+    },
+    "tirzepatida": {
+      "situacao": "encontrado",
+      "chembl": "CHEMBL4297839",
+      "sinonimos": [
+        "BG-121",
+        "LY-3298176",
+        "LY3298176",
+        "Tirzepatida",
+        "Tirzepatide"
+      ],
+      "tentadoEm": "2026-12-07T18:17:49.571133+00:00"
+    },
+    "ocitocina": {
+      "situacao": "encontrado",
+      "chembl": "CHEMBL395429",
+      "sinonimos": [
+        "Oxitocina",
+        "Oxytocin",
+        "TNX-1900",
+        "TNX1900",
+        "TTA-121"
+      ],
+      "tentadoEm": "2026-12-07T18:17:51.156619+00:00"
+    },
+    "bpc-157": {
+      "situacao": "encontrado",
+      "chembl": "CHEMBL4297358",
+      "sinonimos": [
+        "PL-10",
+        "PL-14736",
+        "PLD-116"
+      ],
+      "tentadoEm": "2026-12-07T18:17:53.192293+00:00"
+    },
+    "tb-500-timosina-beta-4": {
+      "situacao": "sem_resultado",
+      "tentadoEm": "2026-12-07T18:17:55.965094+00:00"
+    },
+    "hormonio-do-crescimento-somatropina": {
+      "situacao": "encontrado",
+      "chembl": "CHEMBL1201621",
+      "sinonimos": [
+        "CB-311",
+        "DA-3002",
+        "LY-137998",
+        "LY137998",
+        "Somatropin",
+        "Somatropina"
+      ],
+      "tentadoEm": "2026-12-07T18:17:57.332456+00:00"
+    },
+    "ipamorelina": {
+      "situacao": "encontrado",
+      "chembl": "CHEMBL58547",
+      "sinonimos": [
+        "Ipamorelin",
+        "Ipamorelina",
+        "NNC 26-0161",
+        "NNC-26-0161",
+        "NNC-260161"
+      ],
+      "tentadoEm": "2026-12-07T18:17:58.767380+00:00"
+    },
+    "liraglutida": {
+      "situacao": "encontrado",
+      "chembl": "CHEMBL4084119",
+      "sinonimos": [
+        "Liraglutida",
+        "Liraglutide",
+        "NN-2211",
+        "NN-9924",
+        "NN2211",
+        "NN9924",
+        "NNC 90-1170",
+        "NNC-90-1170"
+      ],
+      "tentadoEm": "2026-12-07T18:18:01.786832+00:00"
+    },
+    "insulina": {
+      "situacao": "encontrado",
+      "chembl": "CHEMBL1201631",
+      "sinonimos": [
+        "Insulin human",
+        "Insulin human (biosynthesis)",
+        "Insulin human (synthesis)",
+        "Insulina humana"
+      ],
+      "tentadoEm": "2026-12-07T18:18:08.081775+00:00"
+    },
+    "teriparatida": {
+      "situacao": "encontrado",
+      "chembl": "CHEMBL525610",
+      "sinonimos": [
+        "LY 333334",
+        "LY-333334",
+        "LY333334",
+        "Teriparatida",
+        "Teriparatide",
+        "ZT-034"
+      ],
+      "tentadoEm": "2026-12-07T18:18:13.505332+00:00"
+    },
+    "ghk-cu": {
+      "situacao": "sem_resultado",
+      "tentadoEm": "2026-12-07T18:18:15.861290+00:00"
+    },
+    "melanotan-ii": {
+      "situacao": "encontrado",
+      "chembl": "CHEMBL441738",
+      "sinonimos": [
+        "Afamelanotida",
+        "Afamelanotide",
+        "CUV-1647",
+        "CUV1647"
+      ],
+      "tentadoEm": "2026-12-07T18:18:17.696069+00:00"
+    },
+    "tesamorelina": {
+      "situacao": "encontrado",
+      "chembl": "CHEMBL1237026",
+      "sinonimos": [
+        "TH-9507",
+        "TH9507",
+        "Tesamorelin",
+        "Tesamorelina"
+      ],
+      "tentadoEm": "2026-12-07T18:18:19.342668+00:00"
+    },
+    "vrx-0075": {
+      "situacao": "sem_resultado",
+      "tentadoEm": "2026-12-07T18:18:20.800390+00:00"
+    },
+    "ly4086940": {
+      "situacao": "sem_resultado",
+      "tentadoEm": "2026-12-07T18:18:22.001522+00:00"
+    },
+    "azd9550": {
+      "situacao": "sem_resultado",
+      "tentadoEm": "2026-12-07T18:18:23.206961+00:00"
+    },
+    "pf-08653945": {
+      "situacao": "sem_resultado",
+      "tentadoEm": "2026-12-07T18:18:24.445374+00:00"
+    },
+    "retatrutida": {
+      "situacao": "encontrado",
+      "chembl": "CHEMBL5095485",
+      "sinonimos": [
+        "LY-3437943",
+        "LY3437943",
+        "Retatrutide"
+      ],
+      "tentadoEm": "2026-12-07T18:18:25.722771+00:00"
+    },
+    "cagrilintida": {
+      "situacao": "encontrado",
+      "chembl": "CHEMBL4802169",
+      "sinonimos": [
+        "Cagrilintide",
+        "NNC0174-0833"
+      ],
+      "tentadoEm": "2026-12-07T18:18:27.034806+00:00"
+    },
+    "survodutida": {
+      "situacao": "encontrado",
+      "chembl": "CHEMBL5314776",
+      "sinonimos": [
+        "BI 456906",
+        "BI-456906",
+        "BI456906",
+        "Survodutida",
+        "Survodutide"
+      ],
+      "tentadoEm": "2026-12-07T18:18:28.462711+00:00"
+    },
+    "mazdutida": {
+      "situacao": "encontrado",
+      "chembl": "CHEMBL5095358",
+      "sinonimos": [
+        "LY-3305677",
+        "LY3305677",
+        "Mazdutida",
+        "Mazdutide"
+      ],
+      "tentadoEm": "2026-12-07T18:18:29.898349+00:00"
+    },
+    "pramlintida": {
+      "situacao": "encontrado",
+      "chembl": "CHEMBL2103758",
+      "sinonimos": [
+        "AC-0137",
+        "AC-137",
+        "AC0137",
+        "AC137",
+        "Pramlintida",
+        "Pramlintide"
+      ],
+      "tentadoEm": "2026-12-07T18:18:33.367011+00:00"
+    },
+    "setmelanotida": {
+      "situacao": "encontrado",
+      "chembl": "CHEMBL3301624",
+      "sinonimos": [
+        "BIM-22493",
+        "RM-493",
+        "Setmelanotida",
+        "Setmelanotide"
+      ],
+      "tentadoEm": "2026-12-07T18:18:35.077511+00:00"
+    },
+    "aod-9604": {
+      "situacao": "encontrado",
+      "chembl": "CHEMBL6068615",
+      "sinonimos": [
+        "AOD-9604",
+        "AOD9604"
+      ],
+      "tentadoEm": "2026-12-07T18:18:36.171896+00:00"
+    },
+    "pegbelfermina": {
+      "situacao": "encontrado",
+      "chembl": "CHEMBL4297578",
+      "sinonimos": [
+        "ARX-618",
+        "BMS-986036",
+        "Pegbelfermin",
+        "Pegbelfermina"
+      ],
+      "tentadoEm": "2026-12-07T18:18:37.577732+00:00"
+    },
+    "dasiglucagona": {
+      "situacao": "encontrado",
+      "chembl": "CHEMBL4297741",
+      "sinonimos": [
+        "Dasiglucagon",
+        "ZP-4207",
+        "ZP-GA-1",
+        "ZP4207"
+      ],
+      "tentadoEm": "2026-12-07T18:18:38.660274+00:00"
+    },
+    "sermorelina": {
+      "situacao": "encontrado",
+      "chembl": "CHEMBL1201490",
+      "sinonimos": [
+        "Sermorelin",
+        "Sermorelin acetate",
+        "Sermorelina"
+      ],
+      "tentadoEm": "2026-12-07T18:18:39.744174+00:00"
+    },
+    "ghrp-6": {
+      "situacao": "sem_resultado",
+      "tentadoEm": "2026-12-07T18:18:42.398143+00:00"
+    },
+    "ghrp-2-pralmorelina": {
+      "situacao": "encontrado",
+      "chembl": "CHEMBL106593",
+      "sinonimos": [
+        "KP-102",
+        "Pralmorelin",
+        "Pralmorelina"
+      ],
+      "tentadoEm": "2026-12-07T18:18:44.200109+00:00"
+    },
+    "hexarelina": {
+      "situacao": "encontrado",
+      "chembl": "CHEMBL108335",
+      "sinonimos": [
+        "EP-23905",
+        "Examorelin",
+        "Examorelina",
+        "MF-6003"
+      ],
+      "tentadoEm": "2026-12-07T18:18:45.468043+00:00"
+    },
+    "igf-1-lr3": {
+      "situacao": "sem_resultado",
+      "tentadoEm": "2026-12-07T18:18:49.055965+00:00"
+    },
+    "mgf-peg-mgf": {
+      "situacao": "ambiguo",
+      "motivo": "nome composto ou termo insuficiente",
+      "tentadoEm": "2026-12-07T18:18:49.055965+00:00"
+    },
+    "folistatina-344": {
+      "situacao": "sem_resultado",
+      "tentadoEm": "2026-12-07T18:18:50.092785+00:00"
+    },
+    "kisspeptina-10": {
+      "situacao": "encontrado",
+      "chembl": "CHEMBL4650403",
+      "sinonimos": [],
+      "tentadoEm": "2026-12-07T18:18:51.494920+00:00"
+    },
+    "gonadorelina-gnrh": {
+      "situacao": "encontrado",
+      "chembl": "CHEMBL1007",
+      "sinonimos": [
+        "Gonadorelin",
+        "Gonadorelina"
+      ],
+      "tentadoEm": "2026-12-07T18:18:53.213461+00:00"
+    },
+    "leuprorrelina": {
+      "situacao": "encontrado",
+      "chembl": "CHEMBL1201199",
+      "sinonimos": [
+        "ABBOTT-43818 FREE BASE",
+        "CKD-841",
+        "Leuprorelin",
+        "Leuprorelina",
+        "NSC-377526",
+        "TAP-144 FREE BASE"
+      ],
+      "tentadoEm": "2026-12-07T18:18:54.348620+00:00"
+    },
+    "octreotida": {
+      "situacao": "encontrado",
+      "chembl": "CHEMBL1680",
+      "sinonimos": [
+        "Octreotida",
+        "Octreotide",
+        "SMS 201-995",
+        "SMS-201-995",
+        "SMS-995",
+        "SMS995"
+      ],
+      "tentadoEm": "2026-12-07T18:18:55.984155+00:00"
+    },
+    "abaloparatida": {
+      "situacao": "encontrado",
+      "chembl": "CHEMBL3301581",
+      "sinonimos": [
+        "Abaloparatida",
+        "Abaloparatide",
+        "BA-058",
+        "BA058",
+        "BIM-44058"
+      ],
+      "tentadoEm": "2026-12-07T18:18:59.312637+00:00"
+    },
+    "vosoritida": {
+      "situacao": "encontrado",
+      "chembl": "CHEMBL3707276",
+      "sinonimos": [
+        "BMN 111",
+        "BMN-111",
+        "Vosoritida",
+        "Vosoritide"
+      ],
+      "tentadoEm": "2026-12-07T18:19:01.691981+00:00"
+    },
+    "timosina-alfa-1": {
+      "situacao": "sem_resultado",
+      "tentadoEm": "2026-12-07T18:19:03.577423+00:00"
+    },
+    "ll-37": {
+      "situacao": "sem_resultado",
+      "tentadoEm": "2026-12-07T18:19:05.063578+00:00"
+    },
+    "kpv": {
+      "situacao": "ambiguo",
+      "motivo": "nome composto ou termo insuficiente",
+      "tentadoEm": "2026-12-07T18:19:05.063578+00:00"
+    },
+    "cibinetida-ara-290": {
+      "situacao": "encontrado",
+      "chembl": "CHEMBL3545305",
+      "sinonimos": [
+        "ARA 290",
+        "ARA-290",
+        "ARA290",
+        "Cibinetida",
+        "Cibinetide"
+      ],
+      "tentadoEm": "2026-12-07T18:19:07.701861+00:00"
+    },
+    "larazotida": {
+      "situacao": "encontrado",
+      "chembl": "CHEMBL2105646",
+      "sinonimos": [
+        "AT-2347",
+        "Larazotida",
+        "Larazotide"
+      ],
+      "tentadoEm": "2026-12-07T18:19:08.856908+00:00"
+    },
+    "teduglutida": {
+      "situacao": "encontrado",
+      "chembl": "CHEMBL2104987",
+      "sinonimos": [
+        "ALX 0600",
+        "ALX-0600",
+        "Teduglutida",
+        "Teduglutide"
+      ],
+      "tentadoEm": "2026-12-07T18:19:10.155597+00:00"
+    },
+    "apraglutida": {
+      "situacao": "sem_resultado",
+      "tentadoEm": "2026-12-07T18:19:12.089879+00:00"
+    },
+    "zilucoplana": {
+      "situacao": "encontrado",
+      "chembl": "CHEMBL4298207",
+      "sinonimos": [
+        "RA101495",
+        "Zilucoplan"
+      ],
+      "tentadoEm": "2026-12-07T18:19:13.163633+00:00"
+    },
+    "pegcetacoplana": {
+      "situacao": "encontrado",
+      "chembl": "CHEMBL4298211",
+      "sinonimos": [
+        "APL-2",
+        "Pegcetacoplan"
+      ],
+      "tentadoEm": "2026-12-07T18:19:15.395027+00:00"
+    },
+    "angiotensina-1-7": {
+      "situacao": "encontrado",
+      "chembl": "CHEMBL3545347",
+      "sinonimos": [
+        "A(1-7)",
+        "Ang-(1-7)",
+        "Angiotensin (1-7)",
+        "ETRX-101",
+        "TXA-127",
+        "TXA127",
+        "Talfirastida",
+        "Talfirastide",
+        "USB-003",
+        "USB003"
+      ],
+      "tentadoEm": "2026-12-07T18:19:17.092026+00:00"
+    },
+    "elamipretida-ss-31": {
+      "situacao": "encontrado",
+      "chembl": "CHEMBL3833370",
+      "sinonimos": [
+        "Elamipretida",
+        "Elamipretide",
+        "MTP 131",
+        "MTP-131",
+        "MTP131",
+        "RX 31",
+        "RX-31",
+        "RX31",
+        "SS 31",
+        "SS-31",
+        "SS31"
+      ],
+      "tentadoEm": "2026-12-07T18:19:18.904312+00:00"
+    },
+    "mots-c": {
+      "situacao": "sem_resultado",
+      "tentadoEm": "2026-12-07T18:19:20.120782+00:00"
+    },
+    "humanina": {
+      "situacao": "sem_resultado",
+      "tentadoEm": "2026-12-07T18:19:23.124704+00:00"
+    },
+    "foxo4-dri": {
+      "situacao": "sem_resultado",
+      "tentadoEm": "2026-12-07T18:19:24.791664+00:00"
+    },
+    "epitalon-epithalon": {
+      "situacao": "sem_resultado",
+      "tentadoEm": "2026-12-07T18:19:26.559485+00:00"
+    },
+    "semax": {
+      "situacao": "sem_resultado",
+      "tentadoEm": "2026-12-07T18:19:27.998607+00:00"
+    },
+    "selank": {
+      "situacao": "sem_resultado",
+      "tentadoEm": "2026-12-07T18:19:29.215819+00:00"
+    },
+    "dihexa": {
+      "situacao": "sem_resultado",
+      "tentadoEm": "2026-12-07T18:19:32.011458+00:00"
+    },
+    "davunetida": {
+      "situacao": "encontrado",
+      "chembl": "CHEMBL2103826",
+      "sinonimos": [
+        "AL-108",
+        "AL-208",
+        "Davunetida",
+        "Davunetide"
+      ],
+      "tentadoEm": "2026-12-07T18:19:33.121671+00:00"
+    },
+    "pinealon": {
+      "situacao": "sem_resultado",
+      "tentadoEm": "2026-12-07T18:19:34.323565+00:00"
+    },
+    "bremelanotida-pt-141": {
+      "situacao": "encontrado",
+      "chembl": "CHEMBL2070241",
+      "sinonimos": [
+        "Bremelanotida",
+        "Bremelanotide",
+        "PT-141",
+        "PT-141 FREE BASE"
+      ],
+      "tentadoEm": "2026-12-07T18:19:36.494373+00:00"
+    },
+    "dermorfina": {
+      "situacao": "sem_resultado",
+      "tentadoEm": "2026-12-07T18:19:38.800865+00:00"
+    },
+    "argireline-acetil-hexapeptideo-8": {
+      "situacao": "sem_resultado",
+      "tentadoEm": "2026-12-07T18:19:40.665915+00:00"
+    },
+    "matrixyl-palmitoil-pentapeptideo-4": {
+      "situacao": "sem_resultado",
+      "tentadoEm": "2026-12-07T18:19:42.753852+00:00"
+    },
+    "melitina": {
+      "situacao": "sem_resultado",
+      "tentadoEm": "2026-12-07T18:19:45.672983+00:00"
+    },
+    "nisina": {
+      "situacao": "sem_resultado",
+      "tentadoEm": "2026-12-07T18:19:48.392593+00:00"
+    },
+    "defensinas-humanas": {
+      "situacao": "sem_resultado",
+      "tentadoEm": "2026-12-07T18:19:51.514994+00:00"
+    },
+    "glutationa": {
+      "situacao": "encontrado",
+      "chembl": "CHEMBL1543",
+      "sinonimos": [
+        "NSC-400639"
+      ],
+      "tentadoEm": "2026-12-07T18:19:56.341228+00:00"
+    },
+    "carnosina": {
+      "situacao": "encontrado",
+      "chembl": "CHEMBL242948",
+      "sinonimos": [
+        "NSC-524045"
+      ],
+      "tentadoEm": "2026-12-07T18:19:57.458496+00:00"
+    },
+    "testosterona": {
+      "situacao": "encontrado",
+      "chembl": "CHEMBL386630",
+      "sinonimos": [
+        "NSC-9700",
+        "TESTIM",
+        "Testosterona",
+        "Testosterone"
+      ],
+      "tentadoEm": "2026-12-07T18:19:59.060136+00:00"
+    },
+    "estradiol": {
+      "situacao": "encontrado",
+      "chembl": "CHEMBL135",
+      "sinonimos": [
+        "Estradiol",
+        "NSC-20293",
+        "NSC-9895",
+        "S 21400",
+        "S21400",
+        "S21400 (INTRANASAL)",
+        "WC-3011",
+        "WC3011"
+      ],
+      "tentadoEm": "2026-12-07T18:20:00.496510+00:00"
+    },
+    "progesterona": {
+      "situacao": "encontrado",
+      "chembl": "CHEMBL103",
+      "sinonimos": [
+        "NSC-64377",
+        "NSC-9704",
+        "Progesterona",
+        "Progesterone",
+        "U 3672"
+      ],
+      "tentadoEm": "2026-12-07T18:20:03.868521+00:00"
+    },
+    "hidrocortisona-cortisol": {
+      "situacao": "encontrado",
+      "chembl": "CHEMBL389621",
+      "sinonimos": [
+        "FLEXICORT",
+        "Hidrocortisona",
+        "Hydrocortisone",
+        "NSC-10483"
+      ],
+      "tentadoEm": "2026-12-07T18:20:06.054132+00:00"
+    },
+    "dhea-prasterona": {
+      "situacao": "encontrado",
+      "chembl": "CHEMBL90593",
+      "sinonimos": [
+        "EM-760",
+        "NSC-9896",
+        "Prasterona",
+        "Prasterone"
+      ],
+      "tentadoEm": "2026-12-07T18:20:07.737281+00:00"
+    },
+    "levotiroxina-t4": {
+      "situacao": "encontrado",
+      "chembl": "CHEMBL1624",
+      "sinonimos": [
+        "NSC-36397",
+        "SK&F 1-6528"
+      ],
+      "tentadoEm": "2026-12-07T18:20:09.285087+00:00"
+    },
+    "liotironina-t3": {
+      "situacao": "encontrado",
+      "chembl": "CHEMBL1544",
+      "sinonimos": [
+        "Liothyronine",
+        "Liotironina",
+        "NSC-80203"
+      ],
+      "tentadoEm": "2026-12-07T18:20:10.392853+00:00"
+    },
+    "melatonina": {
+      "situacao": "encontrado",
+      "chembl": "CHEMBL45",
+      "sinonimos": [
+        "BCI-049",
+        "J5.258B",
+        "NSC-113928",
+        "NSC-302012",
+        "NSC-56423"
+      ],
+      "tentadoEm": "2026-12-07T18:20:17.022682+00:00"
+    },
+    "gonadotrofina-corionica-hcg": {
+      "situacao": "encontrado",
+      "chembl": "CHEMBL1201509",
+      "sinonimos": [
+        "Choriogonadotropin beta",
+        "Chorionic gonadotrophin",
+        "Coriogonadotropina beta",
+        "Gonadotrofina corionica"
+      ],
+      "tentadoEm": "2026-12-07T18:20:18.170367+00:00"
+    },
+    "glucagon": {
+      "situacao": "encontrado",
+      "chembl": "CHEMBL5314341",
+      "sinonimos": [
+        "Glucagon"
+      ],
+      "tentadoEm": "2026-12-07T18:20:19.256179+00:00"
+    },
+    "calcitonina": {
+      "situacao": "encontrado",
+      "chembl": "CHEMBL4594242",
+      "sinonimos": [
+        "Calcitonin",
+        "Calcitonina"
+      ],
+      "tentadoEm": "2026-12-07T18:20:20.421944+00:00"
+    },
+    "desmopressina": {
+      "situacao": "encontrado",
+      "chembl": "CHEMBL1429",
+      "sinonimos": [
+        "Desmopresina",
+        "Desmopressin",
+        "H01BA02"
+      ],
+      "tentadoEm": "2026-12-07T18:20:21.926235+00:00"
+    },
+    "metreleptina": {
+      "situacao": "encontrado",
+      "chembl": "CHEMBL2107857",
+      "sinonimos": [
+        "Metreleptin",
+        "Metreleptina",
+        "R-METHULEPTIN"
+      ],
+      "tentadoEm": "2026-12-07T18:20:22.997413+00:00"
+    },
+    "vitamina-d3-colecalciferol": {
+      "situacao": "encontrado",
+      "chembl": "CHEMBL1042",
+      "sinonimos": [
+        "CHOLECALCIFEROL COMPONENT OF AK R215  COLECALCIFEROL",
+        "CHOLECALCIFEROL COMPONENT OF AK-R215  COLECALCIFEROL",
+        "Colecalciferol",
+        "NSC-375571"
+      ],
+      "tentadoEm": "2026-12-07T18:20:24.445415+00:00"
+    },
+    "vitamina-b12-cobalamina": {
+      "situacao": "encontrado",
+      "chembl": "CHEMBL2110563",
+      "sinonimos": [
+        "Cianocobalamina",
+        "Cyanocobalamin",
+        "NSC-80365"
+      ],
+      "tentadoEm": "2026-12-07T18:20:25.569092+00:00"
+    },
+    "vitamina-c-acido-ascorbico": {
+      "situacao": "encontrado",
+      "chembl": "CHEMBL196",
+      "sinonimos": [
+        "Acido ascorbico",
+        "Ascorbic acid",
+        "E-300",
+        "FEMA NO. 2109",
+        "INS NO.300",
+        "INS-300",
+        "NSC-218455",
+        "NSC-33832"
+      ],
+      "tentadoEm": "2026-12-07T18:20:26.664801+00:00"
+    },
+    "vitamina-b6-piridoxina": {
+      "situacao": "encontrado",
+      "chembl": "CHEMBL1364",
+      "sinonimos": [
+        "NSC-759148",
+        "Piridoxina",
+        "Pyridoxine"
+      ],
+      "tentadoEm": "2026-12-07T18:20:27.909266+00:00"
+    },
+    "folato-vitamina-b9": {
+      "situacao": "encontrado",
+      "chembl": "CHEMBL1622",
+      "sinonimos": [
+        "Acido folico",
+        "B03BB01",
+        "Folic acid",
+        "NSC-3073"
+      ],
+      "tentadoEm": "2026-12-07T18:20:29.204761+00:00"
+    },
+    "vitamina-k2-menaquinona": {
+      "situacao": "encontrado",
+      "chembl": "CHEMBL259223",
+      "sinonimos": [
+        "Menatetrenona",
+        "Menatetrenone"
+      ],
+      "tentadoEm": "2026-12-07T18:20:30.303279+00:00"
+    },
+    "vitamina-a-retinol": {
+      "situacao": "encontrado",
+      "chembl": "CHEMBL986",
+      "sinonimos": [
+        "NSC-122759",
+        "Retinol"
+      ],
+      "tentadoEm": "2026-12-07T18:20:31.403478+00:00"
+    },
+    "vitamina-e-tocoferol": {
+      "situacao": "encontrado",
+      "chembl": "CHEMBL3989727",
+      "sinonimos": [
+        "E-307A",
+        "INS NO.307A",
+        "INS-307A",
+        "J203.513H",
+        "J24.260H",
+        "J24.824J",
+        "J262.912G",
+        "NSC-173849",
+        "NSC-20812"
+      ],
+      "tentadoEm": "2026-12-07T18:20:33.010726+00:00"
+    },
+    "niacina-vitamina-b3": {
+      "situacao": "encontrado",
+      "chembl": "CHEMBL573",
+      "sinonimos": [
+        "Acido nicotinico",
+        "NSC-169454",
+        "Nicotinic acid"
+      ],
+      "tentadoEm": "2026-12-07T18:20:34.128323+00:00"
+    },
+    "nad": {
+      "situacao": "encontrado",
+      "chembl": "CHEMBL1234613",
+      "sinonimos": [
+        "CO-I",
+        "DPN",
+        "NAD",
+        "NSC-20272",
+        "Nadida",
+        "Nadide"
+      ],
+      "tentadoEm": "2026-12-07T18:20:36.002775+00:00"
+    },
+    "nmn-mononucleotideo-de-nicotinamida": {
+      "situacao": "sem_resultado",
+      "tentadoEm": "2026-12-07T18:20:37.206829+00:00"
+    },
+    "nicotinamida-ribosideo-nr": {
+      "situacao": "encontrado",
+      "chembl": "CHEMBL438497",
+      "sinonimos": [],
+      "tentadoEm": "2026-12-07T18:20:39.690762+00:00"
+    },
+    "l-carnitina": {
+      "situacao": "sem_resultado",
+      "tentadoEm": "2026-12-07T18:20:40.874188+00:00"
+    },
+    "acetil-l-carnitina": {
+      "situacao": "encontrado",
+      "chembl": "CHEMBL1697733",
+      "sinonimos": [
+        "NSC-747431",
+        "ST-200"
+      ],
+      "tentadoEm": "2026-12-07T18:20:44.709833+00:00"
+    },
+    "acido-alfa-lipoico": {
+      "situacao": "encontrado",
+      "chembl": "CHEMBL33864",
+      "sinonimos": [
+        "NSC-628502",
+        "NSC-90788",
+        "Thioctic acid"
+      ],
+      "tentadoEm": "2026-12-07T18:20:47.499387+00:00"
+    },
+    "n-acetilcisteina-nac": {
+      "situacao": "sem_resultado",
+      "tentadoEm": "2026-12-07T18:20:49.351259+00:00"
+    },
+    "coenzima-q10": {
+      "situacao": "encontrado",
+      "chembl": "CHEMBL454801",
+      "sinonimos": [
+        "API 31510",
+        "API-31510",
+        "NSC-140665",
+        "NSC-140865",
+        "Ubidecarenona",
+        "Ubidecarenone"
+      ],
+      "tentadoEm": "2026-12-07T18:20:51.597989+00:00"
+    },
+    "creatina": {
+      "situacao": "encontrado",
+      "chembl": "CHEMBL283800",
+      "sinonimos": [
+        "NSC-8752"
+      ],
+      "tentadoEm": "2026-12-07T18:20:53.591197+00:00"
+    },
+    "taurina": {
+      "situacao": "encontrado",
+      "chembl": "CHEMBL239243",
+      "sinonimos": [
+        "Aminoethylsulfonic acid",
+        "FEMA NO. 3813",
+        "NSC-32428",
+        "Taurina",
+        "Taurine"
+      ],
+      "tentadoEm": "2026-12-07T18:20:54.936462+00:00"
+    },
+    "glicina": {
+      "situacao": "encontrado",
+      "chembl": "CHEMBL773",
+      "sinonimos": [
+        "FEMA NO. 3287",
+        "Glicina",
+        "Glycine",
+        "NSC-25936"
+      ],
+      "tentadoEm": "2026-12-07T18:20:57.548790+00:00"
+    }
+  }
+}

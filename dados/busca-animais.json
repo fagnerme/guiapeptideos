@@ -1,0 +1,473 @@
+{
+  "offsets": {
+    "metabolismo e obesidade": 30,
+    "hormônios e reprodução": 30,
+    "longevidade e mitocôndrias": 30,
+    "músculos e recuperação": 30,
+    "pele e reparo": 30,
+    "sistema nervoso e dor": 30,
+    "imunidade e infecções": 30,
+    "gastrointestinal": 30,
+    "coração e circulação": 30,
+    "câncer": 30
+  },
+  "ensaios": [
+    {
+      "ensaio": "CHEMBL875944",
+      "tema": "pele e reparo",
+      "offset": 0,
+      "organismo": "Mus musculus"
+    },
+    {
+      "ensaio": "CHEMBL627963",
+      "tema": "gastrointestinal",
+      "offset": 0,
+      "organismo": "Rattus norvegicus"
+    },
+    {
+      "ensaio": "CHEMBL785689",
+      "tema": "metabolismo e obesidade",
+      "offset": 0,
+      "organismo": "Rattus norvegicus"
+    },
+    {
+      "ensaio": "CHEMBL626016",
+      "tema": "hormônios e reprodução",
+      "offset": 0,
+      "organismo": "Canis lupus familiaris"
+    },
+    {
+      "ensaio": "CHEMBL618938",
+      "tema": "músculos e recuperação",
+      "offset": 0,
+      "organismo": "Mus musculus"
+    },
+    {
+      "ensaio": "CHEMBL623618",
+      "tema": "pele e reparo",
+      "offset": 0,
+      "organismo": "Mus musculus"
+    },
+    {
+      "ensaio": "CHEMBL624759",
+      "tema": "gastrointestinal",
+      "offset": 0,
+      "organismo": "Rattus norvegicus"
+    },
+    {
+      "ensaio": "CHEMBL785690",
+      "tema": "metabolismo e obesidade",
+      "offset": 0,
+      "organismo": "Rattus norvegicus"
+    },
+    {
+      "ensaio": "CHEMBL626017",
+      "tema": "hormônios e reprodução",
+      "offset": 0,
+      "organismo": "Canis lupus familiaris"
+    },
+    {
+      "ensaio": "CHEMBL619104",
+      "tema": "músculos e recuperação",
+      "offset": 0,
+      "organismo": "Mus musculus"
+    },
+    {
+      "ensaio": "CHEMBL623619",
+      "tema": "pele e reparo",
+      "offset": 0,
+      "organismo": "Mus musculus"
+    },
+    {
+      "ensaio": "CHEMBL624760",
+      "tema": "gastrointestinal",
+      "offset": 0,
+      "organismo": "Rattus norvegicus"
+    },
+    {
+      "ensaio": "CHEMBL785691",
+      "tema": "metabolismo e obesidade",
+      "offset": 0,
+      "organismo": "Rattus norvegicus"
+    },
+    {
+      "ensaio": "CHEMBL652771",
+      "tema": "hormônios e reprodução",
+      "offset": 0,
+      "organismo": "Mus musculus"
+    },
+    {
+      "ensaio": "CHEMBL620285",
+      "tema": "músculos e recuperação",
+      "offset": 0,
+      "organismo": "Mus musculus"
+    },
+    {
+      "ensaio": "CHEMBL623620",
+      "tema": "pele e reparo",
+      "offset": 0,
+      "organismo": "Mus musculus"
+    },
+    {
+      "ensaio": "CHEMBL624761",
+      "tema": "gastrointestinal",
+      "offset": 0,
+      "organismo": "Rattus norvegicus"
+    },
+    {
+      "ensaio": "CHEMBL893465",
+      "tema": "metabolismo e obesidade",
+      "offset": 0,
+      "organismo": "Mus musculus"
+    },
+    {
+      "ensaio": "CHEMBL652772",
+      "tema": "hormônios e reprodução",
+      "offset": 0,
+      "organismo": "Mus musculus"
+    },
+    {
+      "ensaio": "CHEMBL875285",
+      "tema": "músculos e recuperação",
+      "offset": 0,
+      "organismo": "Mus musculus"
+    },
+    {
+      "ensaio": "CHEMBL623621",
+      "tema": "pele e reparo",
+      "offset": 0,
+      "organismo": "Mus musculus"
+    },
+    {
+      "ensaio": "CHEMBL877607",
+      "tema": "gastrointestinal",
+      "offset": 0,
+      "organismo": "Rattus norvegicus"
+    },
+    {
+      "ensaio": "CHEMBL893466",
+      "tema": "metabolismo e obesidade",
+      "offset": 0,
+      "organismo": "Mus musculus"
+    },
+    {
+      "ensaio": "CHEMBL657802",
+      "tema": "hormônios e reprodução",
+      "offset": 0,
+      "organismo": "Rattus norvegicus"
+    },
+    {
+      "ensaio": "CHEMBL620286",
+      "tema": "músculos e recuperação",
+      "offset": 0,
+      "organismo": "Mus musculus"
+    },
+    {
+      "ensaio": "CHEMBL623622",
+      "tema": "pele e reparo",
+      "offset": 0,
+      "organismo": "Mus musculus"
+    },
+    {
+      "ensaio": "CHEMBL928018",
+      "tema": "metabolismo e obesidade",
+      "offset": 0,
+      "organismo": "Rattus norvegicus"
+    },
+    {
+      "ensaio": "CHEMBL657803",
+      "tema": "hormônios e reprodução",
+      "offset": 0,
+      "organismo": "Rattus norvegicus"
+    },
+    {
+      "ensaio": "CHEMBL623623",
+      "tema": "pele e reparo",
+      "offset": 0,
+      "organismo": "Mus musculus"
+    },
+    {
+      "ensaio": "CHEMBL928019",
+      "tema": "metabolismo e obesidade",
+      "offset": 0,
+      "organismo": "Rattus norvegicus"
+    },
+    {
+      "ensaio": "CHEMBL657804",
+      "tema": "hormônios e reprodução",
+      "offset": 0,
+      "organismo": "Rattus norvegicus"
+    },
+    {
+      "ensaio": "CHEMBL627023",
+      "tema": "pele e reparo",
+      "offset": 0,
+      "organismo": "Rattus norvegicus"
+    },
+    {
+      "ensaio": "CHEMBL928020",
+      "tema": "metabolismo e obesidade",
+      "offset": 0,
+      "organismo": "Rattus norvegicus"
+    },
+    {
+      "ensaio": "CHEMBL742749",
+      "tema": "hormônios e reprodução",
+      "offset": 0,
+      "organismo": "Rattus norvegicus"
+    },
+    {
+      "ensaio": "CHEMBL627034",
+      "tema": "pele e reparo",
+      "offset": 0,
+      "organismo": "Rattus norvegicus"
+    },
+    {
+      "ensaio": "CHEMBL928022",
+      "tema": "metabolismo e obesidade",
+      "offset": 0,
+      "organismo": "Rattus norvegicus"
+    },
+    {
+      "ensaio": "CHEMBL743288",
+      "tema": "hormônios e reprodução",
+      "offset": 0,
+      "organismo": "Rattus norvegicus"
+    },
+    {
+      "ensaio": "CHEMBL626134",
+      "tema": "pele e reparo",
+      "offset": 0,
+      "organismo": "Rattus norvegicus"
+    },
+    {
+      "ensaio": "CHEMBL995967",
+      "tema": "metabolismo e obesidade",
+      "offset": 0,
+      "organismo": "Mus musculus"
+    },
+    {
+      "ensaio": "CHEMBL657805",
+      "tema": "hormônios e reprodução",
+      "offset": 0,
+      "organismo": "Rattus norvegicus"
+    },
+    {
+      "ensaio": "CHEMBL625126",
+      "tema": "pele e reparo",
+      "offset": 0,
+      "organismo": "Mus musculus"
+    },
+    {
+      "ensaio": "CHEMBL995968",
+      "tema": "metabolismo e obesidade",
+      "offset": 0,
+      "organismo": "Mus musculus"
+    },
+    {
+      "ensaio": "CHEMBL873715",
+      "tema": "hormônios e reprodução",
+      "offset": 0,
+      "organismo": "Rattus norvegicus"
+    },
+    {
+      "ensaio": "CHEMBL626947",
+      "tema": "pele e reparo",
+      "offset": 0,
+      "organismo": "Mus musculus"
+    },
+    {
+      "ensaio": "CHEMBL995969",
+      "tema": "metabolismo e obesidade",
+      "offset": 0,
+      "organismo": "Mus musculus"
+    },
+    {
+      "ensaio": "CHEMBL657806",
+      "tema": "hormônios e reprodução",
+      "offset": 0,
+      "organismo": "Rattus norvegicus"
+    },
+    {
+      "ensaio": "CHEMBL626948",
+      "tema": "pele e reparo",
+      "offset": 0,
+      "organismo": "Mus musculus"
+    },
+    {
+      "ensaio": "CHEMBL1007864",
+      "tema": "metabolismo e obesidade",
+      "offset": 0,
+      "organismo": "Mus musculus"
+    },
+    {
+      "ensaio": "CHEMBL657807",
+      "tema": "hormônios e reprodução",
+      "offset": 0,
+      "organismo": "Rattus norvegicus"
+    },
+    {
+      "ensaio": "CHEMBL626949",
+      "tema": "pele e reparo",
+      "offset": 0,
+      "organismo": "Mus musculus"
+    },
+    {
+      "ensaio": "CHEMBL1007865",
+      "tema": "metabolismo e obesidade",
+      "offset": 0,
+      "organismo": "Mus musculus"
+    },
+    {
+      "ensaio": "CHEMBL657808",
+      "tema": "hormônios e reprodução",
+      "offset": 0,
+      "organismo": "Rattus norvegicus"
+    },
+    {
+      "ensaio": "CHEMBL626950",
+      "tema": "pele e reparo",
+      "offset": 0,
+      "organismo": "Mus musculus"
+    },
+    {
+      "ensaio": "CHEMBL1007867",
+      "tema": "metabolismo e obesidade",
+      "offset": 0,
+      "organismo": "Mus musculus"
+    },
+    {
+      "ensaio": "CHEMBL657809",
+      "tema": "hormônios e reprodução",
+      "offset": 0,
+      "organismo": "Rattus norvegicus"
+    },
+    {
+      "ensaio": "CHEMBL626951",
+      "tema": "pele e reparo",
+      "offset": 0,
+      "organismo": "Mus musculus"
+    },
+    {
+      "ensaio": "CHEMBL1007868",
+      "tema": "metabolismo e obesidade",
+      "offset": 0,
+      "organismo": "Mus musculus"
+    },
+    {
+      "ensaio": "CHEMBL657810",
+      "tema": "hormônios e reprodução",
+      "offset": 0,
+      "organismo": "Rattus norvegicus"
+    },
+    {
+      "ensaio": "CHEMBL619735",
+      "tema": "pele e reparo",
+      "offset": 0,
+      "organismo": "Rattus norvegicus"
+    },
+    {
+      "ensaio": "CHEMBL1007869",
+      "tema": "metabolismo e obesidade",
+      "offset": 0,
+      "organismo": "Mus musculus"
+    },
+    {
+      "ensaio": "CHEMBL743289",
+      "tema": "hormônios e reprodução",
+      "offset": 0,
+      "organismo": "Rattus norvegicus"
+    },
+    {
+      "ensaio": "CHEMBL875330",
+      "tema": "pele e reparo",
+      "offset": 0,
+      "organismo": "Rattus norvegicus"
+    },
+    {
+      "ensaio": "CHEMBL1007870",
+      "tema": "metabolismo e obesidade",
+      "offset": 0,
+      "organismo": "Mus musculus"
+    },
+    {
+      "ensaio": "CHEMBL628465",
+      "tema": "pele e reparo",
+      "offset": 0,
+      "organismo": "Rattus norvegicus"
+    },
+    {
+      "ensaio": "CHEMBL1007871",
+      "tema": "metabolismo e obesidade",
+      "offset": 0,
+      "organismo": "Mus musculus"
+    },
+    {
+      "ensaio": "CHEMBL628466",
+      "tema": "pele e reparo",
+      "offset": 0,
+      "organismo": "Rattus norvegicus"
+    },
+    {
+      "ensaio": "CHEMBL1022900",
+      "tema": "metabolismo e obesidade",
+      "offset": 0,
+      "organismo": "Rattus norvegicus"
+    },
+    {
+      "ensaio": "CHEMBL628467",
+      "tema": "pele e reparo",
+      "offset": 0,
+      "organismo": "Rattus norvegicus"
+    },
+    {
+      "ensaio": "CHEMBL1022904",
+      "tema": "metabolismo e obesidade",
+      "offset": 0,
+      "organismo": "Mus musculus"
+    },
+    {
+      "ensaio": "CHEMBL624129",
+      "tema": "pele e reparo",
+      "offset": 0,
+      "organismo": "Rattus norvegicus"
+    },
+    {
+      "ensaio": "CHEMBL977958",
+      "tema": "metabolismo e obesidade",
+      "offset": 0,
+      "organismo": "Mus musculus"
+    },
+    {
+      "ensaio": "CHEMBL624130",
+      "tema": "pele e reparo",
+      "offset": 0,
+      "organismo": "Rattus norvegicus"
+    },
+    {
+      "ensaio": "CHEMBL977962",
+      "tema": "metabolismo e obesidade",
+      "offset": 0,
+      "organismo": "Rattus norvegicus"
+    },
+    {
+      "ensaio": "CHEMBL977963",
+      "tema": "metabolismo e obesidade",
+      "offset": 0,
+      "organismo": "Rattus norvegicus"
+    },
+    {
+      "ensaio": "CHEMBL977965",
+      "tema": "metabolismo e obesidade",
+      "offset": 0,
+      "organismo": "Rattus norvegicus"
+    },
+    {
+      "ensaio": "CHEMBL980653",
+      "tema": "metabolismo e obesidade",
+      "offset": 0,
+      "organismo": "Rattus norvegicus"
+    }
+  ],
+  "fila": []
+}

@@ -378,6 +378,7 @@
   <url><loc>https://fagnerme.github.io/guiapeptideos/fichas/casokefamide.html</loc></url>
   <url><loc>https://fagnerme.github.io/guiapeptideos/fichas/caspofungin.html</loc></url>
   <url><loc>https://fagnerme.github.io/guiapeptideos/fichas/catridecacog.html</loc></url>
+  <url><loc>https://fagnerme.github.io/guiapeptideos/fichas/cbl-514.html</loc></url>
   <url><loc>https://fagnerme.github.io/guiapeptideos/fichas/cbp-501.html</loc></url>
   <url><loc>https://fagnerme.github.io/guiapeptideos/fichas/cecropina.html</loc></url>
   <url><loc>https://fagnerme.github.io/guiapeptideos/fichas/cefaclor.html</loc></url>
@@ -418,6 +419,12 @@
   <url><loc>https://fagnerme.github.io/guiapeptideos/fichas/cetrimida.html</loc></url>
   <url><loc>https://fagnerme.github.io/guiapeptideos/fichas/cetrorrelix.html</loc></url>
   <url><loc>https://fagnerme.github.io/guiapeptideos/fichas/cevimeline.html</loc></url>
+  <url><loc>https://fagnerme.github.io/guiapeptideos/fichas/chembl17584.html</loc></url>
+  <url><loc>https://fagnerme.github.io/guiapeptideos/fichas/chembl330989.html</loc></url>
+  <url><loc>https://fagnerme.github.io/guiapeptideos/fichas/chembl353640.html</loc></url>
+  <url><loc>https://fagnerme.github.io/guiapeptideos/fichas/chembl354295.html</loc></url>
+  <url><loc>https://fagnerme.github.io/guiapeptideos/fichas/chembl431668.html</loc></url>
+  <url><loc>https://fagnerme.github.io/guiapeptideos/fichas/chembl447524.html</loc></url>
   <url><loc>https://fagnerme.github.io/guiapeptideos/fichas/chf-6467.html</loc></url>
   <url><loc>https://fagnerme.github.io/guiapeptideos/fichas/chloramphenicol.html</loc></url>
   <url><loc>https://fagnerme.github.io/guiapeptideos/fichas/chlordiazepoxide.html</loc></url>
@@ -837,6 +844,7 @@
   <url><loc>https://fagnerme.github.io/guiapeptideos/fichas/etoposide.html</loc></url>
   <url><loc>https://fagnerme.github.io/guiapeptideos/fichas/evorpacept.html</loc></url>
   <url><loc>https://fagnerme.github.io/guiapeptideos/fichas/exenatida.html</loc></url>
+  <url><loc>https://fagnerme.github.io/guiapeptideos/fichas/exs73565.html</loc></url>
   <url><loc>https://fagnerme.github.io/guiapeptideos/fichas/ezetimiba.html</loc></url>
   <url><loc>https://fagnerme.github.io/guiapeptideos/fichas/famotidina.html</loc></url>
   <url><loc>https://fagnerme.github.io/guiapeptideos/fichas/fasoracetam.html</loc></url>
@@ -933,6 +941,7 @@
   <url><loc>https://fagnerme.github.io/guiapeptideos/fichas/garenoxacin.html</loc></url>
   <url><loc>https://fagnerme.github.io/guiapeptideos/fichas/garnocestim.html</loc></url>
   <url><loc>https://fagnerme.github.io/guiapeptideos/fichas/gastrin.html</loc></url>
+  <url><loc>https://fagnerme.github.io/guiapeptideos/fichas/gb-7624.html</loc></url>
   <url><loc>https://fagnerme.github.io/guiapeptideos/fichas/gdc-0152.html</loc></url>
   <url><loc>https://fagnerme.github.io/guiapeptideos/fichas/geclosporin.html</loc></url>
   <url><loc>https://fagnerme.github.io/guiapeptideos/fichas/gelsolin.html</loc></url>
@@ -1252,6 +1261,7 @@
   <url><loc>https://fagnerme.github.io/guiapeptideos/fichas/mannitol.html</loc></url>
   <url><loc>https://fagnerme.github.io/guiapeptideos/fichas/maplirpacept.html</loc></url>
   <url><loc>https://fagnerme.github.io/guiapeptideos/fichas/maprotiline.html</loc></url>
+  <url><loc>https://fagnerme.github.io/guiapeptideos/fichas/mar001.html</loc></url>
   <url><loc>https://fagnerme.github.io/guiapeptideos/fichas/maraciclatide.html</loc></url>
   <url><loc>https://fagnerme.github.io/guiapeptideos/fichas/maridebart-cafraglutida-maritide.html</loc></url>
   <url><loc>https://fagnerme.github.io/guiapeptideos/fichas/marlumotide.html</loc></url>
@@ -1602,6 +1612,7 @@
   <url><loc>https://fagnerme.github.io/guiapeptideos/fichas/petrelintida.html</loc></url>
   <url><loc>https://fagnerme.github.io/guiapeptideos/fichas/pexipepimut-s.html</loc></url>
   <url><loc>https://fagnerme.github.io/guiapeptideos/fichas/pezadeftide.html</loc></url>
+  <url><loc>https://fagnerme.github.io/guiapeptideos/fichas/pf-07976016.html</loc></url>
   <url><loc>https://fagnerme.github.io/guiapeptideos/fichas/pf-08653945.html</loc></url>
   <url><loc>https://fagnerme.github.io/guiapeptideos/fichas/phenazopyridine.html</loc></url>
   <url><loc>https://fagnerme.github.io/guiapeptideos/fichas/phendimetrazine.html</loc></url>

@@ -60,6 +60,18 @@ jobs:
       - name: Suplementos do DSLD/NIH (relatorio, mercado e fichas novas; valida e desfaz se algo falhar)
         if: steps.guarda.outputs.pular != 'true'
         run: python tools/atualizar_dsld.py --importar --min 300 --limite 10
+      - name: Descoberta temática em estudos clínicos (identidade não confirmada)
+        if: steps.guarda.outputs.pular != 'true'
+        run: python tools/atualizar_tematica.py --limite 10
+      - name: Descoberta temática em ensaios celulares do ChEMBL
+        if: steps.guarda.outputs.pular != 'true'
+        run: python tools/atualizar_laboratorio.py --limite 10
+      - name: Descoberta temática em estudos em animais do ChEMBL
+        if: steps.guarda.outputs.pular != 'true'
+        run: python tools/atualizar_animais.py --limite 10
+      - name: Sinônimos de fichas existentes (ChEMBL)
+        if: steps.guarda.outputs.pular != 'true'
+        run: python tools/coletar_sinonimos.py --limite 100
       - name: Estudos clínicos (doses, via, duração e esquema, traduzidos para português)
         if: steps.guarda.outputs.pular != 'true'
         run: python tools/coletar_estudos.py

@@ -37,6 +37,11 @@ def base(nome):
     return re.sub(r"\s+", " ", SAIS.sub(" ", nome)).strip()
 
 
+def chaves_candidato(nome, sinonimos):
+    return {chave for x in [nome, *sinonimos] if x
+            for chave in [stem(base(x))] if chave}
+
+
 def chaves_catalogo():
     ch = set()
     txt = ""
@@ -55,12 +60,15 @@ def chaves_catalogo():
     for m in re.findall(r'"(?:nome|termo_en)":\s*"([^"]+)"', txt):
         for parte in re.split(r"\s*/\s*", m):
             ch.add(stem(parte))
+    for bloco in re.findall(r"Object\.assign\(SINONIMOS_AUTO,\s*(\{[^\n]*\})\);", txt):
+        for sinonimos in json.loads(bloco).values():
+            ch.update(stem(base(n)) for n in sinonimos if n)
     return ch
 
 
 def main():
     cat = chaves_catalogo()
-    faltam, total, vistos = [], 0, set()
+    faltam, total, vistos, chaves_novas = [], 0, set(), {}
     for tipo in ("Protein",):  # moleculas pequenas (hormonios/suplementos) ficam com a lista curada
         off = 0
         while True:
@@ -74,14 +82,20 @@ def main():
                     continue
                 vistos.add(nome.upper())
                 sins = [s["molecule_synonym"] for s in (m.get("molecule_synonyms") or [])]
-                if any(stem(base(x)) in cat for x in [nome] + sins if x):
+                chaves = chaves_candidato(nome, sins)
+                if chaves & cat:
                     continue
+                conflitos = sorted({chaves_novas[c] for c in chaves if c in chaves_novas})
+                if conflitos:
+                    print("candidato com sinonimo em comum, nao importado:", nome, "possivel conflito:", ", ".join(conflitos))
+                    continue
+                chaves_novas.update({c: nome for c in chaves})
                 seq = ""
                 for bc in (m.get("biotherapeutic") or {}).get("biocomponents") or []:
                     seq = bc.get("sequence") or seq
                 faltam.append({"nome": nome, "chembl": m["molecule_chembl_id"], "fase": m.get("max_phase"),
                                "aprov": m.get("first_approval"), "seq": seq, "tam": len(seq),
-                               "sinonimos": sins[:6]})
+                               "sinonimos": sins})
             if not d.get("page_meta", {}).get("next"):
                 break
             off += 200

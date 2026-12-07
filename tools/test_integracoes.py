@@ -58,6 +58,20 @@ class Integracoes(unittest.TestCase):
     def tearDown(self):
         self.ctx.close()
 
+    def test_sinonimo_importado_encontra_a_ficha_no_catalogo_e_na_busca_global(self):
+        extra = (RAIZ / "dados" / "data-extra.js").read_text(encoding="utf-8")
+        extra += '\nObject.assign(SINONIMOS_AUTO, {"cbl-514": ["TESTE-ALIAS-987"]});\n'
+        self.ctx.route("**/dados/data-extra.js", lambda rota: rota.fulfill(
+            status=200, content_type="application/javascript; charset=utf-8", body=extra
+        ))
+        self.pg.goto(self.base + "index.html")
+        self.pg.locator("#busca").fill("TESTE ALIAS 987")
+        sugestao = self.pg.locator("#sug-catalogo a").filter(has_text="CBL-514")
+        self.assertGreaterEqual(sugestao.count(), 1)
+        self.pg.goto(self.base + "buscar.html?q=TESTE-ALIAS-987")
+        resultados = self.pg.locator("#resultados")
+        self.assertGreaterEqual(resultados.get_by_role("link", name="CBL-514", exact=True).count(), 1)
+
     def test_ipamorelina_e_cjc_tem_fichas_separadas_e_endereco_antigo_seguro(self):
         casos = (
             ("ipamorelina", "Ipamorelina", "receptor de grelina", "fichas/cjc-1295-com-dac.html"),
