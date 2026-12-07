@@ -1,0 +1,21 @@
+{
+  "consultado_em": "2026-12-07T22:24:38.073059+00:00",
+  "estudos": [
+    {
+      "nct": "NCT02292238",
+      "titulo": "Benfotiamine in Alzheimer's Disease: A Pilot Study",
+      "atualizado_em": "2022-06-28",
+      "linhas": [
+        "Condições registradas: Alzheimer's Disease",
+        "Participantes inscritos: 71. Sexo: ALL; idade mínima: 60 Years; idade máxima: não informada.",
+        "Desfecho primário: Change From Baseline in ADAS-Cog Score. Período: Baseline, 1 year. Medida: MEAN; unidade: score on a scale.",
+        "Descrição do desfecho: The Alzheimer's Disease Assessment Scale-Cognitive Subscale (ADAS-Cog) is a brief neuropsychological assessment used to assess the severity of cognitive symptoms of dementia. It is one of the most widely used cognitive scales in clinical trials and is considered to be the \"gold standard\" for assessing antidementia treatments. The ADAS-Cog range from 0 to 70, where higher scores indicate greater cognitive dysfunction.",
+        "População analisada: 1 subject on the placebo arm was excluded from analysis due to taking benfotiamine from a commercial vendor.",
+        "Grupo Benfotiamine: The patients in this arm will be treated with benfotiamine\n\nBenfotiamine: • To test whether increasing brain thiamine by administering 600 mg per day (300 mg/morning and 300 mg/evening) of benfotiamine for one year can slow cognitive decline in these patients as measured with the Alzheimer's Disease Assessment Scale (ADAS-COG).\n\n• To determine whether increasing brain thiamine availability with 600 mg (300 mg/morning and 300 mg/evening) per day of benfotiamine for one year can slow the decline in brain glucose metabolism in these patients as measured with Fluorodeoxyglucose Positron Emission Tomography(FGPET) in the posterior cingulate.",
+        "Grupo Placebo: The patients in this arm will be treated with placebo\n\nBenfotiamine: • To test whether increasing brain thiamine by administering 600 mg per day (300 mg/morning and 300 mg/evening) of benfotiamine for one year can slow cognitive decline in these patients as measured with the Alzheimer's Disease Assessment Scale (ADAS-COG).\n\n• To determine whether increasing brain thiamine availability with 600 mg (300 mg/morning and 300 mg/evening) per day of benfotiamine for one year can slow the decline in brain glucose metabolism in these patients as measured with Fluorodeoxyglucose Positron Emission Tomography(FGPET) in the posterior cingulate.",
+        "Desfecho primário: Change From Baseline in ADAS-Cog Score; período: Baseline, 1 year; medida: MEAN; unidade: score on a scale. Benfotiamine: 1.39; Placebo: 3.26",
+        "Denominadores registrados (grupo, Participants): Benfotiamine: 34; Placebo: 36"
+      ]
+    }
+  ]
+}

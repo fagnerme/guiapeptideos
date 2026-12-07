@@ -1,0 +1,57 @@
+{
+  "consultado_em": "2026-12-07T22:24:37.608479+00:00",
+  "estudos": [
+    {
+      "nct": "NCT00455013",
+      "titulo": "A Phase II Study of Belatacept (BMS-224818) With a Steroid-free Regimen in Subjects Undergoing Kidney Transplantation",
+      "atualizado_em": "2014-06-09",
+      "linhas": [
+        "Condições registradas: Disorder Related to Renal Transplantation",
+        "Participantes inscritos: 93. Sexo: ALL; idade mínima: 18 Years; idade máxima: 70 Years.",
+        "Desfecho primário: Number of Participants With Acute Rejection (AR) of Transplant up to 6 Months Post Transplantation - Intent to Treat (ITT) Population. Período: Day 1 to Month 6 post-transplantation. Medida: NUMBER; unidade: participants.",
+        "Descrição do desfecho: AR is clinicopathological event requiring clinical evidence and biopsy confirmation by central pathologist. One or more conditions were met and a renal biopsy revealed histologic evidence of rejection: unexplained rise of serum creatine (SCr) greater than or equal to 25% from baseline plus one or more of the following: unexplained decreased urine output; fever, graft tenderness; SCr that remained elevated 14 days post-transplantation and clinical suspicion of AR; other reason and participant treated for episode. Day 1=transplantation. Banff 97 working classification of kidney transplant pathology: Type I=tubulointerstitial AR without arteritis (IA: interstitial infiltration with \\>25% of parenchyma affected and moderate tubulitis with \\>4 mononuclear cells/tubular cross section; IB: \\>10 mononuclear cells; Type II vascular AR with (IA) intimal arteritis (IIA=mild - moderate; IIB=severe; Type III=severe rejection with transmural arterial changes, necrosis of smooth muscle cells.",
+        "População analisada: Participants with more than one episode of AR were counted once only and the episode with the worst grade was used. For 95% Confidence Interval (CI) within each group, normal approximation was used if N greater than, or equal to (\\>=) 5. Otherwise, exact method was used. ITT population defined as all randomized and transplanted participants.",
+        "Grupo Belatacept, Mycophenolate Mofetil (MMF): Thymoglobulin 1.5mg/kg for 4 days plus 4 corresponding doses of corticosteroids; IV belatacept: 10 mg/kg Days 1 and 5, then every other week through Month 3 (Weeks 2, 4, 6, 8, 10, 12), and then every 4 weeks through Month 6 (Weeks 16, 20, 24), after 6 months, 5 mg/kg every 4 weeks until Month 12; MMF 1g BID. Participants were allowed to switch from MMF to sirolimus.",
+        "Grupo Belatacept, Sirolimus: Thymoglobulin 1.5mg/kg for 4 days plus 4 corresponding doses of corticosteroids; IV belatacept: 10 mg/kg Days 1 and 5, then every other week through Month 3 (Weeks 2, 4, 6, 8, 10, 12), and then every 4 weeks through Month 6 (Weeks 16, 20, 24),after 6 months, 5 mg/kg every 4 weeks until Month 12; sirolimus 5 mg/day on Day 1 and continued through Day 2, dosing to be adjusted to keep pre-dose C0 (concentration at time zero after administration) levels at 7-12 ng/mL for first 6 months, followed by 5 - 10 ng/mL until Month 12. Participants were allowed to switch from sirolimus to MMF.",
+        "Grupo Tacrolimus, MMF: Comparator regimen: thymoglobulin 1.5mg/kg for 4 days plus 4 corresponding doses of corticosteroids; oral tacrolimus 0.1 mg/kg/day in 2 divided doses with initial targeted trough level of 8-12 ng/mL for Days 1 - 30 with dose reduction to achieve 12 hour trough target of 5-10 ng/mL for 12 months; MMF (mycophenolate mofetil) 1g BID.",
+        "Desfecho primário: Number of Participants With Acute Rejection (AR) of Transplant up to 6 Months Post Transplantation - Intent to Treat (ITT) Population; período: Day 1 to Month 6 post-transplantation; medida: NUMBER; unidade: participants. Total Number of Participants with AR: Belatacept, Mycophenolate Mofetil (MMF): 4; Belatacept, Sirolimus: 1; Tacrolimus, MMF: 1 | Mild Acute IA: Belatacept, Mycophenolate Mofetil (MMF): 0; Belatacept, Sirolimus: 0; Tacrolimus, MMF: 0 | Mild Acute IB: Belatacept, Mycophenolate Mofetil (MMF): 0; Belatacept, Sirolimus: 0; Tacrolimus, MMF: 0 | Moderate Acute IIA: Belatacept, Mycophenolate Mofetil (MMF): 2; Belatacept, Sirolimus: 0; Tacrolimus, MMF: 1 | Moderate Acute IIB: Belatacept, Mycophenolate Mofetil (MMF): 1; Belatacept, Sirolimus: 1; Tacrolimus, MMF: 0",
+        "Denominadores registrados (Total Number of Participants with AR, Participants): Belatacept, Mycophenolate Mofetil (MMF): 33; Belatacept, Sirolimus: 26; Tacrolimus, MMF: 30",
+        "Denominadores registrados (Mild Acute IA, Participants): Belatacept, Mycophenolate Mofetil (MMF): 33; Belatacept, Sirolimus: 26; Tacrolimus, MMF: 30",
+        "Denominadores registrados (Mild Acute IB, Participants): Belatacept, Mycophenolate Mofetil (MMF): 33; Belatacept, Sirolimus: 26; Tacrolimus, MMF: 30",
+        "Denominadores registrados (Moderate Acute IIA, Participants): Belatacept, Mycophenolate Mofetil (MMF): 33; Belatacept, Sirolimus: 26; Tacrolimus, MMF: 30",
+        "Denominadores registrados (Moderate Acute IIB, Participants): Belatacept, Mycophenolate Mofetil (MMF): 33; Belatacept, Sirolimus: 26; Tacrolimus, MMF: 30"
+      ]
+    },
+    {
+      "nct": "NCT02137239",
+      "titulo": "Regimen Optimization Study",
+      "atualizado_em": "2021-06-22",
+      "linhas": [
+        "Condições registradas: Kidney Transplantation",
+        "Participantes inscritos: 58. Sexo: ALL; idade mínima: 18 Years; idade máxima: 75 Years.",
+        "Desfecho primário: Percentage of Clinically-suspected Biopsy-proven Acute Rejection (CSBPAR) at 6 Months. Período: 6 Months. Medida: NUMBER; unidade: Percentage of participants.",
+        "Descrição do desfecho: Number of Participants with Clinically-suspected biopsy-proven acute rejection (CSBPAR) at 6 Months",
+        "População analisada: ITT Population",
+        "Grupo Treatment A: BELA + EVL",
+        "Grupo Treatment B: TAC + MMF",
+        "Desfecho primário: Percentage of Clinically-suspected Biopsy-proven Acute Rejection (CSBPAR) at 6 Months; período: 6 Months; medida: NUMBER; unidade: Percentage of participants. Treatment A: 7.7; Treatment B: 9.4",
+        "Denominadores registrados (grupo, Participants): Treatment A: 26; Treatment B: 32"
+      ]
+    },
+    {
+      "nct": "NCT00565773",
+      "titulo": "Belatacept Post Depletional Repopulation to Facilitate Tolerance",
+      "atualizado_em": "2020-02-11",
+      "linhas": [
+        "Condições registradas: Organ Transplantation",
+        "Participantes inscritos: 40. Sexo: ALL; idade mínima: 18 Years; idade máxima: não informada.",
+        "Desfecho primário: Number of Patients Successfully Withdrawn From Oral Immunosuppression. Período: Year 2. Medida: COUNT_OF_PARTICIPANTS; unidade: Participants.",
+        "Descrição do desfecho: The primary endpoint is the number of patients successfully withdrawn from oral immunosuppression (sirolimus) for one year after their last dose of sirolimus. After taking sirolimus for one year, participants meeting certain pre-specified criteria were offered the opportunity to wean from sirolimus and continue with belatacept monotherapy. To be eligible for weaning of sirolimus, participants were required to have a kidney biopsy negative for all signs of rejection, including borderline findings.",
+        "População analisada: This analysis includes participants meeting criteria to wean from sirolimus who also opted to attempt sirolimus weaning.",
+        "Grupo Immunosuppresive Medication Combination: Renal transplant recipients receiving an experimental combination of immunosuppressive medications. Participants received a single dose of alemtuzumab on the day of transplantation and receive belatacept and sirolimus for one year.",
+        "Desfecho primário: Number of Patients Successfully Withdrawn From Oral Immunosuppression; período: Year 2; medida: COUNT_OF_PARTICIPANTS; unidade: Participants. Successful weaning: Immunosuppresive Medication Combination: 12 | Failed weaning: Immunosuppresive Medication Combination: 7",
+        "Denominadores registrados (grupo, Participants): Immunosuppresive Medication Combination: 19"
+      ]
+    }
+  ]
+}

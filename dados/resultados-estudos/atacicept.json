@@ -1,0 +1,23 @@
+{
+  "consultado_em": "2026-12-07T22:24:35.668438+00:00",
+  "estudos": [
+    {
+      "nct": "NCT00595413",
+      "titulo": "Atacicept in Anti-Tumor Necrosis Factor Alpha-naïve Subjects With Rheumatoid Arthritis (AUGUST II)",
+      "atualizado_em": "2016-02-17",
+      "linhas": [
+        "Condições registradas: Rheumatoid Arthritis",
+        "Participantes inscritos: 311. Sexo: ALL; idade mínima: 18 Years; idade máxima: não informada.",
+        "Desfecho primário: Percentage of Participants Achieving American College of Rheumatology 20 Response Based on C-reactive Protein (ACR20-CRP) at Week 26. Período: Week 26. Medida: NUMBER; unidade: percentage of participants.",
+        "Descrição do desfecho: ACR20-CRP response is defined as greater than or equal to (\\>=) 20 percent (%) improvement from Baseline in both tender joint counts (based on a total of 68 joints) and swollen joint counts (based on a total of 66 joints) together with \\>=20% improvement from Baseline in at least 3 of the following 5 measures: 1) participant's assessment of pain; 2) participant's global assessment of disease activity; 3) physician's global assessment of disease activity; 4) participant's assessment of physical function; and 5) acute-phase marker (CRP).",
+        "População analisada: ITT population included all randomized participants who received at least 1 study treatment dose.",
+        "Grupo Placebo: Placebo matched to atacicept was administered subcutaneously twice a week for initial 4 weeks, followed by once a week for subsequent 21 weeks.",
+        "Grupo Atacicept 150 mg With Loading Dose: Atacicept was administered subcutaneously at a dose of 150 milligram (mg) twice a week for initial 4 weeks as loading dose, followed by 150 mg once a week for subsequent 21 weeks.",
+        "Grupo Atacicept 150 mg Without Loading Dose: Atacicept was administered subcutaneously at a dose of 150 mg once a week for 25 weeks. Participants also received placebo matched to atacicept subcutaneously once a week during initial 4 weeks for blinding purpose (placebo injections alternating with atacicept injections).",
+        "Grupo Adalimumab: Adalimumab (Humira®) was administered subcutaneously at a dose of 40 mg every other week for 25 weeks.",
+        "Desfecho primário: Percentage of Participants Achieving American College of Rheumatology 20 Response Based on C-reactive Protein (ACR20-CRP) at Week 26; período: Week 26; medida: NUMBER; unidade: percentage of participants. Placebo: 46.1; Atacicept 150 mg With Loading Dose: 44.9; Atacicept 150 mg Without Loading Dose: 57.7; Adalimumab: 70.9",
+        "Denominadores registrados (grupo, Participants): Placebo: 76; Atacicept 150 mg With Loading Dose: 78; Atacicept 150 mg Without Loading Dose: 78; Adalimumab: 79"
+      ]
+    }
+  ]
+}

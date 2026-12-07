@@ -1,0 +1,28 @@
+{
+  "consultado_em": "2026-12-07T22:24:33.893569+00:00",
+  "estudos": [
+    {
+      "nct": "NCT04699032",
+      "titulo": "Study of Pharmacokinetics and Safety of Apraglutide in Participants With Normal and Impaired Kidney Function.",
+      "atualizado_em": "2024-10-26",
+      "linhas": [
+        "Condições registradas: Chronic Kidney Disease",
+        "Participantes inscritos: 16. Sexo: ALL; idade mínima: 18 Years; idade máxima: 75 Years.",
+        "Desfecho primário: Maximum Plasma Concentration (Cmax) of Apraglutide. Período: 5 minutes pre-dose up to 240 hours after dosing on Day 1. Medida: MEAN; unidade: ng/mL.",
+        "Descrição do desfecho: Pharmacokinetic (PK) samples collected for the measurement of plasma concentration of apraglutide were analyzed using a validated analytical method in compliance with applicable standard operating procedures.",
+        "População analisada: The PK parameter analysis population included all participants assigned to the investigational medicinal product (IMP) who were treated and had at least one of the PK parameters of primary interest measured.",
+        "Grupo Severely Impaired Renal Function: Participants with eGFR values \\<30 mL/min/1.73 m\\^2, but not requiring hemodialysis, received 5 mg SC apraglutide on Day 1.",
+        "Grupo Normal Renal Function: Participants with eGFR values ≥90 mL/min/1.73 m\\^2 received 5 mg SC apraglutide on Day 1.",
+        "Desfecho primário: Maximum Plasma Concentration (Cmax) of Apraglutide; período: 5 minutes pre-dose up to 240 hours after dosing on Day 1; medida: MEAN; unidade: ng/mL. Severely Impaired Renal Function: 39.5; Normal Renal Function: 65.8",
+        "Denominadores registrados (grupo, Participants): Severely Impaired Renal Function: 8; Normal Renal Function: 8",
+        "Desfecho primário: Area Under the Concentration-time Curve From Time Zero to Infinity (AUCinf) of Apraglutide. Período: 5 minutes pre-dose up to 240 hours after dosing on Day 1. Medida: MEAN; unidade: h*ng/mL.",
+        "Descrição do desfecho: PK samples collected for the measurement of plasma concentration of apraglutide were analyzed using a validated analytical method in compliance with applicable standard operating procedures.",
+        "População analisada: The PK parameter analysis population included all participants assigned to the IMP who were treated and had at least one of the PK parameters of primary interest measured.",
+        "Grupo Severely Impaired Renal Function: Participants with eGFR values \\<30 mL/min/1.73 m\\^2, but not requiring hemodialysis, received 5 mg SC apraglutide on Day 1.",
+        "Grupo Normal Renal Function: Participants with eGFR values ≥90 mL/min/1.73 m\\^2 received 5 mg SC apraglutide on Day 1.",
+        "Desfecho primário: Area Under the Concentration-time Curve From Time Zero to Infinity (AUCinf) of Apraglutide; período: 5 minutes pre-dose up to 240 hours after dosing on Day 1; medida: MEAN; unidade: h*ng/mL. Severely Impaired Renal Function: 3330; Normal Renal Function: 5050",
+        "Denominadores registrados (grupo, Participants): Severely Impaired Renal Function: 8; Normal Renal Function: 8"
+      ]
+    }
+  ]
+}
