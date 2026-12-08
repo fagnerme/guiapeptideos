@@ -5,6 +5,7 @@
       "nct": "NCT06230523",
       "titulo": "A Study of LY3841136 Compared With Placebo in Adult Participants With Obesity or Overweight",
       "atualizado_em": "2026-06-24",
+      "nivel_evidencia": "humanos",
       "linhas": [
         "Condições registradas: Obesity; Overweight",
         "Participantes inscritos: 263. Sexo: ALL; idade mínima: 18 Years; idade máxima: 75 Years.",
@@ -20,7 +21,203 @@
         "Grupo 3/6/9 mg Eloralintide: Participants received eloralintide 3 mg SC QW for 4 weeks, followed by eloralintide 6 mg SC QW for 4 weeks, followed by eloralintide 9 mg SC QW for 40 weeks, for a total treatment duration of 48 weeks.",
         "Desfecho primário: Percent Change From Baseline in Body Weight at Week 48; período: Baseline, Week 48; medida: LEAST_SQUARES_MEAN; unidade: percent change. Placebo: -0.4; 1 mg Eloralintide: -9.4; 3 mg Eloralintide: -12.4; 6 mg Eloralintide: -17.6; 9 mg Eloralintide: -20.1; 6/9 mg Eloralintide: -19.9; 3/6/9 mg Eloralintide: -16.5",
         "Denominadores registrados (grupo, Participants): Placebo: 53; 1 mg Eloralintide: 28; 3 mg Eloralintide: 24; 6 mg Eloralintide: 28; 9 mg Eloralintide: 54; 6/9 mg Eloralintide: 24; 3/6/9 mg Eloralintide: 52"
-      ]
+      ],
+      "preservado": false,
+      "consultado_em_registro": "2026-12-03T17:21:52.599501+00:00",
+      "contexto_original": {
+        "fonte": "https://clinicaltrials.gov/study/NCT06230523",
+        "condicoes": [
+          "Obesity",
+          "Overweight"
+        ],
+        "intervencoes": [
+          {
+            "type": "DRUG",
+            "name": "Eloralintide",
+            "description": "Administered SC.",
+            "armGroupLabels": [
+              "1 mg Eloralintide",
+              "3 mg Eloralintide",
+              "3/6/9 mg Eloralintide",
+              "6 mg Eloralintide",
+              "6/9 mg Eloralintide",
+              "9 mg Eloralintide"
+            ],
+            "otherNames": [
+              "LY3841136"
+            ]
+          },
+          {
+            "type": "DRUG",
+            "name": "Placebo",
+            "description": "Administered SC.",
+            "armGroupLabels": [
+              "Placebo"
+            ]
+          }
+        ],
+        "desenho": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE2"
+          ],
+          "designInfo": {
+            "allocation": "RANDOMIZED",
+            "interventionModel": "PARALLEL",
+            "primaryPurpose": "TREATMENT",
+            "maskingInfo": {
+              "masking": "DOUBLE",
+              "whoMasked": [
+                "PARTICIPANT",
+                "INVESTIGATOR"
+              ]
+            }
+          },
+          "enrollmentInfo": {
+            "count": 263,
+            "type": "ACTUAL"
+          }
+        },
+        "elegibilidade": {
+          "eligibilityCriteria": "Inclusion Criteria:\n\nW8M-MC-LAA1\n\n* Are males and females who agree to abide by the reproductive and contraceptive requirements\n\nW8M-MC-CWMM:\n\n* Have a body mass index (BMI)\n\n  * ≥30 kilogram/square meter (kg/m²), or\n  * ≥27 kg/m² and \\<30 kg/m², or with at least 1 weight-related comorbidity\n* Have had a stable body weight for the 3 months prior to randomization (\\<5%) body weight gain and/or loss.\n\nExclusion Criteria:\n\nW8M-MC-LAA1\n\n* Have any prior diagnosis of diabetes mellitus except gestational diabetes.\n* Have any of the following cardiovascular conditions within 6 months prior to screening:\n\n  * acute myocardial infarction\n  * cerebrovascular accident (stroke)\n  * unstable angina, or\n  * hospitalization due to congestive heart failure (CHF).\n* Have a history of acute or chronic pancreatitis.\n* Have an on-going or history of bradyarrhythmia and/or sinus bradycardia at screening and baseline.\n\nW8M-MC-CWMM\n\n* Have a prior or planned surgical treatment for obesity, except prior liposuction or abdominoplasty, if performed \\>1 year prior to screening.\n* Have type 1 diabetes mellitus, latent autoimmune diabetes in adults, or history of ketoacidosis or hyperosmolar coma.\n* Have poorly controlled hypertension.\n* Have a history of symptomatic gallbladder disease within the past 2 years\n* Have signs and symptoms of any liver disease other than nonalcoholic fatty liver disease.\n* Have a lifetime history of suicide attempts.",
+          "healthyVolunteers": false,
+          "sex": "ALL",
+          "minimumAge": "18 Years",
+          "maximumAge": "75 Years",
+          "stdAges": [
+            "ADULT",
+            "OLDER_ADULT"
+          ]
+        },
+        "desfechos_primarios": [
+          {
+            "title": "Percent Change From Baseline in Body Weight at Week 48",
+            "description": "Least squares (LS) means were calculated using a mixed-model repeated measures (MMRM) model for post-baseline measures: Variable = Treatment + Time + Sex + Baseline BMI Category + Baseline + Time\\*Sex +Time\\*Baseline BMI Category + Treatment\\*Time + Time\\*Baseline. Variance-Covariance structure (Percent Change from Baseline) = Unstructured.",
+            "populationDescription": "All randomized participants who had evaluable data for this specific outcome.",
+            "timeFrame": "Baseline, Week 48",
+            "unitOfMeasure": "percent change",
+            "paramType": "LEAST_SQUARES_MEAN",
+            "dispersionType": "Standard Error",
+            "groups": [
+              {
+                "id": "OG000",
+                "title": "Placebo",
+                "description": "Participants received SC injections of eloralintide-matching placebo administered QW for 48 weeks."
+              },
+              {
+                "id": "OG001",
+                "title": "1 mg Eloralintide",
+                "description": "Participants received eloralintide 1 mg SC QW for 48 weeks."
+              },
+              {
+                "id": "OG002",
+                "title": "3 mg Eloralintide",
+                "description": "Participants received eloralintide 3 mg SC QW for 48 weeks."
+              },
+              {
+                "id": "OG003",
+                "title": "6 mg Eloralintide",
+                "description": "Participants received eloralintide 6 mg SC QW for 48 weeks."
+              },
+              {
+                "id": "OG004",
+                "title": "9 mg Eloralintide",
+                "description": "Participants received eloralintide 9 mg SC QW for 48 weeks."
+              },
+              {
+                "id": "OG005",
+                "title": "6/9 mg Eloralintide",
+                "description": "Participants received eloralintide 6 mg SC QW for 20 weeks, followed by eloralintide 9 mg SC QW for 28 weeks, for a total treatment duration of 48 weeks."
+              },
+              {
+                "id": "OG006",
+                "title": "3/6/9 mg Eloralintide",
+                "description": "Participants received eloralintide 3 mg SC QW for 4 weeks, followed by eloralintide 6 mg SC QW for 4 weeks, followed by eloralintide 9 mg SC QW for 40 weeks, for a total treatment duration of 48 weeks."
+              }
+            ],
+            "denoms": [
+              {
+                "units": "Participants",
+                "counts": [
+                  {
+                    "groupId": "OG000",
+                    "value": "53"
+                  },
+                  {
+                    "groupId": "OG001",
+                    "value": "28"
+                  },
+                  {
+                    "groupId": "OG002",
+                    "value": "24"
+                  },
+                  {
+                    "groupId": "OG003",
+                    "value": "28"
+                  },
+                  {
+                    "groupId": "OG004",
+                    "value": "54"
+                  },
+                  {
+                    "groupId": "OG005",
+                    "value": "24"
+                  },
+                  {
+                    "groupId": "OG006",
+                    "value": "52"
+                  }
+                ]
+              }
+            ],
+            "classes": [
+              {
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "-0.4",
+                        "spread": "0.91"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "-9.4",
+                        "spread": "1.60"
+                      },
+                      {
+                        "groupId": "OG002",
+                        "value": "-12.4",
+                        "spread": "1.30"
+                      },
+                      {
+                        "groupId": "OG003",
+                        "value": "-17.6",
+                        "spread": "1.56"
+                      },
+                      {
+                        "groupId": "OG004",
+                        "value": "-20.1",
+                        "spread": "1.31"
+                      },
+                      {
+                        "groupId": "OG005",
+                        "value": "-19.9",
+                        "spread": "1.45"
+                      },
+                      {
+                        "groupId": "OG006",
+                        "value": "-16.5",
+                        "spread": "1.18"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
     }
   ]
 }

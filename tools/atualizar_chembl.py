@@ -10,7 +10,7 @@ TOOLS = Path(__file__).resolve().parent
 RAIZ = TOOLS.parent
 NOVOS = TOOLS / "novos"
 sys.path.insert(0, str(TOOLS))
-import faltam_chembl, auto_fichas, gerar_fichas  # noqa
+import faltam_chembl, auto_fichas, gerar_fichas, mesclar_novos  # noqa
 
 ARQ = ["dados/data.js", "dados/data-extra.js", "dados/data-detalhes.js", "dados/data-vias.js", "dados/data-farmaco.js", "dados/data-timeline.js",
        "dados/data-mecanismos.js", "dados/data-alvos.js", "js/core.js"]
@@ -30,7 +30,7 @@ def main():
     cand = [x for x in todos if 2 <= (x.get("tam") or 0) <= 60 and int(float(x["fase"])) >= fmin
             and not auto_fichas.EXC.search(x["nome"]) and not EXCL.search(x["nome"])]
     if "--limite" in sys.argv:
-        cand = cand[:int(sys.argv[sys.argv.index("--limite") + 1])]
+        cand = mesclar_novos.incluir_conflitos_lote(cand, int(sys.argv[sys.argv.index("--limite") + 1]))
     print("candidatos novos:", len(cand), [x["nome"] for x in cand][:15])
     if not cand or simular:
         return 0
@@ -41,10 +41,9 @@ def main():
     with ThreadPoolExecutor(6) as ex:
         res = list(ex.map(auto_fichas.uma, cand))
     fichas = [auto_fichas.ficha(*r) for r in res]
-    arq = NOVOS / ("novos_auto_inc_%s.py" % time.strftime("%Y%m%d"))
     txt = "# gerado por tools/atualizar_chembl.py (dados do ChEMBL)\nNOVOS = " + json.dumps(fichas, ensure_ascii=False, indent=1) + "\n"
     txt = txt.replace(": true", ": True").replace(": false", ": False").replace(": null", ": None")
-    arq.write_text(txt, "utf-8")
+    arq = auto_fichas.gravar_candidatos(NOVOS, "novos_auto_inc_%s.py" % time.strftime("%Y%m%d"), txt)
     bk = TOOLS / "_bk_chembl"
     bk.mkdir(exist_ok=True)
     for n in ARQ:
@@ -64,7 +63,7 @@ def main():
             marc.write_bytes(marc_bk)
         elif marc.exists():
             marc.unlink()
-        arq.unlink(missing_ok=True)
+        print("Candidatos preservados para revisão:", arq)
         shutil.rmtree(bk, ignore_errors=True)
         return 1
     shutil.rmtree(bk, ignore_errors=True)

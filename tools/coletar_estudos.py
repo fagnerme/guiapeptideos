@@ -9,11 +9,12 @@ import urllib.parse, urllib.request
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import atualizar as A
 from condicoes_pt import traduzir
+from sugerir_estudos import salvar
 
 raiz = A.raiz
 PASTA = raiz / "dados" / "estudos"
 CAMPOS = ("NCTId,BriefTitle,Phase,EnrollmentCount,StartDate,PrimaryCompletionDate,Condition,ArmGroupLabel,ArmGroupType,"
-          "ArmGroupDescription,ArmGroupInterventionName,InterventionName,InterventionDescription,InterventionOtherName,PrimaryOutcomeTimeFrame,BriefSummary,DetailedDescription")
+          "ArmGroupDescription,ArmGroupInterventionName,InterventionType,InterventionName,InterventionDescription,InterventionOtherName,PrimaryOutcomeTimeFrame,BriefSummary,DetailedDescription")
 
 ESQUEMA = [
     ("Ciclos / intermitente", r"\bcycles?\b|\bon[/ -]off\b|\bweeks? on\b|intermittent|drug holiday|alternating|\bcyclic"),
@@ -111,11 +112,6 @@ def padroes(txt, tabela, limite=2):
     return achados[:limite]
 
 
-def casa_substancia(txt, termos):
-    t = txt.lower()
-    return any(x in t for x in termos)
-
-
 def esquema_de(textos):
     """Etiquetas e trechos (inglês) que descrevem ciclos, pausas, titulação ou retirada."""
     frases = []
@@ -139,38 +135,32 @@ def analisar(est, termos):
     p = est["protocolSection"]
     arms = p.get("armsInterventionsModule", {}).get("armGroups", []) or []
     ints = p.get("armsInterventionsModule", {}).get("interventions", []) or []
-    int_txt = {}
+    alvos = {A.normalizar_ingrediente(t) for t in termos if A.normalizar_ingrediente(t)}
+    intervencoes = {}
     for i in ints:
-        nomes = [i.get("name", "")] + (i.get("otherNames") or [])
-        int_txt[i.get("name", "")] = (" ".join(nomes), i.get("description") or "")
+        nome = A.normalizar_ingrediente(i.get("name", ""))
+        if not nome:
+            continue
+        nomes = {A.normalizar_ingrediente(n) for n in [i.get("name", ""), *(i.get("otherNames") or [])]}
+        correspondente = i.get("type") in ("DRUG", "BIOLOGICAL", "DIETARY_SUPPLEMENT") and bool(nomes & alvos)
+        intervencoes.setdefault(nome, []).append((correspondente, i))
     usados = []
     for a in arms:
         if a.get("type") == "PLACEBO_COMPARATOR" or a.get("type") == "NO_INTERVENTION":
             continue
-        nomes_int = " ".join(a.get("interventionNames") or [])
-        alvo_txt = f"{a.get('label', '')} {a.get('description', '')} {nomes_int}"
-        for n in a.get("interventionNames") or []:
-            n = re.sub(r"^\w+:\s*", "", n)
-            if n in int_txt:
-                alvo_txt += " " + int_txt[n][0]
-        if casa_substancia(alvo_txt, termos):
+        nomes = [A.normalizar_ingrediente(re.sub(r"^[^:]+:\s*", "", n))
+                 for n in (a.get("interventionNames") or [])]
+        if nomes and all(len(intervencoes.get(n, [])) == 1 and intervencoes[n][0][0] for n in nomes):
             usados.append(a)
-    if not usados:
-        usados = [a for a in arms if a.get("type") == "EXPERIMENTAL"]
     if not usados:
         return None
     textos = []
     for a in usados:
         t = f"{a.get('label', '')}. {a.get('description') or ''}"
         for n in a.get("interventionNames") or []:
-            n2 = re.sub(r"^\w+:\s*", "", n)
-            if n2 in int_txt and casa_substancia(n2 + " " + int_txt[n2][0], termos):
-                t += " " + (int_txt[n2][1] or "")
+            n2 = A.normalizar_ingrediente(re.sub(r"^[^:]+:\s*", "", n))
+            t += " " + (intervencoes[n2][0][1].get("description") or "")
         textos.append(t.strip())
-    for i in ints:
-        if casa_substancia(i.get("name", "") + " " + " ".join(i.get("otherNames") or []), termos) and i.get("description"):
-            if i["description"] not in " ".join(textos):
-                textos.append(i["description"])
     junto = " ".join(textos)
     ds = doses_de(" ".join(f"{a.get('label', '')} {a.get('description') or ''}" for a in usados)) or doses_de(junto)
     por_un = {}
@@ -209,15 +199,9 @@ def analisar(est, termos):
         "doses": doses, "frequencia": freq, "via": via, "duracao": dur, "duracaoOrigem": origem if dur else None,
         "braco": {"nome": braco.get("label", ""), "texto": (braco.get("description") or "")[:420]},
         "bracos": len(arms),
-        "esquema": esquema_de(textos + [p.get("descriptionModule", {}).get("briefSummary"), p.get("descriptionModule", {}).get("detailedDescription")]),
+        "intervencaoVerificada": True,
+        "esquema": esquema_de(textos),
     }
-
-
-def termos_de(nome, termo):
-    base = {termo.lower(), re.sub(r"\s*\(.*?\)", "", nome).lower()}
-    for m in re.findall(r"\(([^)]+)\)", nome):
-        base.add(m.lower())
-    return {x for x in base if len(x) > 3}
 
 
 def buscar(termo, fase_filtro, status="COMPLETED"):
@@ -225,7 +209,9 @@ def buscar(termo, fase_filtro, status="COMPLETED"):
     url = ("https://clinicaltrials.gov/api/v2/studies?pageSize=12&sort=EnrollmentCount%3Adesc&filter.overallStatus=" + status
            + "&aggFilters=" + urllib.parse.quote(fase_filtro) + "&fields=" + CAMPOS + "&filter.advanced=" + urllib.parse.quote(adv))
     d = A.get(url)
-    return d.get("studies", []) if isinstance(d, dict) else []
+    if not isinstance(d, dict) or not isinstance(d.get("studies"), list):
+        raise RuntimeError(f"Falha ou resposta inválida do ClinicalTrials.gov para {termo!r}")
+    return d["studies"]
 
 
 def pontuar(e):
@@ -233,7 +219,7 @@ def pontuar(e):
 
 
 def coletar_item(nome, termo):
-    termos = termos_de(nome, termo)
+    termos = {termo}
     achados, vistos = [], set()
     for filtro in ("phase:2 3", "phase:1"):
         for est in buscar(termo, filtro):
@@ -241,10 +227,7 @@ def coletar_item(nome, termo):
             if nct in vistos:
                 continue
             vistos.add(nct)
-            try:
-                e = analisar(est, termos)
-            except Exception:
-                e = None
+            e = analisar(est, termos)
             if e and e["doses"]:
                 achados.append(e)
         if len([a for a in achados if a["duracao"]]) >= 3:
@@ -334,7 +317,10 @@ def main():
         cat = cat[:limite]
     PASTA.mkdir(exist_ok=True)
     idx_path = PASTA / "index.json"
-    idx = json.loads(idx_path.read_text(encoding="utf-8")) if idx_path.exists() and so else []
+    idx = json.loads(idx_path.read_text(encoding="utf-8")) if idx_path.exists() else []
+    if (not isinstance(idx, list) or any(not isinstance(s, str) or not re.fullmatch(r"[a-z0-9-]+", s) for s in idx)
+            or len(idx) != len(set(idx))):
+        raise ValueError("Índice de estudos inválido; dados anteriores preservados")
     idx = set(idx)
 
     def trabalho(c):
@@ -344,25 +330,27 @@ def main():
         except Exception as ex:
             return A.slug(nome), ex
 
-    feitos = 0
+    feitos, erros = 0, []
     with ThreadPoolExecutor(max_workers=A.TRABALHADORES) as ex:
         for s, r in ex.map(trabalho, cat):
             feitos += 1
             f = PASTA / f"{s}.json"
             if isinstance(r, Exception):
                 print("erro", s, r)
+                erros.append(s)
                 continue
             if r:
-                f.write_text(json.dumps(r, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+                salvar(f, r)
                 idx.add(s)
             else:
-                f.unlink(missing_ok=True)
-                idx.discard(s)
+                print("Sem estudos com intervenção confirmada:", s, "- dados anteriores preservados, se existentes")
             if feitos % 50 == 0:
                 print(feitos, "/", len(cat), flush=True)
-    idx_path.write_text(json.dumps(sorted(idx), separators=(",", ":")), encoding="utf-8")
+    salvar(idx_path, sorted(idx))
     salvar_cache()
     print("itens com estudos:", len(idx))
+    if erros:
+        raise RuntimeError("Falha na coleta de estudos; dados anteriores preservados para: " + ", ".join(erros))
 
 
 if __name__ == "__main__":

@@ -11,7 +11,18 @@ RAIZ = Path(__file__).resolve().parent.parent
 PASTA = RAIZ / "dados" / "resultados-estudos"
 
 
-def preparar(item):
+def nivel_humano(nct, fonte, desenho, intervencoes, termo):
+    inscritos = desenho.get("enrollmentInfo", {})
+    if (fonte == f"https://clinicaltrials.gov/study/{nct}"
+            and desenho.get("studyType") in ("INTERVENTIONAL", "OBSERVATIONAL")
+            and inscritos.get("type") == "ACTUAL"
+            and type(inscritos.get("count")) is int and inscritos["count"] > 0
+            and sugerir_estudos.intervencao_corresponde(intervencoes, termo)):
+        return "humanos"
+    return None
+
+
+def preparar(item, termo=None):
     estudos = []
     for estudo in item["sugestoes"]:
         nct = estudo.get("nct", "")
@@ -22,6 +33,7 @@ def preparar(item):
         elegibilidade = estudo.get("elegibilidade", {})
         condicoes = estudo.get("condicoes_originais", [])
         atualizada = estudo.get("atualizado_em")
+        nivel = nivel_humano(nct, estudo.get("fonte"), desenho, estudo.get("intervencoes_originais", []), termo)
         tem_populacao = (
             bool(condicoes) and inscritos.get("type") == "ACTUAL"
             and isinstance(inscritos.get("count"), int) and inscritos["count"] > 0
@@ -70,32 +82,100 @@ def preparar(item):
             linhas = ["O registro foi encontrado, mas faltam dados estruturados suficientes para apresentar resultados com contexto. Consulte a fonte."]
         estudos.append({
             "nct": nct, "titulo": estudo.get("titulo_original", ""),
-            "atualizado_em": atualizada, "linhas": linhas,
+            "atualizado_em": atualizada, "nivel_evidencia": nivel, "linhas": linhas,
+            "preservado": False, "consultado_em_registro": item["consultado_em"],
+            "contexto_original": {
+                "fonte": estudo.get("fonte"),
+                "condicoes": condicoes,
+                "intervencoes": estudo.get("intervencoes_originais", []),
+                "desenho": desenho,
+                "elegibilidade": elegibilidade,
+                "desfechos_primarios": [
+                    {k: v for k, v in medida.items() if k != "texto_sugerido"}
+                    for medida in estudo.get("desfechos_originais", [])
+                ],
+            },
         })
     return {"consultado_em": item["consultado_em"], "estudos": estudos}
 
 
+def preservar_versoes(anterior, atual):
+    historico = anterior.get("historico", [])
+    if (not isinstance(historico, list) or any(
+        not isinstance(versao, dict) or versao.get("nct") != anterior["nct"] or "historico" in versao
+        for versao in historico
+    )):
+        raise ValueError(f'{anterior["nct"]}: histórico de versões inválido')
+    anterior_sem_historico = {k: v for k, v in anterior.items() if k != "historico"}
+    metadados = {"consultado_em_registro", "preservado"}
+    anterior_comparavel = {k: v for k, v in anterior_sem_historico.items() if k not in metadados}
+    atual_comparavel = {k: v for k, v in atual.items() if k not in metadados and k != "historico"}
+    versoes = list(historico)
+    if anterior_comparavel != atual_comparavel:
+        versoes.append(anterior_sem_historico)
+    if versoes:
+        atual["historico"] = versoes
+    return atual
+
+
 def gerar():
     fila = sugerir_estudos.carregar_fila(sugerir_estudos.SAIDA)
+    termos = {sugerir_estudos.A.slug(nome): termo
+              for nome, _, termo in sugerir_estudos.A.catalogo_coletavel()}
     PASTA.mkdir(parents=True, exist_ok=True)
     caminho_indice = PASTA / "index.json"
     anterior = json.loads(caminho_indice.read_text(encoding="utf-8")) if caminho_indice.exists() else []
     if not isinstance(anterior, list) or any(
         not isinstance(s, str) or not re.fullmatch(r"[a-z0-9-]+", s) for s in anterior
-    ):
+    ) or len(anterior) != len(set(anterior)):
         raise ValueError("Índice de resultados estruturados inválido")
     novos = []
-    for slug, item in sorted(fila["itens"].items()):
+    for slug in sorted(set(anterior) | set(fila["itens"])):
         if not re.fullmatch(r"[a-z0-9-]+", slug):
             raise ValueError(f"Identificador de ficha inválido: {slug!r}")
-        if not item["sugestoes"]:
+        item = fila["itens"].get(slug)
+        anterior_dados = None
+        if slug in anterior:
+            anterior_dados = json.loads((PASTA / f"{slug}.json").read_text(encoding="utf-8"))
+            if (not isinstance(anterior_dados, dict) or not isinstance(anterior_dados.get("consultado_em"), str)
+                    or not isinstance(anterior_dados.get("estudos"), list)):
+                raise ValueError(f"{slug}: resultados anteriores inválidos")
+        if not item and not anterior_dados:
             continue
-        dados = preparar(item)
+        dados = preparar(item, termos.get(slug)) if item else {
+            "consultado_em": anterior_dados["consultado_em"], "estudos": [],
+        }
+        por_id = {estudo["nct"]: estudo for estudo in dados["estudos"]}
+        ids = set(por_id)
+        if len(ids) != len(dados["estudos"]):
+            raise ValueError(f"{slug}: identificador novo duplicado")
+        if anterior_dados:
+            antigos = set()
+            for estudo in anterior_dados["estudos"]:
+                if (not isinstance(estudo, dict) or not isinstance(estudo.get("nct"), str)
+                        or not sugerir_estudos.NCT.fullmatch(estudo["nct"]) or estudo["nct"] in antigos):
+                    raise ValueError(f"{slug}: identificador anterior inválido ou duplicado")
+                antigos.add(estudo["nct"])
+                if estudo["nct"] in ids:
+                    preservar_versoes(estudo, por_id[estudo["nct"]])
+                    continue
+                contexto = estudo.get("contexto_original") or {}
+                if (not isinstance(contexto, dict) or not isinstance(contexto.get("desenho", {}), dict)
+                        or not isinstance(contexto.get("intervencoes", []), list)):
+                    raise ValueError(f"{slug}: contexto anterior inválido")
+                preservado = dict(estudo)
+                preservado["nivel_evidencia"] = nivel_humano(
+                    estudo["nct"], contexto.get("fonte"), contexto.get("desenho", {}),
+                    contexto.get("intervencoes", []), termos.get(slug),
+                )
+                preservado["preservado"] = True
+                preservado["consultado_em_registro"] = estudo.get("consultado_em_registro") or anterior_dados["consultado_em"]
+                dados["estudos"].append(preservar_versoes(estudo, preservado))
+        if not dados["estudos"]:
+            continue
         sugerir_estudos.salvar(PASTA / f"{slug}.json", dados)
         novos.append(slug)
     sugerir_estudos.salvar(caminho_indice, novos)
-    for slug in set(anterior) - set(novos):
-        (PASTA / f"{slug}.json").unlink(missing_ok=True)
     print(f"{len(novos)} fichas com registros de resultados estruturados")
 
 

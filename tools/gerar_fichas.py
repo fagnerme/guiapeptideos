@@ -60,18 +60,23 @@ def despejar():
     return json.loads(html.unescape(m.group(1))) if m else None
 
 def carregar():
-    hash_formas = hashlib.sha256((raiz / "dados" / "aprovacoes-formas.js").read_bytes()).hexdigest()
+    hash_catalogo = hashlib.sha256()
+    for caminho in SCRIPTS:
+        hash_catalogo.update(caminho.encode("utf-8") + b"\0")
+        hash_catalogo.update(hashlib.sha256((raiz / caminho).read_bytes()).digest())
+    hash_catalogo.update(hashlib.sha256(pathlib.Path(__file__).read_bytes()).digest())
+    assinatura = hash_catalogo.hexdigest()
     dados = despejar()
     if dados:
-        dados["hashAprovacoesFormas"] = hash_formas
+        dados["hashCatalogo"] = assinatura
         CACHE.write_text(json.dumps(dados, ensure_ascii=False), encoding="utf-8")
         return dados
     if CACHE.exists():
         dados = json.loads(CACHE.read_text(encoding="utf-8"))
-        if dados.get("hashAprovacoesFormas") == hash_formas:
+        if dados.get("hashCatalogo") == assinatura:
             print("AVISO: usando cache tools/_pep.json (Edge indisponivel)")
             return dados
-        raise SystemExit("Cache do catálogo desatualizado para os dados regulatórios das formas; é necessário um navegador para regenerá-lo.")
+        raise SystemExit("Cache do catálogo desatualizado para os dados ou gerador; é necessário um navegador para regenerá-lo.")
     raise SystemExit("Sem navegador e sem cache: nao foi possivel ler o catalogo")
 
 e = lambda t: html.escape(str(t or ""), quote=True)
@@ -99,9 +104,16 @@ def html_resultados_estudos(dados):
         nct = estudo["nct"]
         if not re.fullmatch(r"NCT\d{8}", nct):
             raise ValueError(f"Identificador de estudo inválido: {nct}")
+        nivel = estudo.get("nivel_evidencia")
+        if nivel not in (None, "humanos"):
+            raise ValueError(f"Nível de evidência inválido: {nivel!r}")
+        rotulo = "Estudo em humanos" if nivel == "humanos" else "Nível do estudo não classificado"
         partes.append(f'<details><summary>{e(nct)} — {e(estudo["titulo"])}</summary>'
+                      f'<p><b>Nível deste registro:</b> {rotulo}. A classificação não avalia a qualidade do estudo nem comprova benefício.</p>'
                       f'<p><a href="https://clinicaltrials.gov/study/{nct}" target="_blank" rel="noopener">Ver registro original: {e(nct)}</a>'
                       f' · atualização do registro: {e(estudo["atualizado_em"] or "não informada")}</p>')
+        if estudo.get("preservado"):
+            partes.append(f'<p>Registro anterior preservado; não confirmado na seleção mais recente. Consulta original: {e(estudo.get("consultado_em_registro") or "não informada")}.</p>')
         partes.extend(f'<p>{e(linha)}</p>' for linha in estudo["linhas"])
         partes.append('</details>')
     return "".join(partes) + "</section>"
@@ -571,7 +583,7 @@ def gerar(site):
     return [slug(p["nome"]) for p in ordenados], comps
 
 def gerar_comparacoes(site, itens, familias):
-    """Paginas estaticas 'A vs B': pares da mesma familia de mecanismo com ao menos um item aprovado."""
+    """Compara pares da mesma família e preserva endereços históricos após reclassificação."""
     por_nome = {p["nome"]: p for p in itens}
     (raiz / "comparar").mkdir(exist_ok=True)
     for f in (raiz / "comparar").glob("*.html"):
@@ -581,6 +593,11 @@ def gerar_comparacoes(site, itens, familias):
     resto = re.sub(r'\n?<!--seo-->.*?<!--/seo-->', "", resto, flags=re.S)
     resto = resto.replace('<script defer src="dados/aprovacoes-formas.js"></script>\n', "")
     vistos, feitos = set(), []
+    historicas = {
+        ("benfotiamina", "biotina-vitamina-b7"),
+        ("benfotiamina", "riboflavina-vitamina-b2"),
+        ("benfotiamina", "vitamina-b5-acido-pantotenico"),
+    }
     campos = [("Categoria", "categoria"), ("Fase", "fase"), ("Status regulatório", "status"), ("O que faz", "oQueFaz"),
               ("Mecanismo", "mecanismo"), ("Evidência", "evidencia"), ("Riscos", "riscos")]
     for fam in familias:
@@ -589,9 +606,9 @@ def gerar_comparacoes(site, itens, familias):
         membros = [por_nome[n] for n in fam.get("peptideos", []) if n in por_nome]
         for i, a in enumerate(membros):
             for b in membros[i + 1:]:
-                if "Aprovado" not in (a.get("fase"), b.get("fase")):
-                    continue
                 sa, sb = sorted([slug(a["nome"]), slug(b["nome"])])
+                if "Aprovado" not in (a.get("fase"), b.get("fase")) and (sa, sb) not in historicas:
+                    continue
                 if (sa, sb) in vistos:
                     continue
                 vistos.add((sa, sb))

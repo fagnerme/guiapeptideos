@@ -5,9 +5,194 @@
       "nct": "NCT05130047",
       "titulo": "Aldafermin (NGM282) for Chronic Diarrhea Due to Bile Acid Malabsorption (BAM)",
       "atualizado_em": "2023-10-12",
+      "nivel_evidencia": "humanos",
       "linhas": [
         "O registro foi encontrado, mas faltam dados estruturados suficientes para apresentar resultados com contexto. Consulte a fonte."
-      ]
+      ],
+      "preservado": false,
+      "consultado_em_registro": "2026-12-03T17:21:40.277376+00:00",
+      "contexto_original": {
+        "fonte": "https://clinicaltrials.gov/study/NCT05130047",
+        "condicoes": [
+          "Chronic Diarrhea",
+          "Irritable Bowel Syndrome With Diarrhea",
+          "Bile Acid Malabsorption",
+          "Bile Acid Diarrhea",
+          "Bile Acid Malabsorption Syndrome Type II",
+          "Functional Diarrhea"
+        ],
+        "intervencoes": [
+          {
+            "type": "DRUG",
+            "name": "Aldafermin",
+            "description": "1 mg solution",
+            "armGroupLabels": [
+              "Aldafermin (NGM282)"
+            ],
+            "otherNames": [
+              "NGM282"
+            ]
+          },
+          {
+            "type": "DRUG",
+            "name": "Placebo",
+            "description": "Aldafermin placebo solution",
+            "armGroupLabels": [
+              "Placebo"
+            ]
+          }
+        ],
+        "desenho": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE2"
+          ],
+          "designInfo": {
+            "allocation": "RANDOMIZED",
+            "interventionModel": "PARALLEL",
+            "primaryPurpose": "TREATMENT",
+            "maskingInfo": {
+              "masking": "DOUBLE",
+              "maskingDescription": "30 participants with diarrhea and laboratory confirmed BAM will be randomized 1:1 to either aldafermin (NGM282), 1 mg, or placebo given daily by subcutaneous injection. Participants and investigators are blinded to the treatment.",
+              "whoMasked": [
+                "PARTICIPANT",
+                "INVESTIGATOR"
+              ]
+            }
+          },
+          "enrollmentInfo": {
+            "count": 30,
+            "type": "ACTUAL"
+          }
+        },
+        "elegibilidade": {
+          "eligibilityCriteria": "Inclusion Criteria:\n\n1. Aged 18 to 75 years, inclusive at Visit 1 Screen.\n2. Clinical diagnosis of functional diarrhea or IBS with diarrhea according to Rome III or IV criteria at Visit 1 Screen.\n3. Clinical laboratory evidence of BAM (20-22), with at least one of the following results recorded in their past medical history:\n\n   * Serum C4 ≥ 52 ng/mL\n   * Fecal BA \\> 2337 µmoles / 48 hours\n   * Total fecal BA \\> 1000 µmoles / 48 hours + 4 % primary BA\n   * Fecal primary BA \\> 10% / 48 hours\n4. Body mass index (BMI) 18.0 to 45.0 kg/m2, inclusive at Visit 1 Screen\n5. Understands the study procedures, is willing and able to comply with the study procedures, and is able to give informed consent\n6. If treated with any of the following medications, dosing must be stable for 30 days prior to Visit 1 Screen. Patient must agree to maintain the same dose of medication throughout the study:\n\n   * Tricyclic antidepressants, selective serotonin reuptake inhibitors (SSRIs), serotonin and norepinephrine reuptake inhibitors (SNRIs).\n   * Bile acid sequestrants such as colestipol, cholestyramine and colesevelam.\n7. Participants must use one highly effective method of contraception for 30 days before the study through 90 days after study completion for males and through 30 days after study completion for females. Highly effective methods of contraception include: Oral, implantable, transdermal or injectable hormonal contraceptives; standard intrauterine device or vaginal ring; Male or female condoms and diaphragms used with spermicide; abstinence from heterosexual intercourse; female partners exclusively sexually active with a surgically sterilized male partner. Females who are surgically sterile having experienced a prior hysterectomy, bilateral salpingectomy, or bilateral oophorectomy or postmenopausal (defined as12 consecutive months with no menses) are not considered to be of childbearing potential.\n\nExclusion Criteria:\n\n1. Pregnant or lactating\n2. Structural or metabolic diseases/conditions that affect the gastrointestinal system\n3. Use of the following medications at least 14 days prior to Visit 1 throughout the duration of the treatment period\n\n   * Patients may elect to withdraw from bile acid sequestrants such as colestipol, cholestyramine and colesevelam or they may continue but they must continue at the same dose throughout the study.\n   * GI medications including:\n   * Anti-nausea agents including trimethobenzamide, promethazine, prochlorperazine, dimenhydrinate, hydroxyzine\n   * Osmotic laxative agents including lactulose, sorbitol or PEG solutions as Miralax and Glycolax\n   * Prokinetic agents including tegaserod, metoclopramide, prucalopride, domperidone, erythromycin, clarithromycin and azithromycin.\n   * 5-HT3 antagonists including alosetron, ondansetron, tropisetron\n   * Drugs with a known pharmacological activity at 5-HT4, 5-HT2b or 5-HT3 receptors including tegaserod, ondansetron, granisetron and tropisetron\n   * All narcotics including codeine, morphine, and propoxyphene, either alone or in combination\n   * Anti-cholinergics including dicyclomine, hyoscyamine, propantheline.\n   * Antimuscarinics\n   * Tramadol\n   * Peppermint oil\n   * Systemic antibiotics and antibiotics directed at colonic flora including rifaximin and metronidazole\n4. Use of CNS stimulant medications, including methylphenidate, atomoxetine, modafinil, amphetamines or phentermine.\n5. Clinically relevant changes in dietary, lifestyle, or exercise regimen within 30 days prior to Visit 1 Screen and throughout the duration of the study\n6. Any colonic or major abdominal surgery including bariatric surgery, gastric banding, stomach surgery and intestinal or colonic surgery. Procedures such as appendectomy, cholecystectomy, hysterectomy, caesarean section, or polypectomy are allowed as long as they have occurred at least 3 months prior to Visit 1 Screen.\n7. .History of colorectal cancer, inflammatory bowel disease, diverticulitis, ischemic colitis, microscopic colitis or celiac disease\n8. History of organic abnormalities of the GI tract, intestinal obstruction, stricture, toxic megacolon, GI perforation, or impaired intestinal circulation.\n9. Other GI diseases such as GI bleeding or ulcerations\n10. History of cerebrovascular disease including stroke, TIA, acute coronary syndrome, myocardial infarction or unstable angina\n11. Clinically significant cardiac history or presence of electrocardiogram (ECG) findings at Visit 1 Screen:\n\n    * Abnormal heart rate \\< 40 or \\> 100 beats per minute\n    * QTc interval \\> 470 milliseconds (ms)\n    * QRS interval ≥ 110 ms\n    * PR interval ≥ 220 ms\n12. Hepatic dysfunction including abnormal serum alanine aminotransferase \\[ALT\\] or aspartate transaminase \\[AST\\] \\> 3 × upper limit of normal \\[ULN\\]); total direct bilirubin \\> 2 × ULN, or alkaline phosphatase \\> 2 × ULN at Visit 1 Screen\n13. Clinically significant renal insufficiency including serum creatinine \\> 2.5 mg/dL at Visit 1 Screen\n14. History of severe head injury or history of seizures\n15. History of suicide attempt or a hospitalization for a major psychiatric condition within 1 year prior to Visit 1 Screen. At Visit 1 Screen or during the optional remote consent and eligibility review, participants will complete the Hospital Anxiety and Depression questionnaire. If either score for anxiety or depression individually exceeds 8, the score will be discussed. The patient will be and advised whether to participate or whether to see their primary care physician.\n16. History of alcohol use disorder or substance use disorder within 2 years of Visit 1 Screen.\n17. Significant history or clinical manifestation of any endocrine, allergic, dermatological, hepatic, renal, hematological, pulmonary, GI, neurological or psychiatric disorder, malignancy (with the exception of treated basal cell carcinomas), or any other condition that would prevent the individual from participating in the study due to risk to the scientific validity of study assessments or to personal well-being of the patient.\n18. Participated in another clinical study that includes an investigational drug or a biologic therapy within 30 days or 5 half-lives, whichever time period is longer, prior to Visit 1 Screen.",
+          "healthyVolunteers": false,
+          "sex": "ALL",
+          "minimumAge": "18 Years",
+          "maximumAge": "75 Years",
+          "stdAges": [
+            "ADULT",
+            "OLDER_ADULT"
+          ]
+        },
+        "desfechos_primarios": [
+          {
+            "title": "Fasting Serum C4 Levels",
+            "description": "Fasting serum C4 is measured by liquid chromatography-mass spectrometry.",
+            "timeFrame": "28 days",
+            "unitOfMeasure": "ng/ML",
+            "paramType": "MEDIAN",
+            "dispersionType": "Inter-Quartile Range",
+            "groups": [
+              {
+                "id": "OG000",
+                "title": "Aldafermin (NGM282)",
+                "description": "Aldafermin (NGM282) is an investigational medication. It is an engineered analog of FGF-19 which reduces synthesis of bile acids and diarrhea caused by elevated bile acids. Participants received aldafermin (NGM282) 1 mg given by subcutaneous injection once daily for 28 days.\n\nAldafermin: 1 mg solution"
+              },
+              {
+                "id": "OG001",
+                "title": "Placebo",
+                "description": "A placebo looks exactly like the study drug but contains no active ingredients. It is used to learn if the effects seen are truly from the study drug. Participants received placebo solution matching aldafermin (NGM282) given by subcutaneous injection once daily for 28 days.\n\nPlacebo: Aldafermin placebo solution"
+              }
+            ],
+            "denoms": [
+              {
+                "units": "Participants",
+                "counts": [
+                  {
+                    "groupId": "OG000",
+                    "value": "15"
+                  },
+                  {
+                    "groupId": "OG001",
+                    "value": "15"
+                  }
+                ]
+              }
+            ],
+            "classes": [
+              {
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "2.2",
+                        "lowerLimit": "1.6",
+                        "upperLimit": "3.3"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "50.4",
+                        "lowerLimit": "25.8",
+                        "upperLimit": "106.0"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "title": "Change in Stool Consistency From Baseline to Day 28",
+            "description": "Stool consistency as reported by the patient in daily bowel pattern diaries. Stool consistency is based on Bristol Stool Form Scale (BSFS) 1: Hard lumps; 2:Lumpy sausage; 3: Cracked sausage; 4: Smooth sausage; 5: Soft lumps; 6: Mushy; 7: Watery. spectrometry.",
+            "timeFrame": "Baseline, 28 days",
+            "unitOfMeasure": "score on a scale",
+            "paramType": "MEDIAN",
+            "dispersionType": "Inter-Quartile Range",
+            "groups": [
+              {
+                "id": "OG000",
+                "title": "Aldafermin (NGM282)",
+                "description": "Aldafermin (NGM282) is an investigational medication. It is an engineered analog of FGF-19 which reduces synthesis of bile acids and diarrhea caused by elevated bile acids. Participants received aldafermin (NGM282) 1 mg given by subcutaneous injection once daily for 28 days.\n\nAldafermin: 1 mg solution"
+              },
+              {
+                "id": "OG001",
+                "title": "Placebo",
+                "description": "A placebo looks exactly like the study drug but contains no active ingredients. It is used to learn if the effects seen are truly from the study drug. Participants received placebo solution matching aldafermin (NGM282) given by subcutaneous injection once daily for 28 days.\n\nPlacebo: Aldafermin placebo solution"
+              }
+            ],
+            "denoms": [
+              {
+                "units": "Participants",
+                "counts": [
+                  {
+                    "groupId": "OG000",
+                    "value": "15"
+                  },
+                  {
+                    "groupId": "OG001",
+                    "value": "15"
+                  }
+                ]
+              }
+            ],
+            "classes": [
+              {
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "-0.4",
+                        "lowerLimit": "-1.2",
+                        "upperLimit": "0.1"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "-0.02",
+                        "lowerLimit": "-0.4",
+                        "upperLimit": "0.3"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
     }
   ]
 }

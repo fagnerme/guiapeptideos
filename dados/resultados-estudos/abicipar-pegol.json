@@ -5,6 +5,7 @@
       "nct": "NCT02462486",
       "titulo": "Safety and Efficacy of Abicipar Pegol in Participants With Neovascular Age-related Macular Degeneration",
       "atualizado_em": "2020-07-30",
+      "nivel_evidencia": "humanos",
       "linhas": [
         "Condições registradas: Macular Degeneration",
         "Participantes inscritos: 949. Sexo: ALL; idade mínima: 50 Years; idade máxima: não informada.",
@@ -16,12 +17,188 @@
         "Grupo Ranibizumab (rQ4): Ranibizumab (Lucentis®) was administered to the study eye by intravitreal injection every 4 weeks from Day 1 through Week 96.",
         "Desfecho primário: Percentage of Participants With Stable Vision at Week 52; período: Baseline to Week 52; medida: NUMBER; unidade: percentage of participants. Abicipar Pegol 2 mg (2Q8): 94.8; Abicipar Pegol 2 mg (2Q12): 91.3; Ranibizumab (rQ4): 96.0",
         "Denominadores registrados (grupo, Participants): Abicipar Pegol 2 mg (2Q8): 267; Abicipar Pegol 2 mg (2Q12): 265; Ranibizumab (rQ4): 299"
-      ]
+      ],
+      "preservado": false,
+      "consultado_em_registro": "2026-12-03T20:10:59.080293+00:00",
+      "contexto_original": {
+        "fonte": "https://clinicaltrials.gov/study/NCT02462486",
+        "condicoes": [
+          "Macular Degeneration"
+        ],
+        "intervencoes": [
+          {
+            "type": "DRUG",
+            "name": "Abicipar Pegol",
+            "description": "Abicipar pegol intravitreal injection.",
+            "armGroupLabels": [
+              "Abicipar Pegol 2 mg (2Q12)",
+              "Abicipar Pegol 2 mg (2Q8)"
+            ],
+            "otherNames": [
+              "AGN-150998"
+            ]
+          },
+          {
+            "type": "DRUG",
+            "name": "Ranibizumab",
+            "description": "Ranibizumab intravitreal injection.",
+            "armGroupLabels": [
+              "Ranibizumab (rQ4)"
+            ],
+            "otherNames": [
+              "Lucentis®"
+            ]
+          },
+          {
+            "type": "OTHER",
+            "name": "Sham Procedure",
+            "description": "Sham injection.",
+            "armGroupLabels": [
+              "Abicipar Pegol 2 mg (2Q12)",
+              "Abicipar Pegol 2 mg (2Q8)"
+            ]
+          }
+        ],
+        "desenho": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE3"
+          ],
+          "designInfo": {
+            "allocation": "RANDOMIZED",
+            "interventionModel": "PARALLEL",
+            "primaryPurpose": "TREATMENT",
+            "maskingInfo": {
+              "masking": "TRIPLE",
+              "whoMasked": [
+                "PARTICIPANT",
+                "INVESTIGATOR",
+                "OUTCOMES_ASSESSOR"
+              ]
+            }
+          },
+          "enrollmentInfo": {
+            "count": 949,
+            "type": "ACTUAL"
+          }
+        },
+        "elegibilidade": {
+          "eligibilityCriteria": "Inclusion Criteria:\n\n* Diagnosis of age-related macular degeneration in at least 1 eye\n* Best corrected visual acuity of 20/40 to 20/320 in the study eye\n* Best corrected visual acuity of 20/200 or better in the non-study eye\n\nExclusion Criteria:\n\n* History of vitrectomy, macular surgery, or glaucoma surgery in the study eye\n* Cataract or refractive surgery in the study eye within the last 3 months",
+          "healthyVolunteers": false,
+          "sex": "ALL",
+          "minimumAge": "50 Years",
+          "stdAges": [
+            "ADULT",
+            "OLDER_ADULT"
+          ]
+        },
+        "desfechos_primarios": [
+          {
+            "title": "Percentage of Participants With Stable Vision at Week 52",
+            "description": "Stable vision was defined as vision loss of fewer than 15 letters in Best-corrected Visual Acuity (BCVA) from baseline. BCVA is measured using an eye chart and is reported as the number of letters read correctly using the ETDRS Scale (ranging from 0 to 100 letters) in the study eye. The lower the number of letters read correctly on the eye chart, the worse the vision (or visual acuity). An increase in the number of letters read correctly means that vision has improved. The percentage of participants with a BCVA loss of fewer than 15 letters are reported. Study eye was defined as the eye that meets the entry criteria. If both the eyes met all of the entry criteria, the eye with worse BCVA at baseline (Day 1) was selected. If BCVA values for both eyes were identical then participant had to select the non-dominant eye, or else right eye was selected as study eye.",
+            "populationDescription": "Per Protocol (PP) population included all randomized and treated participants without any protocol deviations that impacted the primary efficacy variable and with treatment compliance to represent the intended regimen adequately.",
+            "timeFrame": "Baseline to Week 52",
+            "unitOfMeasure": "percentage of participants",
+            "paramType": "NUMBER",
+            "groups": [
+              {
+                "id": "OG000",
+                "title": "Abicipar Pegol 2 mg (2Q8)",
+                "description": "Abicipar pegol 2 mg was administered to the study eye by intravitreal injection on Day 1, Week 4, and Week 8, followed by injections every 8 weeks through Week 96. Scheduled visits occurred every 4 weeks. To maintain masking, sham was administered to the study eye at scheduled visits where abicipar was not administered."
+              },
+              {
+                "id": "OG001",
+                "title": "Abicipar Pegol 2 mg (2Q12)",
+                "description": "Abicipar pegol 2 mg was administered to the study eye by intravitreal injection on Day 1, Week 4, and Week 12, followed by injections every 12 weeks through Week 96. Scheduled visits occurred every 4 weeks. To maintain masking, sham was administered to the study eye at scheduled visits where abicipar was not administered."
+              },
+              {
+                "id": "OG002",
+                "title": "Ranibizumab (rQ4)",
+                "description": "Ranibizumab (Lucentis®) was administered to the study eye by intravitreal injection every 4 weeks from Day 1 through Week 96."
+              }
+            ],
+            "denoms": [
+              {
+                "units": "Participants",
+                "counts": [
+                  {
+                    "groupId": "OG000",
+                    "value": "267"
+                  },
+                  {
+                    "groupId": "OG001",
+                    "value": "265"
+                  },
+                  {
+                    "groupId": "OG002",
+                    "value": "299"
+                  }
+                ]
+              }
+            ],
+            "classes": [
+              {
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "94.8"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "91.3"
+                      },
+                      {
+                        "groupId": "OG002",
+                        "value": "96.0"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "analyses": [
+              {
+                "groupIds": [
+                  "OG000",
+                  "OG002"
+                ],
+                "nonInferiorityType": "NON_INFERIORITY",
+                "nonInferiorityComment": "For hypothesis testing, if the lower limit of the 95.1% confidence interval for the difference between an abicipar group and ranibizumab is greater than or equal to -10%, non-inferiority of abicipar group is established.",
+                "paramType": "Percentage Difference",
+                "paramValue": "-1.2",
+                "ciPctValue": "95",
+                "ciNumSides": "TWO_SIDED",
+                "ciLowerLimit": "-5.0",
+                "ciUpperLimit": "2.4",
+                "estimateComment": "The 95.1% CI for the weighted difference were calculated based on the Newcombe method using the Cochran-Mantel-Haenszel weights and baseline BCVA (≤55 vs \\>55 letters) as stratification factor."
+              },
+              {
+                "groupIds": [
+                  "OG001",
+                  "OG002"
+                ],
+                "nonInferiorityType": "NON_INFERIORITY",
+                "nonInferiorityComment": "For hypothesis testing, if the lower limit of the 95.1% confidence interval for the difference between an abicipar group and ranibizumab is greater than or equal to -10%, non-inferiority of abicipar group is established.",
+                "paramType": "Percentage Difference",
+                "paramValue": "-4.6",
+                "ciPctValue": "95",
+                "ciNumSides": "TWO_SIDED",
+                "ciLowerLimit": "-9.0",
+                "ciUpperLimit": "-0.5",
+                "estimateComment": "The 95.1% CI for the weighted difference were calculated based on the Newcombe method using the Cochran-Mantel-Haenszel weights and baseline BCVA (≤55 vs \\>55 letters) as stratification factor."
+              }
+            ]
+          }
+        ]
+      }
     },
     {
       "nct": "NCT02462928",
       "titulo": "A Safety and Efficacy Study of Abicipar Pegol in Participants With Neovascular Age-related Macular Degeneration",
       "atualizado_em": "2020-07-28",
+      "nivel_evidencia": "humanos",
       "linhas": [
         "Condições registradas: Macular Degeneration",
         "Participantes inscritos: 939. Sexo: ALL; idade mínima: 50 Years; idade máxima: não informada.",
@@ -33,7 +210,183 @@
         "Grupo Ranibizumab 0.5 mg (rQ4): Ranibizumab (Lucentis®) 0.5 mg was administered to the study eye by intravitreal injection every 4 weeks (rQ4) from Day 1 through Week 96.",
         "Desfecho primário: Percentage of Participants With Stable Vision at Week 52; período: Baseline to Week 52; medida: NUMBER; unidade: percentage of participants. Abicipar Pegol 2 mg (2Q8): 91.7; Abicipar Pegol 2 mg (2Q12): 91.2; Ranibizumab 0.5 mg (rQ4): 95.5",
         "Denominadores registrados (grupo, Participants): Abicipar Pegol 2 mg (2Q8): 265; Abicipar Pegol 2 mg (2Q12): 262; Ranibizumab 0.5 mg (rQ4): 290"
-      ]
+      ],
+      "preservado": false,
+      "consultado_em_registro": "2026-12-03T20:10:59.080293+00:00",
+      "contexto_original": {
+        "fonte": "https://clinicaltrials.gov/study/NCT02462928",
+        "condicoes": [
+          "Macular Degeneration"
+        ],
+        "intervencoes": [
+          {
+            "type": "DRUG",
+            "name": "Abicipar Pegol",
+            "description": "Abicipar pegol intravitreal injection.",
+            "armGroupLabels": [
+              "Abicipar Pegol 2 mg (2Q12)",
+              "Abicipar Pegol 2 mg (2Q8)"
+            ],
+            "otherNames": [
+              "AGN-150998"
+            ]
+          },
+          {
+            "type": "DRUG",
+            "name": "Ranibizumab",
+            "description": "Ranibizumab intravitreal injection.",
+            "armGroupLabels": [
+              "Ranibizumab 0.5 mg (rQ4)"
+            ],
+            "otherNames": [
+              "Lucentis®"
+            ]
+          },
+          {
+            "type": "OTHER",
+            "name": "Sham Procedure",
+            "description": "Sham injection.",
+            "armGroupLabels": [
+              "Abicipar Pegol 2 mg (2Q12)",
+              "Abicipar Pegol 2 mg (2Q8)"
+            ]
+          }
+        ],
+        "desenho": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE3"
+          ],
+          "designInfo": {
+            "allocation": "RANDOMIZED",
+            "interventionModel": "PARALLEL",
+            "primaryPurpose": "TREATMENT",
+            "maskingInfo": {
+              "masking": "QUADRUPLE",
+              "whoMasked": [
+                "PARTICIPANT",
+                "CARE_PROVIDER",
+                "INVESTIGATOR",
+                "OUTCOMES_ASSESSOR"
+              ]
+            }
+          },
+          "enrollmentInfo": {
+            "count": 939,
+            "type": "ACTUAL"
+          }
+        },
+        "elegibilidade": {
+          "eligibilityCriteria": "Inclusion Criteria:\n\n* Diagnosis of age-related macular degeneration in at least 1 eye\n* Best corrected visual acuity of 20/40 to 20/320 in the study eye\n* Best corrected visual acuity of 20/200 or better in the non-study eye\n\nExclusion Criteria:\n\n* History of vitrectomy, macular surgery, or glaucoma surgery in the study eye\n* Cataract or refractive surgery in the study eye within the last 3 months",
+          "healthyVolunteers": false,
+          "sex": "ALL",
+          "minimumAge": "50 Years",
+          "stdAges": [
+            "ADULT",
+            "OLDER_ADULT"
+          ]
+        },
+        "desfechos_primarios": [
+          {
+            "title": "Percentage of Participants With Stable Vision at Week 52",
+            "description": "Stable vision was defined as a loss of fewer than 15 letters in BCVA compared to baseline. BCVA was measured using an eye chart and reported as the number of letters read correctly using the Early Treatment of Diabetic Retinopathy Study (ETDRS) Scale (ranging from 0 to 100 letters) in the study eye. The lower the number of letters read correctly on the eye chart, the worse the vision (or visual acuity). An increase in the number of letters read correctly means that vision has improved. The percentage of participants with a BCVA loss of fewer than 15 letters are reported. The study eye is defined as the eye that meets the entry criteria. If both eyes met the entry criteria, the eye with the worse BCVA at baseline (Day 1) was selected as the study eye. If both eyes had same BCVA values at baseline (Day 1), then the participant had to select their non-dominant eye for treatment, or else the right eye was selected as the study eye.",
+            "populationDescription": "The per-protocol (PP) population included all randomized and treated participants without any protocol deviations that impacted the primary efficacy variable and with treatment compliance to represent the intended regimen adequately.",
+            "timeFrame": "Baseline to Week 52",
+            "unitOfMeasure": "percentage of participants",
+            "paramType": "NUMBER",
+            "groups": [
+              {
+                "id": "OG000",
+                "title": "Abicipar Pegol 2 mg (2Q8)",
+                "description": "Abicipar pegol 2 mg was administered to the study eye by intravitreal injection on Day 1, Week 4, Week 8 and every 8 weeks (2Q8) thereafter through Week 96. Scheduled visits occurred every 4 weeks. To maintain masking, sham was administered to the study eye at scheduled visits where abicipar was not administered."
+              },
+              {
+                "id": "OG001",
+                "title": "Abicipar Pegol 2 mg (2Q12)",
+                "description": "Abicipar pegol 2 mg was administered to the study eye by intravitreal injection on Day 1, Week 4, Week 12, and every 12 weeks (2Q12) thereafter through week 96. Scheduled visits occurred every 4 weeks. To maintain masking, sham was administered to the study eye at scheduled visits where abicipar was not administered."
+              },
+              {
+                "id": "OG002",
+                "title": "Ranibizumab 0.5 mg (rQ4)",
+                "description": "Ranibizumab (Lucentis®) 0.5 mg was administered to the study eye by intravitreal injection every 4 weeks (rQ4) from Day 1 through Week 96."
+              }
+            ],
+            "denoms": [
+              {
+                "units": "Participants",
+                "counts": [
+                  {
+                    "groupId": "OG000",
+                    "value": "265"
+                  },
+                  {
+                    "groupId": "OG001",
+                    "value": "262"
+                  },
+                  {
+                    "groupId": "OG002",
+                    "value": "290"
+                  }
+                ]
+              }
+            ],
+            "classes": [
+              {
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "91.7"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "91.2"
+                      },
+                      {
+                        "groupId": "OG002",
+                        "value": "95.5"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "analyses": [
+              {
+                "groupIds": [
+                  "OG000",
+                  "OG002"
+                ],
+                "nonInferiorityType": "NON_INFERIORITY",
+                "nonInferiorityComment": "For hypothesis testing, if the lower limit of 95.1% Confidence Interval (CI) for the difference between an abicipar group and ranibizumab was greater than or equal to -10%, non-inferiority of abicipar was established.",
+                "paramType": "Percentage Difference",
+                "paramValue": "-3.8",
+                "ciPctValue": "95.1",
+                "ciNumSides": "TWO_SIDED",
+                "ciLowerLimit": "-8.2",
+                "ciUpperLimit": "0.3",
+                "estimateComment": "The 95.1% CI for the weighted difference were calculated based on the Newcombe method using the Cochran-Mantel-Haenszel weights and baseline BCVA (≤55 vs \\>55 letters) as stratification factor."
+              },
+              {
+                "groupIds": [
+                  "OG001",
+                  "OG002"
+                ],
+                "nonInferiorityType": "NON_INFERIORITY",
+                "nonInferiorityComment": "For hypothesis testing, if the lower limit of 95.1% Confidence Interval (CI) for the difference between an abicipar group and ranibizumab was greater than or equal to -10%, non-inferiority of abicipar was established.",
+                "paramType": "Percentage Difference",
+                "paramValue": "-4.2",
+                "ciPctValue": "95.1",
+                "ciNumSides": "TWO_SIDED",
+                "ciLowerLimit": "-8.7",
+                "ciUpperLimit": "0.0",
+                "estimateComment": "The 95.1% CI for the weighted difference were calculated based on the Newcombe method using the Cochran-Mantel-Haenszel weights and baseline BCVA (≤55 vs \\>55 letters) as stratification factor."
+              }
+            ]
+          }
+        ]
+      }
     }
   ]
 }

@@ -1,5 +1,5 @@
 // Rede primeiro (conteúdo sempre atual); se estiver offline, usa o cache.
-const VERSAO = "guiapeptideos-d01c2a8b7725f3840b0f";
+const VERSAO = "guiapeptideos-c10521000d89c96ba30f";
 const BASE = ["index.html", "offline.html", "style.css", "manifest.webmanifest", "dados/data.js", "dados/data-extra.js", "dados/data-mecanismos.js", "dados/revisoes.js", "dados/aprovacoes.js", "dados/revisao-pendente.js", "dados/medicamentos.js", "dados/data-farmaco-formas.js", "js/core.js", "js/i18n.js", "js/app.js", "js/ads.js", "icons/icon-192.png", "icons/logo.svg"];
 
 self.addEventListener("install", e => {

@@ -36,6 +36,7 @@ Conteúdo exclusivamente educativo: não é recomendação médica nem sugere do
 Coleta manual das fontes: `python tools\atualizar.py`, depois `python tools\build.py`.
 Na automação, falhas sinalizadas pelas etapas de coleta ou geração impedem o commit dos dados; consulte o log da execução antes de tentar novamente. O workflow de teste verifica CSP, erros de navegador, nomes acessíveis em controles, `alt` nas imagens e limites de JavaScript/LCP das páginas principais.
 Após o rebase, a automação também verifica se a versão do cache corresponde ao conteúdo; caso não corresponda, não publica e uma nova execução deve refazer o build. A mesma verificação pode ser executada localmente com `python tools\versao_cache.py`.
+O cache temporário do catálogo só é reutilizado sem navegador quando todos os arquivos usados para montá-lo e seu gerador permanecem iguais; caso contrário, o build para até o navegador regenerá-lo. A atualização automática altera o repositório remoto, mas cópias locais precisam receber os novos commits separadamente.
 Os tokens de API (openFDA, NCBI) devem ficar em segredos do GitHub, nunca no código.
 O endpoint da API é um snapshot estático sem SLA. Confira datas e estado de coleta; resultados sem correspondência não provam ausência de aprovação. Termos de reutilização dos dados de terceiros variam por fonte.
 As fichas, inclusive sem JavaScript, indicam quando o estado da consulta é parcial, falhou ou não foi registrado. A data da última consulta completa pode ser anterior aos dados mais recentes exibidos.
@@ -47,15 +48,50 @@ CJC-1295 com DAC, CJC-1295 sem DAC e ipamorelina têm fichas separadas. A coleta
 
 As formas relacionadas identificadas no catálogo, como ésteres e sais, têm fichas próprias e quadros comparativos ligados ao ativo-base. Os quadros usam dados específicos disponíveis; não inferem duração, equivalência ou autorização a partir do ativo-base. A cobertura depende das formas identificadas nas fontes e não garante que todas as variações existentes tenham sido catalogadas.
 
+### Auditoria inicial de identidade
+`python tools\mesclar_novos.py --auditar CAMINHO_DO_RELATORIO.json` examina o catálogo montado em navegador e registra possíveis colisões de nomes, termos em inglês, nomes originais de formas, marcas e identificadores ChEMBL disponíveis. O relatório é um conjunto de indícios: uma marca compartilhada, por exemplo, pode designar uma associação e não prova equivalência. Exige navegador e não modifica o catálogo.
+
+Antes de mesclar novos candidatos de ChEMBL ou DSLD, `mesclar_novos.py` verifica esses mesmos indícios no catálogo atual e entre candidatos. Correspondências ficam pendentes em `tools/novos/conflitos-identidade.json`; os arquivos de candidatos são preservados e nenhuma fusão é feita automaticamente. A comparação é textual e conservadora, não identifica todos os sinônimos nem cobre integralmente os demais fluxos. Esta etapa ainda não classifica todas as evidências nem consolida registros antigos.
+
+Candidatos ainda não mesclados que compartilham um endereço ou outro indício de identidade no lote ficam todos pendentes; nenhum deles é escolhido automaticamente. Para colisões de endereço, o relatório também identifica os arquivos de origem.
+
+Ao limitar um lote de importação ChEMBL ou DSLD, os candidatos relacionados por esses indícios também são incluídos para validação, mesmo que o lote exceda o limite solicitado. Isso evita que o corte escolha uma das fichas conflitantes.
+
+Os geradores ChEMBL e DSLD criam arquivos de candidatos sem sobrescrever lotes existentes. Se a validação da mesclagem falhar, as alterações no catálogo são revertidas e o lote é preservado para investigação.
+
+Na busca inicial de candidatos ChEMBL, nomes originais de formas são preservados. Correspondências por grafia normalizada ou remoção de termos de sais são registradas em `tools/novos/conflitos-chaves-chembl.json` para análise, pois não demonstram equivalência. Os sinônimos recebidos seguem para a verificação de identidade na mesclagem. Respostas incompletas e identificadores inválidos ou repetidos interrompem a busca antes de substituir os relatórios anteriores.
+
+Na busca DSLD, `tools/novos/conflitos-identidade-dsld.json` registra correspondências ambíguas e itens excluídos pelos filtros, com os dados disponíveis do grupo. Durante a importação, também preserva candidatos sem texto disponível ou com consulta indisponível, sem distinguir essas situações quando a resposta não permite. Sinônimos não são reduzidos nas novas coletas; caches antigos podem estar incompletos. Falhas na lista de grupos ou nas contagens interrompem a busca, sem interpretar dados indisponíveis como zero.
+
+Fichas automáticas de suplementos do DSLD não recebem aprovação, fase clínica ou nível animal apenas pela categoria ou por contagens de uma busca textual. As 25 fichas históricas identificadas por esse gerador passaram a “Não classificado”; a classificação anterior e as contagens foram preservadas com avisos para conferência. Condições equivalentes são contadas uma vez por estudo nas novas consultas; contagens antigas sem identificadores não são somadas como se fossem estudos distintos.
+
+Nas fichas automáticas do ChEMBL, a fase máxima registrada permanece identificada como informação dessa base; ela não prova ausência de aprovação nem desenvolvimento ativo. As 583 fichas históricas com essa afirmação foram corrigidas sem alterar as fases registradas.
+
+O coletor de medicamentos também sinaliza chaves ambíguas em `tools/novos/conflitos-medicamentos.json`, preservando o registro ou associação anterior quando disponível e não criando um novo vínculo por escolha arbitrária. A análise usa o catálogo editorial atual, não o snapshot anterior da API; ela não identifica todas as ambiguidades possíveis. Niacina e niacinamida continuam em fichas relacionadas, sem serem fundidas. Os selos indicam a situação cadastrada, não uma avaliação automática de qualidade científica.
+
+Ganirrelix e Ganirelix estão ligadas como possível duplicidade: o termo em inglês cadastrado para a primeira coincide com o nome da segunda. Os endereços e dados seguem separados até haver consolidação auditável e reversível.
+
+Identificadores ChEMBL inválidos ou duplicados, colisões de endereço entre medicamentos do lote e duplicidades na base anterior interrompem a coleta antes da gravação dos dados. Esses casos exigem investigação; a interrupção preserva os arquivos anteriores em vez de escolher um candidato.
+
 ## Revisão profissional
 Os sinais em `revisao.html` são avisos automáticos, não diagnósticos nem classificação de urgência. Uma revisão anterior não comprova que sinais pendentes foram avaliados. Só registre a revisão depois de realizada por profissional de saúde, com identificação autorizada para publicação.
 
 Após executar o build para atualizar o catálogo, use `python tools\revisar.py slug --por "Nome, registro profissional"` para registrar a ficha revisada e retirar seus sinais pendentes. `--status` mostra a fila; `--limpar-sinais` retira sinais sem registrar revisão. A seleção de todo o catálogo exige `--todos --confirmar-todos` e só deve ser usada se todas as fichas tiverem sido realmente revisadas. O script valida os identificadores contra o catálogo do último build, mas não verifica as credenciais do profissional.
 
 ### Resultados automáticos sem IA
+Na coleta de como os estudos foram conduzidos, o vínculo com a ficha exige nome de intervenção estruturado correspondente ao termo da substância e associação explícita ao braço. Braços com outras intervenções ou identidade ambígua não são usados para extrair doses. Os registros antigos permanecem disponíveis com aviso de que essa correspondência ainda não foi verificada; mesmo nos novos, a extração de doses e menções a tratamentos concomitantes exige conferência na fonte. Falhas e buscas sem correspondência segura preservam o arquivo e o índice anteriores, sem representar a falha como ausência de estudos.
+
 O workflow organiza em `tools/novos/sugestoes-estudos.json` os resultados estruturados do ClinicalTrials.gov, em lotes de até 20 fichas por execução. Usa apenas os estudos selecionados pela coleta existente, prioriza fichas de metabolismo ainda não consultadas e depois alterna pelas consultas mais antigas. Uma cobertura inicial pode levar muitas semanas; nem todas as fichas têm estudos compatíveis.
 
 O build gera `dados/resultados-estudos/` e inclui os resultados nas fichas estáticas e dinâmicas, sem substituir seus textos educativos. Quando falta contexto mínimo de população, desfecho ou grupos, mostra apenas a referência ao estudo. As informações originais ficam em inglês, agrupadas por período e intervenção, e não estabelecem eficácia, segurança ou causalidade; não são revisão sistemática ou profissional. Um estudo pode comparar combinações, doses e grupos diferentes; confira o registro completo, inclusive análises e riscos, antes de interpretar valores. Um resultado ausente não significa ausência de estudos ou de efeitos. A coleta ou seu formato podem mudar e conter erros; falhas interrompem a etapa sem substituir a consulta anterior da ficha que falhou.
+
+Os resultados estruturados e a API também preservam os campos originais disponíveis de condições, intervenções, desenho, elegibilidade e desfechos primários selecionados, incluindo análises informadas. Isso não compreende todos os desfechos nem substitui o registro completo; a data de atualização do registro não é automaticamente uma data de publicação.
+
+Quando um estudo anterior deixa de constar na seleção mais recente, seus dados são mantidos com aviso e data da consulta original, inclusive na API. A classificação é reavaliada com o termo atual; se a identidade não puder ser confirmada, permanece sem nível.
+
+Ao mudar o conteúdo ou a classificação de um estudo publicado, o build preserva a versão anterior em `historico`, também exposta na API como `previousVersions`. Consultas iguais não criam versões repetidas. O histórico começa com os dados existentes na implantação e não recupera versões já substituídas; classificações antigas não substituem a classificação atual.
+
+Para cada resultado estruturado, o nível “estudo em humanos” é indicado somente se o registro do ClinicalTrials.gov informa estudo intervencional ou observacional com participantes efetivamente inscritos e intervenção de medicamento com correspondência exata ao termo da ficha. Fichas com coleta ambígua, dados insuficientes ou correspondência não confirmada permanecem sem classificação. O nível descreve o registro, não a qualidade da pesquisa nem uma aprovação ou benefício clínico; não é ainda uma classificação completa das evidências da substância.
 
 Use `python tools\sugerir_estudos.py --listar` para listar fichas consultadas com resultados, `python tools\sugerir_estudos.py --mostrar semaglutida` para inspecionar os dados, ou `python tools\sugerir_estudos.py --so semaglutida` para atualizar uma ficha. Depois de uma coleta local, execute o build para atualizar a publicação. O robô não registra revisão profissional.
 

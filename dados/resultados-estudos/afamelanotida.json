@@ -5,6 +5,7 @@
       "nct": "NCT04053270",
       "titulo": "Multicentre Phase III Erythropoietic Protoporphyria Study",
       "atualizado_em": "2019-10-10",
+      "nivel_evidencia": "humanos",
       "linhas": [
         "Condições registradas: Erythropoietic Protoporphyria",
         "Participantes inscritos: 100. Sexo: ALL; idade mínima: 18 Years; idade máxima: 70 Years.",
@@ -30,12 +31,335 @@
         "Denominadores registrados (Day 180, Participants): Group A: 32; Group B: 28",
         "Denominadores registrados (Day 240, Participants): Group A: 32; Group B: 28",
         "Denominadores registrados (Day 300, Participants): Group A: 32; Group B: 28"
-      ]
+      ],
+      "preservado": false,
+      "consultado_em_registro": "2026-12-03T21:47:57.097999+00:00",
+      "contexto_original": {
+        "fonte": "https://clinicaltrials.gov/study/NCT04053270",
+        "condicoes": [
+          "Erythropoietic Protoporphyria"
+        ],
+        "intervencoes": [
+          {
+            "type": "DRUG",
+            "name": "Afamelanotide",
+            "description": "16mg subcutaneous implant",
+            "armGroupLabels": [
+              "Group A",
+              "Group B"
+            ]
+          },
+          {
+            "type": "DRUG",
+            "name": "Placebo",
+            "description": "Placebo subcutaneous implant",
+            "armGroupLabels": [
+              "Group A",
+              "Group B"
+            ]
+          }
+        ],
+        "desenho": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE3"
+          ],
+          "designInfo": {
+            "allocation": "RANDOMIZED",
+            "interventionModel": "CROSSOVER",
+            "primaryPurpose": "TREATMENT",
+            "maskingInfo": {
+              "masking": "QUADRUPLE",
+              "whoMasked": [
+                "PARTICIPANT",
+                "CARE_PROVIDER",
+                "INVESTIGATOR",
+                "OUTCOMES_ASSESSOR"
+              ]
+            }
+          },
+          "enrollmentInfo": {
+            "count": 100,
+            "type": "ACTUAL"
+          }
+        },
+        "elegibilidade": {
+          "eligibilityCriteria": "Inclusion Criteria:\n\n* Male or female patients with a diagnosis of EPP (confirmed by elevated free protoporphyrin in peripheral erythrocytes) of sufficient severity that they have requested treatment to alleviate their symptoms.\n* Aged 18-70 years.\n* Written informed consent prior to the performance of any study-specific procedure.\n\nExclusion Criteria:\n\n* Any allergy to afamelanotide or the polymer contained in the implant or to lignocaine or other local anaesthetic used during the administration of study medication.\n* EPP patients with significant hepatic involvement.\n* Personal history of melanoma or dysplastic nevus syndrome.\n* Current Bowen's disease, basal cell carcinoma, squamous cell carcinoma, or other malignant or premalignant skin lesions.\n* Any other photodermatosis such as PLE, DLE or solar urticaria.\n* Diagnosed with HIV/AIDS or hepatitis.\n* Any evidence of clinically significant organ dysfunction or any clinically significant deviation from normal in the clinical or laboratory determinations.\n* Acute history of drug or alcohol abuse (in the last 12 months).\n* History of disorders of the gastrointestinal, hepatic, renal, cardiovascular, respiratory, endocrine (including diabetes, Cushing's syndrome, Addison's disease, Peutz-Jeagher syndrome), neurological (including seizures), haematological (especially anaemia of less than 10 g/100 mL) or systemic disease judged to be clinically significant by the Investigator.\n* Major medical or psychiatric illness\n* Patient assessed as not suitable for the study in the opinion of the investigator (e.g. noncompliance history allergic to local anaesthetics, faints when given injections or giving blood).\n* Female who was pregnant (confirmed by positive serum β-HCG pregnancy test prior to baseline) or lactating.\n* Females of child-bearing potential (pre-menopausal, not surgically sterile) not using adequate contraceptive measures (i.e. oral contraceptives, diaphragm plus spermicide, intrauterine device).\n* Participation in a clinical trial of an investigational agent within 30 days prior to the screening visit.\n* Use of regular medications as specified in protocol Section 5.4 Prior and Concomitant Therapy.\n* Any factors that may affect skin reflectance measurements.",
+          "healthyVolunteers": false,
+          "sex": "ALL",
+          "minimumAge": "18 Years",
+          "maximumAge": "70 Years",
+          "stdAges": [
+            "ADULT",
+            "OLDER_ADULT"
+          ]
+        },
+        "desfechos_primarios": [
+          {
+            "title": "Cumulative Number of Days of Phototoxic Reactions (Study Efficacy Population)",
+            "description": "The cumulative number of days where a phototoxic reaction occurred was recorded in the patient diary. The reported data represent a cumulative total for days of phototoxic reactions.\n\nThe participant scored the level of pain using an 11-point Likert pain scale, with minimum of 0 and maximum of 10. The 11-point Likert Pain scale with a value of 0 represents no pain and 10 represents worst imaginable pain.\n\nThe primary analysis population for efficacy was revised, to analyze only participants who reported cumulative total Likert pain scores of at least 26 during the study (0-360 days). This population, which was comprised of 60 patients, is identified as the Efficacy population. Participants with less than 26 Likert pain scores were not included in the analysis.",
+            "populationDescription": "Participants who reported a cumulative total Likert pain score of at least 26 during the study (0-360 days), which was comprised of 60 patients, is identified as the Efficacy population.",
+            "timeFrame": "0-360 days or Early Termination",
+            "unitOfMeasure": "Days",
+            "paramType": "NUMBER",
+            "groups": [
+              {
+                "id": "OG000",
+                "title": "Afamelanotide",
+                "description": "Afamelanotide: 16mg subcutaneous implant"
+              },
+              {
+                "id": "OG001",
+                "title": "Placebo",
+                "description": "Placebo: Placebo subcutaneous implant."
+              }
+            ],
+            "denoms": [
+              {
+                "units": "Participants",
+                "counts": [
+                  {
+                    "groupId": "OG000",
+                    "value": "60"
+                  },
+                  {
+                    "groupId": "OG001",
+                    "value": "60"
+                  }
+                ]
+              }
+            ],
+            "classes": [
+              {
+                "title": "Severe Pain",
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "39"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "45"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "Moderate Pain",
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "129"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "179"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "Mild Pain",
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "1126"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "1237"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "No Pain",
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "8650"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "8484"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "title": "The Mean Number of Phototoxic Reactions (Study Efficacy Population)",
+            "description": "The mean number of phototoxic reactions that occurred whilst patients were on active compared with placebo implants.\n\nThe days on which the participant experienced pain as a result of phototoxic reactions (caused by exposure to natural light) was recorded in a study diary. On each day such a reaction occurred, the participant scored the level of pain using an 11-point Likert pain scale, with minimum of 0 and maximum of 10. The 11-point Likert pain scale with a value of 0 represents no pain and 10 represents worst imaginable pain.\n\nThe primary analysis population for efficacy was revised, to analyze only participants who reported a cumulative total Likert pain score of at least 26 during the study (0-360 days). This population, which was comprised of 60 patients, is identified as the Efficacy population.\n\nParticipants with less than 26 Likert pain scores were not included in the analysis.",
+            "populationDescription": "The result is reported in a \"per sequence\" format with the different time points at which the interventions were switched.\n\nTotal of 60 Participants: 32 participants in Group A and 28 participants in Group B.",
+            "timeFrame": "0-360 days or Early Termination",
+            "unitOfMeasure": "counts of episodes",
+            "paramType": "MEAN",
+            "dispersionType": "Standard Deviation",
+            "groups": [
+              {
+                "id": "OG000",
+                "title": "Group A",
+                "description": "Afamelanotide: 16mg subcutaneous implant\n\nOf the 60 participants, 32 were in treatment Group A (active implants on Days 0, 120, 240 and placebo implants on Days 60, 180, 300) and 28 in treatment Group B (placebo implants on Days 0, 120, 240 and active implants on Days 60, 180, 300)."
+              },
+              {
+                "id": "OG001",
+                "title": "Group B",
+                "description": "Placebo: Placebo subcutaneous implant.\n\nOf the 60 participants, 32 were in treatment Group A (active implants on Days 0, 120, 240 and placebo implants on Days 60, 180, 300) and 28 in treatment Group B (placebo implants on Days 0, 120, 240 and active implants on Days 60, 180, 300)."
+              }
+            ],
+            "denoms": [
+              {
+                "units": "Participants",
+                "counts": [
+                  {
+                    "groupId": "OG000",
+                    "value": "32"
+                  },
+                  {
+                    "groupId": "OG001",
+                    "value": "28"
+                  }
+                ]
+              }
+            ],
+            "classes": [
+              {
+                "title": "Day 0",
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "1.44",
+                        "spread": "3.25"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "2.64",
+                        "spread": "5.33"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "Day 60",
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "0.56",
+                        "spread": "1.87"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "0.11",
+                        "spread": "0.31"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "Day 120",
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "1.09",
+                        "spread": "2.08"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "0.79",
+                        "spread": "2.25"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "Day 180",
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "0.32",
+                        "spread": "2.07"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "0.78",
+                        "spread": "0.61"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "Day 240",
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "0.63",
+                        "spread": "1.52"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "2.21",
+                        "spread": "3.57"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "Day 300",
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "0.72",
+                        "spread": "1.42"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "1.96",
+                        "spread": "4.53"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
     },
     {
       "nct": "NCT01605136",
       "titulo": "Phase III Confirmatory Study in Erythropoietic Protoporphyria",
       "atualizado_em": "2019-09-19",
+      "nivel_evidencia": "humanos",
       "linhas": [
         "Condições registradas: Erythropoietic Protoporphyria",
         "Participantes inscritos: 93. Sexo: ALL; idade mínima: 18 Years; idade máxima: não informada.",
@@ -46,7 +370,127 @@
         "Grupo Placebo: Placebo: One placebo subcutaneous implant every 2 months for 6 months",
         "Desfecho primário: Duration of Direct Sunlight Exposure Between 10:00 and 18:00 Hours on Days When no Pain Was Experienced (Pain Score of 0).; período: Daily for 6 months; medida: MEDIAN; unidade: hours. Afamelanotide: 69.4; Placebo: 40.8",
         "Denominadores registrados (grupo, Participants): Afamelanotide: 46; Placebo: 43"
-      ]
+      ],
+      "preservado": false,
+      "consultado_em_registro": "2026-12-03T21:47:57.097999+00:00",
+      "contexto_original": {
+        "fonte": "https://clinicaltrials.gov/study/NCT01605136",
+        "condicoes": [
+          "Erythropoietic Protoporphyria"
+        ],
+        "intervencoes": [
+          {
+            "type": "DRUG",
+            "name": "Afamelanotide",
+            "description": "One 16mg subcutaneous implant every 2 months for 6 months.",
+            "armGroupLabels": [
+              "Afamelanotide"
+            ]
+          },
+          {
+            "type": "DRUG",
+            "name": "Placebo",
+            "description": "One placebo subcutaneous implant every 2 months for 6 months",
+            "armGroupLabels": [
+              "Placebo"
+            ]
+          }
+        ],
+        "desenho": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE3"
+          ],
+          "designInfo": {
+            "allocation": "RANDOMIZED",
+            "interventionModel": "PARALLEL",
+            "primaryPurpose": "TREATMENT",
+            "maskingInfo": {
+              "masking": "QUADRUPLE",
+              "whoMasked": [
+                "PARTICIPANT",
+                "CARE_PROVIDER",
+                "INVESTIGATOR",
+                "OUTCOMES_ASSESSOR"
+              ]
+            }
+          },
+          "enrollmentInfo": {
+            "count": 93,
+            "type": "ACTUAL"
+          }
+        },
+        "elegibilidade": {
+          "eligibilityCriteria": "Inclusion Criteria:\n\n* Male or female subjects with characteristic symptoms of EPP phototoxicity and a biochemically-confirmed diagnosis of EPP.\n* Aged 18 years old and above (inclusive).\n* Able to understand and sign the written Informed Consent Form.\n* Willing to take precautions to prevent pregnancy until completion of the study (Day 180).\n\nExclusion Criteria:\n\n* Any allergy to afamelanotide or the polymer contained in the implant or to lidocaine or other local anesthetic to be used during the administration of the study medication\n* EPP patients with significant hepatic involvement\n* Personal history of melanoma or dysplastic nevus syndrome.\n* Current Bowen's disease, basal cell carcinoma, squamous cell carcinoma, or other malignant or premalignant skin lesions.\n* Any other photodermatosis such as polymorphic light eruption, actinic prurigo, discoid lupus erythematosus, chronic actinic dermatitis or solar urticaria.\n* Any evidence of clinically significant organ dysfunction or any clinically significant deviation from normal in the clinical or laboratory determinations.\n* Acute history of drug or alcohol abuse (in the last 6 months).\n* Patient assessed as not suitable for the study in the opinion of the Investigator (e.g. noncompliance history, allergic to local anesthetics, faints when given injections or giving blood).\n* Participation in a clinical trial for an investigational agent within 30 days prior to the screening visit.\n* Prior and concomitant therapy with medications which may interfere with the objectives of the study, including drugs that cause photosensitivity or skin pigmentation.\n* Female who is pregnant (confirmed by positive serum β-HCG pregnancy test prior to baseline) or lactating.\n* Females of child-bearing potential (pre-menopausal, not surgically sterile) not using adequate contraceptive measures (i.e. oral contraceptives, diaphragm plus spermicide, intrauterine device).",
+          "healthyVolunteers": false,
+          "sex": "ALL",
+          "minimumAge": "18 Years",
+          "stdAges": [
+            "ADULT",
+            "OLDER_ADULT"
+          ]
+        },
+        "desfechos_primarios": [
+          {
+            "title": "Duration of Direct Sunlight Exposure Between 10:00 and 18:00 Hours on Days When no Pain Was Experienced (Pain Score of 0).",
+            "description": "The amount of direct sunlight exposure between 10:00 and 18:00 hours on days when no pain was experienced (e.g.11-point Likert pain score of 0). Time was recorded in a patient diary using 15 minute time blocks.\n\nThe pain score is measured by the 11-point Likert Pain scale with minimum of 0 and maximum of 10.\n\nLikert Pain scale of 0 represents no pain and 10 represents worst imaginable pain.",
+            "populationDescription": "Number of subjects (ITT population, from Patient Diary Card)",
+            "timeFrame": "Daily for 6 months",
+            "unitOfMeasure": "hours",
+            "paramType": "MEDIAN",
+            "dispersionType": "Full Range",
+            "groups": [
+              {
+                "id": "OG000",
+                "title": "Afamelanotide",
+                "description": "Afamelanotide: One 16mg subcutaneous implant every 2 months for 6 months."
+              },
+              {
+                "id": "OG001",
+                "title": "Placebo",
+                "description": "Placebo: One placebo subcutaneous implant every 2 months for 6 months"
+              }
+            ],
+            "denoms": [
+              {
+                "units": "Participants",
+                "counts": [
+                  {
+                    "groupId": "OG000",
+                    "value": "46"
+                  },
+                  {
+                    "groupId": "OG001",
+                    "value": "43"
+                  }
+                ]
+              }
+            ],
+            "classes": [
+              {
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "69.4",
+                        "lowerLimit": "0",
+                        "upperLimit": "650.50"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "40.8",
+                        "lowerLimit": "0.25",
+                        "upperLimit": "224.00"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
     }
   ]
 }

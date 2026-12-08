@@ -10,6 +10,24 @@ from tools.gerar_fichas import html_contexto_ativo, html_dados_embutidos, html_r
 
 
 class FontesEstaticas(unittest.TestCase):
+    def test_nivel_de_cada_registro_e_exibido_sem_inferir_beneficio(self):
+        dados = {
+            "consultado_em": "2026-01-01",
+            "estudos": [
+                {"nct": "NCT12345678", "titulo": "Estudo A", "atualizado_em": None,
+                 "nivel_evidencia": "humanos", "linhas": []},
+                {"nct": "NCT87654321", "titulo": "Estudo B", "atualizado_em": None, "linhas": [],
+                 "preservado": True, "consultado_em_registro": "2025-01-01"},
+            ],
+        }
+        html = gerar_fichas.html_resultados_estudos(dados)
+        self.assertIn("Estudo em humanos", html)
+        self.assertIn("Nível do estudo não classificado", html)
+        self.assertIn("não avalia a qualidade do estudo nem comprova benefício", html)
+        self.assertIn("Registro anterior preservado", html)
+        self.assertIn("2025-01-01", html)
+        self.assertIn("https://clinicaltrials.gov/study/NCT12345678", html)
+
     def test_coleta_automatica_nao_associa_nomes_ambiguos_de_cjc(self):
         completo = {atualizar.slug(n): termo for n, _, termo in atualizar.catalogo()}
         coletavel = {atualizar.slug(n): termo for n, _, termo in atualizar.catalogo_coletavel()}
@@ -18,18 +36,36 @@ class FontesEstaticas(unittest.TestCase):
             self.assertIn(slug, completo)
             self.assertNotIn(slug, coletavel)
 
-    def test_cache_de_catalogo_nao_esconde_mudanca_regulatoria(self):
+    def test_cache_de_catalogo_nao_esconde_mudancas_nas_entradas(self):
+        arquivos = ["dados/aprovacoes-formas.js", "dados/data.js", "js/core.js"]
+        for alterado in arquivos:
+            with self.subTest(alterado=alterado), tempfile.TemporaryDirectory() as pasta:
+                raiz = pathlib.Path(pasta)
+                for caminho in arquivos:
+                    arquivo = raiz / caminho
+                    arquivo.parent.mkdir(parents=True, exist_ok=True)
+                    arquivo.write_text("primeira versão", encoding="utf-8")
+                with patch.object(gerar_fichas, "raiz", raiz), \
+                     patch.object(gerar_fichas, "SCRIPTS", arquivos), \
+                     patch.object(gerar_fichas, "CACHE", raiz / "cache.json"), \
+                     patch.object(gerar_fichas, "despejar", side_effect=[{"P": []}, None, None]):
+                    gerar_fichas.carregar()
+                    self.assertEqual([], gerar_fichas.carregar()["P"])
+                    (raiz / alterado).write_text("versão atualizada", encoding="utf-8")
+                    with self.assertRaisesRegex(SystemExit, "desatualizado"):
+                        gerar_fichas.carregar()
+
+    def test_cache_legado_sem_assinatura_completa_nao_e_utilizado(self):
         with tempfile.TemporaryDirectory() as pasta:
             raiz = pathlib.Path(pasta)
             (raiz / "dados").mkdir()
-            arquivo = raiz / "dados" / "aprovacoes-formas.js"
-            arquivo.write_text("primeira versão", encoding="utf-8")
+            (raiz / "dados" / "data.js").write_text("dados atuais", encoding="utf-8")
+            cache = raiz / "cache.json"
+            cache.write_text('{"P": [], "hashAprovacoesFormas": "antigo"}', encoding="utf-8")
             with patch.object(gerar_fichas, "raiz", raiz), \
-                 patch.object(gerar_fichas, "CACHE", raiz / "cache.json"), \
-                 patch.object(gerar_fichas, "despejar", side_effect=[{"P": []}, None, None]):
-                gerar_fichas.carregar()
-                self.assertEqual([], gerar_fichas.carregar()["P"])
-                arquivo.write_text("versão atualizada", encoding="utf-8")
+                 patch.object(gerar_fichas, "SCRIPTS", ["dados/data.js"]), \
+                 patch.object(gerar_fichas, "CACHE", cache), \
+                 patch.object(gerar_fichas, "despejar", return_value=None):
                 with self.assertRaisesRegex(SystemExit, "desatualizado"):
                     gerar_fichas.carregar()
 

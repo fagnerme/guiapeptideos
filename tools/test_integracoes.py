@@ -131,6 +131,73 @@ class Integracoes(unittest.TestCase):
         finally:
             sem_js.close()
 
+    def test_sinonimos_de_b3_e_formas_relacionadas_nao_sao_fundidos(self):
+        self.pg.goto(self.base + "fichas/niacinamida.html")
+        dados = self.pg.evaluate("""() => ({
+            niacinamida: buscaNome(porSlug('niacinamida')),
+            niacina: buscaNome(porSlug('niacina-vitamina-b3')),
+            termo: termoEn('Niacinamida'),
+            seloAprovado: seloDe({fase: 'Aprovado', evidencia: 'Alta'}).rotulo,
+            seloPre: seloDe({fase: 'In vitro', evidencia: ''}).rotulo
+        })""")
+        self.assertIn("nicotinamida", dados["niacinamida"])
+        self.assertIn("nicotinamide", dados["niacinamida"])
+        self.assertIn("vitamin b3", dados["niacina"])
+        self.assertNotIn("vitamin b3", dados["niacinamida"])
+        self.assertEqual("nicotinamide", dados["termo"])
+        self.assertEqual("Aprovação indicada no catálogo", dados["seloAprovado"])
+        self.assertNotIn("Sem comprovação em humanos", dados["seloPre"])
+        sem_js = self.navegador.new_context(java_script_enabled=False)
+        try:
+            estatica = sem_js.new_page()
+            for pagina in (estatica, self.pg):
+                for origem, destino in (("niacinamida", "niacina-vitamina-b3"),
+                                        ("niacina-vitamina-b3", "niacinamida")):
+                    pagina.goto(self.base + f"fichas/{origem}.html")
+                    secao = pagina.locator(".pagina-pep section").filter(
+                        has=pagina.get_by_role("heading", name="Fichas relacionadas")
+                    )
+                    self.assertGreaterEqual(secao.locator(f'a[href="fichas/{destino}.html"]').count(), 1)
+                    self.assertIn("distinta", secao.text_content().lower())
+        finally:
+            sem_js.close()
+
+    def test_suplemento_sem_classificacao_nao_exibe_fase_animal_ou_aprovacao(self):
+        self.pg.goto(self.base + "fichas/crocetina.html")
+        dados = self.pg.evaluate("""() => ({
+            fase: porSlug('crocetina').fase,
+            selo: seloDe(porSlug('crocetina')).rotulo,
+            filtro: FASES.includes('Não classificado')
+        })""")
+        self.assertEqual("Não classificado", dados["fase"])
+        self.assertEqual("Nível não classificado", dados["selo"])
+        self.assertTrue(dados["filtro"])
+        texto = self.pg.locator(".pagina-pep").text_content()
+        self.assertIn("Classificação automática anterior não validada", texto)
+        self.assertIn("correspondência com este ativo não foi confirmada", texto)
+
+    def test_comparacoes_antigas_de_benfotiamina_permanecem_acessiveis(self):
+        for outro in ("biotina-vitamina-b7", "riboflavina-vitamina-b2", "vitamina-b5-acido-pantotenico"):
+            with self.subTest(outro=outro):
+                resposta = self.pg.goto(self.base + f"comparar/benfotiamina-vs-{outro}.html")
+                self.assertEqual(200, resposta.status)
+                self.assertIn("Não classificado", self.pg.locator(".pagina-pep").text_content())
+
+    def test_colisao_de_ganirelix_e_visivel_sem_fundir_as_fichas(self):
+        sem_js = self.navegador.new_context(java_script_enabled=False)
+        try:
+            pagina = sem_js.new_page()
+            for origem, destino in (("ganirrelix", "ganirelix"), ("ganirelix", "ganirrelix")):
+                resposta = pagina.goto(self.base + f"fichas/{origem}.html")
+                self.assertEqual(200, resposta.status)
+                secao = pagina.locator(".pagina-pep section").filter(
+                    has=pagina.get_by_role("heading", name="Fichas relacionadas")
+                )
+                self.assertGreaterEqual(secao.locator(f'a[href="fichas/{destino}.html"]').count(), 1)
+                self.assertIn("possível duplicidade", secao.text_content().lower())
+        finally:
+            sem_js.close()
+
     def test_fichas_de_ghrp_e_igf_relacionadas_em_ambos_os_sentidos(self):
         grupos = (
             ("ghrp-2-pralmorelina", "ghrp-6", "hexarelina", "ipamorelina"),
@@ -309,6 +376,8 @@ class Integracoes(unittest.TestCase):
                 texto = pagina.locator(".pagina-pep").text_content()
                 for trecho in ("Resultados estruturados de estudos", "Dados organizados automaticamente",
                                "não uma revisão completa",
+                               "Nível deste registro:", "Estudo em humanos",
+                               "não avalia a qualidade do estudo nem comprova benefício",
                                "NCT03548935", "In-trial observation period", "On-treatment observation period",
                                "População analisada", "Grupo Placebo"):
                     self.assertIn(trecho, texto)
@@ -317,6 +386,22 @@ class Integracoes(unittest.TestCase):
                 self.assertGreaterEqual(pagina.locator('a[href="https://clinicaltrials.gov/study/NCT03548935"]').count(), 1)
         finally:
             sem_js.close()
+
+    def test_estudos_antigos_alertam_identidade_nao_verificada(self):
+        estudos = [
+            {"nct": "NCT12345678", "titulo": "Anterior", "fase": "", "doses": ["10 mg"]},
+            {"nct": "NCT87654321", "titulo": "Atual", "fase": "", "doses": ["5 mg"],
+             "intervencaoVerificada": True},
+        ]
+        self.ctx.route("**/dados/estudos/index.json", lambda rota: rota.fulfill(json=["semaglutida"]))
+        self.ctx.route("**/dados/estudos/semaglutida.json", lambda rota: rota.fulfill(json=estudos))
+        self.pg.goto(self.base + "fichas/semaglutida.html")
+        registros = self.pg.locator("#estudos-dose .estudo-dose")
+        registros.first.wait_for()
+        self.assertIn("correspondência da intervenção não foi verificada", registros.nth(0).text_content())
+        self.assertIn("podem se referir a outra intervenção", registros.nth(0).text_content())
+        self.assertNotIn("Registro anterior", registros.nth(1).text_content())
+        self.assertIn("tratamentos concomitantes", self.pg.locator("#estudos-dose").text_content())
 
     def test_resultados_indisponiveis_e_falha_sao_distinguidos(self):
         self.pg.goto(self.base + "peptideo.html?p=mots-c")
@@ -330,12 +415,15 @@ class Integracoes(unittest.TestCase):
         self.ctx.route("**/dados/resultados-estudos/semaglutida.json", lambda rota: rota.fulfill(json={
             "consultado_em": "2026-01-01",
             "estudos": [{"nct": "NCT12345678", "titulo": "<img src=x onerror=alert(1)>",
-                         "atualizado_em": "2025-01-01", "linhas": ["<script>teste</script>"]}],
+                         "atualizado_em": "2025-01-01", "linhas": ["<script>teste</script>"],
+                         "preservado": True, "consultado_em_registro": "2024-01-01"}],
         }))
         self.pg.goto(self.base + "peptideo.html?p=semaglutida")
         caixa = self.pg.locator("#resultados-estudos")
         caixa.locator("summary").wait_for()
         self.assertIn("<img src=x onerror=alert(1)>", caixa.text_content())
+        self.assertIn("Registro anterior preservado", caixa.text_content())
+        self.assertIn("2024-01-01", caixa.text_content())
         self.assertEqual(0, caixa.locator("img, script").count())
 
     def test_busca_duracao_por_marca_e_sem_dados(self):
@@ -1317,14 +1405,22 @@ class Integracoes(unittest.TestCase):
             content_type="application/javascript",
             body='const REVISOES = {"semaglutida": {"por": "Profissional de teste", "data": "2026-11-20"}};'
         ))
-        self.ctx.route("**/dados/revisao-pendente.js", lambda rota: rota.fulfill(
-            content_type="application/javascript",
-            body='const REVISAO_PENDENTE = {"semaglutida": [{"data": "2026-11-26", "tipo": "seguranca", "texto": "Sinal de teste"}]};'
-        ))
+        estado = {"disponivel": True}
+        def responder(rota):
+            resposta = rota.fetch()
+            sinal = ('<script type="application/json" id="sinais-ficha">'
+                     '{"slug":"semaglutida","sinais":[{"data":"2026-11-26","tipo":"seguranca","texto":"Sinal de teste"}]}'
+                     '</script>') if estado["disponivel"] else ""
+            html, substituicoes = re.subn(
+                r'<script type="application/json" id="sinais-ficha">.*?</script>',
+                lambda _: sinal, resposta.text(), count=1, flags=re.S,
+            )
+            self.assertEqual(1, substituicoes)
+            rota.fulfill(response=resposta, body=html)
+        self.ctx.route("**/fichas/semaglutida.html", responder)
         self.pg.goto(self.base + "fichas/semaglutida.html")
         self.assertIn("Há sinais automáticos pendentes de revisão", self.pg.locator("#pep-topo").inner_text())
-        self.ctx.unroute("**/dados/revisao-pendente.js")
-        self.ctx.route("**/dados/revisao-pendente.js", lambda rota: rota.fulfill(status=503, body="erro"))
+        estado["disponivel"] = False
         self.pg.reload()
         self.assertIn("Não foi possível verificar se há sinais pendentes", self.pg.locator("#pep-topo").inner_text())
 

@@ -276,6 +276,7 @@ function htmlEstudoDose(e) {
   const tit = e.tituloPt || e.titulo;
   return `<article class="estudo-dose">
     <header><b>${esc(e.fase)}</b>${e.n ? ` · ${e.n.toLocaleString(LOCALE)} participantes` : ""}${anos ? ` · ${esc(anos)}` : ""} · <a href="https://clinicaltrials.gov/study/${esc(e.nct)}" target="_blank" rel="noopener">${esc(e.nct)}</a></header>
+    ${e.intervencaoVerificada === true ? "" : '<p><b>Registro anterior:</b> a correspondência da intervenção não foi verificada. Os dados podem se referir a outra intervenção; confira o registro original.</p>'}
     ${tit ? `<p class="estudo-cond"><b>Estudo:</b> ${esc(tit)}</p>` : ""}
     ${e.condicoes?.length ? `<p class="estudo-cond">Condição estudada: ${e.condicoes.map(esc).join(", ")}</p>` : ""}
     <dl class="estudo-dl">${linha("Dose testada", e.doses)}${linha("Frequência", e.frequencia)}${linha("Via", e.via)}${linha(durRot, e.duracao)}</dl>
@@ -308,7 +309,7 @@ async function carregarEstudosDose(p) {
     caixa.innerHTML = `<section class="boas estudos-dose"><h2>Como os estudos foram conduzidos</h2>
       <p class="aviso-dose"><b>Só para entender a pesquisa.</b> Estas são as doses e os tempos usados em estudos clínicos, com acompanhamento de equipe de saúde. Não são recomendação de uso nem orientação de dose para você: quem define isso é o profissional que prescreve.</p>
       ${lista.map(htmlEstudoDose).join("")}
-      <p><small>Dados extraídos automaticamente do registro público ClinicalTrials.gov (estudos concluídos de maior porte). A leitura automática pode errar: confira sempre no registro de cada estudo.</small></p></section>`;
+      <p><small>Dados extraídos automaticamente do registro público ClinicalTrials.gov (estudos concluídos de maior porte). A leitura automática pode errar ou incluir tratamentos concomitantes; confira sempre no registro de cada estudo.</small></p></section>`;
     decorarBlocos();
     recolherBlocos();
     montarMenuFicha();
@@ -328,13 +329,15 @@ async function carregarResultadosEstudos(p) {
     } else {
       const dados = await getJson(`dados/resultados-estudos/${s}.json`);
       if (!dados || typeof dados.consultado_em !== "string" || !Array.isArray(dados.estudos) ||
-          dados.estudos.some(e => !/^NCT\d{8}$/.test(e.nct) || !Array.isArray(e.linhas) || e.linhas.some(x => typeof x !== "string"))) {
+          dados.estudos.some(e => !/^NCT\d{8}$/.test(e.nct) || ![null, undefined, "humanos"].includes(e.nivel_evidencia) || !Array.isArray(e.linhas) || e.linhas.some(x => typeof x !== "string"))) {
         throw new Error("Resultados estruturados inválidos");
       }
       caixa.innerHTML = `<section class="boas"><h2>${esc(titulo)}</h2><p>${esc(aviso)}</p>
         <p><small>Consulta registrada em: ${esc(dados.consultado_em)}.</small></p>
         ${dados.estudos.map(e => `<details><summary>${esc(e.nct)} — ${esc(e.titulo)}</summary>
+          <p><b>Nível deste registro:</b> ${e.nivel_evidencia === "humanos" ? "Estudo em humanos" : "Nível do estudo não classificado"}. A classificação não avalia a qualidade do estudo nem comprova benefício.</p>
           <p><a href="https://clinicaltrials.gov/study/${esc(e.nct)}" target="_blank" rel="noopener">Ver registro original: ${esc(e.nct)}</a> · atualização do registro: ${esc(e.atualizado_em || "não informada")}</p>
+          ${e.preservado ? `<p>Registro anterior preservado; não confirmado na seleção mais recente. Consulta original: ${esc(e.consultado_em_registro || "não informada")}.</p>` : ""}
           ${e.linhas.map(linha => `<p>${esc(linha)}</p>`).join("")}</details>`).join("")}</section>`;
     }
     decorarBlocos();

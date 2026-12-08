@@ -5,6 +5,7 @@
       "nct": "NCT01179048",
       "titulo": "Liraglutide Effect and Action in Diabetes: Evaluation of Cardiovascular Outcome Results",
       "atualizado_em": "2019-07-17",
+      "nivel_evidencia": "humanos",
       "linhas": [
         "Condições registradas: Diabetes; Diabetes Mellitus, Type 2",
         "Participantes inscritos: 9341. Sexo: ALL; idade mínima: 50 Years; idade máxima: não informada.",
@@ -15,12 +16,164 @@
         "Grupo Placebo: Subjects received placebo (matched to liraglutide) daily by subcutaneous injection in the abdomen, thigh or upper arm, at any time of the day and irrespective of meals, for a treatment period of 42 to 60 months. It was recommended to keep the time of injection consistent from day to day. Placebo was initiated at a dose of 0.6 mg and up-titrated to 1.2 mg after 1 week and to 1.8 mg after one additional week up to 42-60 months.",
         "Desfecho primário: Time From Randomisation to First Occurrence of Cardiovascular Death, Non-fatal Myocardial Infarction, or Non-fatal Stroke (a Composite Cardiovascular Outcome); período: from randomisation (visit 3; month 0) to last contact (visit 16; up to month 60+30 days); medida: NUMBER; unidade: percentage of subjects. Liraglutide: 13.0; Placebo: 14.9",
         "Denominadores registrados (grupo, Participants): Liraglutide: 4668; Placebo: 4672"
-      ]
+      ],
+      "preservado": false,
+      "consultado_em_registro": "2026-12-03T18:12:38.334222+00:00",
+      "contexto_original": {
+        "fonte": "https://clinicaltrials.gov/study/NCT01179048",
+        "condicoes": [
+          "Diabetes",
+          "Diabetes Mellitus, Type 2"
+        ],
+        "intervencoes": [
+          {
+            "type": "DRUG",
+            "name": "liraglutide",
+            "description": "Maximum dose of 1.8 mg liraglutide, injected subcutaneously (under the skin) once daily. Administered in addition to the subject's standard treatment",
+            "armGroupLabels": [
+              "Liraglutide"
+            ]
+          },
+          {
+            "type": "DRUG",
+            "name": "placebo",
+            "description": "Maximum dose of 1.8 mg placebo, injected subcutaneously (under the skin) once daily. Administered in addition to the subject's standard treatment",
+            "armGroupLabels": [
+              "Placebo"
+            ]
+          }
+        ],
+        "desenho": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE3"
+          ],
+          "designInfo": {
+            "allocation": "RANDOMIZED",
+            "interventionModel": "PARALLEL",
+            "primaryPurpose": "TREATMENT",
+            "maskingInfo": {
+              "masking": "DOUBLE",
+              "whoMasked": [
+                "PARTICIPANT",
+                "INVESTIGATOR"
+              ]
+            }
+          },
+          "enrollmentInfo": {
+            "count": 9341,
+            "type": "ACTUAL"
+          }
+        },
+        "elegibilidade": {
+          "eligibilityCriteria": "Inclusion Criteria: - Type 2 diabetes - Age min. 50 years at screening and concomitant cardiovascular, cerebrovascular or peripheral vascular disease or chronic renal failure or chronic heart failure OR age min. 60 years at screening and other specified risk factors of cardiovascular disease - HbA1c: 7.0% or above - Anti-diabetic drug naive or treated with one or more oral anti-diabetic drugs (OADs) or treated with human NPH insulin or long-acting insulin analogue or premixed insulin, alone or in combination with OAD(s) Exclusion Criteria: - Type 1 diabetes - Use of a glucagon-like peptide-1 (GLP-1) receptor agonist (exenatide, liraglutide or other) or pramlintide or any dipeptidyl peptidase 4 (DPP-4) inhibitor within the 3 months prior to screening (trial start) - Use of insulin other than human NPH insulin or long-acting insulin analogue or premixed insulin within 3 months prior to screening. Short-term use of other insulin during this period in connection with intercurrent illness is allowed, at Investigator's discretion",
+          "healthyVolunteers": false,
+          "sex": "ALL",
+          "minimumAge": "50 Years",
+          "stdAges": [
+            "ADULT",
+            "OLDER_ADULT"
+          ]
+        },
+        "desfechos_primarios": [
+          {
+            "title": "Time From Randomisation to First Occurrence of Cardiovascular Death, Non-fatal Myocardial Infarction, or Non-fatal Stroke (a Composite Cardiovascular Outcome)",
+            "description": "Time from randomisation to first occurrence of cardiovascular death, non-fatal myocardial infarction, or non-fatal stroke (a composite cardiovascular outcome). The percentage of subjects experiencing a first event of cardiovascular death, non-fatal myocardial infarction, or non-fatal stroke (a composite cardiovascular outcome) is presented.",
+            "populationDescription": "All randomised subjects.",
+            "timeFrame": "from randomisation (visit 3; month 0) to last contact (visit 16; up to month 60+30 days)",
+            "unitOfMeasure": "percentage of subjects",
+            "paramType": "NUMBER",
+            "groups": [
+              {
+                "id": "OG000",
+                "title": "Liraglutide",
+                "description": "Subjects received liraglutide once daily by subcutaneous injection in the abdomen, thigh or upper arm, at any time of the day and irrespective of meals, for a treatment period of 42 to 60 months. It was recommended to keep the time of injection consistent from day to day. Liraglutide was initiated at a dose of 0.6 mg and up-titrated to 1.2 mg after 1 week and to 1.8 mg after one additional week up to 42-60 months."
+              },
+              {
+                "id": "OG001",
+                "title": "Placebo",
+                "description": "Subjects received placebo (matched to liraglutide) daily by subcutaneous injection in the abdomen, thigh or upper arm, at any time of the day and irrespective of meals, for a treatment period of 42 to 60 months. It was recommended to keep the time of injection consistent from day to day. Placebo was initiated at a dose of 0.6 mg and up-titrated to 1.2 mg after 1 week and to 1.8 mg after one additional week up to 42-60 months."
+              }
+            ],
+            "denoms": [
+              {
+                "units": "Participants",
+                "counts": [
+                  {
+                    "groupId": "OG000",
+                    "value": "4668"
+                  },
+                  {
+                    "groupId": "OG001",
+                    "value": "4672"
+                  }
+                ]
+              }
+            ],
+            "classes": [
+              {
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "13.0"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "14.9"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "analyses": [
+              {
+                "groupIds": [
+                  "OG000",
+                  "OG001"
+                ],
+                "groupDescription": "The primary endpoint was evaluated using the Cox regression model to estimate the hazard ratio (HR) (liraglutide/placebo) and the 2-sided 95% confidence interval (CI) including treatment group as factor. Non-inferiority of liraglutide versus placebo was considered confirmed, if the upper limit of the two-sided 95% CI for the hazard ratio was below 1.3 or if the p-value for the one-sided test of H0: HR \\>=1.3 against Ha: HR \\<1.3 was less than 2.5% (or equivalent to 5% in two-sided test).",
+                "nonInferiorityType": "NON_INFERIORITY_OR_EQUIVALENCE",
+                "nonInferiorityComment": "Non-inferiority of liraglutide versus placebo was considered confirmed, if the upper limit of the two-sided 95% CI for the hazard ratio was below 1.3 or if the p-value for the one-sided test of H0: HR \\>=1.3 against Ha: HR \\<1.3 was less than 2.5% (or equivalent to 5% in two-sided test). If non-inferiority was established for the primary outcome, a test for superiority was to be performed.",
+                "pValue": "<0.001",
+                "pValueComment": "p-value is reported for one-sided (α-level 0.025) test for non-inferiority (hazard ratio \\>=1.3).",
+                "statisticalMethod": "Regression, Cox",
+                "paramType": "Hazard Ratio (HR)",
+                "paramValue": "0.868",
+                "ciPctValue": "95",
+                "ciNumSides": "TWO_SIDED",
+                "ciLowerLimit": "0.778",
+                "ciUpperLimit": "0.968"
+              },
+              {
+                "groupIds": [
+                  "OG000",
+                  "OG001"
+                ],
+                "groupDescription": "If non-inferiority was established for the primary outcome, a test for superiority was performed. Superiority of liraglutide versus placebo was considered confirmed, if the upper limit of the two-sided 95% CI for the hazard ratio was below 1.0 or equivalent if the p-value for the one-sided test of H0: HR \\>=1.0 against Ha: HR \\<1.0 was less than 2.5% (or equivalent to 5% in two-sided test).",
+                "nonInferiorityType": "SUPERIORITY_OR_OTHER",
+                "pValue": "0.005",
+                "pValueComment": "p-value is reported for one-sided (α-level 0.025) test for superiority (hazard ratio\\>=1.0).",
+                "statisticalMethod": "Regression, Cox",
+                "paramType": "Hazard Ratio (HR)",
+                "paramValue": "0.868",
+                "ciPctValue": "95",
+                "ciNumSides": "TWO_SIDED",
+                "ciLowerLimit": "0.778",
+                "ciUpperLimit": "0.968"
+              }
+            ]
+          }
+        ]
+      }
     },
     {
       "nct": "NCT01272219",
       "titulo": "Effect of Liraglutide on Body Weight in Non-diabetic Obese Subjects or Overweight Subjects With Co-morbidities: SCALE™ - Obesity and Pre-diabetes",
       "atualizado_em": "2018-01-19",
+      "nivel_evidencia": "humanos",
       "linhas": [
         "Condições registradas: Metabolism and Nutrition Disorder; Obesity",
         "Participantes inscritos: 3731. Sexo: ALL; idade mínima: 18 Years; idade máxima: não informada.",
@@ -52,12 +205,382 @@
         "Grupo Liraglutide Placebo (160-Week): Subjects belong to Arm 4 (with pre-diabetes at screening), received liraglutide placebo, once daily (OD) subcutaneously (s.c. injection, under the skin) for 160 weeks, from randomisation.",
         "Desfecho primário: Proportion of Subjects With Onset of Type 2 Diabetes; período: At 160 weeks; medida: NUMBER; unidade: Subject. Liraglutide 3.0 mg (160-Week): 26; Liraglutide Placebo (160-Week): 46",
         "Denominadores registrados (grupo, Participants): Liraglutide 3.0 mg (160-Week): 1472; Liraglutide Placebo (160-Week): 738"
-      ]
+      ],
+      "preservado": false,
+      "consultado_em_registro": "2026-12-03T18:12:38.334222+00:00",
+      "contexto_original": {
+        "fonte": "https://clinicaltrials.gov/study/NCT01272219",
+        "condicoes": [
+          "Metabolism and Nutrition Disorder",
+          "Obesity"
+        ],
+        "intervencoes": [
+          {
+            "type": "DRUG",
+            "name": "liraglutide",
+            "description": "Subject with no pre-diabetes at screening, receiving liraglutide 3.0 mg subcutaneous (under the skin) injection once daily for 56 weeks. Subjects completing 56 weeks are re-randomised to receive liraglutide 3.0 mg for 12 weeks (until week 68).",
+            "armGroupLabels": [
+              "Liraglutide 3.0mg (week0-56)/Liraglutide 3.0mg (week56-68)"
+            ]
+          },
+          {
+            "type": "DRUG",
+            "name": "placebo",
+            "description": "Subject with no pre-diabetes at screening, receiving liraglutide 3.0 mg subcutaneous (under the skin) injection once daily for 56 weeks. Subjects completing 56 weeks are re-randomised to receive liraglutide placebo for 12 weeks (until week 68).",
+            "armGroupLabels": [
+              "Liraglutide 3.0mg (week0-56)/Liraglutide Placebo (week56-68)",
+              "Liraglutide Placebo, no Pre-diabetes"
+            ]
+          },
+          {
+            "type": "DRUG",
+            "name": "liraglutide",
+            "description": "Liraglutide 3.0 mg, subcutaneous (under the skin) injection once daily for 160 weeks.",
+            "armGroupLabels": [
+              "Liraglutide 3.0mg, Pre-diabetes"
+            ]
+          },
+          {
+            "type": "DRUG",
+            "name": "placebo",
+            "description": "Liraglutide placebo, subcutaneous (under the skin) injection once daily for 160 weeks.",
+            "armGroupLabels": [
+              "Liraglutide Placebo, Pre-diabetes"
+            ]
+          }
+        ],
+        "desenho": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE3"
+          ],
+          "designInfo": {
+            "allocation": "RANDOMIZED",
+            "interventionModel": "PARALLEL",
+            "primaryPurpose": "TREATMENT",
+            "maskingInfo": {
+              "masking": "DOUBLE",
+              "whoMasked": [
+                "PARTICIPANT",
+                "INVESTIGATOR"
+              ]
+            }
+          },
+          "enrollmentInfo": {
+            "count": 3731,
+            "type": "ACTUAL"
+          }
+        },
+        "elegibilidade": {
+          "eligibilityCriteria": "Inclusion Criteria:\n\n* Informed consent obtained\n* Body Mass Index (BMI) of 30.0 kg/m\\^2 or above\n* Body Mass Index (BMI) of 27 kg/m\\^2 or above in the presence of co-morbidities of treated or untreated dyslipidemia and/or hypertension\n* Stable body weight\n* Preceding failed dietary effort\n\nExclusion Criteria:\n\n* Known type 1 or type 2 diabetes\n* Glycosylated haemoglobin (HbA1c) of 6.5 % or above (Screening visit 1) or FPG of 126 mg/dL (7 mmol/L) or above (Screening visit 2) or 2 hour post-challenge (OGTT) plasma glucose of 200 mg/dL (11.1 mmol/L) or above (Screening visit 2)\n* Screening calcitonin of 50 ng/L or above\n* Family or personal history of multiple endocrine neoplasia type 2 (MEN2) or familial medullary thyroid carcinoma (FMTC)\n* Personal history of non-familial medullary thyroid carcinoma\n* History of acute or chronic pancreatitis\n* Obesity induced by drug treatment\n* Use of approved weight lowering pharmacotherapy\n* Previous surgical treatment of obesity\n* History of major depressive disorder or suicide attempt\n* Uncontrolled hypertension (systolic blood pressure of 160 mmHg or above and/or diastolic blood pressure of 100 mmHg or above)",
+          "healthyVolunteers": false,
+          "sex": "ALL",
+          "minimumAge": "18 Years",
+          "stdAges": [
+            "ADULT",
+            "OLDER_ADULT"
+          ]
+        },
+        "desfechos_primarios": [
+          {
+            "title": "Change From Baseline in Fasting Body Weight",
+            "description": "The observed mean change from baseline in fasting body weight (%) after 56-weeks of treatment (main treatment period).",
+            "populationDescription": "The full analysis set (FAS) included all randomised subjects who were exposed to at least one dose of trial product (liraglutide 3.0 mg or liraglutide placebo) and who provided at least one post-baseline efficacy value. Missing data were imputed using last observation carried forward (LOCF).",
+            "timeFrame": "Week 0, Week 56",
+            "unitOfMeasure": "percent change",
+            "paramType": "MEAN",
+            "dispersionType": "Standard Deviation",
+            "groups": [
+              {
+                "id": "OG000",
+                "title": "Liraglutide 3.0 mg (56-Week)",
+                "description": "Subjects belong to Arm 1 (with no pre-diabetes at screening) and Arm 3 (with pre-diabetes at screening), received liraglutide 3.0 mg, once daily (OD) subcutaneously (s.c. injection, under the skin) for 56 weeks, from randomisation."
+              },
+              {
+                "id": "OG001",
+                "title": "Liraglutide Placebo (56-Week)",
+                "description": "Subjects belong to Arm 2 (with no pre-diabetes at screening) and Arm 4 (with pre-diabetes at screening), received liraglutide Placebo, once daily (OD) subcutaneously (s.c. injection, under the skin) for 56 weeks, from randomisation."
+              }
+            ],
+            "denoms": [
+              {
+                "units": "Participants",
+                "counts": [
+                  {
+                    "groupId": "OG000",
+                    "value": "2432"
+                  },
+                  {
+                    "groupId": "OG001",
+                    "value": "1220"
+                  }
+                ]
+              }
+            ],
+            "classes": [
+              {
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "-7.98",
+                        "spread": "6.67"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "-2.62",
+                        "spread": "5.74"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "analyses": [
+              {
+                "groupIds": [
+                  "OG000",
+                  "OG001"
+                ],
+                "groupDescription": "Null-hypothesis: no treatment difference between treatment arms, i.e. liraglutide 3.0 mg and liraglutide placebo. Liraglutide 3.0 mg was considered superior to placebo in inducing and maintaining weight loss, if the estimated treatment effect (liraglutide 3.0 mg - liraglutide placebo) was statistically significantly smaller than zero.",
+                "nonInferiorityType": "SUPERIORITY_OR_OTHER",
+                "pValue": "<0.0001",
+                "statisticalMethod": "ANCOVA",
+                "paramType": "Estimated mean difference",
+                "paramValue": "-5.39",
+                "ciPctValue": "95",
+                "ciNumSides": "TWO_SIDED",
+                "ciLowerLimit": "-5.82",
+                "ciUpperLimit": "-4.95",
+                "estimateComment": "ANCOVA model with treatment, country, sex, pre-diabetes status at screening, baseline BMI stratum and an interaction between pre-diabetes status at screening and BMI stratum as fixed factors, and the baseline value as covariate."
+              }
+            ]
+          },
+          {
+            "title": "Proportion of Subjects Losing at Least 5% of Baseline Fasting Body Weight.",
+            "description": "Percentage of subjects losing at least 5% of baseline fasting body weight after 56-weeks of treatment (main treatment period).",
+            "populationDescription": "The FAS included all randomised subjects who were exposed to at least one dose of trial product (liraglutide 3.0 mg or liraglutide placebo) and who provided at least one post-baseline efficacy value. Missing data were imputed using LOCF.",
+            "timeFrame": "At Week 56",
+            "unitOfMeasure": "percentage of subjects",
+            "paramType": "NUMBER",
+            "groups": [
+              {
+                "id": "OG000",
+                "title": "Liraglutide 3.0 mg (56-Week)",
+                "description": "Subjects belong to Arm 1 (with no pre-diabetes at screening) and Arm 3 (with pre-diabetes at screening), received liraglutide 3.0 mg, once daily (OD) subcutaneously (s.c. injection, under the skin) for 56 weeks, from randomisation."
+              },
+              {
+                "id": "OG001",
+                "title": "Liraglutide Placebo (56-Week)",
+                "description": "Subjects belong to Arm 2 (with no pre-diabetes at screening) and Arm 4 (with pre-diabetes at screening), received liraglutide Placebo, once daily (OD) subcutaneously (s.c. injection, under the skin) for 56 weeks, from randomisation."
+              }
+            ],
+            "denoms": [
+              {
+                "units": "Participants",
+                "counts": [
+                  {
+                    "groupId": "OG000",
+                    "value": "2432"
+                  },
+                  {
+                    "groupId": "OG001",
+                    "value": "1220"
+                  }
+                ]
+              }
+            ],
+            "classes": [
+              {
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "63.2"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "27.1"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "analyses": [
+              {
+                "groupIds": [
+                  "OG000",
+                  "OG001"
+                ],
+                "groupDescription": "Null-hypothesis: no treatment difference between treatment arms, i.e. liraglutide 3.0 mg and liraglutide placebo. Liraglutide 3.0 mg was considered superior to placebo in inducing and maintaining weight loss as assessed by the proportion of subjects losing ≥5% of their fasting baseline weight, if the estimated odds ratio (liraglutide 3.0 mg/liraglutide placebo) was statistically significantly greater than one.",
+                "nonInferiorityType": "SUPERIORITY_OR_OTHER",
+                "pValue": "<0.0001",
+                "statisticalMethod": "Regression, Logistic",
+                "paramType": "Odds Ratio (OR)",
+                "paramValue": "4.80",
+                "ciPctValue": "95",
+                "ciNumSides": "TWO_SIDED",
+                "ciLowerLimit": "4.12",
+                "ciUpperLimit": "5.60",
+                "estimateComment": "The model included treatment, country, sex, pre-diabetes status at screening, BMI stratum and an interaction between pre-diabetes status at screening and BMI stratum as fixed factors, and the baseline value as covariate."
+              }
+            ]
+          },
+          {
+            "title": "Proportion of Subjects Losing More Than 10% of Baseline Fasting Body Weight",
+            "description": "Percentage of subjects losing \\>10% of baseline fasting body weight after 56-weeks of treatment (main treatment period).",
+            "populationDescription": "The FAS) included all randomised subjects who were exposed to at least one dose of trial product (liraglutide 3.0 mg or liraglutide placebo) and who provided at least one post-baseline efficacy value. Missing data were imputed using LOCF.",
+            "timeFrame": "At 56 weeks",
+            "unitOfMeasure": "percentage of subjects",
+            "paramType": "NUMBER",
+            "groups": [
+              {
+                "id": "OG000",
+                "title": "Liraglutide 3.0 mg (56-Week)",
+                "description": "Subjects belong to Arm 1 (with no pre-diabetes at screening) and Arm 3 (with pre-diabetes at screening), received liraglutide 3.0 mg, once daily (OD) subcutaneously (s.c. injection, under the skin) for 56 weeks, from randomisation."
+              },
+              {
+                "id": "OG001",
+                "title": "Liraglutide Placebo (56-Week)",
+                "description": "Subjects belong to Arm 2 (with no pre-diabetes at screening) and Arm 4 (with pre-diabetes at screening), received liraglutide Placebo, once daily (OD) subcutaneously (s.c. injection, under the skin) for 56 weeks, from randomisation."
+              }
+            ],
+            "denoms": [
+              {
+                "units": "Participants",
+                "counts": [
+                  {
+                    "groupId": "OG000",
+                    "value": "2432"
+                  },
+                  {
+                    "groupId": "OG001",
+                    "value": "1220"
+                  }
+                ]
+              }
+            ],
+            "classes": [
+              {
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "33.1"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "10.6"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "analyses": [
+              {
+                "groupIds": [
+                  "OG000",
+                  "OG001"
+                ],
+                "groupDescription": "Null-hypothesis: no treatment difference between treatment arms, i.e. liraglutide 3.0 mg and liraglutide placebo. Liraglutide 3.0 mg was considered superior to placebo in inducing and maintaining weight loss as assessed by the proportion of subjects losing \\>10% of their fasting baseline weight, if the estimated odds ratio (liraglutide 3.0 mg/liraglutide placebo) was statistically significantly greater than one.",
+                "nonInferiorityType": "SUPERIORITY_OR_OTHER",
+                "pValue": "<0.0001",
+                "statisticalMethod": "Regression, Logistic",
+                "paramType": "Odds Ratio (OR)",
+                "paramValue": "4.34",
+                "ciPctValue": "95",
+                "ciNumSides": "TWO_SIDED",
+                "ciLowerLimit": "3.54",
+                "ciUpperLimit": "5.32",
+                "estimateComment": "The model included treatment, country, sex, pre-diabetes status at screening, BMI stratum and an interaction between pre-diabetes status at screening and BMI stratum as fixed factors, and the baseline value as covariate."
+              }
+            ]
+          },
+          {
+            "title": "Proportion of Subjects With Onset of Type 2 Diabetes",
+            "description": "Proportion of subjects with onset of Type 2 diabetes mellitus (T2DM) at week 160 (main + extension treatment period) among subjects with pre-diabetes at baseline - evaluated as time to onset of T2DM. Subjects included in FAS, who were stratified to 160-weeks of treatment (i.e., excluding 37 subjects with pre-diabetes who entered the re-randomised period and including 6 subjects without pre-diabetes incorrectly stratified to the 160-week treatment period).",
+            "populationDescription": "Subjects included in the FAS, who were stratified to 160-weeks of treatment; all randomised subjects who were exposed to at least one dose of trial product (liraglutide 3.0 mg or liraglutide placebo) and with at least one post-baseline efficacy measurement, who were stratified to 160-weeks of treatment. Missing data were imputed using LOCF.",
+            "timeFrame": "At 160 weeks",
+            "unitOfMeasure": "Subject",
+            "paramType": "NUMBER",
+            "groups": [
+              {
+                "id": "OG000",
+                "title": "Liraglutide 3.0 mg (160-Week)",
+                "description": "Subjects belong to Arm 3 (with pre-diabetes at screening), received liraglutide 3.0 mg, once daily (OD) subcutaneously (s.c. injection, under the skin) for 160 weeks, from randomisation."
+              },
+              {
+                "id": "OG001",
+                "title": "Liraglutide Placebo (160-Week)",
+                "description": "Subjects belong to Arm 4 (with pre-diabetes at screening), received liraglutide placebo, once daily (OD) subcutaneously (s.c. injection, under the skin) for 160 weeks, from randomisation."
+              }
+            ],
+            "denoms": [
+              {
+                "units": "Participants",
+                "counts": [
+                  {
+                    "groupId": "OG000",
+                    "value": "1472"
+                  },
+                  {
+                    "groupId": "OG001",
+                    "value": "738"
+                  }
+                ]
+              }
+            ],
+            "classes": [
+              {
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "26"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "46"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "analyses": [
+              {
+                "groupIds": [
+                  "OG000",
+                  "OG001"
+                ],
+                "groupDescription": "If the estimated time-to-event ratio (liraglutide 3.0 mg/ placebo), as assessed by the survival endpoint describing the time until onset of T2DM ('diabetes-free time'), is statistically significantly \\>1, then liraglutide 3.0 mg was to be considered superior to placebo in delaying the onset of T2DM in subjects with pre-diabetes at baseline. Weibull model was used; included treatment, sex and BMI stratification factor as fixed factors and baseline FPG as a covariate.",
+                "nonInferiorityType": "SUPERIORITY_OR_OTHER",
+                "pValue": "<.0001",
+                "statisticalMethod": "Weibull analysis",
+                "paramType": "Treatment estimate",
+                "paramValue": "2.681",
+                "ciPctValue": "95",
+                "ciNumSides": "TWO_SIDED",
+                "ciLowerLimit": "1.856",
+                "ciUpperLimit": "3.872",
+                "estimateComment": "The treatment estimate was the factor that the time to event is multiplied with for liraglutide 3.0 mg compared to placebo."
+              }
+            ]
+          }
+        ]
+      }
     },
     {
       "nct": "NCT01336023",
       "titulo": "Dual Action of Liraglutide and Insulin Degludec in Type 2 Diabetes: A Trial Comparing the Efficacy and Safety of Insulin Degludec/Liraglutide, Insulin Degludec and Liraglutide in Subjects With Type 2 Diabetes",
       "atualizado_em": "2018-02-19",
+      "nivel_evidencia": "humanos",
       "linhas": [
         "Condições registradas: Diabetes; Diabetes Mellitus, Type 2",
         "Participantes inscritos: 1663. Sexo: ALL; idade mínima: 18 Years; idade máxima: não informada.",
@@ -69,7 +592,176 @@
         "Grupo Liraglutide: Liraglutide (6 mg/mL) was injected subcutaneously OD for 26 weeks (main trial). Liraglutide treatment was initiated at a dose of 0.6 mg/day, and subsequently increased by 0.6 mg in weekly dose escalation steps to reach maximum dose of 1.8 mg/day. Subjects continued with liraglutide 1.8 mg once daily in the 26 week extension period. Pre-trial metformin/metformin + pioglitazone treatment was continued throughout the trial.",
         "Desfecho primário: Mean Change From Baseline in HbA1c (Glycosylated Haemoglobin) at Week 26.; período: Week 0, week 26; medida: MEAN; unidade: Percentage of glycosylated haemoglobin. IDeg: -1.44; IDegLira: -1.91; Liraglutide: -1.28",
         "Denominadores registrados (grupo, Participants): IDeg: 413; IDegLira: 833; Liraglutide: 414"
-      ]
+      ],
+      "preservado": false,
+      "consultado_em_registro": "2026-12-03T18:12:38.334222+00:00",
+      "contexto_original": {
+        "fonte": "https://clinicaltrials.gov/study/NCT01336023",
+        "condicoes": [
+          "Diabetes",
+          "Diabetes Mellitus, Type 2"
+        ],
+        "intervencoes": [
+          {
+            "type": "DRUG",
+            "name": "insulin degludec/liraglutide",
+            "description": "Insulin degludec/liraglutide treatment will be initiated and titrated (individually adjusted) twice weekly according to the mean self measured plasma glucose (SMPG) (fasting). Insulin degludec/liraglutide is injected subcutaneously (under the skin) once daily.",
+            "armGroupLabels": [
+              "IDegLira"
+            ]
+          },
+          {
+            "type": "DRUG",
+            "name": "insulin degludec",
+            "description": "Insulin degludec treatment will be initiated with 10 U and titrated (individually adjusted) twice weekly according to the mean SMPG (fasting). Insulin degludec is injected subcutaneously (under the skin) once daily.",
+            "armGroupLabels": [
+              "IDeg"
+            ]
+          },
+          {
+            "type": "DRUG",
+            "name": "liraglutide",
+            "description": "Liraglutide will be started with 0.6 mg and subsequent 0.6 mg weekly dose escalation to 1.8 mg. Liraglutide dose of 1.8 mg/day will be continued for the remaining part of the trial. Liraglutide is injected subcutaneously (under the skin) once daily.",
+            "armGroupLabels": [
+              "Lira"
+            ]
+          }
+        ],
+        "desenho": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE3"
+          ],
+          "designInfo": {
+            "allocation": "RANDOMIZED",
+            "interventionModel": "PARALLEL",
+            "primaryPurpose": "TREATMENT",
+            "maskingInfo": {
+              "masking": "NONE"
+            }
+          },
+          "enrollmentInfo": {
+            "count": 1663,
+            "type": "ACTUAL"
+          }
+        },
+        "elegibilidade": {
+          "eligibilityCriteria": "Inclusion Criteria:\n\n* Subjects with type 2 diabetes\n* HbA1c 7.0-10.0 % (both inclusive) with the aim of a median HbA1c of 8.3%. Accordingly, when approximately 50% of the randomised subjects have a HbA1c above 8.3%, the remaining subjects randomised must have a HbA1c of below or equal to 8.3%, or when approximately 50% of the randomised subjects have a HbA1c of below or equal to 8.3%, the remaining subjects randomised must have a HbA1c above 8.3%\n* Male or female, age 18 years or above (Taiwan: 20 years or above for a site 653 in Taiwan: Taichung Veterans General Hospital)\n* Subjects on stable dose of 1-2 OADs (metformin \\[at least 1500 mg or max tolerated dose\\] or metformin \\[at least 1500 mg or max tolerated dose\\] + pioglitazone \\[at least 30 mg\\]) for at least 90 days prior to screening\n* Body Mass Index (BMI) maximum 40 kg/m\\^2\n\nExclusion Criteria:\n\n* Treatment with insulin (except for short-term treatment due to intercurrent illness at the discretion of the Investigator)\n* Treatment with GLP-1 (glucagon-like peptide-1) receptor agonists (eg exenatide, liraglutide), sulphonylurea or dipeptidyl peptidase 4 (DPP-4) inhibitors within 90 days prior to trial\n* Impaired liver function, defined as alanine aminotransferese (ALAT) at least 2.5 times Upper Normal Range (UNR) (one retest analysed at the central laboratory within a week from first sample taken is permitted with the result of the last sample being the conclusive)\n* Impaired renal function defined as serum-creatinine at least 133 mcmol/l (at least 1.5 mg/dl) for males and at least 125 mcmol/l (at least 1.4) for females, or as allowed according to local contraindications for metformin (one retest analysed at the central laboratory within a week from first sample taken is permitted with the result of the last sample being the conclusive)\n* Screening calcitonin at least 50 ng/L\n* Subjects with personal or family history of medullary thyroid carcinoma (MTC) or multiple endocrine neoplasia type 2 (MEN 2)\n* Cardiac disorder defined as: congestive heart failure (NYHA class III-IV), diagnosis of unstable angina pectoris, cerebral stroke and/or myocardial infarction within the last 12 months and planned coronary, carotid or peripheral artery revascularisation procedures\n* Severe uncontrolled treated or untreated hypertension (systolic blood pressure at least 180 mm Hg or diastolic blood pressure at least 100 mm Hg)\n* Acute treatment required proliferative retinopathy or maculopathy (macular oedema)\n* History of chronic pancreatitis or idiopathic acute pancreatitis",
+          "healthyVolunteers": false,
+          "sex": "ALL",
+          "minimumAge": "18 Years",
+          "stdAges": [
+            "ADULT",
+            "OLDER_ADULT"
+          ]
+        },
+        "desfechos_primarios": [
+          {
+            "title": "Mean Change From Baseline in HbA1c (Glycosylated Haemoglobin) at Week 26.",
+            "description": "Values of mean change in HbA1c.",
+            "populationDescription": "The FAS included all randomised subjects and missing data was imputed using LOCF. Three subjects did not have their case book signed off due to discontinuation of an investigator's participation in the trial; hence 1 subject from each arm was excluded from the FAS.",
+            "timeFrame": "Week 0, week 26",
+            "unitOfMeasure": "Percentage of glycosylated haemoglobin",
+            "paramType": "MEAN",
+            "dispersionType": "Standard Deviation",
+            "groups": [
+              {
+                "id": "OG000",
+                "title": "IDeg",
+                "description": "Insulin degludec (IDeg: 100 U/mL) was injected once daily (OD) subcutaneously (s.c.) for 26 weeks (main trial) + 26 weeks (extension trial). IDeg treatment was initiated at a dose of 10 units and titrated twice weekly to the fasting glycaemic target of 4.0-5.0 mmol/L (72-90 mg/dL) based on the mean fasting self-measured plasma glucose (SMPG) from 3 preceeding measurements. Pre-trial metformin/metformin + pioglitazone treatment was continued throughout the trial."
+              },
+              {
+                "id": "OG001",
+                "title": "IDegLira",
+                "description": "Insulin Degludec/Liraglutide (IDegLira: 100 U/3.6 mg per mL) was injected subcutaneously OD for 26 weeks(main trial) + 26 weeks (extension trial). IDegLira treatment was initiated at 10 dose steps (containing 10 units IDeg and 0.36 mg liraglutide) and titrated twice weekly to a fasting glycaemic target of 4.0-5.0 mmol/L (72-90 mg/dL) based on the mean SMPG (fasting) from 3 preceeding measurements. Pre-trial metformin/metformin + pioglitazone treatment was continued throughout the trial."
+              },
+              {
+                "id": "OG002",
+                "title": "Liraglutide",
+                "description": "Liraglutide (6 mg/mL) was injected subcutaneously OD for 26 weeks (main trial). Liraglutide treatment was initiated at a dose of 0.6 mg/day, and subsequently increased by 0.6 mg in weekly dose escalation steps to reach maximum dose of 1.8 mg/day. Subjects continued with liraglutide 1.8 mg once daily in the 26 week extension period. Pre-trial metformin/metformin + pioglitazone treatment was continued throughout the trial."
+              }
+            ],
+            "denoms": [
+              {
+                "units": "Participants",
+                "counts": [
+                  {
+                    "groupId": "OG000",
+                    "value": "413"
+                  },
+                  {
+                    "groupId": "OG001",
+                    "value": "833"
+                  },
+                  {
+                    "groupId": "OG002",
+                    "value": "414"
+                  }
+                ]
+              }
+            ],
+            "classes": [
+              {
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "-1.44",
+                        "spread": "1.03"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "-1.91",
+                        "spread": "1.07"
+                      },
+                      {
+                        "groupId": "OG002",
+                        "value": "-1.28",
+                        "spread": "1.13"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "analyses": [
+              {
+                "groupIds": [
+                  "OG000",
+                  "OG001"
+                ],
+                "nonInferiorityType": "NON_INFERIORITY",
+                "nonInferiorityComment": "Non-inferiority of IDegLira vs. IDeg was confirmed when 95% confidence interval for the treatment differences for change in HbA1c lies entirely below 0.3%.\n\nIDegLira minus IDeg",
+                "statisticalMethod": "ANCOVA",
+                "paramType": "Treatment Contrast",
+                "paramValue": "-0.47",
+                "ciPctValue": "95",
+                "ciNumSides": "TWO_SIDED",
+                "ciLowerLimit": "-0.58",
+                "ciUpperLimit": "-0.36",
+                "estimateComment": "IDegLira minus IDeg"
+              },
+              {
+                "groupIds": [
+                  "OG001",
+                  "OG002"
+                ],
+                "nonInferiorityType": "SUPERIORITY",
+                "nonInferiorityComment": "Superiority of IDegLira over liraglutide was confirmed when the 95% confidence interval for the treatment difference for change in HbA1c lies entirely below 0%.\n\nIDegLira minus Liraglutide",
+                "statisticalMethod": "ANCOVA",
+                "paramType": "Treatment contrast",
+                "paramValue": "-0.64",
+                "ciPctValue": "95",
+                "ciNumSides": "TWO_SIDED",
+                "ciLowerLimit": "-0.75",
+                "ciUpperLimit": "-0.53",
+                "estimateComment": "IDegLira minus Liraglutide"
+              }
+            ]
+          }
+        ]
+      }
     }
   ]
 }

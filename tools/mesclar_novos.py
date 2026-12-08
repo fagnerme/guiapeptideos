@@ -1,15 +1,17 @@
 """Mescla tools/novos/novos_*.py no catalogo (idempotente). Uso: python tools\\mesclar_novos.py"""
 import json, re, runpy, sys, unicodedata
+from datetime import datetime, timezone
 from pathlib import Path
 
 RAIZ = Path(__file__).resolve().parent.parent
 NOVOS = Path(__file__).resolve().parent / "novos"
 MARC = NOVOS / "_mesclados.json"
+CONFLITOS = NOVOS / "conflitos-identidade.json"
 CATS = {"Hormônio", "Metabolismo", "Vitamina", "Suplemento e metabólito", "Longevidade", "Secretagogos de GH",
         "Imunomodulador", "Antimicrobiano", "Neuroproteção", "Gastrointestinal", "Mineral", "Cardiovascular",
         "Mitocondrial", "Nootrópico", "NAD e precursores", "Experimental", "Opioide", "Cosmético", "Antioxidante",
         "Mimético de exercício", "Muscular", "Sexual", "Antitumoral"}
-FASES = {"Aprovado", "Fase 1", "Fase 2", "Fase 3", "Pré-clínico (animais)", "In vitro", "Descontinuado"}
+FASES = {"Aprovado", "Fase 1", "Fase 2", "Fase 3", "Em investigação", "Não classificado", "Pré-clínico (animais)", "In vitro", "Descontinuado"}
 
 
 def slug(n):
@@ -34,32 +36,160 @@ def gravar(nome, txt):
     _caminho(nome).write_bytes(txt.encode("utf-8"))
 
 
+def termos_identidade(item, termo_en=None):
+    """Termos de busca são indícios de conflito, não prova de sinonímia."""
+    termos = [(item["nome"], "nome")]
+    if termo_en:
+        termos.append((termo_en, "termo_en"))
+    forma = item.get("_forma") or {}
+    if forma.get("original"):
+        termos.append((forma["original"], "nome_da_forma"))
+    for marca in item.get("_marcas") or item.get("marcas") or []:
+        termos.append((marca, "marca"))
+    for sinonimo in item.get("sinonimos") or []:
+        termos.append((sinonimo, "sinonimo_na_fonte"))
+    fontes = item.get("fontes") or []
+    ids = set(re.findall(r"\bCHEMBL\d+\b", " ".join(fontes), re.I))
+    if forma.get("chembl"):
+        ids.add(forma["chembl"])
+    if len(ids) == 1:
+        termos.append((next(iter(ids)), "chembl"))
+    return [(valor, origem) for valor, origem in termos if isinstance(valor, str) and slug(valor)]
+
+
+def indexar_catalogo(peptideos, traducoes):
+    indice = {}
+    for item in peptideos:
+        identificador = slug(item["nome"])
+        for termo, origem in termos_identidade(item, traducoes.get(item["nome"])):
+            indice.setdefault(slug(termo), {}).setdefault(identificador, {
+                "id": identificador, "nome": item["nome"], "termos": []
+            })["termos"].append({"termo": termo, "origem": origem})
+    return indice
+
+
+def conflitos_candidato(item, indice):
+    conflitos = {}
+    termos = termos_identidade(item, item.get("termo_en"))
+    for termo, origem in termos:
+        for identificador, registro in indice.get(slug(termo), {}).items():
+            chave = (identificador, termo, origem)
+            conflitos[chave] = {
+                "termo_candidato": termo, "origem_candidato": origem,
+                "registro": registro,
+            }
+    return list(conflitos.values())
+
+
+def incluir_conflitos_lote(itens, limite):
+    por_termo, chaves = {}, []
+    for posicao, item in enumerate(itens):
+        termos = {slug(termo) for termo, _ in termos_identidade(item, item.get("termo_en"))}
+        chaves.append(termos)
+        for termo in termos:
+            por_termo.setdefault(termo, set()).add(posicao)
+    selecionados = set(range(min(limite, len(itens))))
+    fila = list(selecionados)
+    while fila:
+        for termo in chaves[fila.pop()]:
+            for posicao in por_termo[termo] - selecionados:
+                selecionados.add(posicao)
+                fila.append(posicao)
+    return [item for posicao, item in enumerate(itens) if posicao in selecionados]
+
+
+def carregar_catalogo_atual():
+    import gerar_fichas
+    if (RAIZ / "_dump.html").exists():
+        raise RuntimeError("Não é seguro gerar o catálogo: _dump.html já existe.")
+    dados = gerar_fichas.despejar()
+    if not dados or not isinstance(dados.get("P"), list) or not isinstance(dados.get("T"), dict):
+        raise RuntimeError("Não foi possível gerar o catálogo atual para validação de identidade.")
+    return dados
+
+
+def auditar_catalogo(dados):
+    indice = indexar_catalogo(dados["P"], dados["T"])
+    grupos = [
+        {"chave": chave, "registros": list(registros.values())}
+        for chave, registros in sorted(indice.items()) if len(registros) > 1
+    ]
+    return {
+        "gerado_em": datetime.now(timezone.utc).isoformat(),
+        "origem": "Catálogo executado em navegador, incluindo medicamentos e formas relacionadas.",
+        "registros_analisados": len(dados["P"]),
+        "grupos_de_possivel_conflito": grupos,
+        "limitacao": "Correspondência textual ou de identificador é um indício, não confirma equivalência. "
+                     "Marcas podem identificar associações ou produtos diferentes. Não há classificação automática de evidências.",
+    }
+
+
+def registrar_conflitos(conflitos):
+    CONFLITOS.write_text(json.dumps({
+        "gerado_em": datetime.now(timezone.utc).isoformat(),
+        "aviso": "Candidatos preservados; correspondências não confirmam equivalência.",
+        "candidatos": conflitos,
+    }, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+
+
 def main():
+    if "--auditar" in sys.argv:
+        pos = sys.argv.index("--auditar")
+        if len(sys.argv) <= pos + 1:
+            raise SystemExit("Informe o caminho do relatório após --auditar.")
+        resultado = auditar_catalogo(carregar_catalogo_atual())
+        Path(sys.argv[pos + 1]).write_text(json.dumps(resultado, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+        print("registros analisados:", resultado["registros_analisados"],
+              "| grupos de possíveis conflitos:", len(resultado["grupos_de_possivel_conflito"]))
+        return
     feitos = set(json.loads(MARC.read_text("utf-8"))) if MARC.exists() else set()
-    itens, vistos = [], set()
+    itens, por_slug = [], {}
     for f in sorted(NOVOS.glob("novos_*.py")):
-        try:
-            lista = runpy.run_path(str(f))["NOVOS"]
-        except Exception as e:
-            print("ERRO ao importar", f.name, e)
-            continue
+        lista = runpy.run_path(str(f))["NOVOS"]
         for it in lista:
             s = slug(it["nome"])
-            if s in feitos or s in vistos:
+            if s in feitos:
                 continue
-            vistos.add(s)
             itens.append((s, it))
+            por_slug.setdefault(s, []).append((f.name, it))
     data = ler("data.js")
     existentes = {slug(m) for m in re.findall(r'P\("([^"]+)"', data)}
     existentes |= {slug(m) for m in re.findall(r'nome:\s*"([^"]+)"', data)}
+    if not itens:
+        if CONFLITOS.exists():
+            registrar_conflitos([])
+        print("nada a mesclar"); return
+    dados_atuais = carregar_catalogo_atual()
+    indice = indexar_catalogo(dados_atuais["P"], dados_atuais["T"])
+    indice_lote = {}
+    for _, it in itens:
+        for chave, registros in indexar_catalogo([it], {it["nome"]: it.get("termo_en")}).items():
+            indice_lote.setdefault(chave, {}).update(registros)
     mecs = ler("data-mecanismos.js")
     alvos = ler("data-alvos.js")
     ids_fam = set(re.findall(r'id:\s*"([^"]+)"', mecs))
     chaves_alvo = set(re.findall(r'^\s*([a-z0-9_]+):\s*\{\s*nome', alvos, re.M))
-    novos = []
+    novos, conflitos = [], []
     for s, it in itens:
+        if len(por_slug[s]) > 1:
+            conflitos.append({
+                "nome": it["nome"],
+                "conflitos": [
+                    {"termo_candidato": it["nome"], "origem_candidato": "nome",
+                     "registro": {"id": s, "nome": outro["nome"], "arquivo": arquivo}}
+                    for arquivo, outro in por_slug[s]
+                ],
+            })
+            continue
+        achados_lote = [
+            c for c in conflitos_candidato(it, indice_lote)
+            if c["registro"]["id"] != s
+        ]
+        if achados_lote:
+            conflitos.append({"nome": it["nome"], "conflitos": achados_lote})
+            continue
         if s in existentes:
-            print("pulado (ja existe):", it["nome"])
+            conflitos.append({"nome": it["nome"], "conflitos": conflitos_candidato(it, indice)})
             continue
         if it.get("categoria") not in CATS:
             print("categoria invalida", it["nome"], it.get("categoria")); continue
@@ -67,7 +197,21 @@ def main():
             print("fase invalida", it["nome"], it.get("fase")); continue
         if it.get("familia") not in ids_fam:
             print("familia invalida", it["nome"], it.get("familia")); continue
+        achados = conflitos_candidato(it, indice)
+        if achados:
+            conflitos.append({"nome": it["nome"], "conflitos": achados})
+            continue
         novos.append((s, it))
+        indice_novo = indexar_catalogo([it], {it["nome"]: it.get("termo_en")})
+        for chave, registros in indice_novo.items():
+            indice.setdefault(chave, {}).update(registros)
+    registrar_conflitos(conflitos)
+    if conflitos:
+        print("PENDENTES: possíveis conflitos de identidade; candidatos preservados para validação:")
+        for conflito in conflitos:
+            print("  %s: %s" % (conflito["nome"], ", ".join(sorted({
+                c["registro"]["nome"] for c in conflito["conflitos"]
+            }))))
     if not novos:
         print("nada a mesclar"); return
     ps, extra, det, vias, farm, tl, ten, alv = [], [], [], [], [], [], [], []

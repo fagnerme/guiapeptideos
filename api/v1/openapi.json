@@ -42,7 +42,52 @@
                           "category": {"type": ["string", "null"]},
                           "phase": {"type": "string"},
                           "regulatory": {"type": "object"},
-                          "research": {"type": "object"},
+                          "research": {
+                            "type": "object",
+                            "properties": {
+                              "clinicalTrials": {
+                                "type": "object",
+                                "properties": {
+                                  "structuredResults": {
+                                    "type": ["object", "null"],
+                                    "description": "Resultados selecionados; null não demonstra ausência de estudos.",
+                                    "properties": {
+                                      "queriedAt": {"type": "string"},
+                                      "studies": {
+                                        "type": "array",
+                                        "items": {
+                                          "type": "object",
+                                          "properties": {
+                                            "id": {"type": "string", "pattern": "^NCT[0-9]{8}$"},
+                                            "source": {"type": "string", "format": "uri"},
+                                            "title": {"type": "string"},
+                                            "registryUpdatedAt": {"type": ["string", "null"]},
+                                            "level": {"enum": ["humanos", null]},
+                                            "preserved": {"type": "boolean", "description": "Registro anterior não confirmado na seleção mais recente."},
+                                            "studyQueriedAt": {"type": ["string", "null"], "description": "Data da consulta que produziu este registro."},
+                                            "previousVersions": {"type": "array", "description": "Versões anteriores no formato original interno; sua classificação é histórica e não substitui a atual.", "items": {"type": "object"}},
+                                            "context": {"type": "array", "items": {"type": "string"}},
+                                            "studyContext": {
+                                              "type": ["object", "null"],
+                                              "description": "Campos originais disponíveis do registro, sem interpretação; desfechos primários selecionados apenas.",
+                                              "properties": {
+                                                "originalSource": {"type": ["string", "null"]},
+                                                "conditions": {"type": "array", "items": {"type": "string"}},
+                                                "interventions": {"type": "array", "items": {"type": "object"}},
+                                                "design": {"type": "object"},
+                                                "eligibility": {"type": "object"},
+                                                "primaryOutcomes": {"type": "array", "items": {"type": "object"}}
+                                              }
+                                            }
+                                          }
+                                        }
+                                      }
+                                    }
+                                  }
+                                }
+                              }
+                            }
+                          },
                           "limitations": {"type": "array", "items": {"type": "string"}}
                         }
                       }

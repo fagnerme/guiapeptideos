@@ -13,7 +13,7 @@ TOOLS = Path(__file__).resolve().parent
 RAIZ = TOOLS.parent
 NOVOS = TOOLS / "novos"
 sys.path.insert(0, str(TOOLS))
-import faltam_chembl, gerar_fichas, atualizar_chembl  # noqa
+import faltam_chembl, gerar_fichas, atualizar_chembl, mesclar_novos, sugerir_estudos  # noqa
 
 try:
     sys.stdout.reconfigure(encoding="utf-8")
@@ -23,6 +23,7 @@ except Exception:
 API = "https://api.ods.od.nih.gov/dsld/v9/"
 GRUPOS = NOVOS / "_dsld_grupos.json"
 CONTAGENS = NOVOS / "_dsld_contagens.json"
+CONFLITOS = NOVOS / "conflitos-identidade-dsld.json"
 RELATORIO = TOOLS / "relatorio_dsld.md"
 UA = {"User-Agent": "GuiaEducativoPeptideos/1.0 (projeto educativo)", "Accept": "application/json"}
 PERMITIDAS = {"vitamin", "mineral", "amino acid", "fatty acid", "hormone", "non-nutrient/non-botanical"}
@@ -59,16 +60,20 @@ def grupos():
     for L in list("ABCDEFGHIJKLMNOPQRSTUVWXYZ") + ["Other"]:
         off = 0
         while True:
-            hs = get(API + "ingredient-groups?method=by_letter&term=%s&size=200&from=%d" % (L, off)).get("hits", [])
+            resposta = get(API + "ingredient-groups?method=by_letter&term=%s&size=200&from=%d" % (L, off))
+            if not isinstance(resposta, dict) or not isinstance(resposta.get("hits"), list):
+                raise RuntimeError(f"Consulta DSLD incompleta para {L}, deslocamento {off}; cache anterior preservado")
+            hs = resposta["hits"]
             for h in hs:
                 s = h["_source"]
                 tudo[s["groupId"]] = {"id": s["groupId"], "nome": s["groupName"], "cat": s.get("category", []),
-                                      "sin": s.get("synonyms", [])[:8], "fs": len(s.get("factsheets", []))}
+                                      "sin": s.get("synonyms", []), "fs": len(s.get("factsheets", []))}
             off += 200
             if len(hs) < 200:
                 break
-    if tudo:
-        GRUPOS.write_text(json.dumps(tudo, ensure_ascii=False), "utf-8")
+    if not tudo:
+        raise RuntimeError("Consulta DSLD não retornou grupos; cache anterior preservado")
+    GRUPOS.write_text(json.dumps(tudo, ensure_ascii=False), "utf-8")
     return tudo
 
 
@@ -76,9 +81,10 @@ def contagem(termo, extra=""):
     """Numero de rotulos no mercado; None se a API falhar (nao confundir com zero)."""
     q = "search-filter?q=*&ingredient_name=%s&status=1&size=1%s" % (urllib.parse.quote(termo), extra)
     d = get(API + q, 5)
-    if "stats" not in d:
+    if (not isinstance(d, dict) or not isinstance(d.get("stats"), dict)
+            or type(d["stats"].get("count")) is not int or d["stats"]["count"] < 0):
         return None
-    return int((d["stats"] or {}).get("count") or 0)
+    return d["stats"]["count"]
 
 
 def contagens_cache():
@@ -109,7 +115,7 @@ def preencher(termos):
             CONTAGENS.write_text(json.dumps(c, ensure_ascii=False), "utf-8")
             print("  %d/%d" % (min(i + 150, len(falta)), len(falta)), flush=True)
     if falhas:
-        print("aviso: %d consultas falharam e serao refeitas na proxima execucao" % falhas)
+        raise RuntimeError("%d consultas DSLD falharam; candidatos não serão classificados por contagem incompleta" % falhas)
     return c
 
 
@@ -126,27 +132,53 @@ def chave(x):
     return re.sub(r"^(dl|l|d)(?=[a-z]{5})", "", faltam_chembl.stem(x))
 
 
-def candidatos(minimo):
-    cat = catalogo()
-    vistos, lista = set(), []
-    for g in grupos().values():
+def analisar_grupos(grupos_dsld, cat):
+    por_nome, lista, conflitos, excluidos = {}, [], [], []
+    for g in grupos_dsld.values():
         cats = {c.lower() for c in g["cat"] if c}
-        if not cats & PERMITIDAS or LIXO.search(g["nome"]):
+        motivos = []
+        if not cats & PERMITIDAS:
+            motivos.append("categoria fora do filtro")
+        if LIXO.search(g["nome"]):
+            motivos.append("nome fora do filtro")
+        if motivos:
+            excluidos.append({**g, "motivos": motivos})
             continue
         k = faltam_chembl.norm(g["nome"])
-        if not k or k in vistos:
+        if not k:
+            excluidos.append({**g, "motivos": ["nome sem caracteres reconhecidos"]})
             continue
-        vistos.add(k)
-        nomes = [g["nome"]] + [s for s in g["sin"] if len(s) <= 40][:6]
-        if any(len(faltam_chembl.norm(x)) >= 4 and chave(x) in cat for x in nomes):
+        por_nome.setdefault(k, []).append(g)
+    for grupo in por_nome.values():
+        if len(grupo) > 1:
+            conflitos.extend({**g, "motivos": ["nome normalizado compartilhado no lote"]} for g in grupo)
+            continue
+        g = grupo[0]
+        cats = {c.lower() for c in g["cat"] if c}
+        nomes = [g["nome"]] + g["sin"]
+        termos = [x for x in nomes if len(faltam_chembl.norm(x)) >= 4 and chave(x) in cat]
+        if termos:
+            conflitos.append({**g, "motivos": ["possível correspondência no catálogo"], "termos": termos})
             continue
         tipo = next((CAT_FICHA[c] for c in ("vitamin", "mineral", "hormone") if c in cats), "Suplemento e metabólito")
-        lista.append({"nome": g["nome"], "cat": tipo, "sin": g["sin"], "fs": g["fs"]})
+        lista.append({"id": g["id"], "nome": g["nome"], "cat": tipo, "sin": g["sin"], "fs": g["fs"]})
+    return lista, conflitos, excluidos
+
+
+def candidatos(minimo):
+    lista, conflitos, excluidos = analisar_grupos(grupos(), catalogo())
     c = preencher([x["nome"] for x in lista])
     for x in lista:
-        x["n"] = c.get(x["nome"], {}).get("n", 0)
+        if x["nome"] not in c or type(c[x["nome"]].get("n")) is not int:
+            raise RuntimeError(f"Contagem DSLD ausente para {x['nome']!r}")
+        x["n"] = c[x["nome"]]["n"]
+    excluidos.extend({**x, "motivos": ["abaixo do mínimo de rótulos"]} for x in lista if x["n"] < minimo)
     lista = [x for x in lista if x["n"] >= minimo]
     lista.sort(key=lambda x: -x["n"])
+    sugerir_estudos.salvar(CONFLITOS, {
+        "aviso": "Correspondências e filtros não demonstram equivalência ou ausência de relevância científica.",
+        "candidatos": conflitos, "excluidos_pelos_filtros": excluidos,
+    })
     return lista
 
 
@@ -187,17 +219,25 @@ def wiki(nome):
 
 def ensaios(termo):
     # so ensaios de suplemento alimentar: sem isso a busca traz sais de medicamentos (ex.: cabozantinibe malato)
+    from condicoes_pt import traduzir
+    def total_resposta(d):
+        if not isinstance(d, dict) or type(d.get("totalCount")) is not int or d["totalCount"] < 0:
+            raise RuntimeError(f"Consulta de estudos incompleta para {termo!r}")
+        return d["totalCount"]
+
     base = "https://clinicaltrials.gov/api/v2/studies?query.intr=%s&countTotal=true&filter.advanced=" % urllib.parse.quote(termo)
     filtro = "AREA[InterventionType]DIETARY_SUPPLEMENT"
     d = get(base + urllib.parse.quote(filtro) + "&pageSize=100&fields=Condition")
-    r = {"total": int(d.get("totalCount") or 0)}
+    r = {"total": total_resposta(d)}
+    if r["total"] and (not isinstance(d.get("studies"), list) or not d["studies"]):
+        raise RuntimeError(f"Lista de estudos ausente para {termo!r}")
     cont = {}
     for s in d.get("studies", []):
-        for x in s["protocolSection"].get("conditionsModule", {}).get("conditions", []):
+        for x in {traduzir(c) for c in s["protocolSection"].get("conditionsModule", {}).get("conditions", [])}:
             cont[x] = cont.get(x, 0) + 1
     r["cond"] = [[k, v] for k, v in sorted(cont.items(), key=lambda kv: -kv[1])[:6]]
     for ph in ("PHASE3", "PHASE2", "PHASE1"):
-        r[ph] = int(get(base + urllib.parse.quote(filtro + " AND AREA[Phase]" + ph) + "&pageSize=1").get("totalCount") or 0) if r["total"] else 0
+        r[ph] = total_resposta(get(base + urllib.parse.quote(filtro + " AND AREA[Phase]" + ph) + "&pageSize=1")) if r["total"] else 0
     return r
 
 
@@ -205,17 +245,12 @@ def txt_cond(e):
     if not e.get("cond"):
         return ""
     from condicoes_pt import traduzir_lista
-    return "Condições mais estudadas nos ensaios: %s." % ", ".join("%s (%d)" % (k, v) for k, v in traduzir_lista(e["cond"]))
+    return "Condições citadas entre até 100 registros retornados pela busca: %s." % ", ".join("%s (%d)" % (k, v) for k, v in traduzir_lista(e["cond"]))
 
 
 def fase_de(cat, e):
-    if cat in ("Vitamina", "Mineral"):
-        return "Aprovado"
-    for ph, f in (("PHASE3", "Fase 3"), ("PHASE2", "Fase 2"), ("PHASE1", "Fase 1")):
-        if e[ph]:
-            return f
-    # estudos em humanos sem fase definida (comum em suplementos): a etapa mais inicial em humanos
-    return "Fase 1" if e["total"] else "Pré-clínico (animais)"
+    # Categoria de suplemento e contagens de busca não identificam aprovação ou fase da substância.
+    return "Não classificado"
 
 
 def familia_de(cat, nome):
@@ -228,7 +263,7 @@ def ficha(c, w, e):
     cat = c["cat"]
     fase = fase_de(cat, e)
     tot = e["total"]
-    ev = ("Ficha de dados automáticos, sem avaliação editorial da qualidade das evidências. O ClinicalTrials.gov registra %d estudo(s) de suplemento com este ativo"
+    ev = ("Ficha de dados automáticos, sem avaliação editorial da qualidade das evidências. A busca textual no ClinicalTrials.gov retornou %d estudo(s) de suplementos; a correspondência com este ativo não foi confirmada"
           "%s. %s Quantidade de estudos não indica eficácia: leia as revisões nas fontes." % (
               tot, (" (fase 3: %d; fase 2: %d; fase 1: %d)" % (e["PHASE3"], e["PHASE2"], e["PHASE1"])) if tot else "", txt_cond(e)))
     ev = ev.replace("  ", " ")
@@ -237,11 +272,14 @@ def ficha(c, w, e):
     if cat == "Hormônio":
         status = "Pode ser tratado como medicamento ou como suplemento conforme o país e a dose. " + status
     return {
-        "nome": w["nome"], "termo_en": c["nome"].lower(), "categoria": cat, "fase": fase, "status": status,
+        "nome": w["nome"], "termo_en": c["nome"].lower(),
+        "sinonimos": list(dict.fromkeys([*c.get("sin", []), w["en"]])),
+        "categoria": cat, "fase": fase, "status": status,
         "mecanismo": "O mecanismo de ação não foi organizado automaticamente nesta ficha; veja o texto de apresentação e as fontes.",
         "evidencia": ev,
         "riscos": "Os riscos não foram organizados automaticamente. Suplementos podem interagir com medicamentos, e a dose e a pureza importam; converse com um profissional de saúde.",
-        "fontes": ["DSLD — Dietary Supplement Label Database (NIH)", "Wikipédia, CC BY-SA 4.0: " + w["url"],
+        "fontes": ["DSLD — Dietary Supplement Label Database (NIH)" + (f', grupo {c["id"]}' if c.get("id") else ""),
+                   "Wikipédia, CC BY-SA 4.0: " + w["url"],
                    "ClinicalTrials.gov: https://clinicaltrials.gov/search?intr=" + urllib.parse.quote(c["nome"])],
         "oque": w["texto"],
         "beneficios": "Esta ficha é automática e não traz texto editorial sobre benefícios; consulte os estudos e as revisões nas fontes.",
@@ -257,19 +295,16 @@ def ficha(c, w, e):
 
 
 def construir(cands):
-    cat = catalogo()
-
     def um(c):
         w = wiki(c["nome"])
-        if not w or chave(w["nome"]) in cat or chave(w["en"]) in cat:
+        if not w:
             return c, None, None
         return c, w, ensaios(c["nome"])
-    fichas, sem, vistos = [], [], set()
+    fichas, sem = [], []
     with ThreadPoolExecutor(3) as ex:
         for c, w, e in ex.map(um, cands):
-            if not w or w["nome"].lower() in vistos:
-                sem.append(c["nome"]); continue
-            vistos.add(w["nome"].lower())
+            if not w:
+                sem.append(c); continue
             fichas.append(ficha(c, w, e))
     return fichas, sem
 
@@ -283,9 +318,9 @@ def importar(fichas, sem, simular):
     antes = atualizar_chembl.contar()
     if antes is None:
         print("Sem navegador para validar o catalogo; abortando por seguranca."); return 1
-    arq = NOVOS / ("novos_dsld_%s.py" % time.strftime("%Y%m%d"))
     txt = "# gerado por tools/atualizar_dsld.py (DSLD/NIH + Wikipedia)\nNOVOS = " + json.dumps(fichas, ensure_ascii=False, indent=1) + "\n"
-    arq.write_text(txt.replace(": true", ": True").replace(": false", ": False").replace(": null", ": None"), "utf-8")
+    txt = txt.replace(": true", ": True").replace(": false", ": False").replace(": null", ": None")
+    arq = atualizar_chembl.auto_fichas.gravar_candidatos(NOVOS, "novos_dsld_%s.py" % time.strftime("%Y%m%d"), txt)
     bk = TOOLS / "_bk_dsld"
     bk.mkdir(exist_ok=True)
     for n in atualizar_chembl.ARQ:
@@ -305,7 +340,7 @@ def importar(fichas, sem, simular):
             marc.write_bytes(marc_bk)
         elif marc.exists():
             marc.unlink()
-        arq.unlink(missing_ok=True)
+        print("Candidatos preservados para revisão:", arq)
         shutil.rmtree(bk, ignore_errors=True)
         return 1
     shutil.rmtree(bk, ignore_errors=True)
@@ -314,8 +349,8 @@ def importar(fichas, sem, simular):
 
 
 def relatorio(cands, minimo):
-    L = ["# Suplementos e ativos que faltam no catálogo (DSLD/NIH)", "",
-         "Gerado em %s. Ativos de rótulos de suplementos no mercado dos EUA que ainda não têm ficha, com pelo menos %d rótulos. "
+    L = ["# Candidatos de suplementos e ativos (DSLD/NIH)", "",
+         "Gerado em %s. Grupos de rótulos de suplementos no mercado dos EUA sem correspondência textual identificada, com pelo menos %d rótulos. "
          "Sem marcas. Esta lista é só um aviso: as fichas só entram com `--importar`, e apenas quando há texto confiável em português." % (time.strftime("%Y-%m-%d"), minimo), "",
          "| Ativo | Tipo | Rótulos no mercado |", "|---|---|---|"]
     L += ["| %s | %s | %d |" % (x["nome"], x["cat"], x["n"]) for x in cands]
@@ -332,7 +367,14 @@ def main():
     if "--importar" in sys.argv:
         # tenta mais candidatos que o limite, porque parte nao tera texto confiavel
         fichas, sem = construir(cands[:limite * 3])
-        rc = importar(fichas[:limite], sem, "--simular" in sys.argv)
+        if sem:
+            pendencias = json.loads(CONFLITOS.read_text(encoding="utf-8"))
+            if not isinstance(pendencias, dict):
+                raise ValueError("Relatório de identidade DSLD inválido")
+            pendencias["sem_texto_ou_consulta_indisponivel"] = sem
+            sugerir_estudos.salvar(CONFLITOS, pendencias)
+        selecionadas = mesclar_novos.incluir_conflitos_lote(fichas, limite)
+        rc = importar(selecionadas, sem, "--simular" in sys.argv)
     return rc
 
 

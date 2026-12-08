@@ -308,7 +308,8 @@ const SINONIMOS = {
   oxandrolona: "anavar", nandrolona: "deca durabolin", estanozolol: "winstrol", trembolona: "tren", metformina: "glifage glucophage",
   "gonadotrofina corionica": "hcg pregnyl ovidrel", melatonina: "hormonio do sono", creatina: "creatine", cafeina: "caffeine", curcumina: "curcuma turmeric",
   ashwagandha: "withania ginseng indiano", glutationa: "glutathione", "omega-3": "fish oil oleo de peixe", "coenzima q10": "ubiquinol ubiquinona coq10",
-  "vitamina d3": "colecalciferol d3", "nad+": "nad nicotinamida adenina dinucleotideo", colageno: "collagen", probioticos: "probiotics"
+  "vitamina d3": "colecalciferol d3", "nad+": "nad nicotinamida adenina dinucleotideo", colageno: "collagen", probioticos: "probiotics",
+  niacina: "niacin vitamina b3 vitamin b3", niacinamida: "nicotinamida nicotinamide niacinamide"
 };
 /* Nomes comerciais curados (prefixo do nome da ficha, sem acento) para quem a Anvisa/FDA/EMA não cobre. */
 const MARCAS_EXTRA = {
@@ -346,10 +347,10 @@ const marcasDe = p => p._mc || (p._mc = (() => {
 })());
 const buscaNome = p => p._bn || (p._bn = (() => {
   const n = semAcento(p.nome.toLowerCase());
-  const sin = Object.entries(SINONIMOS).filter(([k]) => n.startsWith(k)).map(([, v]) => v).join(" ");
+  const sin = Object.entries(SINONIMOS).filter(([k]) => n.startsWith(k) && !/[a-z0-9]/.test(n[k.length] || "")).map(([, v]) => v).join(" ");
   const formas = (p._formas || []).flatMap(f => [f.nome, f.original, ...(f.marcas || [])]).join(" ");
   const marcas = marcasDe(p).join(" ") + " " + (p.combo || []).join(" ").replace(/-/g, " ") + " " + (p.outrosAtivos || []).join(" ") + " " + formas;
-  return n + " " + sin + " " + semAcento(marcas.toLowerCase());
+  return n + " " + sin + " " + semAcento(termoEn(p.nome).toLowerCase()) + " " + semAcento(marcas.toLowerCase());
 })());
 const buscaTexto = p => p._bt || (p._bt = semAcento((p.nome + " " + p.mecanismo + " " + p.categoria + " " + p.status + " " + (p._formas || []).map(f => `${f.nome} ${f.original}`).join(" ")).toLowerCase()));
 function distancia(a, b) {
@@ -538,18 +539,18 @@ function htmlAlertas(p, dadosFicha) {
     <small>Muitos recalls envolvem produtos <b>manipulados</b> ou lotes específicos, ${tr("e não necessariamente o item em geral.")} Veja também os alertas da <a href="https://www.gov.br/anvisa/pt-br/assuntos/fiscalizacao-e-monitoramento" target="_blank" rel="noopener">Anvisa</a> e da <a href="https://www.fda.gov/drugs/drug-safety-and-availability" target="_blank" rel="noopener">FDA</a>.</small>`;
 }
 const SELOS = {
-  solido:  { icone: "✅", rotulo: "Aprovado · evidência sólida", classe: "selo-solido" },
-  aprovado:{ icone: "🟡", rotulo: "Aprovado · evidência variável", classe: "selo-aprovado" },
-  estudo:  { icone: "🔵", rotulo: "Em estudo clínico", classe: "selo-estudo" },
+  aprovado:{ icone: "🟡", rotulo: "Aprovação indicada no catálogo", classe: "selo-aprovado" },
+  estudo:  { icone: "🔵", rotulo: "Fase clínica indicada no catálogo", classe: "selo-estudo" },
   investigacao: { icone: "🔵", rotulo: "Evidência específica limitada", classe: "selo-estudo" },
-  pre:     { icone: "🟠", rotulo: "Sem comprovação em humanos", classe: "selo-pre" },
+  naoClassificado: { icone: "⚪", rotulo: "Nível não classificado", classe: "selo-desc" },
+  pre:     { icone: "🟠", rotulo: "Fase pré-clínica ou não informada", classe: "selo-pre" },
   desc:    { icone: "⚪", rotulo: "Desenvolvimento descontinuado", classe: "selo-desc" }
 };
 function seloDe(p) {
-  const alta = /^alta/i.test(p.evidencia);
-  if (p.fase === "Aprovado") return alta ? SELOS.solido : SELOS.aprovado;
+  if (p.fase === "Aprovado") return SELOS.aprovado;
   if (p.fase === "Descontinuado") return SELOS.desc;
   if (p.fase === "Em investigação") return SELOS.investigacao;
+  if (p.fase === "Não classificado") return SELOS.naoClassificado;
   if (["Fase 1", "Fase 2", "Fase 3"].includes(p.fase)) return SELOS.estudo;
   return SELOS.pre;
 }
@@ -760,7 +761,7 @@ function origemDe(p) {
   if (typeof DSLD_DADOS !== "undefined" && DSLD_DADOS.includes(s)) return ORIGENS.dsld;
   return ORIGENS.ia;
 }
-const htmlSelo = p => { const s = seloDe(p), o = origemDe(p); const f = p.faseAutomatica === "estudos" ? ` <span class="selo origem-auto" title="Fase do catálogo: ${esc(p.faseCatalogo)}. Atualizada automaticamente por estudos do ClinicalTrials.gov em que o ativo é a intervenção. Estar em estudo não significa que seja seguro ou indicado.">🔬 Fase atualizada automaticamente</span>` : ""; return `<span class="selo ${s.classe}" title="Critério: fase de desenvolvimento + nível de evidência">${s.icone} ${s.rotulo}</span> <span class="selo ${o.classe}" title="${o.dica}">${o.icone} ${o.rotulo}</span>${f}`; };
+const htmlSelo = p => { const s = seloDe(p), o = origemDe(p); const f = p.faseAutomatica === "estudos" ? ` <span class="selo origem-auto" title="Fase do catálogo: ${esc(p.faseCatalogo)}. Atualizada automaticamente por estudos do ClinicalTrials.gov em que o ativo é a intervenção. Estar em estudo não significa que seja seguro ou indicado.">🔬 Fase atualizada automaticamente</span>` : ""; return `<span class="selo ${s.classe}" title="Situação indicada no catálogo; consulte as fontes para produto e indicação.">${s.icone} ${s.rotulo}</span> <span class="selo ${o.classe}" title="${o.dica}">${o.icone} ${o.rotulo}</span>${f}`; };
 const dataBR = iso => new Date(iso + "T12:00:00").toLocaleDateString(LOCALE);
 /* Etapas de desenvolvimento (a etapa atual vem do campo "fase") */
 function htmlEtapas(p) {
@@ -1204,7 +1205,7 @@ const TERMO_EN = {
   "Metreleptina": "metreleptin", "Vitamina D3 (colecalciferol)": "cholecalciferol", "Vitamina B12 (cobalamina)": "cyanocobalamin",
   "Vitamina C (ácido ascórbico)": "ascorbic acid", "Vitamina B6 (piridoxina)": "pyridoxine", "Folato (vitamina B9)": "folic acid",
   "Vitamina K2 (menaquinona)": "menatetrenone", "Vitamina A (retinol)": "retinol", "Vitamina E (tocoferol)": "alpha-tocopherol",
-  "Niacina (vitamina B3)": "niacin", "NAD+": "nicotinamide adenine dinucleotide", "NMN (mononucleotídeo de nicotinamida)": "nicotinamide mononucleotide",
+  "Niacina (vitamina B3)": "niacin", "Niacinamida": "nicotinamide", "NAD+": "nicotinamide adenine dinucleotide", "NMN (mononucleotídeo de nicotinamida)": "nicotinamide mononucleotide",
   "Nicotinamida ribosídeo (NR)": "nicotinamide riboside",
   "L-carnitina": "L-carnitine",
   "Acetil-L-carnitina": "Acetyl-L-carnitine",

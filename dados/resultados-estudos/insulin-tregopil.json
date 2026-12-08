@@ -5,6 +5,7 @@
       "nct": "NCT03430856",
       "titulo": "Comparison of Insulin Tregopil (IN-105) With Insulin Aspart in Type 2 Diabetes Mellitus Patients",
       "atualizado_em": "2020-05-15",
+      "nivel_evidencia": "humanos",
       "linhas": [
         "Condições registradas: Type2 Diabetes Mellitus",
         "Participantes inscritos: 143. Sexo: ALL; idade mínima: 18 Years; idade máxima: 70 Years.",
@@ -17,7 +18,198 @@
         "Desfecho primário: Change From Baseline in HbA1c at 24 Weeks (Part 1); período: Week 0, Week 24; medida: MEAN; unidade: Percentage of glycosylated hemoglobin. Baseline (Week 0): Insulin Tregopil (IN-105) - 45mg: 8.23; Insulin Tregopil (IN-105) - 30mg: 8.10; Insulin Aspart: 8.07 | Week 24: Insulin Tregopil (IN-105) - 45mg: 8.38; Insulin Tregopil (IN-105) - 30mg: 8.21; Insulin Aspart: 7.29",
         "Denominadores registrados (Baseline (Week 0), Participants): Insulin Tregopil (IN-105) - 45mg: 31; Insulin Tregopil (IN-105) - 30mg: 30; Insulin Aspart: 30",
         "Denominadores registrados (Week 24, Participants): Insulin Tregopil (IN-105) - 45mg: 31; Insulin Tregopil (IN-105) - 30mg: 30; Insulin Aspart: 30"
-      ]
+      ],
+      "preservado": false,
+      "consultado_em_registro": "2026-12-03T18:12:37.778786+00:00",
+      "contexto_original": {
+        "fonte": "https://clinicaltrials.gov/study/NCT03430856",
+        "condicoes": [
+          "Type2 Diabetes Mellitus"
+        ],
+        "intervencoes": [
+          {
+            "type": "DRUG",
+            "name": "Insulin Tregopil",
+            "description": "Drug: Insulin Tregopil (IN-105) Mode of Administration: To be administered orally 10 ± 2 minutes prior to each major meal (breakfast, lunch and dinner) starting at the Randomization visit.",
+            "armGroupLabels": [
+              "Insulin Tregopil (IN-105) - 30mg",
+              "Insulin Tregopil (IN-105) - 45mg"
+            ],
+            "otherNames": [
+              "IN-105"
+            ]
+          },
+          {
+            "type": "DRUG",
+            "name": "Insulin Aspart",
+            "description": "Drug: Insulin Aspart Mode of Administration: To be administered within 5 minutes prior to each major meal (breakfast, lunch and dinner) starting at the Randomization visit",
+            "armGroupLabels": [
+              "Insulin Aspart"
+            ]
+          }
+        ],
+        "desenho": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE2",
+            "PHASE3"
+          ],
+          "designInfo": {
+            "allocation": "RANDOMIZED",
+            "interventionModel": "PARALLEL",
+            "interventionModelDescription": "Study is conducted in two parts. Part I has 3 arms and Part 2 has 2 arms.",
+            "primaryPurpose": "TREATMENT",
+            "maskingInfo": {
+              "masking": "NONE",
+              "maskingDescription": "Open Label Trial"
+            }
+          },
+          "enrollmentInfo": {
+            "count": 143,
+            "type": "ACTUAL"
+          }
+        },
+        "elegibilidade": {
+          "eligibilityCriteria": "Key Inclusion Criteria\n\n* Patients with an established diagnosis of T2DM and a duration of diabetes mellitus of at least 6 months at Screening based on criteria given below as per American Diabetes Association (ADA) 2017 guidelines: i. HbA1c ≥ 6.5% OR ii. FPG ≥ 126 mg/dL. (Fasting is defined as no caloric intake for at least 8 hours.) OR iii. 2-hour prandial glucose (PG) level of ≥ 200 mg/dL during an oral glucose tolerance test (OGTT).\n* Stable dose of metformin (at least 1500 mg daily \\[daily dose of at least 1000 mg is permitted if intolerant to 1500 mg dose\\]) for a period of at least 3 months prior to Screening\n* Eligible for initiation of or already receiving insulin glargine\n* Hemoglobin ≥ 10.0 g/Dl\n* HbA1c of 7.5% to 10.0 %\n* Body mass index of 18.5 to 35.0 kg/m2\n\nKey Exclusion Criteria\n\n* Patients with T1DM\n* Treatment with glucagon-like peptide 1 agonists within 12 weeks prior to Screening\n* Ongoing treatment with OADs (eg, Thiazolidinediones) contraindicated or unapproved for combination treatment with insulin\n* Presence of gastrointestinal (GI) disorders or conditions known to significantly alter the absorption of orally administered drugs or significantly alter upper GI or pancreatic function\n* History of ≥2 episodes of severe hypoglycemia (as per ADA 2017) within the 6 months before Screening\n* History of \\> 1 episode of hyperglycemic hyperosmolar coma or hospitalization for uncontrolled diabetes (eg, diabetic ketoacidosis); within the 6 months prior to Screening\n* Clinically significant cardiovascular and/or cerebrovascular disease within 12 months before Screening including, but not limited to unstable angina, myocardial infarction, Class III or Class IV congestive heart failure according to the New York Heart Association criteria, valvular heart disease, cardiac arrhythmia requiring treatment, pulmonary hypertension, cardiac surgery, coronary angioplasty, stroke or transient ischemic attack.\n* Patients with the following secondary complications of diabetes:\n\n  i. Active proliferative retinopathy as confirmed by a dilated ophthalmoscopy (by the investigator, site ophthalmologist or an optometrist; as per standard site practice) within 6 months prior to Screening. ii. Renal dysfunction indicated by modification of diet in renal disease estimated glomerular filtration rate \\< 45 mL/min/1.73 m2 and/or diabetic nephropathy and/or clinical nephrotic syndrome at Screening. iii. History or presence of severe form of neuropathy or signs and symptoms of severe cardiac autonomic neuropathy. iv. Patients with non-traumatic amputation (at any time) or clinically significant",
+          "healthyVolunteers": false,
+          "sex": "ALL",
+          "minimumAge": "18 Years",
+          "maximumAge": "70 Years",
+          "stdAges": [
+            "ADULT",
+            "OLDER_ADULT"
+          ]
+        },
+        "desfechos_primarios": [
+          {
+            "title": "Change From Baseline in HbA1c at 24 Weeks (Part 1)",
+            "description": "The primary endpoint is change from baseline in HbA1c after 24 weeks of randomized treatment.",
+            "populationDescription": "The analysis of this efficacy endpoint was based on the full analysis set (FAS). FAS included all randomized subjects in Part 1. The statistical evaluation of the FAS was to follow the intention-to-treat (ITT) principle and subjects contributed to the evaluation 'as randomized'.",
+            "timeFrame": "Week 0, Week 24",
+            "unitOfMeasure": "Percentage of glycosylated hemoglobin",
+            "paramType": "MEAN",
+            "dispersionType": "Standard Deviation",
+            "groups": [
+              {
+                "id": "OG000",
+                "title": "Insulin Tregopil (IN-105) - 45mg",
+                "description": "Strength of each tablet is 15mg\n\nInsulin Tregopil: Drug: Insulin Tregopil (IN-105) Mode of Administration: To be administered orally 10 ± 2 minutes prior to each major meal (breakfast, lunch and dinner) starting at the Randomization visit."
+              },
+              {
+                "id": "OG001",
+                "title": "Insulin Tregopil (IN-105) - 30mg",
+                "description": "Strength of each tablet is 15mg\n\nInsulin Tregopil: Drug: Insulin Tregopil (IN-105) Mode of Administration: To be administered orally 10 ± 2 minutes prior to each major meal (breakfast, lunch and dinner) starting at the Randomization visit."
+              },
+              {
+                "id": "OG002",
+                "title": "Insulin Aspart",
+                "description": "Pre-filled pen: 100 U/L\n\nInsulin Aspart: Drug: Insulin Aspart Mode of Administration: To be administered within 5 minutes prior to each major meal (breakfast, lunch and dinner) starting at the Randomization visit"
+              }
+            ],
+            "denoms": [
+              {
+                "units": "Participants",
+                "counts": [
+                  {
+                    "groupId": "OG000",
+                    "value": "31"
+                  },
+                  {
+                    "groupId": "OG001",
+                    "value": "30"
+                  },
+                  {
+                    "groupId": "OG002",
+                    "value": "30"
+                  }
+                ]
+              }
+            ],
+            "classes": [
+              {
+                "title": "Baseline (Week 0)",
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "8.23",
+                        "spread": "0.577"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "8.10",
+                        "spread": "0.670"
+                      },
+                      {
+                        "groupId": "OG002",
+                        "value": "8.07",
+                        "spread": "0.697"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "Week 24",
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "8.38",
+                        "spread": "1.139"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "8.21",
+                        "spread": "0.969"
+                      },
+                      {
+                        "groupId": "OG002",
+                        "value": "7.29",
+                        "spread": "0.788"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "analyses": [
+              {
+                "groupIds": [
+                  "OG000",
+                  "OG002"
+                ],
+                "nonInferiorityType": "NON_INFERIORITY",
+                "nonInferiorityComment": "Change from baseline in HbA1c at 24 weeks of treatment, was analyzed using mixed model for repeated measures (MMRM) where all available post-baseline HbA1c measurements obtained up to Week 24 was entered as the dependent variables; visit and treatment were included as fixed factors, with Baseline HbA1c and stratification factor variables as covariates. Furthermore, the interaction terms of visit by treatment, visit by stratification factors and visit by Baseline HbA1c were included in the model.",
+                "paramType": "Mean Difference (Net)",
+                "paramValue": "0.99",
+                "ciPctValue": "95",
+                "ciNumSides": "TWO_SIDED",
+                "ciLowerLimit": "0.502",
+                "ciUpperLimit": "1.470",
+                "estimateComment": "Insulin Tregopil 45 mg - Insulin Aspart"
+              },
+              {
+                "groupIds": [
+                  "OG001",
+                  "OG002"
+                ],
+                "nonInferiorityType": "NON_INFERIORITY",
+                "nonInferiorityComment": "Non inferiority margin is 0.4%",
+                "paramType": "Mean Difference (Net)",
+                "paramValue": "0.89",
+                "ciPctValue": "95",
+                "ciNumSides": "TWO_SIDED",
+                "ciLowerLimit": "0.414",
+                "ciUpperLimit": "1.370",
+                "estimateComment": "Insulin Tregopil 30mg - Insulin Aspart"
+              }
+            ]
+          }
+        ]
+      }
     }
   ]
 }

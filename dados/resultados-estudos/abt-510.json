@@ -5,6 +5,7 @@
       "nct": "NCT00113334",
       "titulo": "Study of ABT-510 (Thrombospondin Analogue) in Patients With Advanced Head and Neck Cancer",
       "atualizado_em": "2014-08-07",
+      "nivel_evidencia": "humanos",
       "linhas": [
         "Condições registradas: Head and Neck Cancer",
         "Participantes inscritos: 6. Sexo: ALL; idade mínima: 18 Years; idade máxima: não informada.",
@@ -15,7 +16,113 @@
         "Desfecho primário: Response Rate; período: Baseline to 6 weeks for PR or CR response assessment (minimal 4 week cycle + assessments). Overall study period 3 years.; medida: NUMBER; unidade: participants. No Change/Stable Disease: ABT-510 (Thrombospondin): 2 | Progressive Disease: ABT-510 (Thrombospondin): 1",
         "Denominadores registrados (No Change/Stable Disease, Participants): ABT-510 (Thrombospondin): 3",
         "Denominadores registrados (Progressive Disease, Participants): ABT-510 (Thrombospondin): 3"
-      ]
+      ],
+      "preservado": false,
+      "consultado_em_registro": "2026-12-03T20:10:59.337899+00:00",
+      "contexto_original": {
+        "fonte": "https://clinicaltrials.gov/study/NCT00113334",
+        "condicoes": [
+          "Head and Neck Cancer"
+        ],
+        "intervencoes": [
+          {
+            "type": "DRUG",
+            "name": "ABT-510",
+            "description": "100 mg subcutaneously twice daily",
+            "armGroupLabels": [
+              "ABT-510 (Thrombospondin)"
+            ],
+            "otherNames": [
+              "Thrombospondin Analogue"
+            ]
+          }
+        ],
+        "desenho": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE1",
+            "PHASE2"
+          ],
+          "designInfo": {
+            "allocation": "NA",
+            "interventionModel": "SINGLE_GROUP",
+            "primaryPurpose": "TREATMENT",
+            "maskingInfo": {
+              "masking": "NONE"
+            }
+          },
+          "enrollmentInfo": {
+            "count": 6,
+            "type": "ACTUAL"
+          }
+        },
+        "elegibilidade": {
+          "eligibilityCriteria": "Inclusion Criteria:\n\n* Patient has histologically proven squamous cell carcinoma of the head and neck that is not amenable to curative therapy, including radiation or surgery (including surgery following induction chemotherapy or chemo-radiation).\n* Patient's tumor is biopsy accessible.\n* Patient has a Karnofsky performance status \\>/= 70.\n* Patient has adequate bone marrow function: White blood count (WBC) \\>/= 3,000 cells/mm3, absolute neutrophil count (ANC) \\>/= 1,500 cells/mm3, platelet count \\>/= 100,000 cells/mm3, Hgb \\>/= 9.0 g/dL.\n* Patient has adequate liver function: total bilirubin level \\</= 2.0 mg/dL, albumin \\>/= 2.5 g/dL.\n* Transaminases (SGOT and/or SGPT) may be up to 2.5 \\* upper limit of normal (ULN) if alkaline phosphatase is \\</= ULN, or alkaline phosphatase may be up to 4 x ULN if transaminases are \\</= ULN. However, patients who have both transaminase elevation \\> 1.5 \\* ULN and alkaline phosphatase \\> 2.5 \\* ULN are not eligible for this study.\n* Patient has serum creatinine \\< 2 mg/dl\n* Patient has signed a written informed consent.\n* Patient may have received any number of prior chemotherapeutic regimens for recurrent or metastatic disease.\n* The subject must not be pregnant or breastfeeding. All subjects (male and female) should practice contraception (e.g., barrier, hormonal, intrauterine device \\[IUD\\]) or abstain from sexual intercourse while in the study and for up to two months following completion of therapy.\n* The subject is able to self-administer or has a caregiver who can reliably administer subcutaneous (SC) injections.\n* Patient \\>/= 18 years of age.\n\nExclusion Criteria:\n\n* No biopsy accessible tissue.\n* Patient has received prior radiation therapy to biopsy site within the past 3 months. (Patient may have received palliative radiation within the past 2 weeks, but not to the biopsy site.)\n* Patient exhibits confusion, disorientation, or has a history of major psychiatric illness which may impair patient's understanding of the informed consent.\n* Patient requires total parenteral nutrition with lipids.\n* Patient has a history of uncontrolled heart disease including congestive heart failure, angina at rest, myocardial infarct in the last 6 months, uncontrolled hypertension with systolic blood pressure (BP) \\>160 or diastolic BP \\>90, systolic blood pressure (BP) \\<90 or symptomatic hypotension, or symptomatic or potentially life-threatening tachycardia, bradycardia or arrhythmia.\n* Pregnant women and women who are currently breast-feeding may not participate in this study. All women of childbearing potential must have a negative pregnancy test within 24 hours prior to enrolling in the study.\n* Serious infection or other intercurrent illness requiring immediate therapy.\n* The subject has a history of or currently exhibits clinically significant cancer related events of bleeding (e.g., hemoptysis). The subject has a recent history of (within 4 weeks from Study Day 1) or currently exhibits other clinically significant events of bleeding.\n* If subject is receiving therapeutic anticoagulation therapy, low dose anticoagulation for catheter prophylaxis will be permitted; PT/PTT must be within normal limits.\n* The patient has a history of or currently exhibits central nervous system (CNS) metastasis. Brain magnetic resonance imaging (MRI) within 28 days of enrollment is required to confirm the absence of CNS metastases.\n* Patient has received chemotherapy or biologic therapy within 3 weeks of registration.",
+          "healthyVolunteers": false,
+          "sex": "ALL",
+          "minimumAge": "18 Years",
+          "stdAges": [
+            "ADULT",
+            "OLDER_ADULT"
+          ]
+        },
+        "desfechos_primarios": [
+          {
+            "title": "Response Rate",
+            "description": "Response rate defined as percentage of number of complete response or partial response in total number of participants treated. Response Evaluation Criteria in Solid Tumors (RECIST): Complete Response (CR): Disappearance of all target lesions; Partial Response (PR): \\>30% decrease in sum longest diameter (LD) of target lesions, reference baseline sum LD; Progressive Disease (PD): \\>20% increase in sum LD of target lesions, reference smallest sum LD recorded since treatment started or appearance of 1/\\> new lesions; Stable Disease (SD): Neither sufficient shrinkage for PR nor sufficient increase for PD, reference smallest sum LD. Trial conducted by Simon's optimal two-stage design and response rate estimated accordingly. For status of PR or CR, changes in tumor measurements confirmed by repeat assessments performed at 6 weeks, no less than 4 weeks after criteria for response is first met.",
+            "populationDescription": "Three (3) patients were inevaluable for response.",
+            "timeFrame": "Baseline to 6 weeks for PR or CR response assessment (minimal 4 week cycle + assessments). Overall study period 3 years.",
+            "unitOfMeasure": "participants",
+            "paramType": "NUMBER",
+            "groups": [
+              {
+                "id": "OG000",
+                "title": "ABT-510 (Thrombospondin)",
+                "description": "Fixed dose level of thrombospondin 100 mg subcutaneously twice daily."
+              }
+            ],
+            "denoms": [
+              {
+                "units": "Participants",
+                "counts": [
+                  {
+                    "groupId": "OG000",
+                    "value": "3"
+                  }
+                ]
+              }
+            ],
+            "classes": [
+              {
+                "title": "No Change/Stable Disease",
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "2"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "Progressive Disease",
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "1"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
     }
   ]
 }

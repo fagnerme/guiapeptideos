@@ -5,14 +5,235 @@
       "nct": "NCT03013543",
       "titulo": "Setmelanotide Phase 2 Treatment Trial in Participants With Rare Genetic Disorders of Obesity",
       "atualizado_em": "2023-08-18",
+      "nivel_evidencia": "humanos",
       "linhas": [
         "O registro foi encontrado, mas faltam dados estruturados suficientes para apresentar resultados com contexto. Consulte a fonte."
-      ]
+      ],
+      "preservado": false,
+      "consultado_em_registro": "2026-12-03T18:12:43.381799+00:00",
+      "contexto_original": {
+        "fonte": "https://clinicaltrials.gov/study/NCT03013543",
+        "condicoes": [
+          "Genetic Obesity",
+          "Obesity",
+          "Obesity Due to Melanocortin 4 Receptor Deficiency"
+        ],
+        "intervencoes": [
+          {
+            "type": "DRUG",
+            "name": "Setmelanotide",
+            "description": "RM-493 QD SC injection",
+            "armGroupLabels": [
+              "16p11.2 Cohort",
+              "AS Cohort",
+              "BBS Cohort",
+              "MC4R Cohort",
+              "POMC/PCSK1/LEPR Composite Heterozygous Cohort",
+              "POMC/PCSK1/LEPR Compound Heterozygous Cohort",
+              "POMC/PCSK1/LEPR Heterozygous Cohort",
+              "SH2B1 Cohort",
+              "SMS Cohort",
+              "SRC1 Cohort"
+            ],
+            "otherNames": [
+              "RM-493"
+            ]
+          }
+        ],
+        "desenho": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE2"
+          ],
+          "designInfo": {
+            "allocation": "NON_RANDOMIZED",
+            "interventionModel": "PARALLEL",
+            "primaryPurpose": "TREATMENT",
+            "maskingInfo": {
+              "masking": "NONE"
+            }
+          },
+          "enrollmentInfo": {
+            "count": 213,
+            "type": "ACTUAL"
+          }
+        },
+        "elegibilidade": {
+          "eligibilityCriteria": "Inclusion Criteria:\n\n1. Participants with the following genotypes and/or clinical assessment:\n\n   1. POMC/PCSK1/LEPR heterozygous - not currently enrolling new participants\n   2. POMC/PCSK1/LEPR compound heterozygous (two different mutations in gene) or homozygous deficiency obesity\n   3. POMC/PCSK1/LEPR composite heterozygous (two or more mutations in two or more genes) deficiency obesity\n   4. SMS\n   5. SH2B1 deficiency obesity\n   6. Chromosomal rearrangement of the 16p11.2 locus causing obesity\n   7. Carboxypeptidase E (CPE) compound heterozygous or homozygous deficiency obesity\n   8. Leptin deficiency obesity with loss of response to metreleptin\n   9. SRC1 deficiency obesity\n   10. MC4R deficiency obesity\n2. Age 6 years and above\n3. Obese, defined as Body Mass Index (BMI) ≥ 30 kilogram per meter square (kg/m\\^2) for participants ≥16 years of age or BMI≥ 95th percentile for age and gender for participants 6 up to 16 years of age.\n4. Participant and/or parent or guardian is able to understand and comply with the requirements of the study and is able to understand and sign the written informed consent/assent\n5. Female participants of childbearing potential must be confirmed non-pregnant, and agree to use contraception as outlined in the protocol.\n6. Male participants with female partners of childbearing potential must agree to a double barrier method if they become sexually active during the study. Male participants must not donate sperm during and for 90 days following their participation in the study.\n\nKey Exclusion Criteria:\n\n1. Recent intensive (within 2 months) diet and/or exercise regimen with or without the use of weight loss agents that has resulted in \\> 2% weight loss.\n2. Use of any medication that is approved to treat obesity within three months of first dose of study drug (e.g., orlistat, lorcaserin, phentermine-topiramate, naltrexone-bupropion).\n3. Gastric bypass surgery within the previous six months or any prior gastric bypass surgery resulting in \\>10% weight loss durably maintained\n4. Diagnosis of schizophrenia, bipolar disorder, personality disorder, major depressive disorder, or other psychiatric disorder(s)\n5. Suicidal ideation, attempt or behavior\n6. Clinically significant pulmonary, cardiac, or oncologic disease\n7. hemoglobin A1c (HbA1c) \\> 9.0% at Screening\n8. History of significant liver disease\n9. Glomerular filtration rate (GFR) \\< 30 milliliter/minute (mL/min) at Screening.\n10. History or close family history of melanoma or participant history of oculocutaneous albinism\n11. Significant dermatologic findings relating to melanoma or pre-melanoma skin lesions.\n12. Participation in any clinical study with an investigational drug/device within 3 months prior to the first day of dosing.\n13. Participants previously enrolled in a clinical study involving setmelanotide or any previous exposure to setmelanotide.\n14. Inability to comply with QD injection regimen.\n15. Females who are breastfeeding or nursing.\n\nOther protocol defined Inclusion/Exclusion criteria may apply.",
+          "healthyVolunteers": false,
+          "sex": "ALL",
+          "minimumAge": "6 Years",
+          "stdAges": [
+            "CHILD",
+            "ADULT",
+            "OLDER_ADULT"
+          ]
+        },
+        "desfechos_primarios": [
+          {
+            "title": "Number of Participants With ≥ 5% Reduction in Body Weight From Baseline After 3 Months of Setmelanotide Treatment",
+            "populationDescription": "Participants in the FAS were analyzed.",
+            "timeFrame": "Baseline to Month 3",
+            "unitOfMeasure": "Participants",
+            "paramType": "COUNT_OF_PARTICIPANTS",
+            "groups": [
+              {
+                "id": "OG000",
+                "title": "16p11.2 Cohort",
+                "description": "Participants with chromosomal rearrangement of the 16p11.2 locus causing obesity received setmelanotide QD via SC injection for 16 weeks. All participants initiated treatment with setmelanotide (starting dose being age dependent) and the dose was escalated up to a maximum dose of 3.0 mg QD. Participants either continued setmelanotide treatment by enrolling in an extension study (RM-493-022; NCT03651765) immediately following the last dose in this study or if the extension study was not open at the current clinic site, participants continued treatment in the current study for up to 1 year, resulting in treatment duration of up to 16 months."
+              },
+              {
+                "id": "OG001",
+                "title": "AS Cohort",
+                "description": "Participants with AS received setmelanotide QD via SC injection for 16 weeks. All participants initiated treatment with setmelanotide (starting dose being age dependent) and the dose was escalated up to a maximum dose of 3.0 mg QD. Participants either continued setmelanotide treatment by enrolling in an extension study (RM-493-022; NCT03651765) immediately following the last dose in this study or if the extension study was not open at the current clinic site, participants continued treatment in the current study for up to 1 year, resulting in treatment duration of up to 16 months."
+              },
+              {
+                "id": "OG002",
+                "title": "BBS Cohort",
+                "description": "Participants with BBS received setmelanotide QD via SC injection for 16 weeks. All participants initiated treatment with setmelanotide (starting dose being age dependent) and the dose was escalated up to a maximum dose of 3.0 mg QD. Participants either continued setmelanotide treatment by enrolling in an extension study (RM-493-022; NCT03651765) immediately following the last dose in this study or if the extension study was not open at the current clinic site, participants continued treatment in the current study for up to 1 year, resulting in treatment duration of up to 16 months."
+              },
+              {
+                "id": "OG003",
+                "title": "MC4R Cohort",
+                "description": "Participants with MC4R deficiency obesity received setmelanotide QD via SC injection for 16 weeks. All participants initiated treatment with setmelanotide (starting dose being age dependent) and the dose was escalated up to a maximum dose of 3.0 mg QD. Participants either continued setmelanotide treatment by enrolling in an extension study (RM-493-022; NCT03651765) immediately following the last dose in this study or if the extension study was not open at the current clinic site, participants continued treatment in the current study for up to 1 year, resulting in treatment duration of up to 16 months."
+              },
+              {
+                "id": "OG004",
+                "title": "POMC/PCSK1/LEPR Heterozygous Cohort",
+                "description": "Participants with PCSK1/LEPR heterozygous mutations received setmelanotide QD via SC injection for 16 weeks. All participants initiated treatment with setmelanotide (starting dose being age dependent) and the dose was escalated up to a maximum dose of 3.0 mg QD. Participants either continued setmelanotide treatment by enrolling in an extension study (RM-493-022; NCT03651765) immediately following the last dose in this study or if the extension study was not open at the current clinic site, participants continued treatment in the current study for up to 1 year, resulting in treatment duration of up to 16 months."
+              },
+              {
+                "id": "OG005",
+                "title": "POMC/PCSK1/LEPR Composite Heterozygous Cohort",
+                "description": "Participants with POMC/PCSK1/LEPR composite heterozygous mutations received setmelanotide QD via SC injection for 16 weeks. All participants initiated treatment with setmelanotide (starting dose being age dependent) and the dose was escalated up to a maximum dose of 3.0 mg QD. Participants either continued setmelanotide treatment by enrolling in an extension study (RM-493-022; NCT03651765) immediately following the last dose in this study or if the extension study was not open at the current clinic site, participants continued treatment in the current study for up to 1 year, resulting in treatment duration of up to 16 months."
+              },
+              {
+                "id": "OG006",
+                "title": "POMC/PCSK1/LEPR Compound Heterozygous Cohort",
+                "description": "Participants with POMC/PCSK1/LEPR compound heterozygous mutations received setmelanotide QD via SC injection for 16 weeks. All participants initiated treatment with setmelanotide (starting dose being age dependent) and the dose was escalated up to a maximum dose of 3.0 mg QD. Participants either continued setmelanotide treatment by enrolling in an extension study (RM-493-022; NCT03651765) immediately following the last dose in this study or if the extension study was not open at the current clinic site, participants continued treatment in the current study for up to 1 year, resulting in treatment duration of up to 16 months."
+              },
+              {
+                "id": "OG007",
+                "title": "SH2B1 Cohort",
+                "description": "Participants with SH2B1 haploinsufficiency received setmelanotide QD via SC injection for 16 weeks. All participants initiated treatment with setmelanotide (starting dose being age dependent) and the dose was escalated up to a maximum dose of 3.0 mg QD. Participants either continued setmelanotide treatment by enrolling in an extension study (RM-493-022; NCT03651765) immediately following the last dose in this study or if the extension study was not open at the current clinic site, participants continued treatment in the current study for up to 1 year, resulting in treatment duration of up to 16 months."
+              },
+              {
+                "id": "OG008",
+                "title": "SMS Cohort",
+                "description": "Participants with SMS received setmelanotide QD via SC injection for 16 weeks. All participants initiated treatment with setmelanotide (starting dose being age dependent) and the dose was escalated up to a maximum dose of 3.0 mg QD. Participants either continued setmelanotide treatment by enrolling in an extension study (RM-493-022; NCT03651765) immediately following the last dose in this study or if the extension study was not open at the current clinic site, participants continued treatment in the current study for up to 1 year, resulting in treatment duration of up to 16 months."
+              },
+              {
+                "id": "OG009",
+                "title": "SRC1 Cohort",
+                "description": "Participants with SRC1 mutations received setmelanotide QD via SC injection for 16 weeks. All participants initiated treatment with setmelanotide (starting dose being age dependent) and the dose was escalated up to a maximum dose of 3.0 mg QD. Participants either continued setmelanotide treatment by enrolling in an extension study (RM-493-022; NCT03651765) immediately following the last dose in this study or if the extension study was not open at the current clinic site, participants continued treatment in the current study for up to 1 year, resulting in treatment duration of up to 16 months."
+              }
+            ],
+            "denoms": [
+              {
+                "units": "Participants",
+                "counts": [
+                  {
+                    "groupId": "OG000",
+                    "value": "19"
+                  },
+                  {
+                    "groupId": "OG001",
+                    "value": "4"
+                  },
+                  {
+                    "groupId": "OG002",
+                    "value": "10"
+                  },
+                  {
+                    "groupId": "OG003",
+                    "value": "49"
+                  },
+                  {
+                    "groupId": "OG004",
+                    "value": "33"
+                  },
+                  {
+                    "groupId": "OG005",
+                    "value": "5"
+                  },
+                  {
+                    "groupId": "OG006",
+                    "value": "27"
+                  },
+                  {
+                    "groupId": "OG007",
+                    "value": "22"
+                  },
+                  {
+                    "groupId": "OG008",
+                    "value": "12"
+                  },
+                  {
+                    "groupId": "OG009",
+                    "value": "32"
+                  }
+                ]
+              }
+            ],
+            "classes": [
+              {
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "6"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "3"
+                      },
+                      {
+                        "groupId": "OG002",
+                        "value": "7"
+                      },
+                      {
+                        "groupId": "OG003",
+                        "value": "7"
+                      },
+                      {
+                        "groupId": "OG004",
+                        "value": "10"
+                      },
+                      {
+                        "groupId": "OG005",
+                        "value": "0"
+                      },
+                      {
+                        "groupId": "OG006",
+                        "value": "14"
+                      },
+                      {
+                        "groupId": "OG007",
+                        "value": "8"
+                      },
+                      {
+                        "groupId": "OG008",
+                        "value": "1"
+                      },
+                      {
+                        "groupId": "OG009",
+                        "value": "9"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
     },
     {
       "nct": "NCT04963231",
       "titulo": "DAYBREAK: A Study of Setmelanotide in Participants With Specific Gene Variants in the Melanocortin-4 Receptor (MC4R) Pathway",
       "atualizado_em": "2025-07-02",
+      "nivel_evidencia": "humanos",
       "linhas": [
         "Condições registradas: Genetic Obesity",
         "Participantes inscritos: 164. Sexo: ALL; idade mínima: 6 Years; idade máxima: 65 Years.",
@@ -46,12 +267,706 @@
         "Denominadores registrados (Gene: RPGRIP1L, Participants): Stage 1: Setmelanotide (Open-Label): 3",
         "Denominadores registrados (Gene: TBX3, Participants): Stage 1: Setmelanotide (Open-Label): 5",
         "Denominadores registrados (Gene: TRPC5, Participants): Stage 1: Setmelanotide (Open-Label): 3"
-      ]
+      ],
+      "preservado": false,
+      "consultado_em_registro": "2026-12-03T18:12:43.381799+00:00",
+      "contexto_original": {
+        "fonte": "https://clinicaltrials.gov/study/NCT04963231",
+        "condicoes": [
+          "Genetic Obesity"
+        ],
+        "intervencoes": [
+          {
+            "type": "DRUG",
+            "name": "Setmelanotide",
+            "description": "SC injection",
+            "armGroupLabels": [
+              "Stage 1: Setmelanotide (Open-Label)",
+              "Stage 2: Setmelanotide (Double-Blind)"
+            ]
+          },
+          {
+            "type": "DRUG",
+            "name": "Placebo",
+            "description": "SC injection",
+            "armGroupLabels": [
+              "Stage 2: Placebo (Double-Blind)"
+            ]
+          }
+        ],
+        "desenho": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE2"
+          ],
+          "designInfo": {
+            "allocation": "RANDOMIZED",
+            "interventionModel": "PARALLEL",
+            "primaryPurpose": "TREATMENT",
+            "maskingInfo": {
+              "masking": "TRIPLE",
+              "maskingDescription": "Stage 1 of the trial is open-label. Participants who were eligible to enter Stage 2 of the trial were randomized in a blinded manner at the Stage 2 Entry Visit in a 2:1 ratio to receive either setmelanotide or placebo.",
+              "whoMasked": [
+                "PARTICIPANT",
+                "CARE_PROVIDER",
+                "INVESTIGATOR"
+              ]
+            }
+          },
+          "enrollmentInfo": {
+            "count": 164,
+            "type": "ACTUAL"
+          }
+        },
+        "elegibilidade": {
+          "eligibilityCriteria": "Key Inclusion Criteria:\n\n* Participants must have had a pre-identified genetic variant in an established MC4R pathway gene that contributes to obesity\n* Age 6 to 65 years, inclusive\n* Obesity, defined as Body Mass Index (BMI) ≥40 kilograms per square meter (kg/m\\^2) for participants ≥18 years of age or BMI ≥97th percentile for age and gender for participants 6 to \\<18 years of age\n* Study participant and/or parent or guardian were able to understand all study procedures and provide consent/assent\n* Use of highly effective contraception\n* Symptoms or behaviors of hyperphagia\n\nKey Exclusion Criteria:\n\n* Participants with the following genetic variants: biallelic Bardet-Biedl Syndrome (BBS); biallelic Alström Syndrome 1 (ALMS1); homozygous, heterozygous, or compound heterozygous variants in MC4R, Pro-opiomelanocortin (POMC), Proprotein convertase subtilisin/kexin type 1 (PCSK1), Leptin receptor (LEPR), nuclear receptor coactivator 1 (NCOA1; steroid receptor coactivator-1 \\[SRC1\\]) or SRC homology 2 B adapter protein 1 (SH2B1) genes as well as 16p11.2 chromosomal deletions that included the SH2B1 gene\n* Recent intensive diet and/or exercise regimen with or without the use of weight loss agents including herbal medications that had resulted in weight loss \\>2% within previous 3 months\n* Bariatric surgery within the previous 6 months\n* Documented diagnosis of current unstable major psychiatric disorder or a documented worsening of psychiatric condition that required changes in treatment within 2 years\n* Any suicidal ideation of type 4 or 5 on the Columbia-Suicide Severity Rating Scale (C-SSRS) or Patient Health Questionnaire 9 (PHQ 9) score of ≥15 during Screening, any suicide attempt in participant's lifetime years, or any suicidal behavior in the last month.\n* Current, clinically significant pulmonary, cardiac, or oncologic disease considered severe enough to interfere with the study\n* Has significant features of (or meets the diagnostic criteria for) a genetic syndrome that is associated with obesity\n* Glycated hemoglobin (HbA1C) \\>10.0% at Screening\n* History of significant liver disease\n* Glomerular filtration rate (GFR) \\<30 milliliter per minute (mL/min) at Screening\n* History or close family history of melanoma or participant history of oculocutaneous albinism\n* Significant dermatologic findings relating to melanoma or pre-melanoma skin lesions\n* Participation in any clinical study with an investigational drug/device within 3 months prior to the first day of dosing\n* Participants previously enrolled in a clinical study involving setmelanotide or any previous exposure to setmelanotide\n* Significant hypersensitivity to any excipient in the study drug\n* Females who were breastfeeding or nursing\n\nOther protocol defined Inclusion/Exclusion criteria applied.",
+          "healthyVolunteers": false,
+          "sex": "ALL",
+          "minimumAge": "6 Years",
+          "maximumAge": "65 Years",
+          "stdAges": [
+            "CHILD",
+            "ADULT",
+            "OLDER_ADULT"
+          ]
+        },
+        "desfechos_primarios": [
+          {
+            "title": "Stage 1: Number of Participants by Genotype Who Demonstrated a Significant Clinically Meaningful Response to Setmelanotide at the End of Stage 1",
+            "description": "BMI was calculated using participant's weight and height assessments, using the following formula: BMI = Kilogram (kg)/ square meter (m\\^2).\n\nA significant clinically meaningful response was defined as achieving a ≥5% reduction in BMI from Baseline.\n\nData are provided for overall and according to participants with specified primary gene. Baseline was defined as the last available measurement taken prior to the start of treatment Stage 1 administration.",
+            "populationDescription": "Participants in the Safety Analysis Set with available data were analyzed.",
+            "timeFrame": "Baseline to Week 16",
+            "unitOfMeasure": "Participants",
+            "paramType": "COUNT_OF_PARTICIPANTS",
+            "groups": [
+              {
+                "id": "OG000",
+                "title": "Stage 1: Setmelanotide (Open-Label)",
+                "description": "Participants received once daily SC injection of setmelanotide from Day 1 to Week 16 in an open-label treatment stage (Stage 1). Participants ≥12 years of age started on setmelanotide 2.0 mg once daily for approximately 2 weeks, then increased to 3.0 mg once daily. Participants \\<12 years of age started on setmelanotide 1.0 mg once daily for approximately 1 week, then increased to 2.0 mg once daily for approximately 1 week, then increased to 3.0 mg once daily."
+              }
+            ],
+            "denoms": [
+              {
+                "units": "Participants",
+                "counts": [
+                  {
+                    "groupId": "OG000",
+                    "value": "164"
+                  }
+                ]
+              }
+            ],
+            "classes": [
+              {
+                "title": "Overall",
+                "denoms": [
+                  {
+                    "units": "Participants",
+                    "counts": [
+                      {
+                        "groupId": "OG000",
+                        "value": "164"
+                      }
+                    ]
+                  }
+                ],
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "49"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "Gene: NRP1",
+                "denoms": [
+                  {
+                    "units": "Participants",
+                    "counts": [
+                      {
+                        "groupId": "OG000",
+                        "value": "2"
+                      }
+                    ]
+                  }
+                ],
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "0"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "Gene: NRP2",
+                "denoms": [
+                  {
+                    "units": "Participants",
+                    "counts": [
+                      {
+                        "groupId": "OG000",
+                        "value": "3"
+                      }
+                    ]
+                  }
+                ],
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "0"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "Gene: PLXNA1",
+                "denoms": [
+                  {
+                    "units": "Participants",
+                    "counts": [
+                      {
+                        "groupId": "OG000",
+                        "value": "8"
+                      }
+                    ]
+                  }
+                ],
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "2"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "Gene: PLXNA2",
+                "denoms": [
+                  {
+                    "units": "Participants",
+                    "counts": [
+                      {
+                        "groupId": "OG000",
+                        "value": "9"
+                      }
+                    ]
+                  }
+                ],
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "3"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "Gene: PLXNA3",
+                "denoms": [
+                  {
+                    "units": "Participants",
+                    "counts": [
+                      {
+                        "groupId": "OG000",
+                        "value": "3"
+                      }
+                    ]
+                  }
+                ],
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "2"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "Gene: PLXNA4",
+                "denoms": [
+                  {
+                    "units": "Participants",
+                    "counts": [
+                      {
+                        "groupId": "OG000",
+                        "value": "20"
+                      }
+                    ]
+                  }
+                ],
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "5"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "Gene: SEMA3A",
+                "denoms": [
+                  {
+                    "units": "Participants",
+                    "counts": [
+                      {
+                        "groupId": "OG000",
+                        "value": "3"
+                      }
+                    ]
+                  }
+                ],
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "2"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "Gene: SEMA3B",
+                "denoms": [
+                  {
+                    "units": "Participants",
+                    "counts": [
+                      {
+                        "groupId": "OG000",
+                        "value": "3"
+                      }
+                    ]
+                  }
+                ],
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "1"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "Gene: SEMA3C",
+                "denoms": [
+                  {
+                    "units": "Participants",
+                    "counts": [
+                      {
+                        "groupId": "OG000",
+                        "value": "1"
+                      }
+                    ]
+                  }
+                ],
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "0"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "Gene: SEMA3D",
+                "denoms": [
+                  {
+                    "units": "Participants",
+                    "counts": [
+                      {
+                        "groupId": "OG000",
+                        "value": "4"
+                      }
+                    ]
+                  }
+                ],
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "0"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "Gene: SEMA3E",
+                "denoms": [
+                  {
+                    "units": "Participants",
+                    "counts": [
+                      {
+                        "groupId": "OG000",
+                        "value": "6"
+                      }
+                    ]
+                  }
+                ],
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "3"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "Gene: SEMA3F",
+                "denoms": [
+                  {
+                    "units": "Participants",
+                    "counts": [
+                      {
+                        "groupId": "OG000",
+                        "value": "4"
+                      }
+                    ]
+                  }
+                ],
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "2"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "Gene: SEMA3G",
+                "denoms": [
+                  {
+                    "units": "Participants",
+                    "counts": [
+                      {
+                        "groupId": "OG000",
+                        "value": "24"
+                      }
+                    ]
+                  }
+                ],
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "8"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "Gene: PHIP",
+                "denoms": [
+                  {
+                    "units": "Participants",
+                    "counts": [
+                      {
+                        "groupId": "OG000",
+                        "value": "16"
+                      }
+                    ]
+                  }
+                ],
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "9"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "Gene: SIM1",
+                "denoms": [
+                  {
+                    "units": "Participants",
+                    "counts": [
+                      {
+                        "groupId": "OG000",
+                        "value": "20"
+                      }
+                    ]
+                  }
+                ],
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "5"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "Gene: MAGEL2",
+                "denoms": [
+                  {
+                    "units": "Participants",
+                    "counts": [
+                      {
+                        "groupId": "OG000",
+                        "value": "10"
+                      }
+                    ]
+                  }
+                ],
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "3"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "Gene: CREBBP",
+                "denoms": [
+                  {
+                    "units": "Participants",
+                    "counts": [
+                      {
+                        "groupId": "OG000",
+                        "value": "1"
+                      }
+                    ]
+                  }
+                ],
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "0"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "Gene: DNMT3A",
+                "denoms": [
+                  {
+                    "units": "Participants",
+                    "counts": [
+                      {
+                        "groupId": "OG000",
+                        "value": "1"
+                      }
+                    ]
+                  }
+                ],
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "0"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "Gene: HTR2C",
+                "denoms": [
+                  {
+                    "units": "Participants",
+                    "counts": [
+                      {
+                        "groupId": "OG000",
+                        "value": "3"
+                      }
+                    ]
+                  }
+                ],
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "0"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "Gene: KSR2",
+                "denoms": [
+                  {
+                    "units": "Participants",
+                    "counts": [
+                      {
+                        "groupId": "OG000",
+                        "value": "11"
+                      }
+                    ]
+                  }
+                ],
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "1"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "Gene: MRAP2",
+                "denoms": [
+                  {
+                    "units": "Participants",
+                    "counts": [
+                      {
+                        "groupId": "OG000",
+                        "value": "1"
+                      }
+                    ]
+                  }
+                ],
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "0"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "Gene: RPGRIP1L",
+                "denoms": [
+                  {
+                    "units": "Participants",
+                    "counts": [
+                      {
+                        "groupId": "OG000",
+                        "value": "3"
+                      }
+                    ]
+                  }
+                ],
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "1"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "Gene: TBX3",
+                "denoms": [
+                  {
+                    "units": "Participants",
+                    "counts": [
+                      {
+                        "groupId": "OG000",
+                        "value": "5"
+                      }
+                    ]
+                  }
+                ],
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "2"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "Gene: TRPC5",
+                "denoms": [
+                  {
+                    "units": "Participants",
+                    "counts": [
+                      {
+                        "groupId": "OG000",
+                        "value": "3"
+                      }
+                    ]
+                  }
+                ],
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "0"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
     },
     {
       "nct": "NCT03746522",
       "titulo": "Setmelanotide (RM-493), Melanocortin-4 Receptor (MC4R) Agonist, in Bardet-Biedl Syndrome (BBS) and Alström Syndrome (AS) Participants With Moderate to Severe Obesity",
       "atualizado_em": "2023-12-01",
+      "nivel_evidencia": "humanos",
       "linhas": [
         "Condições registradas: Bardet Biedl Syndrome (BBS); Alström Syndrome (AS)",
         "Participantes inscritos: 52. Sexo: ALL; idade mínima: 6 Years; idade máxima: não informada.",
@@ -61,7 +976,130 @@
         "Grupo Pivotal Cohort: Participants received once daily SC injection of setmelanotide/placebo for 14 weeks in a double-blind placebo-controlled treatment period (Period 1). After the initial 14-week double-blind treatment period, all participants immediately transitioned to open-label setmelanotide once daily SC injection for 38 weeks (Period 2).",
         "Desfecho primário: Percentage of Participants (≥12 Years of Age at Baseline) Who Reached ≥10% Weight Loss Threshold After 1 Year (Period 2): Pivotal Cohort; período: 52 weeks; medida: NUMBER; unidade: percentage of participants. Pivotal Cohort: 32.3",
         "Denominadores registrados (grupo, Participants): Pivotal Cohort: 31"
-      ]
+      ],
+      "preservado": false,
+      "consultado_em_registro": "2026-12-03T18:12:43.381799+00:00",
+      "contexto_original": {
+        "fonte": "https://clinicaltrials.gov/study/NCT03746522",
+        "condicoes": [
+          "Bardet Biedl Syndrome (BBS)",
+          "Alström Syndrome (AS)"
+        ],
+        "intervencoes": [
+          {
+            "type": "DRUG",
+            "name": "Setmelanotide",
+            "description": "SC injection of setmelanotide",
+            "armGroupLabels": [
+              "Setmelanotide (Double-Blind)",
+              "Setmelanotide (Open-label)"
+            ],
+            "otherNames": [
+              "SET",
+              "RM-493"
+            ]
+          },
+          {
+            "type": "DRUG",
+            "name": "Placebo",
+            "description": "SC injection of placebo",
+            "armGroupLabels": [
+              "Placebo (Double-Blind)"
+            ]
+          }
+        ],
+        "desenho": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE3"
+          ],
+          "designInfo": {
+            "allocation": "RANDOMIZED",
+            "interventionModel": "PARALLEL",
+            "primaryPurpose": "TREATMENT",
+            "maskingInfo": {
+              "masking": "QUADRUPLE",
+              "whoMasked": [
+                "PARTICIPANT",
+                "CARE_PROVIDER",
+                "INVESTIGATOR",
+                "OUTCOMES_ASSESSOR"
+              ]
+            }
+          },
+          "enrollmentInfo": {
+            "count": 52,
+            "type": "ACTUAL"
+          }
+        },
+        "elegibilidade": {
+          "eligibilityCriteria": "Inclusion Criteria:\n\n1. BBS clinical diagnosis or AS diagnosis\n2. Greater than or equal to (≥) 6 years of age.\n3. Obese, defined as BMI ≥30 kilograms/meters\\^2 for participants ≥16 years of age or weight \\>97th percentile for age and sex on growth chart assessment for participants 6 to 15 years of age.\n4. Study participant and/or parent or guardian is able to communicate well with the Investigator, to understand and comply with the requirements of the study, and is able to understand and sign the written informed consent/assent.\n5. Female participants of child-bearing potential must be confirmed non-pregnant and agree to use contraception as outlined in the protocol. Female participants of non-childbearing potential, defined as: surgically sterile (status post hysterectomy, bilateral oophorectomy, or bilateral tubal ligation), post-menopausal for at least 12 months (and confirmed with a screening follicle stimulating hormone (FSH) level in the post-menopausal lab range), or failure to have progressed to Tanner Stage V and/or failure to have achieved menarche, do not require contraception during the study.\n6. Male participants with female partners of childbearing potential must agree to use a double barrier method contraception if they become sexually active during the study or within 90 days following their participation in the study. Male participants must also not donate sperm during and for 90 days following their participation in the study.\n\nExclusion Criteria:\n\n1. Recent intensive (within 2 months) diet and/or exercise regimen with or without the use of weight loss agents (including herbal medications) that has resulted in \\>2% weight loss. These participants may be reconsidered approximately 1 month after cessation of such intensive regimens.\n2. Current or prior (within prior 2 months) use of any medication, including those approved to treat obesity, that could impact the efficacy results of this study (e.g., orlistat, lorcaserin, phentermine-topiramate, naltrexone-bupropion, liraglutide). Participants on a stable dose and regimen (for at least 2 months) of medication to treat attention deficit hyperactivity disorder (ADHD) may be enrolled in the study as long as they agree to remain on the same dose and regimen during the study.\n3. Prior gastric bypass surgery resulting in \\>10% weight loss durably maintained from the baseline pre-operative weight with no evidence of weight regain. Specifically, participants may be considered if surgery was not successful, resulted in \\<10% weight loss compared to pre-operative baseline weight, or there is clear evidence of weight regain after an initial response to bariatric surgery. All participants with a history of bariatric surgery must be discussed with, and receive approval from, the Sponsor prior to enrollment.\n4. Diagnosis of schizophrenia, bipolar disorder, personality disorder or other Diagnostic and Statistical Manual of Mental Disorders fifth edition (DSM-V) disorders that the Investigator believes will interfere significantly with study compliance. Neurocognitive disorders affecting ability to consent will not be disqualifying as long as an appropriate guardian able to give consent has been appointed.\n5. In participants with no significant neurocognitive deficits:\n\n   * A Patient Health Questionnaire-9 (PHQ-9) score of ≥15 and/or\n   * Any suicidal ideation of type 4 or 5 on the Columbia Suicide Severity Rating Scale (C-SSRS), any lifetime history of a suicide attempt, or any suicidal behavior in the last month.\n6. Current, clinically significant pulmonary, cardiac, or oncologic disease considered severe enough to interfere with the study and/or confound the results. Any participant with a potentially clinically significant disease should be reviewed with the Sponsor to determine eligibility.\n7. History of significant liver disease or liver injury, or a current liver assessment due to abnormal liver tests (as indicated by abnormal liver function tests, alanine transaminase \\[ALT\\], aspartate transaminase \\[AST\\], alkaline phosphatase, or serum bilirubin \\>1.5x the upper limit of normal \\[ULN\\] for any of these tests) for an etiology other than non-alcoholic fatty liver disease (NAFLD). Thus, any underlying etiology besides NAFLD, including diagnosed non-alcoholic steatohepatitis (NASH), other causes of hepatitis, or history of hepatic cirrhosis is exclusionary, but the presence of NAFLD is not exclusionary.\n8. Moderate to severe renal dysfunction defined as \\<30 mL/min.\n9. History or close family history (parents or siblings) of skin cancer or melanoma (excluding non-invasive basal or squamous cell lesion), or participant history of ocular-cutaneous albinism.\n10. Significant dermatologic findings relating to melanoma or pre-melanoma skin lesions (excluding non-invasive basal or squamous cell lesion).\n11. Participant is, in the opinion of the Study Investigator, not suitable to participate in the study.\n12. Participation in any clinical study with an investigational drug/device within 3 months prior to the first day of dosing.\n13. Significant hypersensitivity to study drug.\n14. Inability to comply with once daily (QD) injection regimen.",
+          "healthyVolunteers": false,
+          "sex": "ALL",
+          "minimumAge": "6 Years",
+          "stdAges": [
+            "CHILD",
+            "ADULT",
+            "OLDER_ADULT"
+          ]
+        },
+        "desfechos_primarios": [
+          {
+            "title": "Percentage of Participants (≥12 Years of Age at Baseline) Who Reached ≥10% Weight Loss Threshold After 1 Year (Period 2): Pivotal Cohort",
+            "description": "The percentage of participants (≥12 years of age at baseline) who achieved a ≥10% reduction from baseline in body weight at Period 2 or after 52 weeks of treatment with setmelanotide were analyzed. There was a 14-week placebo-controlled period at the beginning of the trial. After completion of the placebo-controlled period, all participants from the placebo group switched to setmelanotide treatment. The placebo group was integrated into the 52-week analysis so that the participants who received placebo, had 52 weeks of setmelanotide treatment after the first dose of \"active\" treatment. Placebo participants were also included in this analysis.",
+            "populationDescription": "Participants in the Full Analysis Set (defined as randomized participants who received at least 1 dose of study drug and had active treatment baseline \\[ATB\\] data) with available data were analyzed. Participants in the pivotal cohort who received setmelanotide (and were ≥12 years of age) were included in the analysis.",
+            "timeFrame": "52 weeks",
+            "unitOfMeasure": "percentage of participants",
+            "paramType": "NUMBER",
+            "dispersionType": "95% Confidence Interval",
+            "groups": [
+              {
+                "id": "OG000",
+                "title": "Pivotal Cohort",
+                "description": "Participants received once daily SC injection of setmelanotide/placebo for 14 weeks in a double-blind placebo-controlled treatment period (Period 1). After the initial 14-week double-blind treatment period, all participants immediately transitioned to open-label setmelanotide once daily SC injection for 38 weeks (Period 2)."
+              }
+            ],
+            "denoms": [
+              {
+                "units": "Participants",
+                "counts": [
+                  {
+                    "groupId": "OG000",
+                    "value": "31"
+                  }
+                ]
+              }
+            ],
+            "classes": [
+              {
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "32.3",
+                        "lowerLimit": "16.7",
+                        "upperLimit": "51.4"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "analyses": [
+              {
+                "groupIds": [
+                  "OG000"
+                ],
+                "nonInferiorityType": "OTHER",
+                "pValue": "0.0006",
+                "pValueComment": "P-value was one-sided and compared with alpha = 0.025.",
+                "statisticalMethod": "Rubin's Rule"
+              }
+            ]
+          }
+        ]
+      }
     }
   ]
 }

@@ -40,6 +40,16 @@ def sintetizar(medida):
     )
 
 
+def intervencao_corresponde(intervencoes, termo):
+    alvo = A.normalizar_ingrediente(termo)
+    return bool(alvo) and any(
+        i.get("type") == "DRUG" and alvo in {
+            A.normalizar_ingrediente(nome) for nome in [i.get("name", ""), *(i.get("otherNames") or [])]
+        }
+        for i in intervencoes
+    )
+
+
 def resultado(estudo, nct, termo):
     """Organiza dados registrados sem interpretar eficácia ou atribuir resultados a uma substância."""
     if not isinstance(estudo, dict):
@@ -48,13 +58,7 @@ def resultado(estudo, nct, termo):
     if not isinstance(protocolo, dict) or protocolo.get("identificationModule", {}).get("nctId") != nct:
         raise ValueError(f"{nct}: identificação da resposta não corresponde ao estudo solicitado")
     intervencoes = protocolo.get("armsInterventionsModule", {}).get("interventions", [])
-    alvo = A.normalizar_ingrediente(termo)
-    if not alvo or not any(
-        i.get("type") == "DRUG" and alvo in {
-            A.normalizar_ingrediente(nome) for nome in [i.get("name", ""), *(i.get("otherNames") or [])]
-        }
-        for i in intervencoes
-    ):
+    if not intervencao_corresponde(intervencoes, termo):
         return None
     resultados = estudo.get("resultsSection")
     if resultados is None:

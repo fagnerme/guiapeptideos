@@ -1,6 +1,7 @@
 """Gera o catálogo JSON estático da API v1 a partir dos dados públicos do guia."""
 import json
 import pathlib
+import re
 import sys
 from urllib.parse import quote
 
@@ -11,6 +12,7 @@ from atualizar import catalogo, slug
 CACHE = RAIZ / "tools" / "_pep.json"
 LIVE = RAIZ / "dados" / "live-data.json"
 SAIDA = RAIZ / "api" / "v1" / "catalog.json"
+RESULTADOS = RAIZ / "dados" / "resultados-estudos"
 
 FONTES = {
     "fda": {
@@ -69,13 +71,75 @@ def _registro(item, chave, nome, url, estado=None, verificado=None, dados=None):
     }
 
 
-def construir(live, peptideos, catalogo_itens):
+def carregar_resultados(pasta):
+    indice = json.loads((pasta / "index.json").read_text(encoding="utf-8"))
+    if not isinstance(indice, list) or any(not isinstance(s, str) or not re.fullmatch(r"[a-z0-9-]+", s) for s in indice) or len(indice) != len(set(indice)):
+        raise ValueError("Índice de resultados estruturados inválido")
+    resultados = {}
+    for s in indice:
+        dados = json.loads((pasta / f"{s}.json").read_text(encoding="utf-8"))
+        if not isinstance(dados, dict) or not isinstance(dados.get("consultado_em"), str) or not isinstance(dados.get("estudos"), list):
+            raise ValueError(f"{s}: resultados estruturados inválidos")
+        estudos = []
+        for estudo in dados["estudos"]:
+            contexto = estudo.get("contexto_original") if isinstance(estudo, dict) else None
+            if (not isinstance(estudo, dict) or not isinstance(estudo.get("nct"), str)
+                    or not re.fullmatch(r"NCT\d{8}", estudo["nct"])
+                    or estudo.get("nivel_evidencia") not in (None, "humanos")
+                    or not isinstance(estudo.get("preservado", False), bool)
+                    or (estudo.get("consultado_em_registro") is not None
+                        and not isinstance(estudo["consultado_em_registro"], str))
+                    or not isinstance(estudo.get("titulo"), str)
+                    or (estudo.get("atualizado_em") is not None and not isinstance(estudo["atualizado_em"], str))
+                    or not isinstance(estudo.get("linhas"), list)
+                    or any(not isinstance(linha, str) for linha in estudo["linhas"])
+                    or not isinstance(estudo.get("historico", []), list)
+                    or any(not isinstance(v, dict) or v.get("nct") != estudo["nct"] or "historico" in v
+                           for v in estudo.get("historico", []))
+                    or (contexto is not None and (
+                        not isinstance(contexto, dict)
+                        or not isinstance(contexto.get("condicoes"), list)
+                        or any(not isinstance(c, str) for c in contexto["condicoes"])
+                        or not isinstance(contexto.get("intervencoes"), list)
+                        or any(not isinstance(i, dict) for i in contexto["intervencoes"])
+                        or not isinstance(contexto.get("desenho"), dict)
+                        or not isinstance(contexto.get("elegibilidade"), dict)
+                        or not isinstance(contexto.get("desfechos_primarios"), list)
+                        or any(not isinstance(d, dict) for d in contexto["desfechos_primarios"])
+                        or (contexto.get("fonte") is not None and not isinstance(contexto["fonte"], str))))):
+                raise ValueError(f"{s}: estudo estruturado inválido")
+            estudos.append({
+                "id": estudo["nct"],
+                "source": "https://clinicaltrials.gov/study/" + estudo["nct"],
+                "title": estudo["titulo"],
+                "registryUpdatedAt": estudo.get("atualizado_em"),
+                "level": estudo.get("nivel_evidencia"),
+                "preserved": estudo.get("preservado", False),
+                "studyQueriedAt": estudo.get("consultado_em_registro"),
+                "previousVersions": estudo.get("historico", []),
+                "context": estudo["linhas"],
+                "studyContext": None if contexto is None else {
+                    "originalSource": contexto.get("fonte"),
+                    "conditions": contexto["condicoes"],
+                    "interventions": contexto["intervencoes"],
+                    "design": contexto["desenho"],
+                    "eligibility": contexto["elegibilidade"],
+                    "primaryOutcomes": contexto["desfechos_primarios"],
+                },
+            })
+        resultados[s] = {"queriedAt": dados["consultado_em"], "studies": estudos}
+    return resultados
+
+
+def construir(live, peptideos, catalogo_itens, resultados=None):
+    resultados = resultados if resultados is not None else {}
     dados_live = live.get("itens", {})
     peps = {p["nome"]: p for p in peptideos}
     itens = []
     for nome, fase, termo in catalogo_itens:
         pep = peps.get(nome, {})
         item = {} if pep.get("_desambiguacao") or pep.get("_coletaAmbigua") else dados_live.get(slug(nome), {})
+        estudos_estruturados = None if pep.get("_desambiguacao") or pep.get("_coletaAmbigua") else resultados.get(slug(nome))
         fda_data = item.get("fdaAprovacao")
         fda_verificado = item.get("fdaVerificadoEm")
         fda_url = "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=BasicSearch.process&searchterm=" + quote(termo)
@@ -128,6 +192,7 @@ def construir(live, peptideos, catalogo_itens):
                     },
                     "latestRegistryUpdate": item.get("ultimaAtualizacao"),
                     "collection": _consulta(item, "clinicalTrials"),
+                    "structuredResults": estudos_estruturados,
                 },
                 "pubmed": {
                     "source": FONTES["pubmed"]["nome"],
@@ -168,7 +233,7 @@ def gerar():
     bruto = json.loads(CACHE.read_text(encoding="utf-8"))
     live = json.loads(LIVE.read_text(encoding="utf-8"))
     peptideos = bruto.get("P", []) if isinstance(bruto, dict) else bruto
-    resultado = construir(live, peptideos, catalogo())
+    resultado = construir(live, peptideos, catalogo(), carregar_resultados(RESULTADOS))
     ids = [item["id"] for item in resultado["items"]]
     if len(ids) != len(set(ids)) or len(ids) != len(catalogo()):
         raise ValueError("A API contém IDs duplicados ou o total não corresponde ao catálogo.")

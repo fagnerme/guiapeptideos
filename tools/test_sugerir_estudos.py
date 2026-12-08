@@ -7,6 +7,7 @@ from unittest.mock import patch
 
 from tools import publicar_resultados as publicacao
 from tools import sugerir_estudos as robot
+from tools.gerar_api import carregar_resultados
 
 
 def registro():
@@ -14,7 +15,7 @@ def registro():
         "protocolSection": {
             "identificationModule": {"nctId": "NCT12345678", "briefTitle": "Study"},
             "conditionsModule": {"conditions": ["Obesity"]},
-            "designModule": {"enrollmentInfo": {"type": "ACTUAL", "count": 100}},
+            "designModule": {"studyType": "INTERVENTIONAL", "enrollmentInfo": {"type": "ACTUAL", "count": 100}},
             "eligibilityModule": {"sex": "ALL", "minimumAge": "18 Years"},
             "statusModule": {"lastUpdatePostDateStruct": {"date": "2025-01-02"}},
             "armsInterventionsModule": {"interventions": [{"type": "DRUG", "name": "Example"}]},
@@ -86,6 +87,117 @@ class SugestoesEstudosTests(unittest.TestCase):
         texto = "\n".join(publico["estudos"][0]["linhas"])
         self.assertIn("faltam dados estruturados", texto)
         self.assertNotIn("-10", texto)
+
+    def test_classifica_estudo_humano_com_intervencao_e_fonte_correspondentes(self):
+        resultado = robot.resultado(registro(), "NCT12345678", "example")
+        publico = publicacao.preparar({"consultado_em": "2026-01-01", "sugestoes": [resultado]}, "example")
+        estudo = publico["estudos"][0]
+        self.assertEqual("humanos", estudo["nivel_evidencia"])
+        self.assertIn("Combination", "\n".join(estudo["linhas"]))
+
+    def test_api_preserva_contexto_e_resultados_originais_do_estudo(self):
+        original = registro()
+        medida = original["resultsSection"]["outcomeMeasuresModule"]["outcomeMeasures"][0]
+        medida["analyses"] = [{"pValue": "0.91", "paramValue": "-1", "description": "Inconclusive"}]
+        resultado = robot.resultado(original, "NCT12345678", "example")
+        publico = publicacao.preparar({"consultado_em": "2026-01-01", "sugestoes": [resultado]}, "example")
+        with tempfile.TemporaryDirectory() as pasta:
+            raiz = pathlib.Path(pasta)
+            (raiz / "index.json").write_text('["example"]', encoding="utf-8")
+            (raiz / "example.json").write_text(json.dumps(publico), encoding="utf-8")
+            contexto = carregar_resultados(raiz)["example"]["studies"][0]["studyContext"]
+        self.assertEqual(["Obesity"], contexto["conditions"])
+        self.assertEqual("Example", contexto["interventions"][0]["name"])
+        self.assertEqual(100, contexto["design"]["enrollmentInfo"]["count"])
+        self.assertEqual("18 Years", contexto["eligibility"]["minimumAge"])
+        self.assertEqual("Inconclusive", contexto["primaryOutcomes"][0]["analyses"][0]["description"])
+        self.assertEqual("0.91", contexto["primaryOutcomes"][0]["analyses"][0]["pValue"])
+        self.assertEqual("https://clinicaltrials.gov/study/NCT12345678", contexto["originalSource"])
+        self.assertNotIn("texto_sugerido", contexto["primaryOutcomes"][0])
+
+    def test_publicacao_preserva_estudo_removido_da_selecao_sem_estender_classificacao(self):
+        anterior = robot.resultado(registro(), "NCT12345678", "example")
+        primeiro = publicacao.preparar({"consultado_em": "2025-01-01", "sugestoes": [anterior]}, "example")
+        for item in (None, {"consultado_em": "2026-01-01", "sugestoes": []}):
+            with self.subTest(item=item), tempfile.TemporaryDirectory() as pasta:
+                raiz = pathlib.Path(pasta)
+                (raiz / "index.json").write_text('["example"]', encoding="utf-8")
+                (raiz / "example.json").write_text(json.dumps(primeiro), encoding="utf-8")
+                fila = {"itens": {"example": item} if item else {}}
+                with patch.object(publicacao, "PASTA", raiz), \
+                     patch.object(publicacao.sugerir_estudos, "carregar_fila", return_value=fila), \
+                     patch.object(publicacao.sugerir_estudos.A, "catalogo_coletavel", return_value=[("Example", "Fase 2", "outro")]):
+                    publicacao.gerar()
+                dados = json.loads((raiz / "example.json").read_text(encoding="utf-8"))
+                estudo = dados["estudos"][0]
+                self.assertEqual(["example"], json.loads((raiz / "index.json").read_text(encoding="utf-8")))
+                self.assertTrue(estudo["preservado"])
+                self.assertEqual("2025-01-01", estudo["consultado_em_registro"])
+                self.assertIsNone(estudo["nivel_evidencia"])
+                self.assertEqual(primeiro["estudos"][0]["contexto_original"], estudo["contexto_original"])
+                self.assertEqual("humanos", estudo["historico"][0]["nivel_evidencia"])
+                api = carregar_resultados(raiz)["example"]["studies"][0]
+                self.assertTrue(api["preserved"])
+                self.assertEqual("2025-01-01", api["studyQueriedAt"])
+
+    def test_publicacao_preserva_versoes_anteriores_sem_repetir_consultas_iguais(self):
+        anterior = robot.resultado(registro(), "NCT12345678", "example")
+        primeiro = publicacao.preparar({"consultado_em": "2025-01-01", "sugestoes": [anterior]}, "example")
+        alterado = copy.deepcopy(anterior)
+        alterado["desfechos_originais"][0]["analyses"] = [{"description": "Inconclusive"}]
+        with tempfile.TemporaryDirectory() as pasta:
+            raiz = pathlib.Path(pasta)
+            (raiz / "index.json").write_text('["example"]', encoding="utf-8")
+            (raiz / "example.json").write_text(json.dumps(primeiro), encoding="utf-8")
+            fila = {"itens": {"example": {"consultado_em": "2026-01-01", "sugestoes": [alterado]}}}
+            with patch.object(publicacao, "PASTA", raiz), \
+                 patch.object(publicacao.sugerir_estudos, "carregar_fila", return_value=fila), \
+                 patch.object(publicacao.sugerir_estudos.A, "catalogo_coletavel", return_value=[("Example", "Fase 2", "example")]):
+                publicacao.gerar()
+                estudo = json.loads((raiz / "example.json").read_text(encoding="utf-8"))["estudos"][0]
+                self.assertEqual([primeiro["estudos"][0]], estudo["historico"])
+                self.assertEqual("Inconclusive", estudo["contexto_original"]["desfechos_primarios"][0]["analyses"][0]["description"])
+                fila["itens"]["example"]["consultado_em"] = "2026-02-01"
+                publicacao.gerar()
+                estudo = json.loads((raiz / "example.json").read_text(encoding="utf-8"))["estudos"][0]
+                self.assertEqual(1, len(estudo["historico"]))
+                self.assertEqual(estudo["historico"], carregar_resultados(raiz)["example"]["studies"][0]["previousVersions"])
+                fila["itens"]["example"]["sugestoes"] = [anterior]
+                publicacao.gerar()
+                estudo = json.loads((raiz / "example.json").read_text(encoding="utf-8"))["estudos"][0]
+                self.assertEqual(2, len(estudo["historico"]))
+                self.assertEqual("Inconclusive", estudo["historico"][1]["contexto_original"]["desfechos_primarios"][0]["analyses"][0]["description"])
+
+    def test_historico_invalido_nao_e_descartado(self):
+        anterior = robot.resultado(registro(), "NCT12345678", "example")
+        primeiro = publicacao.preparar({"consultado_em": "2025-01-01", "sugestoes": [anterior]}, "example")
+        primeiro["estudos"][0]["historico"] = [{"nct": "NCT99999999"}]
+        with tempfile.TemporaryDirectory() as pasta:
+            raiz = pathlib.Path(pasta)
+            (raiz / "index.json").write_text('["example"]', encoding="utf-8")
+            caminho = raiz / "example.json"
+            caminho.write_text(json.dumps(primeiro), encoding="utf-8")
+            fila = {"itens": {"example": {"consultado_em": "2026-01-01", "sugestoes": [anterior]}}}
+            with patch.object(publicacao, "PASTA", raiz), \
+                 patch.object(publicacao.sugerir_estudos, "carregar_fila", return_value=fila), \
+                 patch.object(publicacao.sugerir_estudos.A, "catalogo_coletavel", return_value=[("Example", "Fase 2", "example")]):
+                with self.assertRaisesRegex(ValueError, "histórico de versões inválido"):
+                    publicacao.gerar()
+            self.assertEqual(primeiro, json.loads(caminho.read_text(encoding="utf-8")))
+
+    def test_estudo_incompleto_ou_de_identidade_ambigua_nao_e_classificado(self):
+        original = robot.resultado(registro(), "NCT12345678", "example")
+        casos = [
+            (original, None),
+            (original, "outro"),
+            ({**original, "fonte": "https://example.invalid"}, "example"),
+            ({**original, "desenho": {"studyType": "INTERVENTIONAL", "enrollmentInfo": {"type": "ESTIMATED", "count": 100}}}, "example"),
+            ({**original, "desenho": {"studyType": "EXPANDED_ACCESS", "enrollmentInfo": {"type": "ACTUAL", "count": 100}}}, "example"),
+        ]
+        for estudo, termo in casos:
+            with self.subTest(estudo=estudo, termo=termo):
+                publico = publicacao.preparar({"consultado_em": "2026-01-01", "sugestoes": [estudo]}, termo)
+                self.assertIsNone(publico["estudos"][0]["nivel_evidencia"])
 
     def test_falha_preserva_consulta_anterior_e_progresso(self):
         with tempfile.TemporaryDirectory() as pasta:

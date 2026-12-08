@@ -5,6 +5,7 @@
       "nct": "NCT03914326",
       "titulo": "A Heart Disease Study of Semaglutide in Patients With Type 2 Diabetes",
       "atualizado_em": "2025-12-11",
+      "nivel_evidencia": "humanos",
       "linhas": [
         "Condições registradas: Diabetes Mellitus, Type 2",
         "Participantes inscritos: 9651. Sexo: ALL; idade mínima: 50 Years; idade máxima: não informada.",
@@ -15,12 +16,147 @@
         "Grupo Placebo: Participants were to receive once daily placebo matching oral semaglutide until end of the treatment visit (up to week 260).",
         "Desfecho primário: Number of Participants From Randomization to First Occurrence of a Major Adverse Cardiovascular Event (MACE), a Composite Endpoint Consisting of: Cardiovascular (CV) Death/Non-fatal Myocardial Infarction/Non-fatal Stroke; período: From randomisation (week 0) up to week 265; medida: COUNT_OF_PARTICIPANTS; unidade: Participants. Oral Semaglutide: 579; Placebo: 668",
         "Denominadores registrados (grupo, Participants): Oral Semaglutide: 4825; Placebo: 4825"
-      ]
+      ],
+      "preservado": false,
+      "consultado_em_registro": "2026-12-03T17:21:37.980253+00:00",
+      "contexto_original": {
+        "fonte": "https://clinicaltrials.gov/study/NCT03914326",
+        "condicoes": [
+          "Diabetes Mellitus, Type 2"
+        ],
+        "intervencoes": [
+          {
+            "type": "DRUG",
+            "name": "Semaglutide",
+            "description": "Increasing doses (3 mg/7 mg/14 mg) of semaglutide tablets to be taken with water at the same time every morning in a fasting state",
+            "armGroupLabels": [
+              "Oral semaglutide"
+            ]
+          },
+          {
+            "type": "DRUG",
+            "name": "Placebo (semaglutide)",
+            "description": "Placebo tablets to be taken with water at the same time every morning in a fasting state",
+            "armGroupLabels": [
+              "Placebo"
+            ]
+          }
+        ],
+        "desenho": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE3"
+          ],
+          "designInfo": {
+            "allocation": "RANDOMIZED",
+            "interventionModel": "PARALLEL",
+            "primaryPurpose": "TREATMENT",
+            "maskingInfo": {
+              "masking": "QUADRUPLE",
+              "maskingDescription": "Sponsor staff involved in the clinical trial is masked according to company standard procedures",
+              "whoMasked": [
+                "PARTICIPANT",
+                "CARE_PROVIDER",
+                "INVESTIGATOR",
+                "OUTCOMES_ASSESSOR"
+              ]
+            }
+          },
+          "enrollmentInfo": {
+            "count": 9651,
+            "type": "ACTUAL"
+          }
+        },
+        "elegibilidade": {
+          "eligibilityCriteria": "Inclusion Criteria:\n\n* Male or female, age equal to or above 50 years at the time of signing informed consent\n* Diagnosed with type 2 diabetes mellitus\n* HbA1c 6.5% - 10.0% (47 - 86 mmol/mol) (both inclusive) (latest available and no more than 30 days old local laboratory assessment based on medical records or point of care measurement)\n* At least one of the below conditions (a-d):\n\n  a) Coronary heart disease defined as at least one of the following: i. Prior myocardial infarction ii. Prior coronary revascularisation procedure iii. 50% or above stenosis in coronary artery documented by cardiac catheterisation, computerized tomography coronary angiography iv. Coronary heart disease with ischaemia documented by stress test with any imaging modality b) Cerebrovascular disease defined as at least one of the following: i. Prior stroke ii. Prior carotid artery revascularisation procedure iii.50% or above stenosis in carotid artery documented by X-ray angiography, magnetic resonance angiography, computerized tomography angiography or Doppler ultrasound c) Symptomatic peripheral artery disease (PAD) defined as at least one of the following: i. Intermittent claudication with an Ankle-brachial index (ABI) below 0.85 at rest ii. Intermittent claudication with a 50% or above stenosis in peripheral artery (excluding carotid) documented by X-ray angiography, magnetic resonance angiography, computerized tomography angiography or Doppler ultrasound iii. Prior peripheral artery (excluding carotid) revascularization procedure iv. Lower extremity amputation at or above ankle due to atherosclerotic disease (excluding e.g. trauma or osteomyelitis) d) Chronic kidney disease defined as: i. eGFR below 60 mL/min/1.73 m\\^2 (based on medical records using latest available and no more than 6 months old assessment)\n\nExclusion Criteria:\n\n* Any of the following: myocardial infarction, stroke, hospitalisation for unstable angina pectoris or transient ischaemic attack within the past 60 days prior to the day of screening\n* Planned coronary, carotid or peripheral artery revascularisation known on the day of screening\n* Heart failure presently classified as being in New York Heart Association Class IV\n* Treatment with any glucagon-like peptide-1 receptor agonist within 30 days before screening",
+          "healthyVolunteers": false,
+          "sex": "ALL",
+          "minimumAge": "50 Years",
+          "stdAges": [
+            "ADULT",
+            "OLDER_ADULT"
+          ]
+        },
+        "desfechos_primarios": [
+          {
+            "title": "Number of Participants From Randomization to First Occurrence of a Major Adverse Cardiovascular Event (MACE), a Composite Endpoint Consisting of: Cardiovascular (CV) Death/Non-fatal Myocardial Infarction/Non-fatal Stroke",
+            "description": "Number of participants with first occurrence of EAC (event adjudication committee) confirmed major adverse cardiovascular event (MACE), a composite end-point. i.e., from time of randomization to first occurrence of cardiovascular (CV) death, non-fatal myocardial infarction and non-fatal stroke combined data during in-trial period were reported. In-trial observation period was defined as the period from date of randomization to the first of (both inclusive): date of follow-up visit, date when participant withdrew consent, date of last contact with participant (for participant lost to follow-up), and date of death.",
+            "populationDescription": "FAS included all unique randomized participants who were grouped according to the treatment assigned at randomization.",
+            "timeFrame": "From randomisation (week 0) up to week 265",
+            "unitOfMeasure": "Participants",
+            "paramType": "COUNT_OF_PARTICIPANTS",
+            "groups": [
+              {
+                "id": "OG000",
+                "title": "Oral Semaglutide",
+                "description": "Participants were to receive once daily semaglutide tablets with a dose escalation every 4 weeks in doses 3 mg (week 0 to week 4), 7 mg (week 4 to week 8) until maintenance dose of 14 mg was reached and maintained till the end of treatment visit (up to week 260)."
+              },
+              {
+                "id": "OG001",
+                "title": "Placebo",
+                "description": "Participants were to receive once daily placebo matching oral semaglutide until end of the treatment visit (up to week 260)."
+              }
+            ],
+            "denoms": [
+              {
+                "units": "Participants",
+                "counts": [
+                  {
+                    "groupId": "OG000",
+                    "value": "4825"
+                  },
+                  {
+                    "groupId": "OG001",
+                    "value": "4825"
+                  }
+                ]
+              }
+            ],
+            "classes": [
+              {
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "579"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "668"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "analyses": [
+              {
+                "groupIds": [
+                  "OG000",
+                  "OG001"
+                ],
+                "nonInferiorityType": "SUPERIORITY",
+                "nonInferiorityComment": "Time from randomisation to first EAC-confirmed MACE was analysed using a Cox proportional hazards model with treatment as categorical fixed factor.",
+                "pValue": "0.0028",
+                "statisticalMethod": "Regression, Cox",
+                "paramType": "Hazard Ratio (HR)",
+                "paramValue": "0.86",
+                "ciPctValue": "95",
+                "ciNumSides": "TWO_SIDED",
+                "ciLowerLimit": "0.77",
+                "ciUpperLimit": "0.96"
+              }
+            ]
+          }
+        ]
+      }
     },
     {
       "nct": "NCT03689374",
       "titulo": "A Research Study to Compare Semaglutide to Insulin Aspart, When Taken Together With Metformin and Insulin Glargine, in People With Type 2 Diabetes",
       "atualizado_em": "2022-11-14",
+      "nivel_evidencia": "humanos",
       "linhas": [
         "Condições registradas: Diabetes Mellitus, Type 2",
         "Participantes inscritos: 2274. Sexo: ALL; idade mínima: 18 Years; idade máxima: não informada.",
@@ -31,12 +167,153 @@
         "Grupo Insulin Aspart: Participants received metformin, IGlar U100 and insulin aspart for 52 weeks in treatment period. Metformin dose was maintained at same level and frequency as optimized in run-in period unless safety concern related to background medication arose; IGlar U100 dose was adjusted in run-in period, increases in IGlar U100 dose was based on mean of 3 prebreakfast SMPG values obtained on day of visit/telephone contact and 2 days before contact and dose reduction of IGlar U100 was considered in accordance with approved local label to reduce risk of hypoglycaemia. Participants self-administered s.c. injection of insulin aspart at an initiation dose of 4 units three times daily, dose adjustments were considered twice weekly based on pre-prandial and bedtime SMPG from the preceding 3 days and the individualized goal according to investigator's discretion. Participants were followed up for 5 weeks (week 57) for safety.",
         "Desfecho primário: Change From Baseline in Glycated Haemoglobin (HbA1c); período: Baseline (week 0), week 52; medida: MEAN; unidade: Percentage of HbA1c. Semaglutide: -1.5; Insulin Aspart: -1.2",
         "Denominadores registrados (grupo, Participants): Semaglutide: 795; Insulin Aspart: 783"
-      ]
+      ],
+      "preservado": false,
+      "consultado_em_registro": "2026-12-03T17:21:37.980253+00:00",
+      "contexto_original": {
+        "fonte": "https://clinicaltrials.gov/study/NCT03689374",
+        "condicoes": [
+          "Diabetes Mellitus, Type 2"
+        ],
+        "intervencoes": [
+          {
+            "type": "DRUG",
+            "name": "Semaglutide",
+            "description": "Subjects will receive subcutaneous (s.c., under the skin) injections of semaglutide once weekly (OW) with a dose of 0.25 mg. The dose should be increased after four weeks to 0.5 mg semaglutide. After 4 more weeks the dose can be increased to 1.0 mg semaglutide if the study doctor decides and further dose adjusted throughout the study.",
+            "armGroupLabels": [
+              "Semaglutide"
+            ]
+          },
+          {
+            "type": "DRUG",
+            "name": "Insulin aspart",
+            "description": "Subjects should initiate treatment with 4U of Insulin aspart (s.c. injections) before each main meal, three times daily (TID). The dose will be adjusted individually based on pre-prandial and bedtime self measured plasma glucose (SMPG) from the preceding 3 days",
+            "armGroupLabels": [
+              "Insulin aspart"
+            ]
+          },
+          {
+            "type": "DRUG",
+            "name": "Insulin glargine U100",
+            "description": "Run-in period: Subjects will receive s.c. injections of IGlar U100 OD in accordance with the approved local label of IGlar U100. The dose will be adjusted based on the mean of three pre-breakfast SMPG values (target SMPG: 4.0-6.9 mmol/L)",
+            "armGroupLabels": [
+              "Insulin aspart",
+              "Semaglutide"
+            ]
+          }
+        ],
+        "desenho": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE3"
+          ],
+          "designInfo": {
+            "allocation": "RANDOMIZED",
+            "interventionModel": "PARALLEL",
+            "primaryPurpose": "TREATMENT",
+            "maskingInfo": {
+              "masking": "NONE"
+            }
+          },
+          "enrollmentInfo": {
+            "count": 2274,
+            "type": "ACTUAL"
+          }
+        },
+        "elegibilidade": {
+          "eligibilityCriteria": "Inclusion Criteria:\n\n* Male or female, age greater than or equal to 18 years at the time of signing informed consent\n* Diagnosed with type 2 diabetes greater than or equal to 180 days prior to the day of screening\n* Treated with basal insulin once daily or twice daily for greater than or equal to 90 days prior to the day of screening\n* Stable daily dose for 90 days prior to the day of screening of the following anti-diabetic drugs or combination regimens: Any metformin formulations (greater than or equal to 1500 mg to less than or equal to 3000 mg or maximum tolerated or effective dose documented in subject's medical record), alone or in combination (including fixed-dose drug combination) with up to one additional of the following oral antidiabetic drugs: sulfonylureas, meglitinides, dipeptidyl peptidase-4 inhibitors or alpha-glucosidase inhibitors\n* Glycated haemoglobin (HbA1c) of greater than 7.5% to less than or less than or equal to 10.0% (greater than 58 mmol/mol to less than or equal to 86 mmol/mol)\n\nExclusion Criteria:\n\n* History or presence of pancreatitis (acute or chronic)\n* Any of the following: myocardial infarction, stroke, hospitalization for unstable angina or transient ischaemic attack within the past 180 days prior to the day of screening\n* Subjects presently classified as being in New York Heart Association Class IV\n* Planned coronary, carotid or peripheral artery revascularisation known on the day of screening\n* Treatment with any medication for the indication of diabetes or obesity other than stated in the inclusion criteria within the past 90 days prior to the day of screening. However, short term bolus insulin treatment for a maximum of 14 days prior to the day of screening is allowed\n* Uncontrolled and potentially unstable diabetic retinopathy or maculopathy. Verified by a pharmacologically pupil-dilated fundus examination performed by an ophthalmologist or an equally qualified health care provider (for example, optometrist) within the past 90 days prior to run-in",
+          "healthyVolunteers": false,
+          "sex": "ALL",
+          "minimumAge": "18 Years",
+          "stdAges": [
+            "ADULT",
+            "OLDER_ADULT"
+          ]
+        },
+        "desfechos_primarios": [
+          {
+            "title": "Change From Baseline in Glycated Haemoglobin (HbA1c)",
+            "description": "Change from baseline in HbA1c at week 52 is presented. Data is reported for 'on-treatment' observation period: from the date of first dose of trial product (week 0) to the last date on trial product with a visit window of +7 days (week 52).",
+            "populationDescription": "Full analysis set included all randomized participants. Overall Number of Participants Analyzed = participants with available data for this outcome measure.",
+            "timeFrame": "Baseline (week 0), week 52",
+            "unitOfMeasure": "Percentage of HbA1c",
+            "paramType": "MEAN",
+            "dispersionType": "Standard Deviation",
+            "groups": [
+              {
+                "id": "OG000",
+                "title": "Semaglutide",
+                "description": "Participants received metformin, IGlar U100 and semaglutide for 52 weeks in treatment period. Metformin dose was maintained at same level and frequency as optimized in run-in period unless safety concern related to background medication arose; IGlar U100 dose was adjusted in run-in period, increases in IGlar U100 dose was based on mean of 3 prebreakfast self-measured plasma glucose (SMPG) values obtained on day of visit/telephone contact and 2 days before contact and dose reduction of IGlar U100 was considered in accordance with approved local label to reduce risk of hypoglycaemia. Participants self-administered s.c. injection of semaglutide at an initiation dose of 0.25 mg once weekly, after 4 weeks dose was increased to 0.5 mg, and 1 mg after at least 4 weeks to further improve glycaemic control, at investigator's discretion. Dose reduction from 1 to 0.5 mg was allowed in case of safety concern/unacceptable intolerability. Participants were followed up for 5 weeks (week 57) for safety."
+              },
+              {
+                "id": "OG001",
+                "title": "Insulin Aspart",
+                "description": "Participants received metformin, IGlar U100 and insulin aspart for 52 weeks in treatment period. Metformin dose was maintained at same level and frequency as optimized in run-in period unless safety concern related to background medication arose; IGlar U100 dose was adjusted in run-in period, increases in IGlar U100 dose was based on mean of 3 prebreakfast SMPG values obtained on day of visit/telephone contact and 2 days before contact and dose reduction of IGlar U100 was considered in accordance with approved local label to reduce risk of hypoglycaemia. Participants self-administered s.c. injection of insulin aspart at an initiation dose of 4 units three times daily, dose adjustments were considered twice weekly based on pre-prandial and bedtime SMPG from the preceding 3 days and the individualized goal according to investigator's discretion. Participants were followed up for 5 weeks (week 57) for safety."
+              }
+            ],
+            "denoms": [
+              {
+                "units": "Participants",
+                "counts": [
+                  {
+                    "groupId": "OG000",
+                    "value": "795"
+                  },
+                  {
+                    "groupId": "OG001",
+                    "value": "783"
+                  }
+                ]
+              }
+            ],
+            "classes": [
+              {
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "-1.5",
+                        "spread": "1.0"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "-1.2",
+                        "spread": "1.0"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "analyses": [
+              {
+                "groupIds": [
+                  "OG000",
+                  "OG001"
+                ],
+                "nonInferiorityType": "NON_INFERIORITY",
+                "nonInferiorityComment": "The responses were analyzed using an ANCOVA with treatment as fixed factor and baseline value as a covariate. Before analysis, missing data were multiple imputed using observed data from participants within the same group defined by randomized treatment, using a regression model including randomized treatment group and data from baseline and all previous visits as covariates. The prespecified non inferiority margin was 0.3%-point.",
+                "pValue": "<0.0001",
+                "statisticalMethod": "t-distributed test",
+                "statisticalComment": "The non-inferiority p-value was calculated as two times the one-sided p-value from a t-distributed test.",
+                "paramType": "Treatment difference",
+                "paramValue": "-0.29",
+                "ciPctValue": "95",
+                "ciNumSides": "TWO_SIDED",
+                "ciLowerLimit": "-0.38",
+                "ciUpperLimit": "-0.20"
+              }
+            ]
+          }
+        ]
+      }
     },
     {
       "nct": "NCT03548935",
       "titulo": "STEP 1: Research Study Investigating How Well Semaglutide Works in People Suffering From Overweight or Obesity",
       "atualizado_em": "2021-11-19",
+      "nivel_evidencia": "humanos",
       "linhas": [
         "Condições registradas: Metabolism and Nutrition Disorder; Overweight or Obesity",
         "Participantes inscritos: 1961. Sexo: ALL; idade mínima: 18 Years; idade máxima: não informada.",
@@ -56,7 +333,374 @@
         "Desfecho primário: Participants Who Achieve 5 or More Percent Body Weight Reduction (Yes/no); período: After week 68; medida: COUNT_OF_PARTICIPANTS; unidade: Participants. In-trial observation period / Yes: Semaglutide 2.4 mg: 1047; Placebo: 182 | In-trial observation period / No: Semaglutide 2.4 mg: 165; Placebo: 395 | On-treatment observation period / Yes: Semaglutide 2.4 mg: 978; Placebo: 165 | On-treatment observation period / No: Semaglutide 2.4 mg: 81; Placebo: 334",
         "Denominadores registrados (In-trial observation period, Participants): Semaglutide 2.4 mg: 1212; Placebo: 577",
         "Denominadores registrados (On-treatment observation period, Participants): Semaglutide 2.4 mg: 1059; Placebo: 499"
-      ]
+      ],
+      "preservado": false,
+      "consultado_em_registro": "2026-12-03T17:21:37.980253+00:00",
+      "contexto_original": {
+        "fonte": "https://clinicaltrials.gov/study/NCT03548935",
+        "condicoes": [
+          "Metabolism and Nutrition Disorder",
+          "Overweight or Obesity"
+        ],
+        "intervencoes": [
+          {
+            "type": "DRUG",
+            "name": "Semaglutide",
+            "description": "Participants will receive semaglutide subcutaneous (s.c.; under the skin) injection(s) once-weekly as well as diet and physical activity counselling for 68 weeks. Dose escalation of semaglutide will take place as follows: 0.25 mg from week 1 to 4, 0.5 mg from week 5 to 8, 1.0 mg from week 9 to 12, 1.7 mg from week 13 to 16 and 2.4 mg from week 17 to week 68.",
+            "armGroupLabels": [
+              "Semaglutide s.c. 2.4 mg once weekly"
+            ]
+          },
+          {
+            "type": "DRUG",
+            "name": "Placebo (semaglutide)",
+            "description": "Participants will receive semaglutide matching placebo s.c. injection(s) once-weekly as well as diet and physical activity counselling for 68 weeks.",
+            "armGroupLabels": [
+              "Semaglutide placebo"
+            ]
+          }
+        ],
+        "desenho": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE3"
+          ],
+          "designInfo": {
+            "allocation": "RANDOMIZED",
+            "interventionModel": "PARALLEL",
+            "primaryPurpose": "TREATMENT",
+            "maskingInfo": {
+              "masking": "QUADRUPLE",
+              "maskingDescription": "Sponsor staff involved in the clinical trial is masked according to company standard procedures.",
+              "whoMasked": [
+                "PARTICIPANT",
+                "CARE_PROVIDER",
+                "INVESTIGATOR",
+                "OUTCOMES_ASSESSOR"
+              ]
+            }
+          },
+          "enrollmentInfo": {
+            "count": 1961,
+            "type": "ACTUAL"
+          }
+        },
+        "elegibilidade": {
+          "eligibilityCriteria": "Inclusion Criteria:\n\nMain phase:\n\n* Male or female, age greater than or equal to 18 years at the time of signing informed consent\n* Body mass index (BMI) greater than or equal to 30.0 kg/sqm or greater than or equal to 27.0 kg/sqm with the presence of at least one of the following weight-related comorbidities (treated or untreated): hypertension, dyslipidaemia, obstructive sleep apnoea or cardiovascular disease\n* History of at least one self-reported unsuccessful dietary effort to lose body weight\n\nExtension phase:\n\n* Informed consent for the extension phase obtained before any trial related activities for the extension phase\n* On randomised treatment on the target dose at week 68, i.e. treated with 2.4 mg semaglutide once-weekly or semaglutide placebo\n\nExclusion Criteria:\n\nMain phase:\n\n* Glycated haemoglobin (HbA1C) greater than or equal to 48 mmol/mol (6.5%) as measured by the central laboratory at screening\n* A self-reported change in body weight greater than 5 kg (11 lbs) within 90 days before screening irrespective of medical records\n\nExtension phase:\n\n* Female who is pregnant or intends to become pregnant during the extension phase\n* Any disorder, unwillingness or inability, not covered by any of the other exclusion criteria, which in the investigator's opinion, might jeopardise the subject's compliance with the extension of the trial",
+          "healthyVolunteers": false,
+          "sex": "ALL",
+          "minimumAge": "18 Years",
+          "stdAges": [
+            "ADULT",
+            "OLDER_ADULT"
+          ]
+        },
+        "desfechos_primarios": [
+          {
+            "title": "Change in Body Weight (%)",
+            "description": "Change in body weight from baseline (week 0) to week 68 is presented. The endpoint was evaluated based on the data from both in-trial and on-treatment observation periods. In-trial observation period: the uninterrupted time interval from date of randomization (week 0) to date of last contact with trial site (week 75). On-treatment observation period: includes all time intervals in which participants are considered to be on treatment from the first (week 0) to last trial product administration (week 68), including 2 weeks of follow-up. It excludes any period of temporary treatment interruption. Temporary treatment interruption is defined as more than 2 consecutive missed doses (off-treatment period).",
+            "populationDescription": "Overall number of participants analyzed = full analysis set (FAS) which comprised all randomized participants. Number Analyzed = number of participants with available data.",
+            "timeFrame": "Baseline (week 0) to week 68",
+            "unitOfMeasure": "Percentage point",
+            "paramType": "MEAN",
+            "dispersionType": "Standard Deviation",
+            "groups": [
+              {
+                "id": "OG000",
+                "title": "Semaglutide 2.4 mg",
+                "description": "Participants were to receive once-weekly subcutaneous (s.c) injection of 0.25 mg Semaglutide administered using a PDS290 pre-filled pen-injector with a 3 mL cartridge containing Semaglutide 1.0 mg/mL or 3.0 mg/mL and followed a fixed-dose escalation regimen, with dose increases every 4 weeks (to doses of 0.5, 1.0, 1.7 and 2.4 mg/week), aiming at reaching the maintenance dose of 2.4 mg after 16 weeks. Treatment was continued on the maintenance dose of 2.4 mg Semaglutide once weekly for an additional 52 weeks until week 68. The treatment was an adjunct to a reduced-calorie diet and increased physical activity."
+              },
+              {
+                "id": "OG001",
+                "title": "Placebo",
+                "description": "Participants were to receive once-weekly subcutaneous (s.c) injection of 0.25 mg Semaglutide placebo administered using a PDS290 pre-filled pen-injector with a 3 mL cartridge containing Semaglutide placebo 1.0 mg/mL or 3.0 mg/mL and followed a fixed-dose escalation regimen, with dose increases every 4 weeks (to doses of 0.5, 1.0, 1.7 and 2.4 mg/week), aiming at reaching the maintenance dose of 2.4 mg Semaglutide placebo after 16 weeks. Treatment was continued on the maintenance dose of 2.4 mg once weekly for an additional 52 weeks until week 68. The treatment was an adjunct to a reduced-calorie diet and increased physical activity."
+              }
+            ],
+            "denoms": [
+              {
+                "units": "Participants",
+                "counts": [
+                  {
+                    "groupId": "OG000",
+                    "value": "1306"
+                  },
+                  {
+                    "groupId": "OG001",
+                    "value": "655"
+                  }
+                ]
+              }
+            ],
+            "classes": [
+              {
+                "title": "In-trial observation period",
+                "denoms": [
+                  {
+                    "units": "Participants",
+                    "counts": [
+                      {
+                        "groupId": "OG000",
+                        "value": "1212"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "577"
+                      }
+                    ]
+                  }
+                ],
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "-15.6",
+                        "spread": "10.1"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "-2.8",
+                        "spread": "6.5"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "On-treatment observation period",
+                "denoms": [
+                  {
+                    "units": "Participants",
+                    "counts": [
+                      {
+                        "groupId": "OG000",
+                        "value": "1059"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "499"
+                      }
+                    ]
+                  }
+                ],
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "-16.9",
+                        "spread": "9.4"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "-3.1",
+                        "spread": "6.4"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "analyses": [
+              {
+                "groupIds": [
+                  "OG000",
+                  "OG001"
+                ],
+                "groupDescription": "Treatment policy estimand",
+                "nonInferiorityType": "SUPERIORITY",
+                "pValue": "<.0001",
+                "statisticalMethod": "ANCOVA",
+                "paramType": "Treatment difference",
+                "paramValue": "-12.44",
+                "ciPctValue": "95",
+                "ciNumSides": "TWO_SIDED",
+                "ciLowerLimit": "-13.37",
+                "ciUpperLimit": "-11.51"
+              },
+              {
+                "groupIds": [
+                  "OG000",
+                  "OG001"
+                ],
+                "groupDescription": "Hypothetical estimand",
+                "nonInferiorityType": "SUPERIORITY",
+                "pValue": "<0.0001",
+                "statisticalMethod": "ANCOVA",
+                "paramType": "Treatment difference",
+                "paramValue": "-14.42",
+                "ciPctValue": "95",
+                "ciNumSides": "TWO_SIDED",
+                "ciLowerLimit": "-15.29",
+                "ciUpperLimit": "-13.55"
+              }
+            ]
+          },
+          {
+            "title": "Participants Who Achieve 5 or More Percent Body Weight Reduction (Yes/no)",
+            "description": "Number of participants who achieved weight loss more than or equal to 5% (yes/no) at week 68 are presented. The endpoint was evaluated based on the data from both in-trial and on-treatment observation periods. In-trial observation period: the uninterrupted time interval from start of randomization (week 0) to last trial-related subject-site contact (week 75). On-treatment observation period: includes all time intervals in which participants are considered to be on treatment from the first (week 0) to last trial product administration (week 68), including 2 weeks of follow-up. It excludes any period of temporary treatment interruption.",
+            "populationDescription": "Overall number of participants analyzed = full analysis set (FAS) which comprised all randomized participants. Number Analyzed = number of participants with available data.",
+            "timeFrame": "After week 68",
+            "unitOfMeasure": "Participants",
+            "paramType": "COUNT_OF_PARTICIPANTS",
+            "groups": [
+              {
+                "id": "OG000",
+                "title": "Semaglutide 2.4 mg",
+                "description": "Participants were to receive once-weekly subcutaneous (s.c) injection of 0.25 mg Semaglutide administered using a PDS290 pre-filled pen-injector with a 3 mL cartridge containing Semaglutide 1.0 mg/mL or 3.0 mg/mL and followed a fixed-dose escalation regimen, with dose increases every 4 weeks (to doses of 0.5, 1.0, 1.7 and 2.4 mg/week), aiming at reaching the maintenance dose of 2.4 mg after 16 weeks. Treatment was continued on the maintenance dose of 2.4 mg Semaglutide once weekly for an additional 52 weeks until week 68. The treatment was an adjunct to a reduced-calorie diet and increased physical activity."
+              },
+              {
+                "id": "OG001",
+                "title": "Placebo",
+                "description": "Participants were to receive once-weekly subcutaneous (s.c) injection of 0.25 mg Semaglutide placebo administered using a PDS290 pre-filled pen-injector with a 3 mL cartridge containing Semaglutide placebo 1.0 mg/mL or 3.0 mg/mL and followed a fixed-dose escalation regimen, with dose increases every 4 weeks (to doses of 0.5, 1.0, 1.7 and 2.4 mg/week), aiming at reaching the maintenance dose of 2.4 mg Semaglutide placebo after 16 weeks. Treatment was continued on the maintenance dose of 2.4 mg once weekly for an additional 52 weeks until week 68. The treatment was an adjunct to a reduced-calorie diet and increased physical activity."
+              }
+            ],
+            "denoms": [
+              {
+                "units": "Participants",
+                "counts": [
+                  {
+                    "groupId": "OG000",
+                    "value": "1306"
+                  },
+                  {
+                    "groupId": "OG001",
+                    "value": "655"
+                  }
+                ]
+              }
+            ],
+            "classes": [
+              {
+                "title": "In-trial observation period",
+                "denoms": [
+                  {
+                    "units": "Participants",
+                    "counts": [
+                      {
+                        "groupId": "OG000",
+                        "value": "1212"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "577"
+                      }
+                    ]
+                  }
+                ],
+                "categories": [
+                  {
+                    "title": "Yes",
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "1047"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "182"
+                      }
+                    ]
+                  },
+                  {
+                    "title": "No",
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "165"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "395"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "On-treatment observation period",
+                "denoms": [
+                  {
+                    "units": "Participants",
+                    "counts": [
+                      {
+                        "groupId": "OG000",
+                        "value": "1059"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "499"
+                      }
+                    ]
+                  }
+                ],
+                "categories": [
+                  {
+                    "title": "Yes",
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "978"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "165"
+                      }
+                    ]
+                  },
+                  {
+                    "title": "No",
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "81"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "334"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "analyses": [
+              {
+                "groupIds": [
+                  "OG000",
+                  "OG001"
+                ],
+                "groupDescription": "Treatment policy estimand",
+                "nonInferiorityType": "SUPERIORITY",
+                "pValue": "<0.0001",
+                "statisticalMethod": "Regression, Logistic",
+                "paramType": "Odds Ratio (OR)",
+                "paramValue": "11.22",
+                "ciPctValue": "95",
+                "ciNumSides": "TWO_SIDED",
+                "ciLowerLimit": "8.88",
+                "ciUpperLimit": "14.19"
+              },
+              {
+                "groupIds": [
+                  "OG000",
+                  "OG001"
+                ],
+                "groupDescription": "Hypothetical estimand",
+                "nonInferiorityType": "SUPERIORITY",
+                "pValue": "<0.0001",
+                "statisticalMethod": "Regression, Logistic",
+                "paramType": "Odds Ratio (OR)",
+                "paramValue": "37.03",
+                "ciPctValue": "95",
+                "ciNumSides": "TWO_SIDED",
+                "ciLowerLimit": "28.02",
+                "ciUpperLimit": "48.95"
+              }
+            ]
+          }
+        ]
+      }
     }
   ]
 }

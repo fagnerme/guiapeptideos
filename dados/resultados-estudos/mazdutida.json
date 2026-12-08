@@ -5,6 +5,7 @@
       "nct": "NCT06124807",
       "titulo": "A Study of LY3305677 Compared With Placebo in Adult Participants With Obesity or Overweight",
       "atualizado_em": "2026-04-21",
+      "nivel_evidencia": "humanos",
       "linhas": [
         "Condições registradas: Obesity; Overweight and Obesity",
         "Participantes inscritos: 179. Sexo: ALL; idade mínima: 18 Years; idade máxima: 75 Years.",
@@ -17,7 +18,158 @@
         "Grupo 16 mg Mazdutide: Participants received once-weekly subcutaneous Mazdutide with dose escalation until the target dose (16 mg) was achieved, starting at 1.5 mg from Weeks 0-3, followed by 3 mg from Weeks 4-7, 6 mg from Weeks 8-11, 9 mg from Weeks 12-15, 12 mg from Weeks 16-19, and then 16 mg from Weeks 20-48.",
         "Desfecho primário: Percent Change From Baseline in Body Weight at Week 32; período: Baseline, Week 32; medida: LEAST_SQUARES_MEAN; unidade: percent change. Placebo: -0.85; 3/6 mg Mazdutide: -7.33; 10 mg Mazdutide: -15.6; 16 mg Mazdutide: -18.1",
         "Denominadores registrados (grupo, Participants): Placebo: 48; 3/6 mg Mazdutide: 32; 10 mg Mazdutide: 48; 16 mg Mazdutide: 51"
-      ]
+      ],
+      "preservado": false,
+      "consultado_em_registro": "2026-12-03T18:12:39.180408+00:00",
+      "contexto_original": {
+        "fonte": "https://clinicaltrials.gov/study/NCT06124807",
+        "condicoes": [
+          "Obesity",
+          "Overweight and Obesity"
+        ],
+        "intervencoes": [
+          {
+            "type": "DRUG",
+            "name": "Mazdutide",
+            "description": "Administered subcutaneous (SC)",
+            "armGroupLabels": [
+              "10 mg Mazdutide",
+              "16 mg Mazdutide",
+              "3/6 Milligrams (mg) Mazdutide"
+            ],
+            "otherNames": [
+              "LY3305677"
+            ]
+          },
+          {
+            "type": "DRUG",
+            "name": "Placebo",
+            "description": "Administered SC",
+            "armGroupLabels": [
+              "Placebo"
+            ]
+          }
+        ],
+        "desenho": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE2"
+          ],
+          "designInfo": {
+            "allocation": "RANDOMIZED",
+            "interventionModel": "PARALLEL",
+            "primaryPurpose": "TREATMENT",
+            "maskingInfo": {
+              "masking": "DOUBLE",
+              "whoMasked": [
+                "PARTICIPANT",
+                "INVESTIGATOR"
+              ]
+            }
+          },
+          "enrollmentInfo": {
+            "count": 179,
+            "type": "ACTUAL"
+          }
+        },
+        "elegibilidade": {
+          "eligibilityCriteria": "Inclusion Criteria:\n\nW8M-MC-OXA1:\n\n* Are males and females who agree to abide by the reproductive and contraceptive requirements\n\nW8M-MC-CWMM:\n\n* Have a BMI ≥27 kilograms per square meter (kg/m²)\n\nExclusion Criteria:\n\nW8M-MC-OXA1:\n\n* Have any prior diagnosis of diabetes mellitus, that is type 2 diabetes mellitus (T2DM), or rare forms of diabetes mellitus, except gestational diabetes.\n* Have any of the following cardiovascular conditions within 6 months prior to screening:\n\n  * acute myocardial infarction\n  * cerebrovascular accident (stroke)\n  * unstable angina, or\n  * hospitalization due to congestive heart failure (CHF).\n* Have a history of New York Heart Association (NYHA) Functional Classification I-IV CHF.\n* Participants with hypertension who do not have well-controlled blood pressure (BP) (\\>140/90 mmHg), regardless of antihypertensive treatment. Participants receiving treatment for hypertension should be on a stable antihypertensive regimen for at least 3 months prior to screening.\n* Have a history of acute or chronic pancreatitis.\n\nNote: If the investigator anticipates a need to add antihypertensive medication during the study, the participant should not be included in the ambulatory blood pressure monitoring (ABPM) procedures.\n\nCWMM:\n\n* Have a prior or planned surgical treatment for obesity, except prior liposuction or abdominoplasty, if performed \\>1 year prior to screening.\n* Have type 1 diabetes mellitus, latent autoimmune diabetes in adults, or history of ketoacidosis or hyperosmolar coma.\n* Have poorly controlled hypertension.\n* Have signs and symptoms of any liver disease other than nonalcoholic fatty liver disease.\n* Have a history of symptomatic gallbladder disease within the past 2 years.\n* Have a lifetime history of suicide attempts.",
+          "healthyVolunteers": false,
+          "sex": "ALL",
+          "minimumAge": "18 Years",
+          "maximumAge": "75 Years",
+          "stdAges": [
+            "ADULT",
+            "OLDER_ADULT"
+          ]
+        },
+        "desfechos_primarios": [
+          {
+            "title": "Percent Change From Baseline in Body Weight at Week 32",
+            "description": "Least squares means were calculated using an MMRM model for post-baseline measures: Variable = Baseline\\*Time + Strata\\*Time + Treatment\\*Time, where Treatment and Strata are factors. Variance-Covariance structure (Percent Change from Baseline) = Unstructured. Strata is defined by joint levels of Sex and Baseline BMI (\\<=30, \\>30 kg/m\\^2).",
+            "populationDescription": "All randomized participants who were evaluable for this outcome.",
+            "timeFrame": "Baseline, Week 32",
+            "unitOfMeasure": "percent change",
+            "paramType": "LEAST_SQUARES_MEAN",
+            "dispersionType": "Standard Error",
+            "groups": [
+              {
+                "id": "OG000",
+                "title": "Placebo",
+                "description": "Participants received Mazdutide matched placebo subcutaneously once weekly from Weeks 0 to 48."
+              },
+              {
+                "id": "OG001",
+                "title": "3/6 mg Mazdutide",
+                "description": "Participants received once-weekly subcutaneous Mazdutide with dose escalation until the target dose (3 or 6 mg) was achieved, starting at 1.5 mg from Weeks 0-3, followed by 3 mg from Weeks 4-31, then 6 mg from Weeks 32-48."
+              },
+              {
+                "id": "OG002",
+                "title": "10 mg Mazdutide",
+                "description": "Participants received once-weekly subcutaneous Mazdutide with dose escalation until the target dose (10 mg) was achieved, starting at 1.5 mg from Weeks 0-3, followed by 3 mg from Weeks 4-7, 6 mg from Weeks 8-11, 8 mg from Weeks 12-15, and then 10 mg from Weeks 16-48."
+              },
+              {
+                "id": "OG003",
+                "title": "16 mg Mazdutide",
+                "description": "Participants received once-weekly subcutaneous Mazdutide with dose escalation until the target dose (16 mg) was achieved, starting at 1.5 mg from Weeks 0-3, followed by 3 mg from Weeks 4-7, 6 mg from Weeks 8-11, 9 mg from Weeks 12-15, 12 mg from Weeks 16-19, and then 16 mg from Weeks 20-48."
+              }
+            ],
+            "denoms": [
+              {
+                "units": "Participants",
+                "counts": [
+                  {
+                    "groupId": "OG000",
+                    "value": "48"
+                  },
+                  {
+                    "groupId": "OG001",
+                    "value": "32"
+                  },
+                  {
+                    "groupId": "OG002",
+                    "value": "48"
+                  },
+                  {
+                    "groupId": "OG003",
+                    "value": "51"
+                  }
+                ]
+              }
+            ],
+            "classes": [
+              {
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "-0.85",
+                        "spread": "0.787"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "-7.33",
+                        "spread": "0.937"
+                      },
+                      {
+                        "groupId": "OG002",
+                        "value": "-15.6",
+                        "spread": "0.744"
+                      },
+                      {
+                        "groupId": "OG003",
+                        "value": "-18.1",
+                        "spread": "0.965"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
     }
   ]
 }

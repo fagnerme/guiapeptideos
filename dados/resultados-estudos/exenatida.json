@@ -5,6 +5,7 @@
       "nct": "NCT00960661",
       "titulo": "A Trial Comparing Two Therapies: Basal Insulin/Glargine, Exenatide and Metformin Therapy (BET) or Basal Insulin/Glargine, Bolus Insulin Lispro and Metformin Therapy (BBT) in Subjects With Type 2 Diabetes",
       "atualizado_em": "2015-04-07",
+      "nivel_evidencia": "humanos",
       "linhas": [
         "Condições registradas: Type 2 Diabetes Mellitus",
         "Participantes inscritos: 1036. Sexo: ALL; idade mínima: 18 Years; idade máxima: não informada.",
@@ -15,12 +16,168 @@
         "Grupo Insulin Lispro (BBT): Basal Insulin/Glargine, Bolus Insulin Lispro and Metformin Therapy (BBT)",
         "Desfecho primário: Change in Glycosylated Hemoglobin (HbA1c) From Baseline to Week 30; período: Baseline, 30 weeks; medida: LEAST_SQUARES_MEAN; unidade: percent of hemoglobin. Exenatide (BET): -1.13; Insulin Lispro (BBT): -1.10",
         "Denominadores registrados (grupo, Participants): Exenatide (BET): 247; Insulin Lispro (BBT): 263"
-      ]
+      ],
+      "preservado": false,
+      "consultado_em_registro": "2026-12-03T17:21:56.688687+00:00",
+      "contexto_original": {
+        "fonte": "https://clinicaltrials.gov/study/NCT00960661",
+        "condicoes": [
+          "Type 2 Diabetes Mellitus"
+        ],
+        "intervencoes": [
+          {
+            "type": "DRUG",
+            "name": "exenatide",
+            "description": "subcutaneous injection, 5mcg (4 weeks) followed by 10mcg (26 weeks), twice a day",
+            "armGroupLabels": [
+              "Exenatide (BET)"
+            ],
+            "otherNames": [
+              "Byetta"
+            ]
+          },
+          {
+            "type": "DRUG",
+            "name": "insulin lispro",
+            "description": "titrated based on pre-meal glucose level; three times a day",
+            "armGroupLabels": [
+              "Insulin Lispro (BBT)"
+            ],
+            "otherNames": [
+              "Humalog"
+            ]
+          },
+          {
+            "type": "DRUG",
+            "name": "Metformin",
+            "armGroupLabels": [
+              "Exenatide (BET)",
+              "Insulin Lispro (BBT)"
+            ]
+          },
+          {
+            "type": "DRUG",
+            "name": "Insulin/ Glargine",
+            "armGroupLabels": [
+              "Exenatide (BET)",
+              "Insulin Lispro (BBT)"
+            ]
+          }
+        ],
+        "desenho": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE3"
+          ],
+          "designInfo": {
+            "allocation": "RANDOMIZED",
+            "interventionModel": "PARALLEL",
+            "primaryPurpose": "TREATMENT",
+            "maskingInfo": {
+              "masking": "NONE"
+            }
+          },
+          "enrollmentInfo": {
+            "count": 1036,
+            "type": "ACTUAL"
+          }
+        },
+        "elegibilidade": {
+          "eligibilityCriteria": "Inclusion Criteria:\n\n* Have been taking a basal insulin Glargine, at dose of ≥ 20 units/day, for at least 3 months prior to study start.\n* Have been taking basal insulin Glargine at dose of ≥ 20 units/day, in combination with 1 of the following oral antidiabetic medication (OAM) regimens, for at least 3 months prior to study start:\n\n  * Metformin or immediate-release metformin or extended-release metformin alone at a maximum tolerated and stable dose with no less than 500 mg/day for at least 6 weeks prior to study start; or\n  * Metformin or immediate-release metformin or extended-release metformin at a maximum tolerated and stable dose with no less than 500 mg/day for at least 6 weeks prior to study start and sulfonylurea at a stable dose for 6 weeks prior to study start.\n* Have an HbA1C \\> 7.0% and ≤ 10.0%.\n* Have a body mass index (BMI) between ≥ 25 and ≤ 45 kg/m2.\n\nExclusion Criteria:\n\n* Are currently taking OAM that is not described above and not allowed with concurrent use of insulin per local product label.\n* Have taken more than 1 week within 1 month prior to the study start any glucose-lowering medications not included above either alone or in combination formulations, or have used a drug for weight loss (for example, prescription drugs such as orlistat, sibutramine, phenylpropanolamine, rimonabant or similar over-the-counter medications).\n* Have taken any insulin other than Glargine within the 3 months prior to study start for more than 1 week.\n* Are receiving chronic (lasting longer than 2 weeks) systemic glucocorticoid therapy (excluding topical, intraocular, and inhaled preparations) within 4 weeks prior to the study start.\n* Are currently enrolled in, or discontinued within the last 30 days from, a clinical trial involving an off-label use of an investigational drug or device (other than the study drug/device used in this study), or concurrently enrolled in any other type of medical research judged not to be scientifically or medically compatible with this study.\n* Have previously completed or been withdrawn from this study after enrollment.",
+          "healthyVolunteers": false,
+          "sex": "ALL",
+          "minimumAge": "18 Years",
+          "stdAges": [
+            "ADULT",
+            "OLDER_ADULT"
+          ]
+        },
+        "desfechos_primarios": [
+          {
+            "title": "Change in Glycosylated Hemoglobin (HbA1c) From Baseline to Week 30",
+            "description": "Change in HbA1c from baseline following 30 weeks of therapy (i.e. HbA1c at week 30 minus HbA1c at baseline).",
+            "populationDescription": "Participants analyzed for this endpoint included the per protocol population, 247 and 263, respectively.",
+            "timeFrame": "Baseline, 30 weeks",
+            "unitOfMeasure": "percent of hemoglobin",
+            "paramType": "LEAST_SQUARES_MEAN",
+            "dispersionType": "Standard Error",
+            "groups": [
+              {
+                "id": "OG000",
+                "title": "Exenatide (BET)",
+                "description": "Basal Insulin/Glargine, Exenatide and Metformin Therapy (BET)"
+              },
+              {
+                "id": "OG001",
+                "title": "Insulin Lispro (BBT)",
+                "description": "Basal Insulin/Glargine, Bolus Insulin Lispro and Metformin Therapy (BBT)"
+              }
+            ],
+            "denoms": [
+              {
+                "units": "Participants",
+                "counts": [
+                  {
+                    "groupId": "OG000",
+                    "value": "247"
+                  },
+                  {
+                    "groupId": "OG001",
+                    "value": "263"
+                  }
+                ]
+              }
+            ],
+            "classes": [
+              {
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "-1.13",
+                        "spread": "0.053"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "-1.10",
+                        "spread": "0.051"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "analyses": [
+              {
+                "groupIds": [
+                  "OG000",
+                  "OG001"
+                ],
+                "groupDescription": "The primary objective is to test the hypothesis that BET is non inferior to BBT with respect to change in HbA1c from baseline to Week 30.",
+                "testedNonInferiority": true,
+                "nonInferiorityType": "NON_INFERIORITY_OR_EQUIVALENCE",
+                "nonInferiorityComment": "Non inferiority was concluded if the upper limit of the 95% confidence interval (CI) for the treatment contrast (BET minus BBT) at week 30 was less than the non inferiority margin.",
+                "pValue": "0.6273",
+                "pValueComment": "The primary mixed-model repeated measures (MMRM) model included baseline HbA1c as covariate, treatment, country, prior use of SUs, week of visit, and treatment-by-week interaction as fixed effects and patient and error as random effects.",
+                "statisticalMethod": "Mixed model repeated measures",
+                "paramType": "Mean Difference (Final Values)",
+                "paramValue": "-0.04",
+                "ciPctValue": "95",
+                "ciNumSides": "TWO_SIDED",
+                "ciLowerLimit": "-0.18",
+                "ciUpperLimit": "0.11"
+              }
+            ]
+          }
+        ]
+      }
     },
     {
       "nct": "NCT00359762",
       "titulo": "Exenatide Versus Glimepiride in Patients With Type 2 Diabetes",
       "atualizado_em": "2015-09-15",
+      "nivel_evidencia": "humanos",
       "linhas": [
         "Condições registradas: Type 2 Diabetes Mellitus",
         "Participantes inscritos: 1029. Sexo: ALL; idade mínima: 18 Years; idade máxima: 85 Years.",
@@ -39,7 +196,236 @@
         "Grupo Glim + Met: Glimepiride one 1 mg tablet daily with subsequent titration every 4 weeks to maximally-tolerated dose for the remainder of Period II and daily oral Metformin",
         "Desfecho primário: Time to Treatment Failure; período: Baseline to end of Period II (up to 4.5 years); medida: MEDIAN; unidade: week. Exen + Met: 180.0; Glim + Met: 142.1",
         "Denominadores registrados (grupo, Participants): Exen + Met: 490; Glim + Met: 487"
-      ]
+      ],
+      "preservado": false,
+      "consultado_em_registro": "2026-12-03T17:21:56.688687+00:00",
+      "contexto_original": {
+        "fonte": "https://clinicaltrials.gov/study/NCT00359762",
+        "condicoes": [
+          "Type 2 Diabetes Mellitus"
+        ],
+        "intervencoes": [
+          {
+            "type": "DRUG",
+            "name": "exenatide",
+            "description": "subcutaneous injection (5mcg or 10mcg), twice a day",
+            "armGroupLabels": [
+              "Exenatide"
+            ],
+            "otherNames": [
+              "Byetta"
+            ]
+          },
+          {
+            "type": "DRUG",
+            "name": "glimepiride",
+            "description": "oral tablet (titrated to maximally tolerated dose), once daily",
+            "armGroupLabels": [
+              "Glimepiride"
+            ],
+            "otherNames": [
+              "Amaryl"
+            ]
+          }
+        ],
+        "desenho": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE3"
+          ],
+          "designInfo": {
+            "allocation": "RANDOMIZED",
+            "interventionModel": "PARALLEL",
+            "primaryPurpose": "TREATMENT",
+            "maskingInfo": {
+              "masking": "NONE"
+            }
+          },
+          "enrollmentInfo": {
+            "count": 1029,
+            "type": "ACTUAL"
+          }
+        },
+        "elegibilidade": {
+          "eligibilityCriteria": "Inclusion Criteria:\n\n* Diagnosed with type 2 diabetes mellitus.\n* Treated with diet and exercise and a stable, maximally tolerated dose of metformin for at least 3 months prior to screening.\n* HbA1c \\>=6.5% and \\<=9.0%.\n* Body Mass Index (BMI) \\>=25 kg/m\\^2 and \\<40 kg/m\\^2.\n\nExclusion Criteria:\n\n* Participated in an interventional medical, surgical, or pharmaceutical study within 30 days prior to screening.\n* Characteristics contraindicating metformin or glimepiride use.\n* Receiving drugs that directly affect gastrointestinal motility.\n* Receiving chronic (lasting longer than 2 weeks) systemic glucocorticoid therapy.\n* Have used any prescription drug to promote weight loss within 3 months prior to screening.\n* Treated for longer than 2 weeks with any of the following medications within 3 months prior to screening: \\*insulin; \\*thiazolidinediones; \\*alpha-glucosidase inhibitors; \\*sulfonylurea; \\*meglitinides",
+          "healthyVolunteers": false,
+          "sex": "ALL",
+          "minimumAge": "18 Years",
+          "maximumAge": "85 Years",
+          "stdAges": [
+            "ADULT",
+            "OLDER_ADULT"
+          ]
+        },
+        "desfechos_primarios": [
+          {
+            "title": "Number of Patients With Treatment Failure",
+            "description": "Treatment failure is defined as one of the following:1. HbA1c exceeding 9% at any visit after the initial 3 months of treatment (i.e., earliest at Month 6), on the maximally tolerated dose of antidiabetic agents. 2. HbA1c exceeding 7% at 2 consecutive visits 3 months apart, after the initial 6 months of treatment (i.e., earliest at Month 9), on the maximally tolerated dose of antidiabetic agents.",
+            "populationDescription": "ITT Efficacy Population: Enrolled patients with a baseline and at least one post-baseline measurement of HbA1c in Study Period II (including only Study Period II); patients analyzed according to treatment as randomized.",
+            "timeFrame": "Baseline to end of Period II (up to 4.5 years)",
+            "unitOfMeasure": "number of patients",
+            "paramType": "NUMBER",
+            "groups": [
+              {
+                "id": "OG000",
+                "title": "Exen + Met",
+                "description": "Exenatide 10 mcg twice daily subcutaneously injected (5 mcg exenatide per dose for first 4 weeks followed by 10 mcg exenatide per dose for the remainder of period II) and daily oral Metformin"
+              },
+              {
+                "id": "OG001",
+                "title": "Glim + Met",
+                "description": "Glimepiride one 1 mg tablet daily with subsequent titration every 4 weeks to maximally-tolerated dose for the remainder of Period II and daily oral Metformin"
+              }
+            ],
+            "denoms": [
+              {
+                "units": "Participants",
+                "counts": [
+                  {
+                    "groupId": "OG000",
+                    "value": "490"
+                  },
+                  {
+                    "groupId": "OG001",
+                    "value": "487"
+                  }
+                ]
+              }
+            ],
+            "classes": [
+              {
+                "title": "Number of patients with treatment failure",
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "203"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "262"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "Number of patients censored",
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "287"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "225"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "analyses": [
+              {
+                "groupIds": [
+                  "OG000",
+                  "OG001"
+                ],
+                "groupDescription": "The null hypothesis (H0) and alternative hypothesis (H1) for the primary analysis (i.e., non-inferiority) are:H0: hazards of treatment for Exenatide/hazards of treatment for Glimepiride \\>=1.25.H1: hazards of treatment for Exenatide/hazards of treatment for Glimepiride \\< 1.25. With 527 patients in each arm, the study would have approximately 90% power to conclude non-inferiority of Exenatide to Glimepiride.",
+                "testedNonInferiority": true,
+                "nonInferiorityType": "NON_INFERIORITY_OR_EQUIVALENCE",
+                "nonInferiorityComment": "Non inferiority test was based on the upper 1-sided 97.5% CI for the hazard ratio of Exenatide/Glimepiride;the upper bound was compared to 1.25: if \\<1.25, the hypothesis that the risk of treatment failure with Exenatide is more than 1.25 times greater than the risk with Glimepiride is rejected.Superiority test was based on the 2-sided 95% CI for the hazard ratio. If CI excludes 1, the hypothesis that the risk of treatment failure with Exenatide is equal to that with Glimepiride is rejected.",
+                "pValue": "0.0020",
+                "statisticalMethod": "Regression, Cox",
+                "statisticalComment": "Time to treatment failure was modeled using Cox regression with treatment and baseline HbA1c as predictive terms.",
+                "paramType": "Hazard Ratio",
+                "paramValue": "0.748",
+                "ciPctValue": "95",
+                "ciNumSides": "TWO_SIDED",
+                "ciLowerLimit": "0.623",
+                "ciUpperLimit": "0.899"
+              }
+            ]
+          },
+          {
+            "title": "Time to Treatment Failure",
+            "description": "Treatment failure is defined as one of the following:1. HbA1c exceeding 9% at any visit after the initial 3 months of treatment (i.e., earliest at Month 6), on the maximally tolerated dose of antidiabetic agents. 2. HbA1c exceeding 7% at 2 consecutive visits 3 months apart, after the initial 6 months of treatment (i.e., earliest at Month 9), on the maximally tolerated dose of antidiabetic agents.",
+            "populationDescription": "ITT Efficacy Population.",
+            "timeFrame": "Baseline to end of Period II (up to 4.5 years)",
+            "unitOfMeasure": "week",
+            "paramType": "MEDIAN",
+            "dispersionType": "95% Confidence Interval",
+            "groups": [
+              {
+                "id": "OG000",
+                "title": "Exen + Met",
+                "description": "Exenatide 10 mcg twice daily subcutaneously injected (5 mcg exenatide per dose for first 4 weeks followed by 10 mcg exenatide per dose for the remainder of period II) and daily oral Metformin"
+              },
+              {
+                "id": "OG001",
+                "title": "Glim + Met",
+                "description": "Glimepiride one 1 mg tablet daily with subsequent titration every 4 weeks to maximally-tolerated dose for the remainder of Period II and daily oral Metformin"
+              }
+            ],
+            "denoms": [
+              {
+                "units": "Participants",
+                "counts": [
+                  {
+                    "groupId": "OG000",
+                    "value": "490"
+                  },
+                  {
+                    "groupId": "OG001",
+                    "value": "487"
+                  }
+                ]
+              }
+            ],
+            "classes": [
+              {
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "180.0",
+                        "lowerLimit": "140.9",
+                        "upperLimit": "NA",
+                        "comment": "Since the last observed time point, beyond which all are missing, is still within the 95% confidence interval for the median survival time, the upper bound should be no less than the last observed time point, and is unknown due to censoring."
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "142.1",
+                        "lowerLimit": "118.6",
+                        "upperLimit": "161.1"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "analyses": [
+              {
+                "groupIds": [
+                  "OG000",
+                  "OG001"
+                ],
+                "groupDescription": "Kaplan-Meier survival curves for time to treatment failure were compared between treatment groups using log rank test.",
+                "testedNonInferiority": false,
+                "nonInferiorityType": "SUPERIORITY_OR_OTHER",
+                "pValue": "0.0315",
+                "statisticalMethod": "Log Rank",
+                "ciPctValue": "99.95",
+                "ciNumSides": "TWO_SIDED"
+              }
+            ]
+          }
+        ]
+      }
     }
   ]
 }

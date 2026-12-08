@@ -5,6 +5,7 @@
       "nct": "NCT02229227",
       "titulo": "Safety and Efficacy of Albiglutide + Insulin Glargine Versus Insulin Lispro + Insulin Glargine Subjects With Type 2 Diabetes Mellitus",
       "atualizado_em": "2020-11-27",
+      "nivel_evidencia": "humanos",
       "linhas": [
         "Condições registradas: Diabetes Mellitus, Type 2",
         "Participantes inscritos: 814. Sexo: ALL; idade mínima: 18 Years; idade máxima: não informada.",
@@ -15,12 +16,145 @@
         "Grupo Insulin Lispro + Insulin Glargine: During standardization period, participants transitioned from basal bolus regimen received during screening period to insulin glargine plus insulin lispro. Eligible participants continued with the same doses as at the end of the standardization period and doses were adjusted according to protocol-defined insulin titration algorithms. Participants received Insulin Glargine along with Insulin Lispro during the treatment period.",
         "Desfecho primário: Change From Baseline in Glycosylated Hemoglobin (HbA1c) at Week 26; período: Baseline (Day -1) and Week 26; medida: LEAST_SQUARES_MEAN; unidade: Percentage of glycosylated hemoglobin. Albiglutide + Insulin Glargine: -1.04; Insulin Lispro + Insulin Glargine: -1.10",
         "Denominadores registrados (grupo, Participants): Albiglutide + Insulin Glargine: 345; Insulin Lispro + Insulin Glargine: 350"
-      ]
+      ],
+      "preservado": false,
+      "consultado_em_registro": "2026-12-03T17:21:39.382288+00:00",
+      "contexto_original": {
+        "fonte": "https://clinicaltrials.gov/study/NCT02229227",
+        "condicoes": [
+          "Diabetes Mellitus, Type 2"
+        ],
+        "intervencoes": [
+          {
+            "type": "DRUG",
+            "name": "Albiglutide",
+            "description": "Albiglutide is intended for self-administration as a SC injection. It is provided as a fixed dose of 30 mg of albiglutide or 50 mg of albiglutide in a 0.5 mL injection volume, fully disposable pen injector",
+            "armGroupLabels": [
+              "Albiglutide + Insulin Glargine Arm"
+            ]
+          },
+          {
+            "type": "DRUG",
+            "name": "Insulin Glargine and Insulin Lispro",
+            "description": "Insulin glargine and insulin lispro will be provided as injection pens for SC injection",
+            "armGroupLabels": [
+              "Insulin Glargine + Insulin Lispro Arm"
+            ]
+          }
+        ],
+        "desenho": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE3"
+          ],
+          "designInfo": {
+            "allocation": "RANDOMIZED",
+            "interventionModel": "PARALLEL",
+            "primaryPurpose": "TREATMENT",
+            "maskingInfo": {
+              "masking": "NONE"
+            }
+          },
+          "enrollmentInfo": {
+            "count": 814,
+            "type": "ACTUAL"
+          }
+        },
+        "elegibilidade": {
+          "eligibilityCriteria": "Inclusion Criteria:\n\n* Male or female, 18 years of age or older (inclusive at the time of Screening) with T2DM\n* HbA1c \\>= 7.0% and \\<= 9.0% at Screening.\n* Currently treated with a basal-bolus insulin regimen (with or without metformin) for at least 3 months before Screening. The subject must be taking the following:\n* Basal insulin (1 or 2 daily injections of neutral protamine Hagedorn insulin, insulin glargine, insulin detemir, or insulin degludec) AND\n* Bolus insulin (at least 2 injections of regular insulin, insulin glulisine, insulin aspart, or insulin lispro) with a total daily dose of bolus insulin \\<= 70 units\n* In addition, the total daily dose of insulin must be \\<= 140 units\n* If taking metformin, a stable dose for at least 8 weeks before Screening Note: Subject should not have received any other antidiabetic medication within 30 days before screening (e.g., glucagon-like peptide-1 receptor (GLP-1R) agonist, dipeptidyl peptidase-IV inhibitor, SU, or thiazolidinedione). Subjects receiving commercially available premixed basal and prandial insulin are not eligible for this study.\n* Fasting C-peptide \\>= 0.8 nanogram (ng) per milliliter (mL) \\[\\>= 0.26 nanomoles per litre (nmol/L)\\]\n* Body mass index \\<= 40 kilogram per square meter( kg/m\\^2)\n* Thyroid-stimulating hormone (TSH) level is normal or clinically euthyroid as demonstrated by further thyroid tests (e.g., free T4)\n* Female subjects of childbearing potential (i.e., not surgically sterile and/or not postmenopausal) must be practicing adequate contraception (as defined in the protocol) for the duration of participation in the study including the 4-week post treatment Follow-up Period..\n* Willing and able to comply with all study procedures including performance of frequent self-monitored blood glucose (SMBG) profiles according to the protocol\n* Able and willing to provide written informed consent\n\nExclusion Criteria:\n\n* Type 1 diabetes mellitus\n* History of cancer that has not been in full remission for at least 3 years before Screening. (A history of squamous cell or basal cell carcinoma of the skin or treated cervical intra-epithelial neoplasia I or II is allowed)\n* Personal or family history of medullary thyroid carcinoma or multiple endocrine neoplasia type 2\n* Current symptomatic biliary disease or history of acute or chronic pancreatitis\n* Severe gastroparesis, i.e., requiring regular therapy within 6 months before Screening\n* History of significant GI surgery that in the opinion of the investigator is likely to significantly affect upper GI or pancreatic function \\[e.g., gastric bypass and banding, antrectomy, Roux-en-Y bypass, gastric vagotomy, small bowel resection, or surgeries thought to significantly affect upper GI function\\]\n* History of severe hypoglycemia unawareness\n* Diabetic complications (e.g., active proliferative retinopathy or severe diabetic neuropathy) or any other clinically significant abnormality (including a psychiatric disorder) that, in the opinion of the investigator, may pose additional risk in administering the investigational product\n* Clinically significant CV and/or cerebrovascular disease within 3 months before Screening including, but not limited to, the following:\n* Stroke or transient ischemic attack\n* Acute coronary syndrome (myocardial infarction \\[MI\\] or unstable angina not responsive to nitroglycerin)\n* Cardiac surgery or percutaneous coronary procedure\n* Current or history of heart failure (New York Heart Association class III or IV)\n* Alanine aminotransferase (ALT) \\>2.5 × upper limit of normal (ULN) or bilirubin \\>1.5 × ULN (isolated bilirubin \\>1.5 × ULN is acceptable if bilirubin is fractionated and direct bilirubin \\<35%)\n* Unstable liver disease (as defined by the presence of ascites, encephalopathy, coagulopathy, hypoalbuminemia, esophageal or gastric varices, or persistent jaundice), cirrhosis, known biliary abnormalities (with the exception of Gilbert's syndrome or asymptomatic gallstones). (Chronic stable hepatitis B and C are acceptable if subject otherwise meets entry criteria and is not on active antiviral treatment \\[e.g., presence of hepatitis B surface antigen or positive hepatitis C test result within 3 months of Screening\\])\n* Hemoglobin \\<11 gram (g) per (dL) \\[\\<110 g/L\\] for male subjects and \\<10 g/dL (\\<100 g/L) for female subjects at Screening\n* Estimated glomerular filtration rate (eGFR) \\<= 30 millilitre per minute per 1.73 square meters (mL/min/1.73 m\\^2) (calculated using the Modification of Diet in Renal Disease \\[MDRD\\] formula) at Screening Note: As the use of metformin in subjects with varying degrees of renal function may differ from country to country, use of metformin should be in accordance with the metformin product label within the participating country.\n* Fasting triglyceride level \\>750 mg/dL at Screening\n* Hemoglobinopathy that may affect proper interpretation of HbA1c\n* Known allergy to albiglutide or any product components (including yeast and human albumin), any other GLP-1 analogue, insulin, or other study medication's excipients OR other contraindications (per the prescribing information) for the use of potential study medications (e.g., insulin glargine, insulin lispro)\n* Use of oral or systemically injected glucocorticoids within the 3 months before randomization or high likelihood of a requirement for prolonged treatment (\\>1 week) in the 6 months following randomization. However, short courses of oral steroids (single dose or multiple doses for up to 7 days) may be permitted provided these cases are discussed with the medical monitor. Inhaled, intra-articular, epidural, and topical corticosteroids are allowed\n* Female subject is pregnant (confirmed by laboratory testing) or lactating\n* Receipt of any investigational drug within the 30 days or 5 half-lives, whichever is longer, before Screening, a history of receipt of an investigational antidiabetic drug within the 3 months before randomization, or receipt of albiglutide in previous studies",
+          "healthyVolunteers": false,
+          "sex": "ALL",
+          "minimumAge": "18 Years",
+          "stdAges": [
+            "ADULT",
+            "OLDER_ADULT"
+          ]
+        },
+        "desfechos_primarios": [
+          {
+            "title": "Change From Baseline in Glycosylated Hemoglobin (HbA1c) at Week 26",
+            "description": "HbA1c is glycosylated hemoglobin. It was measured at Baseline and at Week 26. The analysis was conducted using mixed-effect model with repeated measures (MMRM). The model included HbA1c change from Baseline as the dependent variable; treatment, region, age category, current metformin use, visit week, treatment-by-week interaction, and Baseline HbA1c-by-week interaction as fixed effects; Baseline HbA1c as a continuous covariate; and participant as a random effect. The Baseline value was the last available non-missing value prior to the first dose of the randomized treatment, thus Baseline was Day -1. Change from Baseline is defined as the post-Baseline value minus the Baseline value.",
+            "populationDescription": "FA Population. Only those participants available at the specified time points were analyzed.",
+            "timeFrame": "Baseline (Day -1) and Week 26",
+            "unitOfMeasure": "Percentage of glycosylated hemoglobin",
+            "paramType": "LEAST_SQUARES_MEAN",
+            "dispersionType": "Standard Error",
+            "groups": [
+              {
+                "id": "OG000",
+                "title": "Albiglutide + Insulin Glargine",
+                "description": "During standardization period, participants transitioned from basal bolus regimen received during screening period to insulin glargine plus insulin lispro. Eligible participants received Albiglutide 30 mg weekly SC injection during the treatment period and insulin lispro dose was down-titrated to half that used in the standardization period. At Week 4, Albiglutide was up-titrated to 50 mg weekly SC injection and insulin lispro was stopped for the remainder of the treatment period."
+              },
+              {
+                "id": "OG001",
+                "title": "Insulin Lispro + Insulin Glargine",
+                "description": "During standardization period, participants transitioned from basal bolus regimen received during screening period to insulin glargine plus insulin lispro. Eligible participants continued with the same doses as at the end of the standardization period and doses were adjusted according to protocol-defined insulin titration algorithms. Participants received Insulin Glargine along with Insulin Lispro during the treatment period."
+              }
+            ],
+            "denoms": [
+              {
+                "units": "Participants",
+                "counts": [
+                  {
+                    "groupId": "OG000",
+                    "value": "345"
+                  },
+                  {
+                    "groupId": "OG001",
+                    "value": "350"
+                  }
+                ]
+              }
+            ],
+            "classes": [
+              {
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "-1.04",
+                        "spread": "0.041"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "-1.10",
+                        "spread": "0.040"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "analyses": [
+              {
+                "groupIds": [
+                  "OG000",
+                  "OG001"
+                ],
+                "nonInferiorityType": "NON_INFERIORITY",
+                "nonInferiorityComment": "If the upper bound of the confidence interval is less than or equal to 0.3%, non-inferiority will be concluded.",
+                "pValue": "<0.0001",
+                "pValueComment": "Non-inferiority p-value. P-value from testing the null hypothesis that the difference in change from baseline least squares means (albiglutide-insulin lispro) is greater than 0.30% based on one-sided t-test with 0.025 level of significance.",
+                "statisticalMethod": "t-test, 2 sided",
+                "paramType": "Mean Difference (Net)",
+                "paramValue": "0.06",
+                "ciPctValue": "95",
+                "ciNumSides": "TWO_SIDED",
+                "ciLowerLimit": "-0.05",
+                "ciUpperLimit": "0.17",
+                "estimateComment": "Least Square mean of albiglutide + insulin glargine from insulin lispro + insulin glargine has been presented."
+              }
+            ]
+          }
+        ]
+      }
     },
     {
       "nct": "NCT01777282",
       "titulo": "A Study to Determine the Long Term Safety and Efficacy of Albiglutide in Combination With Oral Monotherapy Antihyperglycemic Medications in Japanese Patients With Type 2 Diabetes Mellitus",
       "atualizado_em": "2017-05-03",
+      "nivel_evidencia": "humanos",
       "linhas": [
         "Condições registradas: Diabetes Mellitus",
         "Participantes inscritos: 374. Sexo: ALL; idade mínima: 20 Years; idade máxima: não informada.",
@@ -45,7 +179,313 @@
         "Grupo Albiglutide Plus (+) Background OAD (α-Glucosidase Inhibitor): Participants received current regimen of 30 mg albiglutide + α-glucosidase inhibitor as a subcutaneous injection weekly (with titration to 50 mg at Week 4 or later based on specific guidelines on glycemic control) through Week 52.",
         "Desfecho primário: Number of Participants With Any Hypoglycemic Event; período: From Baseline through Week 52; medida: NUMBER; unidade: Participants. Albiglutide Plus (+) Background OAD (Sulfonylurea): 17; Albiglutide Plus (+) Background OAD (Biguanide): 1; Albiglutide Plus (+) Background OAD (Glinide): 4; Albiglutide Plus (+) Background OAD (Thiazolidinedione): 2; Albiglutide Plus (+) Background OAD (α-Glucosidase Inhibitor): 0",
         "Denominadores registrados (grupo, Participants): Albiglutide Plus (+) Background OAD (Sulfonylurea): 120; Albiglutide Plus (+) Background OAD (Biguanide): 67; Albiglutide Plus (+) Background OAD (Glinide): 65; Albiglutide Plus (+) Background OAD (Thiazolidinedione): 61; Albiglutide Plus (+) Background OAD (α-Glucosidase Inhibitor): 61"
-      ]
+      ],
+      "preservado": false,
+      "consultado_em_registro": "2026-12-03T17:21:39.382288+00:00",
+      "contexto_original": {
+        "fonte": "https://clinicaltrials.gov/study/NCT01777282",
+        "condicoes": [
+          "Diabetes Mellitus"
+        ],
+        "intervencoes": [
+          {
+            "type": "DRUG",
+            "name": "Albiglutide",
+            "description": "Albiglutide is a fixed-dose, fully disposable pen injector system for delivery of albiglutide from a prefilled dual chamber glass cartridge that is an integral part of the pen. It is intended for single use by the subject. It is designed for manual reconstitution of the dose, priming, and insertion of the pen needle, and manual injection by the subject. The subject will inject albiglutide 30 mg weekly for 52 weeks (with optional uptitration to 50 mg weekly) subcutaneously into the abdomen, alternating between left and right sides. The pen is designed to work with standard pen needles.",
+            "armGroupLabels": [
+              "Albiglutide + Alpha-glucosidase inhibitor",
+              "Albiglutide + Biguanide",
+              "Albiglutide + Glinide",
+              "Albiglutide + Sulfonylurea",
+              "Albiglutide + Thiazolidinedione"
+            ]
+          },
+          {
+            "type": "DRUG",
+            "name": "Sulfonylurea",
+            "description": "Single oral antidiabetic drug as a background therapy, to be continued as previously prescribed.",
+            "armGroupLabels": [
+              "Albiglutide + Sulfonylurea"
+            ]
+          },
+          {
+            "type": "DRUG",
+            "name": "Biguanide",
+            "description": "Single oral antidiabetic drug as a background therapy, to be continued as previously prescribed.",
+            "armGroupLabels": [
+              "Albiglutide + Biguanide"
+            ]
+          },
+          {
+            "type": "DRUG",
+            "name": "Glinide",
+            "description": "Single oral antidiabetic drug as a background therapy, to be continued as previously prescribed.",
+            "armGroupLabels": [
+              "Albiglutide + Glinide"
+            ]
+          },
+          {
+            "type": "DRUG",
+            "name": "Thiazolidinedione",
+            "description": "Single oral antidiabetic drug as a background therapy, to be continued as previously prescribed.",
+            "armGroupLabels": [
+              "Albiglutide + Thiazolidinedione"
+            ]
+          },
+          {
+            "type": "DRUG",
+            "name": "Alpha-glucosidase inhibitor",
+            "description": "Single oral antidiabetic drug as a background therapy, to be continued as previously prescribed.",
+            "armGroupLabels": [
+              "Albiglutide + Alpha-glucosidase inhibitor"
+            ]
+          }
+        ],
+        "desenho": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE3"
+          ],
+          "designInfo": {
+            "allocation": "RANDOMIZED",
+            "interventionModel": "PARALLEL",
+            "primaryPurpose": "TREATMENT",
+            "maskingInfo": {
+              "masking": "NONE"
+            }
+          },
+          "enrollmentInfo": {
+            "count": 374,
+            "type": "ACTUAL"
+          }
+        },
+        "elegibilidade": {
+          "eligibilityCriteria": "Inclusion Criteria:\n\n* Subjects with diagnosis of Type 2 Diabetes Mellitus, who are experiencing inadequate glycemic control and receiving treatment with a stable dose of a single oral antidiabetic medication\n* Body mass index (BMI) 17 to 40 kg/ m2 inclusive\n* Subjects with an HbA1c between 7.0% and 10.0% at Screening\n* Creatinine clearance \\>30 mL/min (calculated using the Cockcroft-Gault formula)\n\nExclusion Criteria:\n\n* History of type 1 diabetes mellitus\n* Female subject is pregnant, lactating, or \\<6 weeks postpartum\n* Clinically significant cardiovascular and/or cerebrovascular disease\n* Current ongoing symptomatic biliary disease, clinical signs or symptoms of pancreatitis, or a history of chronic or acute pancreatitis, as determined by the investigator\n* Serum amylase \\>=3 ×ULN and/or serum lipase \\>=2 × ULN and/or subject is experiencing any symptoms possibly related to pancreatitis\n* Prior use of a GLP-1R agonist or DPP-IV inhibitor within 6 months before Screening",
+          "healthyVolunteers": false,
+          "sex": "ALL",
+          "minimumAge": "20 Years",
+          "stdAges": [
+            "ADULT",
+            "OLDER_ADULT"
+          ]
+        },
+        "desfechos_primarios": [
+          {
+            "title": "Number of Participants With Any Adverse Event (AE) or Any Serious Adverse Event (SAE)",
+            "description": "An AE is defined as any untoward medical occurrence in a clinical investigation participant, temporally associated with the use of a medicinal product, whether or not considered related to the medicinal product. An AE can therefore be any unfavorable and unintended sign (including an abnormal laboratory finding), symptom, or disease (new or exacerbated) temporally associated with the use of a medicinal product. An SAE is defined as any untoward medical occurrence that, at any dose, results in death, is life threatening, requires hospitalization or prolongation of existing hospitalization, results in disability/incapacity, is a congenital anomaly/birth defect, may jeopardize the participant or may require medical or surgical intervention to prevent one of the other outcomes listed in this definition, or is an event of possible drug-induced liver injury. Refer to the general AE/SAE module for a list of non-serious AEs and SAEs. Non-serious hypoglycemia events are not included.",
+            "populationDescription": "Safety Population: all participants who received at least 1 dose of study treatment.",
+            "timeFrame": "From Baseline through Week 52",
+            "unitOfMeasure": "Participants",
+            "paramType": "NUMBER",
+            "groups": [
+              {
+                "id": "OG000",
+                "title": "Albiglutide Plus (+) Background OAD (Sulfonylurea)",
+                "description": "Participants received current regimen of 30 milligrams (mg) albiglutide + sulfonylurea (with titration to 50 mg at Week 4 or later based on specific guidelines on glycemic control) through Week 52."
+              },
+              {
+                "id": "OG001",
+                "title": "Albiglutide Plus (+) Background OAD (Biguanide)",
+                "description": "Participants received current regimen of 30 mg albiglutide + biguanide (with titration to 50 mg at Week 4 or later based on specific guidelines on glycemic control) through Week 52."
+              },
+              {
+                "id": "OG002",
+                "title": "Albiglutide Plus (+) Background OAD (Glinide)",
+                "description": "Participants received current regimen of 30 mg albiglutide + glinide as a subcutaneous injection weekly (with titration to 50 mg at Week 4 or later based on specific guidelines on glycemic control) through Week 52."
+              },
+              {
+                "id": "OG003",
+                "title": "Albiglutide Plus (+) Background OAD (Thiazolidinedione)",
+                "description": "Participants received current regimen of 30 mg albiglutide + thiazolidinedione as a subcutaneous injection weekly (with titration to 50 mg at Week 4 or later based on specific guidelines on glycemic control) through Week 52."
+              },
+              {
+                "id": "OG004",
+                "title": "Albiglutide Plus (+) Background OAD (α-Glucosidase Inhibitor)",
+                "description": "Participants received current regimen of 30 mg albiglutide + α-glucosidase inhibitor as a subcutaneous injection weekly (with titration to 50 mg at Week 4 or later based on specific guidelines on glycemic control) through Week 52."
+              }
+            ],
+            "denoms": [
+              {
+                "units": "Participants",
+                "counts": [
+                  {
+                    "groupId": "OG000",
+                    "value": "120"
+                  },
+                  {
+                    "groupId": "OG001",
+                    "value": "67"
+                  },
+                  {
+                    "groupId": "OG002",
+                    "value": "65"
+                  },
+                  {
+                    "groupId": "OG003",
+                    "value": "61"
+                  },
+                  {
+                    "groupId": "OG004",
+                    "value": "61"
+                  }
+                ]
+              }
+            ],
+            "classes": [
+              {
+                "title": "Any AE",
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "97"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "47"
+                      },
+                      {
+                        "groupId": "OG002",
+                        "value": "58"
+                      },
+                      {
+                        "groupId": "OG003",
+                        "value": "49"
+                      },
+                      {
+                        "groupId": "OG004",
+                        "value": "43"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "Any SAE",
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "2"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "0"
+                      },
+                      {
+                        "groupId": "OG002",
+                        "value": "1"
+                      },
+                      {
+                        "groupId": "OG003",
+                        "value": "2"
+                      },
+                      {
+                        "groupId": "OG004",
+                        "value": "3"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "title": "Number of Participants With Any Hypoglycemic Event",
+            "description": "Hypoglycemia events are defined with respect to low plasma glucose level, mostly accompanied by typical symptoms and/or assistance needed from third party with glucose administration. These events were reported by the investigators upon verification of the plasma glucose levels, symptoms and assistance recorded by the participants, and/or plasma glucose values obtained from laboratory evaluations.",
+            "populationDescription": "Safety Population: all participants who received at least 1 dose of study treatment.",
+            "timeFrame": "From Baseline through Week 52",
+            "unitOfMeasure": "Participants",
+            "paramType": "NUMBER",
+            "groups": [
+              {
+                "id": "OG000",
+                "title": "Albiglutide Plus (+) Background OAD (Sulfonylurea)",
+                "description": "Participants received current regimen of 30 milligrams (mg) albiglutide + sulfonylurea (with titration to 50 mg at Week 4 or later based on specific guidelines on glycemic control) through Week 52."
+              },
+              {
+                "id": "OG001",
+                "title": "Albiglutide Plus (+) Background OAD (Biguanide)",
+                "description": "Participants received current regimen of 30 mg albiglutide + biguanide (with titration to 50 mg at Week 4 or later based on specific guidelines on glycemic control) through Week 52."
+              },
+              {
+                "id": "OG002",
+                "title": "Albiglutide Plus (+) Background OAD (Glinide)",
+                "description": "Participants received current regimen of 30 mg albiglutide + glinide as a subcutaneous injection weekly (with titration to 50 mg at Week 4 or later based on specific guidelines on glycemic control) through Week 52."
+              },
+              {
+                "id": "OG003",
+                "title": "Albiglutide Plus (+) Background OAD (Thiazolidinedione)",
+                "description": "Participants received current regimen of 30 mg albiglutide + thiazolidinedione as a subcutaneous injection weekly (with titration to 50 mg at Week 4 or later based on specific guidelines on glycemic control) through Week 52."
+              },
+              {
+                "id": "OG004",
+                "title": "Albiglutide Plus (+) Background OAD (α-Glucosidase Inhibitor)",
+                "description": "Participants received current regimen of 30 mg albiglutide + α-glucosidase inhibitor as a subcutaneous injection weekly (with titration to 50 mg at Week 4 or later based on specific guidelines on glycemic control) through Week 52."
+              }
+            ],
+            "denoms": [
+              {
+                "units": "Participants",
+                "counts": [
+                  {
+                    "groupId": "OG000",
+                    "value": "120"
+                  },
+                  {
+                    "groupId": "OG001",
+                    "value": "67"
+                  },
+                  {
+                    "groupId": "OG002",
+                    "value": "65"
+                  },
+                  {
+                    "groupId": "OG003",
+                    "value": "61"
+                  },
+                  {
+                    "groupId": "OG004",
+                    "value": "61"
+                  }
+                ]
+              }
+            ],
+            "classes": [
+              {
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "17"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "1"
+                      },
+                      {
+                        "groupId": "OG002",
+                        "value": "4"
+                      },
+                      {
+                        "groupId": "OG003",
+                        "value": "2"
+                      },
+                      {
+                        "groupId": "OG004",
+                        "value": "0"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
     }
   ]
 }

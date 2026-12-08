@@ -5,6 +5,7 @@
       "nct": "NCT05030129",
       "titulo": "ERG/5-HTP in Fragile X Syndrome (FXS)",
       "atualizado_em": "2024-09-19",
+      "nivel_evidencia": "humanos",
       "linhas": [
         "Condições registradas: Fragile X Syndrome",
         "Participantes inscritos: 15. Sexo: MALE; idade mínima: 18 Years; idade máxima: 45 Years.",
@@ -28,7 +29,304 @@
         "Denominadores registrados (Mild, Participants): Ergoloid Mesylates (EM): 15; Ergoloid Mesylates (EM) and 5-hydroxytryptophan (5-HTP): 15; 5-hydroxytryptophan (5-HTP): 15; Placebo: 15",
         "Denominadores registrados (Moderate, Participants): Ergoloid Mesylates (EM): 15; Ergoloid Mesylates (EM) and 5-hydroxytryptophan (5-HTP): 15; 5-hydroxytryptophan (5-HTP): 15; Placebo: 15",
         "Denominadores registrados (Severe, Participants): Ergoloid Mesylates (EM): 15; Ergoloid Mesylates (EM) and 5-hydroxytryptophan (5-HTP): 15; 5-hydroxytryptophan (5-HTP): 15; Placebo: 15"
-      ]
+      ],
+      "preservado": false,
+      "consultado_em_registro": "2026-12-03T20:10:57.416032+00:00",
+      "contexto_original": {
+        "fonte": "https://clinicaltrials.gov/study/NCT05030129",
+        "condicoes": [
+          "Fragile X Syndrome"
+        ],
+        "intervencoes": [
+          {
+            "type": "DRUG",
+            "name": "5-Hydroxytryptophan",
+            "description": "5-HTP will be over-encapsulated in identical size 00 capsules. During the 5-HTP Treatment Period (Period 3) and 5-HTP/EM Treatment Period (Period 2), subjects will take 1 capsule of 5-HTP 3 times per day.",
+            "armGroupLabels": [
+              "5-hydroxytryptophan (5-HTP)",
+              "Ergoloid mesylates (EM) and 5-hydroxytryptophan (5-HTP)"
+            ],
+            "otherNames": [
+              "5-HTP, Basic Vitamins"
+            ]
+          },
+          {
+            "type": "DRUG",
+            "name": "Ergoloid Mesylates",
+            "description": "Ergoloid mesylates 1 mg will be mixed with methyl cellulose and placed in a size 00 capsule. During the EM Treatment Period (Period 1) and 5-HTP/EM Treatment Period (Period 2), subjects will take 1 capsule of EM 3 times per day.",
+            "armGroupLabels": [
+              "Ergoloid mesylates (EM)",
+              "Ergoloid mesylates (EM) and 5-hydroxytryptophan (5-HTP)"
+            ],
+            "otherNames": [
+              "Medisca"
+            ]
+          },
+          {
+            "type": "DRUG",
+            "name": "Matching placebo for Ergoloid mesylates",
+            "description": "Matching placebo for Ergoloid mesylates will be ascorbic acid powder in identical size 00 capsules. During the 5-HTP Treatment Period (Period 3) and Placebo Treatment Period (Period 4), subjects will take 1 capsule of matching placebo for EM 3 times per day.",
+            "armGroupLabels": [
+              "5-hydroxytryptophan (5-HTP)",
+              "Placebo"
+            ]
+          },
+          {
+            "type": "DRUG",
+            "name": "Matching placebo for 5-Hydroxytryptophan",
+            "description": "Matching placebo for 5-Hydroxytryptophan will be ascorbic acid powder in identical size 00 capsules. During the EM Treatment Period (Period 2) and Placebo Treatment Period (Period 4), subjects will take 1 capsule of matching placebo for 5-HTP 3 times per day.",
+            "armGroupLabels": [
+              "Ergoloid mesylates (EM)",
+              "Placebo"
+            ]
+          }
+        ],
+        "desenho": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE2"
+          ],
+          "designInfo": {
+            "allocation": "RANDOMIZED",
+            "interventionModel": "SEQUENTIAL",
+            "interventionModelDescription": "This study will use a single-blind, 4-period sequential design. Fifteen participants with Fragile X Syndrome ages 18-45 years will enter a Screening period of up to 28 days followed by four 4 week single-blind treatment periods (summarized below).\n\n* Period 1: Ergoloid mesylates 1 mg and matching placebo for 5-Hydroxytryptophan 100 mg, taken three times per day\n* Period 2: Ergoloid mesylates 1 mg and 5-Hydroxytryptophan 100 mg, taken three times per day\n* Period 3: 5-Hydroxytryptophan 100 mg and matching placebo for Ergoloid mesylates 1mg, taken three times per day\n* Period 4: Matching placebo for Ergoloid mesylates 1mg and matching placebo for 5- Hydroxytryptophan 100mg, taken three times per day",
+            "primaryPurpose": "TREATMENT",
+            "maskingInfo": {
+              "masking": "DOUBLE",
+              "maskingDescription": "This is a single-blind study, meaning the participant and his family/caregivers will not know what drug or combination the participant is receiving during each time period. The investigator and study coordinator will know what drug the participant is taking. The remainder of the study team performing assessments such as the Vineland, eye tracking, ERP, Toolbox, and the KiTAP will not know the type of treatment the patient is on when testing is done.",
+              "whoMasked": [
+                "PARTICIPANT",
+                "OUTCOMES_ASSESSOR"
+              ]
+            }
+          },
+          "enrollmentInfo": {
+            "count": 15,
+            "type": "ACTUAL"
+          }
+        },
+        "elegibilidade": {
+          "eligibilityCriteria": "Inclusion Criteria:\n\n1. Male aged 18 to 45 years, inclusive.\n2. Participant has Fragile X Syndrome with a molecular genetic confirmation of the full Fragile X Mental Retardation (FMR1) mutation (≥200 CGG repeats).\n3. Current treatment with no more than 3 prescribed psychotropic medications. Anti-epileptic medications are permitted and are not counted as psychotropic medications if they are used for treatment of seizures. Anti-epileptics for other indications, such as the treatment of mood disorders, count towards the limit of permitted medications.\n4. Permitted concomitant psychotropic medications must be at a stable dose and dosing regimen for at least 2 weeks prior to Screening and must remain stable during the period between Screening and the commencement of study medication.\n5. Anti-epileptic medications must be at a stable dose and dosing regimen for 12 weeks prior to Screening and must remain stable during the period between Screening and the commencement of study medication.\n6. Participants with a history of seizure disorder who are currently receiving treatment with anti-epileptics must have been seizure-free for 3 months preceding screening, or must be seizure-free for 3 years if not currently receiving anti-epileptics.\n7. Behavioral and therapy treatments/interventions must be stable for 4 weeks prior to Screening and must remain stable during the period between Screening and the commencement of study medication, and throughout the study. Minor changes in hours or times of therapy that are not considered clinically significant will not be exclusionary. Changes in therapies provided through a school program, due to school vacations, are allowed.\n8. Participant must be willing to practice barrier methods of contraception while on study, if sexually active. Abstinence is also considered a reasonable form of birth control in this study population.\n9. Participant has a parent, legal authorized guardian or consistent caregiver.\n10. Participant and caregiver are able to attend the clinic regularly and reliably.\n11. Participant is able to swallow capsules.\n12. For participants who are not their own legal guardian, participant's parent/legal authorized guardian is able to understand and sign an informed consent form to participate in the study.\n13. If participant is his own legal guardian, he can understand and sign informed consent to participate in the study.\n14. If participant is not their own legal guardian, the participant provides assent for participation in the study, if the participant has the cognitive ability to provide assent.\n\nExclusion Criteria:\n\n1. History of, or current cardiovascular, renal, hepatic, respiratory, gastrointestinal, psychiatric, neurologic, cerebrovascular, or other systemic disease that would place the participant at risk or potentially interfere with the interpretation of the safety, tolerability, or efficacy of the study medication.\n\n   Common diseases such as mild hypertension, well-controlled type 2 diabetes mellitus (hemoglobin A1C \\[Hgb A1C\\] \\<6.5%), etc. are allowed per the investigator's judgment as long as they are stable and controlled by medical therapy that is constant for at least 4 weeks before randomization.\n2. Clinically significant abnormalities, in the investigator's judgment, in safety laboratory tests, vital signs, as measured during Screening.\n3. History of substance abuse within the past year, according to investigator assessment.\n4. Use of CYP3A4 inhibitors, beta-blockers, MAO inhibitors or triptans at any time during participation in the study.\n5. Significant hearing or visual impairment that may affect the participant's ability to complete the test procedures.\n6. Concurrent major psychiatric condition (e.g., Major Depressive Disorder, Schizophrenia or Bipolar Disorder) as diagnosed by the investigator. Participants with additional diagnosis of Autism Spectrum Disorder or Anxiety Disorder will be allowed as these are characteristics of FXS.\n7. Participant has active diseases that would interfere with participation, such as acquired immunodeficiency disorder, hepatitis C, hepatitis B, or tuberculosis.\n8. Participant is planning to commence psychotherapy or cognitive behavior therapy (CBT) during the period of the study or had begun psychotherapy or CBT within 4 weeks prior to Screening.\n9. Participant has participated in another clinical trial within the 30 days preceding Screening.",
+          "healthyVolunteers": false,
+          "sex": "MALE",
+          "minimumAge": "18 Years",
+          "maximumAge": "45 Years",
+          "stdAges": [
+            "ADULT"
+          ]
+        },
+        "desfechos_primarios": [
+          {
+            "title": "Safety and Tolerability - Number of Treatment-Emergent Adverse Events",
+            "description": "Adverse Events (AEs), including clinically meaningful laboratory abnormalities and significant behavioral changes will be recorded from the time of the subject's first dose of study drug to the end of the study (Week 17) or longer if needed. Adverse events will be assessed at each visit as well as during each phone call and will be tabulated for each treatment period.",
+            "populationDescription": "The Safety population will include all participants who received at least one dose of study treatment.",
+            "timeFrame": "Baseline through Week 17",
+            "unitOfMeasure": "Number of Adverse Events",
+            "paramType": "NUMBER",
+            "groups": [
+              {
+                "id": "OG000",
+                "title": "Ergoloid Mesylates (EM)",
+                "description": "During treatment period 1, subjects will receive EM 1 mg (Medisca) and matching placebo for 5-HTP 100mg (ascorbic acid powder). One of each capsule (both size 00) will be taken three times per day for four weeks."
+              },
+              {
+                "id": "OG001",
+                "title": "Ergoloid Mesylates (EM) and 5-hydroxytryptophan (5-HTP)",
+                "description": "During treatment period 2, subjects will receive EM 1 mg (Medisca) and 5-HTP 100 mg (5-HTP, Basic Vitamins). One of each capsule (both size 00) will be taken three times per day for four weeks."
+              },
+              {
+                "id": "OG002",
+                "title": "5-hydroxytryptophan (5-HTP)",
+                "description": "During treatment period 3, subjects will receive 5-HTP 100 mg (5-HTP, Basic Vitamins) and matching placebo for EM 1 mg (ascorbic acid powder). One of each capsule (both size 00) will be taken three times per day for four weeks."
+              },
+              {
+                "id": "OG003",
+                "title": "Placebo",
+                "description": "During treatment period 4, subjects will receive matching placebo for EM 1mg (ascorbic acid powder) and matching placebo for 5-Hydroxytryptophan 100mg (ascorbic acid powder). One of each capsule (both size 00) will be taken three times per day for four weeks."
+              }
+            ],
+            "denoms": [
+              {
+                "units": "Participants",
+                "counts": [
+                  {
+                    "groupId": "OG000",
+                    "value": "15"
+                  },
+                  {
+                    "groupId": "OG001",
+                    "value": "15"
+                  },
+                  {
+                    "groupId": "OG002",
+                    "value": "15"
+                  },
+                  {
+                    "groupId": "OG003",
+                    "value": "15"
+                  }
+                ]
+              }
+            ],
+            "classes": [
+              {
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "2"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "1"
+                      },
+                      {
+                        "groupId": "OG002",
+                        "value": "1"
+                      },
+                      {
+                        "groupId": "OG003",
+                        "value": "3"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "title": "Safety and Tolerability - Severity of Treatment Emergent Adverse Events",
+            "description": "Adverse Events (AEs), including clinically meaningful laboratory abnormalities and significant behavioral changes will be tabulated for each treatment period.\n\nThe Investigator is responsible for assessing the severity (intensity) of each adverse event as mild, moderate, or severe according to the following definitions:\n\nMild - An event that is easily tolerated and generally not interfering with normal daily activities. Moderate - An event that is sufficiently discomforting to interfere with normal daily activities. Severe - An event that is incapacitating with inability to work or perform normal daily activities.",
+            "populationDescription": "The Safety population will include all participants who received at least one dose of study treatment.",
+            "timeFrame": "Baseline through Week 17",
+            "unitOfMeasure": "Number of Adverse Events",
+            "paramType": "NUMBER",
+            "groups": [
+              {
+                "id": "OG000",
+                "title": "Ergoloid Mesylates (EM)",
+                "description": "During treatment period 1, subjects will receive EM 1 mg (Medisca) and matching placebo for 5-HTP 100mg (ascorbic acid powder). One of each capsule (both size 00) will be taken three times per day for four weeks."
+              },
+              {
+                "id": "OG001",
+                "title": "Ergoloid Mesylates (EM) and 5-hydroxytryptophan (5-HTP)",
+                "description": "During treatment period 2, subjects will receive EM 1 mg (Medisca) and 5-HTP 100 mg (5-HTP, Basic Vitamins). One of each capsule (both size 00) will be taken three times per day for four weeks."
+              },
+              {
+                "id": "OG002",
+                "title": "5-hydroxytryptophan (5-HTP)",
+                "description": "During treatment period 3, subjects will receive 5-HTP 100 mg (5-HTP, Basic Vitamins) and matching placebo for EM 1 mg (ascorbic acid powder). One of each capsule (both size 00) will be taken three times per day for four weeks."
+              },
+              {
+                "id": "OG003",
+                "title": "Placebo",
+                "description": "During treatment period 4, subjects will receive matching placebo for EM 1mg (ascorbic acid powder) and matching placebo for 5-Hydroxytryptophan 100mg (ascorbic acid powder). One of each capsule (both size 00) will be taken three times per day for four weeks."
+              }
+            ],
+            "denoms": [
+              {
+                "units": "Participants",
+                "counts": [
+                  {
+                    "groupId": "OG000",
+                    "value": "15"
+                  },
+                  {
+                    "groupId": "OG001",
+                    "value": "15"
+                  },
+                  {
+                    "groupId": "OG002",
+                    "value": "15"
+                  },
+                  {
+                    "groupId": "OG003",
+                    "value": "15"
+                  }
+                ]
+              }
+            ],
+            "classes": [
+              {
+                "title": "Mild",
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "2"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "1"
+                      },
+                      {
+                        "groupId": "OG002",
+                        "value": "1"
+                      },
+                      {
+                        "groupId": "OG003",
+                        "value": "2"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "Moderate",
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "0"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "0"
+                      },
+                      {
+                        "groupId": "OG002",
+                        "value": "0"
+                      },
+                      {
+                        "groupId": "OG003",
+                        "value": "1"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "Severe",
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "0"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "0"
+                      },
+                      {
+                        "groupId": "OG002",
+                        "value": "0"
+                      },
+                      {
+                        "groupId": "OG003",
+                        "value": "0"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
     }
   ]
 }

@@ -5,6 +5,7 @@
       "nct": "NCT06045221",
       "titulo": "A Study of Orforglipron (LY3502970) Compared With Semaglutide in Participants With Type 2 Diabetes Inadequately Controlled With Metformin",
       "atualizado_em": "2026-09-15",
+      "nivel_evidencia": "humanos",
       "linhas": [
         "Condições registradas: Type 2 Diabetes",
         "Participantes inscritos: 1698. Sexo: ALL; idade mínima: 18 Years; idade máxima: não informada.",
@@ -17,12 +18,192 @@
         "Grupo 14 mg Semaglutide: Participants initiated treatment with a 3 mg once-daily oral dose of semaglutide and increased the dose every 4 weeks until the targeted dose of 14 mg once-daily was reached, after which this dose was to be continued for the remainder of the 52-week treatment period.",
         "Desfecho primário: Change From Baseline in Hemoglobin A1c (HbA1c) [Non-inferiority of 36 mg Orforglipron Versus 14 mg Semaglutide and 12 mg Orforglipron Versus 7 mg Semaglutide]; período: Baseline, Week 52; medida: LEAST_SQUARES_MEAN; unidade: Percentage of HbA1c. 12 mg Orforglipron: -1.91; 36 mg Orforglipron: -2.16; 7 mg Semaglutide: -1.11; 14 mg Semaglutide: -1.45",
         "Denominadores registrados (grupo, Participants): 12 mg Orforglipron: 326; 36 mg Orforglipron: 322; 7 mg Semaglutide: 325; 14 mg Semaglutide: 351"
-      ]
+      ],
+      "preservado": false,
+      "consultado_em_registro": "2026-12-03T18:12:40.577745+00:00",
+      "contexto_original": {
+        "fonte": "https://clinicaltrials.gov/study/NCT06045221",
+        "condicoes": [
+          "Type 2 Diabetes"
+        ],
+        "intervencoes": [
+          {
+            "type": "DRUG",
+            "name": "Orforglipron",
+            "description": "Administered orally",
+            "armGroupLabels": [
+              "12 mg Orforglipron",
+              "36 mg Orforglipron"
+            ],
+            "otherNames": [
+              "LY3502970"
+            ]
+          },
+          {
+            "type": "DRUG",
+            "name": "Semaglutide",
+            "description": "Administered orally",
+            "armGroupLabels": [
+              "14 mg Semaglutide",
+              "7 mg Semaglutide"
+            ]
+          }
+        ],
+        "desenho": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE3"
+          ],
+          "designInfo": {
+            "allocation": "RANDOMIZED",
+            "interventionModel": "PARALLEL",
+            "primaryPurpose": "TREATMENT",
+            "maskingInfo": {
+              "masking": "NONE"
+            }
+          },
+          "enrollmentInfo": {
+            "count": 1698,
+            "type": "ACTUAL"
+          }
+        },
+        "elegibilidade": {
+          "eligibilityCriteria": "Inclusion Criteria:\n\n* Have Type 2 Diabetes\n* Have HbA1c ≥7.0% (53 mmol/mol) to ≤10.5% (91 mmol/mol), as determined by the central laboratory at screening.\n* Have been on stable diabetes treatment with metformin ≥1500 milligram (mg)/day during the 90 days prior to screening and maintained through randomization.\n* Are of stable body weight (±5%) for at least 90 days prior to screening and agree to not initiate an intensive diet or exercise program during the study with the intent of reducing body weight, other than the lifestyle and/or dietary measures for diabetes treatment\n\nExclusion Criteria:\n\n* Have Type 1 Diabetes\n* Are currently receiving or planning to receive treatment for diabetic retinopathy and/or macular edema, for example, laser photocoagulation or intravitreal injections of anti-vascular endothelial growth factor inhibitors.\n* Have a history of ketoacidosis or hyperosmolar state or coma within the last 6 months prior to screening, or between screening and randomization.\n* Have a New York Heart Association functional classification IV congestive heart failure.\n* Have an estimated glomerular filtration rate (eGFR) \\<45 milliliter/minute (mL/min)/1.73 square meter (m²) or lower than the country-specific threshold for discontinuing metformin therapy per local label as determined by the central laboratory at screening.\n* Have a serum calcitonin level of ≥35 nanogram/Liter (ng/L), as determined by the central laboratory at screening.\n* Have a history of an active or untreated malignancy or are in remission from a clinically significant malignancy for less than 5 years.",
+          "healthyVolunteers": false,
+          "sex": "ALL",
+          "minimumAge": "18 Years",
+          "stdAges": [
+            "ADULT",
+            "OLDER_ADULT"
+          ]
+        },
+        "desfechos_primarios": [
+          {
+            "title": "Change From Baseline in Hemoglobin A1c (HbA1c) [Non-inferiority of 36 mg Orforglipron Versus 14 mg Semaglutide and 12 mg Orforglipron Versus 7 mg Semaglutide]",
+            "description": "* HbA1c is the glycosylated fraction of hemoglobin A. It is measured to identify average plasma glucose concentration over prolonged periods of time.\n* LS mean was analysed by mixed model repeated measures (MMRM) model with Country + Baseline\\*Time\\*Treatment + Strata\\*Time\\*Treatment as variables. Strata is defined by joint levels of HbA1c level (\\<=8.0%, \\>8.0%).",
+            "populationDescription": "All randomised participants who had evaluable data for this outcome. Data points obtained during the treatment period, defined as at or after baseline and up to the earliest date of discontinuation of study drug or initiation of additional antihyperglycemic medications (\\>14 days of use).",
+            "timeFrame": "Baseline, Week 52",
+            "unitOfMeasure": "Percentage of HbA1c",
+            "paramType": "LEAST_SQUARES_MEAN",
+            "dispersionType": "Standard Error",
+            "groups": [
+              {
+                "id": "OG000",
+                "title": "12 mg Orforglipron",
+                "description": "Participants initiated treatment with a 1 mg once-daily oral dose of orforglipron and increased the dose every 4 weeks until the targeted dose of 12 mg once-daily was reached, after which this dose was to be continued for the remainder of the 52-week treatment period."
+              },
+              {
+                "id": "OG001",
+                "title": "36 mg Orforglipron",
+                "description": "Participants initiated treatment with a 1 mg once-daily oral dose of orforglipron and increased the dose every 4 weeks until the targeted dose of 36 mg once-daily was reached, after which this dose was to be continued for the remainder of the 52-week treatment period."
+              },
+              {
+                "id": "OG002",
+                "title": "7 mg Semaglutide",
+                "description": "Participants initiated treatment with a 3 mg once-daily oral dose of semaglutide and increased the dose every 4 weeks until the targeted dose of 7 mg once-daily was reached, after which this dose was to be continued for the remainder of the 52-week treatment period."
+              },
+              {
+                "id": "OG003",
+                "title": "14 mg Semaglutide",
+                "description": "Participants initiated treatment with a 3 mg once-daily oral dose of semaglutide and increased the dose every 4 weeks until the targeted dose of 14 mg once-daily was reached, after which this dose was to be continued for the remainder of the 52-week treatment period."
+              }
+            ],
+            "denoms": [
+              {
+                "units": "Participants",
+                "counts": [
+                  {
+                    "groupId": "OG000",
+                    "value": "326"
+                  },
+                  {
+                    "groupId": "OG001",
+                    "value": "322"
+                  },
+                  {
+                    "groupId": "OG002",
+                    "value": "325"
+                  },
+                  {
+                    "groupId": "OG003",
+                    "value": "351"
+                  }
+                ]
+              }
+            ],
+            "classes": [
+              {
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "-1.91",
+                        "spread": "0.058"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "-2.16",
+                        "spread": "0.051"
+                      },
+                      {
+                        "groupId": "OG002",
+                        "value": "-1.11",
+                        "spread": "0.063"
+                      },
+                      {
+                        "groupId": "OG003",
+                        "value": "-1.45",
+                        "spread": "0.061"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "analyses": [
+              {
+                "groupIds": [
+                  "OG001",
+                  "OG003"
+                ],
+                "nonInferiorityType": "NON_INFERIORITY",
+                "nonInferiorityComment": "Non-inferiority margin of 0.3%.",
+                "pValue": "<.001",
+                "statisticalMethod": "Mixed Models Analysis",
+                "paramType": "Least Squares Mean difference",
+                "paramValue": "-0.71",
+                "ciPctValue": "95",
+                "ciNumSides": "TWO_SIDED",
+                "ciLowerLimit": "-0.86",
+                "ciUpperLimit": "-0.55"
+              },
+              {
+                "groupIds": [
+                  "OG000",
+                  "OG002"
+                ],
+                "nonInferiorityType": "NON_INFERIORITY",
+                "nonInferiorityComment": "Non-inferiority margin of 0.3%",
+                "pValue": "<.001",
+                "statisticalMethod": "Mixed Models Analysis",
+                "paramType": "Least Squares Mean difference",
+                "paramValue": "-0.79",
+                "ciPctValue": "95",
+                "ciNumSides": "TWO_SIDED",
+                "ciLowerLimit": "-0.96",
+                "ciUpperLimit": "-0.62"
+              }
+            ]
+          }
+        ]
+      }
     },
     {
       "nct": "NCT05872620",
       "titulo": "A Study of Orforglipron in Adult Participants With Obesity or Overweight and Type 2 Diabetes",
       "atualizado_em": "2026-09-04",
+      "nivel_evidencia": "humanos",
       "linhas": [
         "Condições registradas: Obesity; Overweight; Type 2 Diabetes",
         "Participantes inscritos: 1613. Sexo: ALL; idade mínima: 18 Years; idade máxima: não informada.",
@@ -35,12 +216,211 @@
         "Grupo 36 mg Orforglipron QD: Participants received oral orforglipron capsule once daily. Treatment was initiated at 1 mg once daily, with dose escalation every 4 weeks to a target dose of 36 mg, which was maintained through Week 72, unless dose modification was required.",
         "Desfecho primário: Percent Change From Baseline in Body Weight; período: Baseline, Week 72; medida: LEAST_SQUARES_MEAN; unidade: percent change. Placebo: -2.21; 6 mg Orforglipron QD: -5.50; 12 mg Orforglipron QD: -7.78; 36 mg Orforglipron QD: -10.54",
         "Denominadores registrados (grupo, Participants): Placebo: 630; 6 mg Orforglipron QD: 329; 12 mg Orforglipron QD: 332; 36 mg Orforglipron QD: 322"
-      ]
+      ],
+      "preservado": false,
+      "consultado_em_registro": "2026-12-03T18:12:40.577745+00:00",
+      "contexto_original": {
+        "fonte": "https://clinicaltrials.gov/study/NCT05872620",
+        "condicoes": [
+          "Obesity",
+          "Overweight",
+          "Type 2 Diabetes"
+        ],
+        "intervencoes": [
+          {
+            "type": "DRUG",
+            "name": "Orforglipron",
+            "description": "Administered orally",
+            "armGroupLabels": [
+              "12 mg Orforglipron QD",
+              "36 mg Orforglipron QD",
+              "6 mg Orforglipron QD"
+            ],
+            "otherNames": [
+              "LY3502970"
+            ]
+          },
+          {
+            "type": "DRUG",
+            "name": "Placebo",
+            "description": "Administered orally",
+            "armGroupLabels": [
+              "Placebo"
+            ]
+          }
+        ],
+        "desenho": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE3"
+          ],
+          "designInfo": {
+            "allocation": "RANDOMIZED",
+            "interventionModel": "PARALLEL",
+            "primaryPurpose": "TREATMENT",
+            "maskingInfo": {
+              "masking": "DOUBLE",
+              "whoMasked": [
+                "PARTICIPANT",
+                "INVESTIGATOR"
+              ]
+            }
+          },
+          "enrollmentInfo": {
+            "count": 1613,
+            "type": "ACTUAL"
+          }
+        },
+        "elegibilidade": {
+          "eligibilityCriteria": "Inclusion Criteria:\n\n* Have a body mass index (BMI) ≥27.0 kilogram/square meter (kg/m²).\n* Have a history of at least 1 self-reported unsuccessful dietary effort to lose body weight.\n* Have a diagnosis of Type 2 Diabetes (T2D), with HbA1c ≥7% (≥53 mmol/mol) to ≤10% (86 mmol/mol) and are on stable treatment for T2D for at least 90 days prior to screening, consisting of:\n\n  * either diet/exercise alone or\n  * up to 3 oral antihyperglycemic medications (excluding dipeptidyl peptidase IV inhibitors (DPP-4i) or glucagon-like peptide-1 (GLP-1) receptor agonists (RA).\n\nExclusion Criteria:\n\n* Have Type 1 Diabetes (T1D), history of ketoacidosis or hyperosmolar state/coma, or any other types of diabetes except T2D.\n* Have a self-reported change in body weight \\>5 kg (11 pounds) within 90 days prior to screening.\n* Are currently receiving or planning to receive treatment for diabetic retinopathy and/or macular edema (for example, laser photocoagulation or intravitreal injections of anti-vascular endothelial growth factor inhibitors).\n* Have family (first-degree relative) or personal history of medullary thyroid cancer (MTC) or multiple endocrine neoplasia 2 (MEN2) syndrome.\n* Have had a history of chronic or acute pancreatitis.",
+          "healthyVolunteers": false,
+          "sex": "ALL",
+          "minimumAge": "18 Years",
+          "stdAges": [
+            "ADULT",
+            "OLDER_ADULT"
+          ]
+        },
+        "desfechos_primarios": [
+          {
+            "title": "Percent Change From Baseline in Body Weight",
+            "description": "Values represented under Least Squares (LS) Mean are model-based estimates (MBE) of the unconditional average treatment effect. MBE was calculated using a mixed-model repeated measures (MMRM) for post-baseline measures with region + Baseline\\*Time\\*Treatment + Strata\\*Time\\*Treatment in the model. Strata were defined by joint levels of sex (female, male) and background oral antihyperglycemic medications (AHMs) classified according to their potential effect on body weight (promoting weight gain, weight reduction, or weight neutrality). Variance-covariance structure for change from baseline was unstructured.",
+            "populationDescription": "All randomized participants. All data points obtained during the treatment period, defined as at or after baseline up to the earliest date of discontinuation of study drug or initiation of prohibited weight management treatments were included in this analysis.",
+            "timeFrame": "Baseline, Week 72",
+            "unitOfMeasure": "percent change",
+            "paramType": "LEAST_SQUARES_MEAN",
+            "dispersionType": "Standard Error",
+            "groups": [
+              {
+                "id": "OG000",
+                "title": "Placebo",
+                "description": "Participants received matching placebo capsule orally once daily. Treatment was initiated with placebo corresponding to 1 mg equivalent to Orforglipron, with dose escalation every 4 weeks to maintain blinding, and was continued through Week 72, unless dose modification was required."
+              },
+              {
+                "id": "OG001",
+                "title": "6 mg Orforglipron QD",
+                "description": "Participants received oral orforglipron capsule once daily. Treatment was initiated at 1 mg once daily, with dose escalation every 4 weeks to a target dose of 6 mg, which was maintained through Week 72, unless dose modification was required."
+              },
+              {
+                "id": "OG002",
+                "title": "12 mg Orforglipron QD",
+                "description": "Participants received oral orforglipron capsule once daily. Treatment was initiated at 1 mg once daily, with dose escalation every 4 weeks to a target dose of 12 mg, which was maintained through Week 72, unless dose modification was required."
+              },
+              {
+                "id": "OG003",
+                "title": "36 mg Orforglipron QD",
+                "description": "Participants received oral orforglipron capsule once daily. Treatment was initiated at 1 mg once daily, with dose escalation every 4 weeks to a target dose of 36 mg, which was maintained through Week 72, unless dose modification was required."
+              }
+            ],
+            "denoms": [
+              {
+                "units": "Participants",
+                "counts": [
+                  {
+                    "groupId": "OG000",
+                    "value": "630"
+                  },
+                  {
+                    "groupId": "OG001",
+                    "value": "329"
+                  },
+                  {
+                    "groupId": "OG002",
+                    "value": "332"
+                  },
+                  {
+                    "groupId": "OG003",
+                    "value": "322"
+                  }
+                ]
+              }
+            ],
+            "classes": [
+              {
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "-2.21",
+                        "spread": "0.215"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "-5.50",
+                        "spread": "0.356"
+                      },
+                      {
+                        "groupId": "OG002",
+                        "value": "-7.78",
+                        "spread": "0.411"
+                      },
+                      {
+                        "groupId": "OG003",
+                        "value": "-10.54",
+                        "spread": "0.466"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "analyses": [
+              {
+                "groupIds": [
+                  "OG000",
+                  "OG001"
+                ],
+                "nonInferiorityType": "SUPERIORITY",
+                "pValue": "<.001",
+                "statisticalMethod": "Mixed Models Analysis",
+                "paramType": "LS Mean Difference (Net)",
+                "paramValue": "-3.28",
+                "ciPctValue": "95",
+                "ciNumSides": "TWO_SIDED",
+                "ciLowerLimit": "-4.10",
+                "ciUpperLimit": "-2.47"
+              },
+              {
+                "groupIds": [
+                  "OG000",
+                  "OG002"
+                ],
+                "nonInferiorityType": "SUPERIORITY",
+                "pValue": "<.001",
+                "statisticalMethod": "Mixed Models Analysis",
+                "paramType": "LS Mean Difference (Net)",
+                "paramValue": "-5.56",
+                "ciPctValue": "95",
+                "ciNumSides": "TWO_SIDED",
+                "ciLowerLimit": "-6.48",
+                "ciUpperLimit": "-4.65"
+              },
+              {
+                "groupIds": [
+                  "OG000",
+                  "OG003"
+                ],
+                "nonInferiorityType": "SUPERIORITY",
+                "pValue": "<.001",
+                "statisticalMethod": "Mixed Models Analysis",
+                "paramType": "LS Mean Difference (Net)",
+                "paramValue": "-8.33",
+                "ciPctValue": "95",
+                "ciNumSides": "TWO_SIDED",
+                "ciLowerLimit": "-9.34",
+                "ciUpperLimit": "-7.32"
+              }
+            ]
+          }
+        ]
+      }
     },
     {
       "nct": "NCT06192108",
       "titulo": "A Study of Orforglipron (LY3502970) Compared With Dapagliflozin in Adult Participants With Type 2 Diabetes and Inadequate Glycemic Control With Metformin",
       "atualizado_em": "2026-10-16",
+      "nivel_evidencia": "humanos",
       "linhas": [
         "Condições registradas: Type 2 Diabetes",
         "Participantes inscritos: 962. Sexo: ALL; idade mínima: 18 Years; idade máxima: não informada.",
@@ -53,7 +433,199 @@
         "Grupo Dapagliflozin 10 mg: Participants received dapagliflozin, administered orally QD, at a fixed dose of 10 mg starting at randomization, which was maintained up to week 40.",
         "Desfecho primário: Change From Baseline in HbA1c [Noninferiority Analysis]; período: Baseline, Week 40; medida: LEAST_SQUARES_MEAN; unidade: percentage of HbA1c. Orforglipron 3 mg: -1.32; Orforglipron 12 mg: -1.74; Orforglipron 36 mg: -1.73; Dapagliflozin 10 mg: -0.76",
         "Denominadores registrados (grupo, Participants): Orforglipron 3 mg: 240; Orforglipron 12 mg: 241; Orforglipron 36 mg: 241; Dapagliflozin 10 mg: 240"
-      ]
+      ],
+      "preservado": false,
+      "consultado_em_registro": "2026-12-03T18:12:40.577745+00:00",
+      "contexto_original": {
+        "fonte": "https://clinicaltrials.gov/study/NCT06192108",
+        "condicoes": [
+          "Type 2 Diabetes"
+        ],
+        "intervencoes": [
+          {
+            "type": "DRUG",
+            "name": "Orforglipron",
+            "description": "Administered orally",
+            "armGroupLabels": [
+              "Orforglipron 12 mg",
+              "Orforglipron 3 mg",
+              "Orforglipron 36 mg"
+            ],
+            "otherNames": [
+              "LY3502970"
+            ]
+          },
+          {
+            "type": "DRUG",
+            "name": "Dapagliflozin",
+            "description": "Administered orally",
+            "armGroupLabels": [
+              "Dapagliflozin 10 mg"
+            ]
+          }
+        ],
+        "desenho": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE3"
+          ],
+          "designInfo": {
+            "allocation": "RANDOMIZED",
+            "interventionModel": "PARALLEL",
+            "primaryPurpose": "TREATMENT",
+            "maskingInfo": {
+              "masking": "NONE"
+            }
+          },
+          "enrollmentInfo": {
+            "count": 962,
+            "type": "ACTUAL"
+          }
+        },
+        "elegibilidade": {
+          "eligibilityCriteria": "Inclusion Criteria:\n\n* Have a clinical diagnosis of T2D based on the World Health Organization classification or other locally applicable diagnostic standards.\n* Have HbA1c ≥7.0% (53 mmol/mol) to ≤10.5% (91 mmol/mol) at screening.\n* Have been on stable diabetes treatment with metformin ≥1500 milligram per day (mg/day) during the 90 days prior to screening and maintained through randomization.\n* Are of stable body weight (±5%) for at least 90 days prior to screening and agree to not initiate an intensive diet or exercise program during the study with the intent of reducing body weight, other than the lifestyle and/or dietary measures for diabetes treatment.\n* Have a body mass index (BMI) ≥23.0 kilogram/square meter (kg/m²) at screening.\n\nExclusion Criteria:\n\n* Have Type 1 Diabetes (T1D)\n* Are currently receiving or planning to receive treatment for diabetic retinopathy and/or macular edema\n* Have an estimated glomerular filtration rate (eGFR) \\<45 milliliter per minute (mL/min)/1.73 square meter (m2)\n* Have acute or chronic hepatitis\n* Have had chronic or acute pancreatitis any time.\n* Have been treated with any antihyperglycemic medication (other than metformin) within the 90 days prior to screening.",
+          "healthyVolunteers": false,
+          "sex": "ALL",
+          "minimumAge": "18 Years",
+          "stdAges": [
+            "ADULT",
+            "OLDER_ADULT"
+          ]
+        },
+        "desfechos_primarios": [
+          {
+            "title": "Change From Baseline in HbA1c [Noninferiority Analysis]",
+            "description": "* Hemoglobin A1c (HbA1c) is the glycosylated fraction of hemoglobin A, measured to reflect average plasma glucose concentration over a prolonged period of time.\n* Values represented under \"Least Squares (LS) Mean\" are model-based estimates (MBE) of the unconditional average treatment effect. MBE were calculated using a mixed-model repeated measures (MMRM) analysis for post-baseline measures, with country, baseline by time by treatment, and strata by time by treatment in the model. Strata were defined by joint levels of HbA1c level (\\<= \\[less than or equal to\\] 8.0% ,\\> \\[greater than\\] 8.0%). Variance-covariance structure for change from baseline was unstructured.",
+            "populationDescription": "All randomized participants who had evaluable data for this specific outcome were included. Data points obtained during the treatment period, defined as at or after baseline up to the earliest date of discontinuation of study drug or initiation of additional antihyperglycemic medications ( \\> 14 days of use).",
+            "timeFrame": "Baseline, Week 40",
+            "unitOfMeasure": "percentage of HbA1c",
+            "paramType": "LEAST_SQUARES_MEAN",
+            "dispersionType": "Standard Error",
+            "groups": [
+              {
+                "id": "OG000",
+                "title": "Orforglipron 3 mg",
+                "description": "Participants received orforglipron, administered orally QD, starting at a dose of 1 mg and escalated at week 4 to a dose of 3 mg, which was then maintained up to week 40."
+              },
+              {
+                "id": "OG001",
+                "title": "Orforglipron 12 mg",
+                "description": "Participants received orforglipron, administered orally QD, starting at a dose of 1 mg and escalated every 4 weeks (to 3 mg at week 4 and 6 mg at week 8) until reaching a dose of 12 mg at week 12, which was then maintained up to week 40."
+              },
+              {
+                "id": "OG002",
+                "title": "Orforglipron 36 mg",
+                "description": "Participants received orforglipron, administered orally QD, starting at a dose of 1 mg and escalated every 4 weeks (to 3 mg at week 4, 6 mg at week 8, 12 mg at week 12, and 24 mg at week 16) until reaching a dose of 36 mg at week 20, which was then maintained up to week 40."
+              },
+              {
+                "id": "OG003",
+                "title": "Dapagliflozin 10 mg",
+                "description": "Participants received dapagliflozin, administered orally QD, at a fixed dose of 10 mg starting at randomization, which was maintained up to week 40."
+              }
+            ],
+            "denoms": [
+              {
+                "units": "Participants",
+                "counts": [
+                  {
+                    "groupId": "OG000",
+                    "value": "240"
+                  },
+                  {
+                    "groupId": "OG001",
+                    "value": "241"
+                  },
+                  {
+                    "groupId": "OG002",
+                    "value": "241"
+                  },
+                  {
+                    "groupId": "OG003",
+                    "value": "240"
+                  }
+                ]
+              }
+            ],
+            "classes": [
+              {
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "-1.32",
+                        "spread": "0.074"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "-1.74",
+                        "spread": "0.062"
+                      },
+                      {
+                        "groupId": "OG002",
+                        "value": "-1.73",
+                        "spread": "0.079"
+                      },
+                      {
+                        "groupId": "OG003",
+                        "value": "-0.76",
+                        "spread": "0.076"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "analyses": [
+              {
+                "groupIds": [
+                  "OG000",
+                  "OG003"
+                ],
+                "nonInferiorityType": "NON_INFERIORITY",
+                "nonInferiorityComment": "0.3 % noninferiority margin (NIM)",
+                "statisticalMethod": "Mixed Models Analysis",
+                "paramType": "Least Square (LS) Mean Difference (Net)",
+                "paramValue": "-0.56",
+                "ciPctValue": "95",
+                "ciNumSides": "TWO_SIDED",
+                "ciLowerLimit": "-0.76",
+                "ciUpperLimit": "-0.35"
+              },
+              {
+                "groupIds": [
+                  "OG001",
+                  "OG003"
+                ],
+                "nonInferiorityType": "NON_INFERIORITY",
+                "nonInferiorityComment": "0.3 % noninferiority margin (NIM)",
+                "statisticalMethod": "Mixed Models Analysis",
+                "paramType": "LS Mean Difference (Net)",
+                "paramValue": "-0.98",
+                "ciPctValue": "95",
+                "ciNumSides": "TWO_SIDED",
+                "ciLowerLimit": "-1.17",
+                "ciUpperLimit": "-0.79"
+              },
+              {
+                "groupIds": [
+                  "OG002",
+                  "OG003"
+                ],
+                "nonInferiorityType": "NON_INFERIORITY",
+                "nonInferiorityComment": "0.3 % noninferiority margin (NIM)",
+                "statisticalMethod": "Mixed Models Analysis",
+                "paramType": "LS Mean Difference (Net)",
+                "paramValue": "-0.96",
+                "ciPctValue": "95",
+                "ciNumSides": "TWO_SIDED",
+                "ciLowerLimit": "-1.18",
+                "ciUpperLimit": "-0.75"
+              }
+            ]
+          }
+        ]
+      }
     }
   ]
 }

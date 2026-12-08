@@ -5,6 +5,7 @@
       "nct": "NCT04767529",
       "titulo": "A Study of Efruxifermin in Non-Cirrhotic Subjects With Histologically Confirmed Nonalcoholic Steatohepatitis (NASH)",
       "atualizado_em": "2025-06-18",
+      "nivel_evidencia": "humanos",
       "linhas": [
         "Condições registradas: NASH - Nonalcoholic Steatohepatitis",
         "Participantes inscritos: 128. Sexo: ALL; idade mínima: 18 Years; idade máxima: 75 Years.",
@@ -16,7 +17,180 @@
         "Grupo Efruxifermin 50 mg: double-blind, once-weekly subcutaneous injection",
         "Desfecho primário: Effect of Efruxifermin (EFX) vs Placebo on Fibrosis Regression in Participants With Metabolic Dysfunction-associated Steatohepatitis (MASH)-Associated Stage 2 or 3 Fibrosis (F2 or F3); período: 24 Weeks; medida: COUNT_OF_PARTICIPANTS; unidade: Participants. Placebo: 8; Efruxifermin 28 mg: 15; Efruxifermin 50 mg: 14",
         "Denominadores registrados (grupo, Participants): Placebo: 41; Efruxifermin 28 mg: 38; Efruxifermin 50 mg: 34"
-      ]
+      ],
+      "preservado": false,
+      "consultado_em_registro": "2026-12-03T17:21:52.013882+00:00",
+      "contexto_original": {
+        "fonte": "https://clinicaltrials.gov/study/NCT04767529",
+        "condicoes": [
+          "NASH - Nonalcoholic Steatohepatitis"
+        ],
+        "intervencoes": [
+          {
+            "type": "DRUG",
+            "name": "Efruxifermin",
+            "description": "subcutaneous injection",
+            "armGroupLabels": [
+              "Efruxifermin 28 mg",
+              "Efruxifermin 50 mg"
+            ],
+            "otherNames": [
+              "EFX"
+            ]
+          },
+          {
+            "type": "DRUG",
+            "name": "Placebo",
+            "description": "subcutaneous injection",
+            "armGroupLabels": [
+              "placebo"
+            ]
+          }
+        ],
+        "desenho": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE2"
+          ],
+          "designInfo": {
+            "allocation": "RANDOMIZED",
+            "interventionModel": "PARALLEL",
+            "primaryPurpose": "TREATMENT",
+            "maskingInfo": {
+              "masking": "QUADRUPLE",
+              "whoMasked": [
+                "PARTICIPANT",
+                "CARE_PROVIDER",
+                "INVESTIGATOR",
+                "OUTCOMES_ASSESSOR"
+              ]
+            }
+          },
+          "enrollmentInfo": {
+            "count": 128,
+            "type": "ACTUAL"
+          }
+        },
+        "elegibilidade": {
+          "eligibilityCriteria": "Inclusion Criteria:\n\n* Males and non-pregnant, non-lactating females between 18 - 75 years of age inclusive, based on the date of the screening visit.\n* Previous history or presence of 2 out of 4 components of metabolic syndrome (obesity, dyslipidemia, elevated blood pressure, elevated fasting glucose) or type 2 diabetes.\n* FibroScan measurement \\> 8.5 kPa \\[kilopascal\\].\n* Biopsy-proven NASH. Must have had a liver biopsy obtained ≤ 180 days prior to randomization with fibrosis stage 2 to 3 and a non-alcoholic fatty liver disease (NAFLD) activity score (NAS) of ≥ 4 with at least a score of 1 in each of the following NAS components:\n\n  * Steatosis (scored 0 to 3),\n  * Ballooning degeneration (scored 0 to 2), and\n  * Lobular inflammation (scored 0 to 3).\n\nExclusion Criteria:\n\n* Weight loss \\> 5% in the 3 months prior to screening until randomization or from the time of the diagnostic liver biopsy until randomization, whichever is longer.\n* Presence of cirrhosis on liver biopsy (stage 4 fibrosis).\n* Type 1 or uncontrolled Type 2 diabetes.\n\nOther inclusion and exclusion criteria may apply.",
+          "healthyVolunteers": false,
+          "sex": "ALL",
+          "minimumAge": "18 Years",
+          "maximumAge": "75 Years",
+          "stdAges": [
+            "ADULT",
+            "OLDER_ADULT"
+          ]
+        },
+        "desfechos_primarios": [
+          {
+            "title": "Effect of Efruxifermin (EFX) vs Placebo on Fibrosis Regression in Participants With Metabolic Dysfunction-associated Steatohepatitis (MASH)-Associated Stage 2 or 3 Fibrosis (F2 or F3)",
+            "description": "Proportions of subjects in EFX vs placebo groups with improvement in liver fibrosis, defined as ≥ 1 stage NASH Clinical Research Network \\[CRN\\] fibrosis score (score ranges from 0 to 4, increasing with fibrosis severity), and no worsening of steatohepatitis (no increase in NASH Activity Score \\[NAS\\], which ranges from 0 to 8 and is the sum of scores of steatosis, lobular inflammation, and hepatocyte ballooning), at Week 24",
+            "populationDescription": "Week 24 Liver Biopsy Analysis Set",
+            "timeFrame": "24 Weeks",
+            "unitOfMeasure": "Participants",
+            "paramType": "COUNT_OF_PARTICIPANTS",
+            "groups": [
+              {
+                "id": "OG000",
+                "title": "Placebo",
+                "description": "double-blind, once-weekly subcutaneous injection"
+              },
+              {
+                "id": "OG001",
+                "title": "Efruxifermin 28 mg",
+                "description": "double-blind, once-weekly subcutaneous injection"
+              },
+              {
+                "id": "OG002",
+                "title": "Efruxifermin 50 mg",
+                "description": "double-blind, once-weekly subcutaneous injection"
+              }
+            ],
+            "denoms": [
+              {
+                "units": "Participants",
+                "counts": [
+                  {
+                    "groupId": "OG000",
+                    "value": "41"
+                  },
+                  {
+                    "groupId": "OG001",
+                    "value": "38"
+                  },
+                  {
+                    "groupId": "OG002",
+                    "value": "34"
+                  }
+                ]
+              }
+            ],
+            "classes": [
+              {
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "8"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "15"
+                      },
+                      {
+                        "groupId": "OG002",
+                        "value": "14"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "analyses": [
+              {
+                "groupIds": [
+                  "OG000",
+                  "OG001"
+                ],
+                "groupDescription": "Comparison between proportion of participants in efruxifermin 28 mg group who met the primary endpoint vs the placebo group",
+                "nonInferiorityType": "SUPERIORITY",
+                "pValue": "0.025",
+                "pValueComment": "Threshold for significance set at p\\<0.05",
+                "statisticalMethod": "Cochran-Mantel-Haenszel",
+                "statisticalComment": "Cochran-Mantel-Haenszel test adjusting for stratification factors was used for comparison between the EFX 28 mg and placebo group",
+                "paramType": "percent difference",
+                "paramValue": "22.6",
+                "ciPctValue": "95",
+                "ciNumSides": "TWO_SIDED",
+                "ciLowerLimit": "3.8",
+                "ciUpperLimit": "41.4",
+                "estimateComment": "% difference from placebo (efruxifermin 28 mg - placebo)"
+              },
+              {
+                "groupIds": [
+                  "OG000",
+                  "OG002"
+                ],
+                "groupDescription": "Comparison between proportion of participants in efruxifermin 50 mg group who met the primary endpoint vs the placebo group",
+                "nonInferiorityType": "SUPERIORITY",
+                "pValue": "0.036",
+                "pValueComment": "Threshold for significance was p\\<0.05",
+                "statisticalMethod": "Cochran-Mantel-Haenszel",
+                "statisticalComment": "Cochran-Mantel-Haenszel test adjusting for stratification factors is used for comparison between the EFX 50 mg and placebo group",
+                "paramType": "percent difference",
+                "paramValue": "22.5",
+                "ciPctValue": "95",
+                "ciNumSides": "TWO_SIDED",
+                "ciLowerLimit": "1.6",
+                "ciUpperLimit": "43.3",
+                "estimateComment": "% difference from placebo (efruxifermin 50 mg - placebo)"
+              }
+            ]
+          }
+        ]
+      }
     }
   ]
 }

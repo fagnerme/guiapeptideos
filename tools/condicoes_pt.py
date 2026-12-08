@@ -58,12 +58,16 @@ def traduzir(termo):
 
 
 def traduzir_lista(pares):
-    """Traduz e soma os termos que viram o mesmo nome (ex.: 'Obesity' e 'Overweight' continuam separados)."""
-    soma = {}
-    for nome, n in pares:
-        t = traduzir(nome)
-        soma[t] = soma.get(t, 0) + n
-    return sorted(soma.items(), key=lambda kv: -kv[1])
+    """Preserva contagens separadas quando não se sabe se os estudos se sobrepõem."""
+    traducao = [(nome, traduzir(nome), n) for nome, n in pares]
+    contagem = {}
+    for _, nome_pt, _ in traducao:
+        contagem[nome_pt] = contagem.get(nome_pt, 0) + 1
+    return sorted(
+        [(f"{nome_pt} [{original}]" if contagem[nome_pt] > 1 else nome_pt, n)
+         for original, nome_pt, n in traducao],
+        key=lambda kv: -kv[1],
+    )
 
 
 PADRAO = re.compile(r"(Condições mais estudadas nos ensaios) \(termos do registro, em inglês\): (.*?)\.( (?:Quantidade|Confira))")

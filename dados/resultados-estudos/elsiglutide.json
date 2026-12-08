@@ -5,6 +5,7 @@
       "nct": "NCT02383810",
       "titulo": "Dose Finding Study in Colorectal Cancer Patients Receiving 5-FU-based Chemotherapy to Assess the Efficacy of Elsiglutide in the Prevention of Chemotherapy Induced Diarrhea (CID)",
       "atualizado_em": "2024-03-01",
+      "nivel_evidencia": "humanos",
       "linhas": [
         "Condições registradas: Drug and/or Toxin-induced Diarrhea",
         "Participantes inscritos: 498. Sexo: ALL; idade mínima: 18 Years; idade máxima: não informada.",
@@ -18,7 +19,194 @@
         "Desfecho primário: Proportion of Patients Experiencing a Maximum Grade ≥ 2 Diarrhea During the First Cycle of Chemotherapy in the Target Population; período: 15 days; medida: NUMBER; unidade: percentage of patients. With maximum Grade ≥ 2 diarrhea: Elsiglutide 10 mg - Target Population: 2.5; Elsiglutide 20 mg - Target Population: 5.0; Elsiglutide 40 mg - Target Population: 5.8; Placebo - Target Population: 9.8 | With maximum Grade < 2 diarrhea: Elsiglutide 10 mg - Target Population: 97.5; Elsiglutide 20 mg - Target Population: 95.0; Elsiglutide 40 mg - Target Population: 94.2; Placebo - Target Population: 90.2",
         "Denominadores registrados (With maximum Grade ≥ 2 diarrhea, Participants): Elsiglutide 10 mg - Target Population: 120; Elsiglutide 20 mg - Target Population: 121; Elsiglutide 40 mg - Target Population: 120; Placebo - Target Population: 123",
         "Denominadores registrados (With maximum Grade < 2 diarrhea, Participants): Elsiglutide 10 mg - Target Population: 120; Elsiglutide 20 mg - Target Population: 121; Elsiglutide 40 mg - Target Population: 120; Placebo - Target Population: 123"
-      ]
+      ],
+      "preservado": false,
+      "consultado_em_registro": "2026-12-03T17:21:53.548286+00:00",
+      "contexto_original": {
+        "fonte": "https://clinicaltrials.gov/study/NCT02383810",
+        "condicoes": [
+          "Drug and/or Toxin-induced Diarrhea"
+        ],
+        "intervencoes": [
+          {
+            "type": "DRUG",
+            "name": "Elsiglutide",
+            "armGroupLabels": [
+              "Elsiglutide 10 mg - additional population",
+              "Elsiglutide 10 mg - target population",
+              "Elsiglutide 20 mg - additional population",
+              "Elsiglutide 20 mg - target population",
+              "Elsiglutide 40 mg - additional population",
+              "Elsiglutide 40 mg - target population"
+            ]
+          },
+          {
+            "type": "DRUG",
+            "name": "Placebo",
+            "armGroupLabels": [
+              "Placebo - additional population",
+              "Placebo - target population"
+            ]
+          }
+        ],
+        "desenho": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE2"
+          ],
+          "designInfo": {
+            "allocation": "RANDOMIZED",
+            "interventionModel": "PARALLEL",
+            "primaryPurpose": "PREVENTION",
+            "maskingInfo": {
+              "masking": "QUADRUPLE",
+              "whoMasked": [
+                "PARTICIPANT",
+                "CARE_PROVIDER",
+                "INVESTIGATOR",
+                "OUTCOMES_ASSESSOR"
+              ]
+            }
+          },
+          "enrollmentInfo": {
+            "count": 498,
+            "type": "ACTUAL"
+          }
+        },
+        "elegibilidade": {
+          "eligibilityCriteria": "Inclusion Criteria:\n\n1. Written informed consent\n2. Male or female \\> 18 years of age;\n3. Histologically or cytologically confirmed diagnosis of colorectal cancer\n\n   * Inclusion in the Target Population: Scheduled to receive at least 3 consecutive cycles of the same regimen of FOLFOX or FOLFIRI without monoclonal antibody;\n   * Inclusion in the Additional Population: Scheduled to receive at least 3 consecutive cycles of the same regimen of FOLFOX or FOLFIRI in combination with monoclonal antibody;\n4. A performance status of ≤ 2 according to the Eastern Cooperative Oncology Group (ECOG) scale;\n5. Non-childbearing female patient or female patient of childbearing potential using reliable contraceptive measures and having negative pregnancy test before treatment administration;\n6. Able to read, understand, follow the study procedure and complete patient diary.\n\nInclusion criteria will be checked during the screening visit. Inclusion criteria 4 and 6 will be re-checked as applicable on Day 1 of Cycle 1 and Cycle 2.\n\nExclusion Criteria:\n\n1. Any investigational drugs within 30 days before enrollment or foreseen use of investigational agents during the study;\n2. Treatment with chemotherapy of any type within 12 months before enrollment;\n3. Patient with any type of ostomy (temporary ostomy should be closed at least 6 months prior to enrollment);\n4. Patient who underwent total colectomy;\n5. Patient who had abdominal-perineal resection or surgery leaving the patient without a functioning rectum;\n6. Any radiotherapy to the abdomen or pelvis in the 6 months prior to enrollment;\n7. Scheduled to receive radiotherapy to abdomen or pelvis during the study;\n8. a) Exclusion from the Target population Scheduled to receive any concomitant chemotherapeutic agent, other than FOLFOX or FOLFIRI agents; any type of monoclonal antibodies;\n\n8\\. b) Exclusion from the Additional population Scheduled to receive any concomitant chemotherapeutic agent, other than FOLFOX or FOLFIRI agents;\n\n9\\. Any type of condition leading to diarrhea, including but not limited to inflammatory bowel diseases (e.g. ulcerative colitis and Crohn's disease), diarrhea of presumed or confirmed infectious origin and irritable bowel syndrome, celiac disease, lactose intolerance, pancreas, liver or diverticular disease, alcohol abuse;\n\n10\\. History of chronic (≥ 30 consecutive days) use of laxatives;\n\n11\\. Active and ongoing systemic infection;\n\n12\\. Lactating woman;\n\n13\\. History of hypersensitivity or allergies to drugs or compounds potentially related to this investigational drug class;\n\n14\\. Previous exposure to Glucagon-like peptide-2 (GLP-2) or other compounds in this investigational drug class;\n\n15\\. Patient who participated in a previous study with elsiglutide;\n\n16\\. Patient with abnormalities in selected laboratory parameters, including:\n\n* Aspartate aminotransferase (AST) ≥ 5 x upper limit of normal\n* Alanine aminotransferase (ALT) ≥ 5 x upper limit of normal\n* Bilirubin \\> 1.5 x upper limit of normal\n* Creatinine \\> 2 mg/dL (177 μmol/L)\n* Albumine \\< 2 g/dL (20 g/L)\n* Neutrophils \\< 1.5 x109/L\n* Platelet count \\< 100 x109/L ;\n\n  17\\. Any illness or condition that, in the opinion of the investigator, may confound the results of the study or pose unwarranted risk in administering the investigational product to the patient;\n\n  18\\. Any medical condition that precludes the administration of chemotherapy;\n\n  19\\. Use of laxatives within 7 days prior to study Day 1;\n\n  20\\. Use of antibiotics within 7 days prior to study Day 1;\n\n  21\\. Any diarrhea in the 48 hours preceding study drug administration on Day 1;\n\n  22\\. Major surgery within the previous 21 days before study Day 1;\n\n  23\\. Use of anti-diarrheal agents and probiotics within the 48 hours prior to study drug administration on study Day 1.\n\nExclusion criteria 1 to 18 will be checked during the screening visit. Exclusion criteria 19 to 23 should be checked on Day 1 of Cycle 1. Exclusion criteria 7, 8, 9, 11 and 17 to 23 will be re-checked on Day 1 of Cycle 2.",
+          "healthyVolunteers": false,
+          "sex": "ALL",
+          "minimumAge": "18 Years",
+          "stdAges": [
+            "ADULT",
+            "OLDER_ADULT"
+          ]
+        },
+        "desfechos_primarios": [
+          {
+            "title": "Proportion of Patients Experiencing a Maximum Grade ≥ 2 Diarrhea During the First Cycle of Chemotherapy in the Target Population",
+            "description": "The endpoint of primary interest for efficacy was the proportion of patients within the Target population experiencing a maximum Grade ≥ 2 diarrhea in Cycle 1 (as assessed by the Investigator). For patient 8031362 who withdrew consent after 11 day in Cycle 1, Investigator assessments for the individual diarrhea events were missing. The data were imputed as Grade 0 for the primary endpoint, in line with the patient's eDiary data.\n\nAdditional population is not included in primary endpoint evaluation.",
+            "populationDescription": "FAS Target population, not including additional population",
+            "timeFrame": "15 days",
+            "unitOfMeasure": "percentage of patients",
+            "paramType": "NUMBER",
+            "groups": [
+              {
+                "id": "OG000",
+                "title": "Elsiglutide 10 mg - Target Population",
+                "description": "Elsiglutide 10 mg once daily as s.c. injection for 4 consecutive days in patients receiving 5-FU based chemotherapy\n\nElsiglutide"
+              },
+              {
+                "id": "OG001",
+                "title": "Elsiglutide 20 mg - Target Population",
+                "description": "Elsiglutide 20 mg once daily as s.c. injection for 4 consecutive days in patients receiving F-FU based chemotherapy\n\nElsiglutide"
+              },
+              {
+                "id": "OG002",
+                "title": "Elsiglutide 40 mg - Target Population",
+                "description": "Elsiglutide 40 mg once daily as s.c. injection for 4 consecutive days in patients receiving 5-FU based chemotherapy\n\nElsiglutide"
+              },
+              {
+                "id": "OG003",
+                "title": "Placebo - Target Population",
+                "description": "Placebo once daily as s.c. injection for 4 consecutive days in patients receiving 5-FU based chemotherapy\n\nPlacebo"
+              }
+            ],
+            "denoms": [
+              {
+                "units": "Participants",
+                "counts": [
+                  {
+                    "groupId": "OG000",
+                    "value": "120"
+                  },
+                  {
+                    "groupId": "OG001",
+                    "value": "121"
+                  },
+                  {
+                    "groupId": "OG002",
+                    "value": "120"
+                  },
+                  {
+                    "groupId": "OG003",
+                    "value": "123"
+                  }
+                ]
+              }
+            ],
+            "classes": [
+              {
+                "title": "With maximum Grade ≥ 2 diarrhea",
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "2.5"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "5.0"
+                      },
+                      {
+                        "groupId": "OG002",
+                        "value": "5.8"
+                      },
+                      {
+                        "groupId": "OG003",
+                        "value": "9.8"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "With maximum Grade < 2 diarrhea",
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "97.5"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "95.0"
+                      },
+                      {
+                        "groupId": "OG002",
+                        "value": "94.2"
+                      },
+                      {
+                        "groupId": "OG003",
+                        "value": "90.2"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "analyses": [
+              {
+                "groupIds": [
+                  "OG000",
+                  "OG001",
+                  "OG002",
+                  "OG003"
+                ],
+                "groupDescription": "Overall null hypothesis: All elsiglutide dose groups had equal proportion of subjects with max Grade≥2 diarrhea and this was equal to the one in the placebo group. This includes 6 individual hypotheses (i.e., 3 to compare each dose group vs. placebo and 3 to compare dose groups vs. each other). Raw p-values from Chi square tests were corrected for multiplicity according to the Hommel's procedure. Each of 6 hypotheses was then evaluated based on corrected p-value at alpha 0.10 (two-sided).",
+                "nonInferiorityType": "SUPERIORITY",
+                "nonInferiorityComment": "The overall hypothesis system was represented by the following pool of partial hypothesis systems: Hok: πGi = πGj i = 1 to 3, and j = 2 to 4, and k = 1 to 6, and i ≠ j HAk: πGi ≠πGj i = 1 to 3, and j = 2 to 4, and k = 1 to 6, and i ≠ j where πG is the probability of absence of Grade ≥2 CID for the Group. Each Ho involved 2 groups.",
+                "pValue": "<0.1",
+                "pValueComment": "Overall alpha level 0.10 was maintained by correction for multiplicity according to Hommel's procedure.",
+                "statisticalMethod": "Chi-squared"
+              }
+            ]
+          }
+        ]
+      }
     }
   ]
 }

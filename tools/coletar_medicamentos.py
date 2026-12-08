@@ -9,6 +9,9 @@ import csv, io, json, re, sys, time, unicodedata, urllib.error, urllib.request
 from pathlib import Path
 
 RAIZ = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(RAIZ / "tools"))
+import atualizar
+
 API = "https://www.ebi.ac.uk/chembl/api/data/"
 ANVISA = "https://dados.anvisa.gov.br/dados/CONSULTAS/PRODUTOS/TA_CONSULTA_MEDICAMENTOS.CSV"
 INI, FIM = "/*marcas-auto:inicio*/", "/*marcas-auto:fim*/"
@@ -127,6 +130,8 @@ def forma_relacionada(nome, catalogo_nomes, itens=None, item_atual=None):
         return None
     sufixo, base = extraida
     chave_base = chave_exata(base)
+    if chave_base in catalogo_nomes and catalogo_nomes[chave_base] is None:
+        return None
     ativo = catalogo_nomes.get(chave_base)
     if not ativo and itens:
         candidatos = {}
@@ -141,7 +146,8 @@ def forma_relacionada(nome, catalogo_nomes, itens=None, item_atual=None):
     return dados_forma(sufixo, ativo) if ativo else None
 
 
-def relacionar_formas(itens, catalogo_nomes):
+def relacionar_formas(itens, catalogo_nomes, bloqueados=None):
+    bloqueados = bloqueados or set()
     indice, formas = {}, {}
     for item in itens:
         chave_item = item.get("c") or slug(item.get("n", ""))
@@ -153,16 +159,20 @@ def relacionar_formas(itens, catalogo_nomes):
 
     ligados = 0
     for item in itens:
+        if item.get("c") in bloqueados:
+            continue
         extraida = extrair_forma(item.get("e", ""))
         if not extraida:
             continue
         sufixo, base = extraida
         chave_base = chave_exata(base)
+        if chave_base in catalogo_nomes and catalogo_nomes[chave_base] is None:
+            continue
         ativo = catalogo_nomes.get(chave_base)
         if not ativo:
             candidatos = {
                 codigo: pai for codigo, pai in indice.get(chave_base, {}).items()
-                if pai is not item and not pai.get("f") and not formas[codigo]
+                if pai is not item and codigo not in bloqueados and not pai.get("f") and not formas[codigo]
             }
             if len(candidatos) == 1:
                 pai = next(iter(candidatos.values()))
@@ -257,15 +267,61 @@ def fda_combos():
 
 
 def catalogo():
-    d = json.loads((RAIZ / "api" / "v1" / "catalog.json").read_text("utf-8"))
-    itens = next(v for v in d.values() if isinstance(v, list) and v and isinstance(v[0], dict) and "id" in v[0])
-    return {chave(i["name"]): i["id"] for i in itens}
+    return indice_catalogo(atualizar.catalogo(), chave, False)
 
 
 def catalogo_nomes():
-    d = json.loads((RAIZ / "api" / "v1" / "catalog.json").read_text("utf-8"))
-    itens = next(v for v in d.values() if isinstance(v, list) and v and isinstance(v[0], dict) and "id" in v[0])
-    return {chave_exata(i["name"]): {"id": i["id"], "nome": i["name"]} for i in itens}
+    return indice_catalogo(atualizar.catalogo(), chave_exata, True)
+
+
+def indice_catalogo(itens, normalizar, incluir_nome):
+    grupos = {}
+    for nome, _, _ in itens:
+        k = normalizar(nome)
+        if k:
+            grupos.setdefault(k, {})[slug(nome)] = nome
+    return {
+        k: ({"id": s, "nome": nome} if incluir_nome else s) if len(grupo) == 1 else None
+        for k, grupo in grupos.items()
+        for s, nome in [next(iter(grupo.items()))]
+    }
+
+
+def correspondencia_catalogo(chaves, indice):
+    encontrados = {indice[k] for k in chaves if k in indice and indice[k] is not None}
+    ambiguo = any(k in indice and indice[k] is None for k in chaves) or len(encontrados) > 1
+    return (None, True) if ambiguo else (next(iter(encontrados), None), False)
+
+
+def dados_anteriores():
+    arquivo = RAIZ / "dados" / "medicamentos.js"
+    if not arquivo.exists():
+        return {}, {}
+    texto = arquivo.read_text(encoding="utf-8")
+    m = re.fullmatch(r"\s*const MEDICAMENTOS\s*=\s*(\{.*\})\s*;\s*", texto, re.S)
+    if not m:
+        raise ValueError("dados/medicamentos.js em formato inválido; coleta anterior preservada")
+    dados = json.loads(m.group(1))
+    itens = dados.get("itens")
+    if not isinstance(itens, list):
+        raise ValueError("dados/medicamentos.js sem lista de itens; coleta anterior preservada")
+    combos = dados.get("combos", [])
+    if not isinstance(combos, list):
+        raise ValueError("dados/medicamentos.js sem lista de associações; coleta anterior preservada")
+    anteriores, associacoes = {}, {}
+    for item in itens:
+        if (not isinstance(item, dict) or not isinstance(item.get("c"), str)
+                or not re.fullmatch(r"CHEMBL\d+", item["c"])
+                or not isinstance(item.get("n"), str) or not slug(item["n"])
+                or item["c"] in anteriores):
+            raise ValueError("Medicamento anterior inválido ou com identificador duplicado; coleta anterior preservada")
+        anteriores[item["c"]] = item
+    for combo in combos:
+        if (not isinstance(combo, list) or not combo or not isinstance(combo[0], str)
+                or not slug(combo[0]) or slug(combo[0]) in associacoes):
+            raise ValueError("Associação anterior inválida ou duplicada; coleta anterior preservada")
+        associacoes[slug(combo[0])] = combo
+    return anteriores, associacoes
 
 
 def titulo(n):
@@ -275,30 +331,65 @@ def titulo(n):
 def main():
     cat = catalogo()
     cat_nomes = catalogo_nomes()
+    anteriores, combos_anteriores = dados_anteriores()
     mols = chembl()
     anv, combos_br = ({}, []) if "--sem-anvisa" in sys.argv else marcas_anvisa()
-    itens, vistos, marcas_cat = [], set(), {}
+    core = RAIZ / "js" / "core.js"
+    t = core.read_bytes().decode("utf-8")
+    bloco_marcas = re.search(re.escape(INI) + r"\s*const MARCAS_AUTO = (\{.*?\});\s*" + re.escape(FIM), t, re.S)
+    if not bloco_marcas:
+        raise ValueError("Bloco de marcas anteriores não encontrado; coleta anterior preservada")
+    marcas_anteriores = json.loads(bloco_marcas.group(1))
+    itens, vistos, marcas_cat, conflitos = [], {}, {}, []
+    ids_fonte = set()
+    bloqueados, marcas_bloqueadas = set(), set()
     for m in mols:
         en = m.get("pref_name")
         if not en:
             continue
+        codigo = m.get("molecule_chembl_id")
+        if not isinstance(codigo, str) or not re.fullmatch(r"CHEMBL\d+", codigo):
+            raise ValueError(f"Identificador ChEMBL inválido para {en!r}; coleta anterior preservada")
+        if codigo in ids_fonte:
+            raise ValueError(f"Identificador ChEMBL duplicado no lote: {codigo}; coleta anterior preservada")
+        ids_fonte.add(codigo)
         syn = m.get("molecule_synonyms") or []
         es = next((s["molecule_synonym"] for s in syn if s["syn_type"] == "INN_SPANISH"), None)
         comerciais = sorted({s["molecule_synonym"].strip().title() for s in syn if s["syn_type"] == "TRADE_NAME" and len(s["molecule_synonym"]) < 32})
         nome = PT_NOME.get(chave(en)) or titulo(sem_sal(es or en))
         chaves = {chave(en), chave(nome)} - {""}
+        slug_cat, ambiguo = correspondencia_catalogo(chaves, cat)
+        if ambiguo:
+            anterior = anteriores.get(m["molecule_chembl_id"])
+            conflitos.append({"chembl": m["molecule_chembl_id"], "nome_fonte": en,
+                              "nome_proposto": nome, "chaves": sorted(chaves),
+                              "acao": "registro anterior preservado" if anterior else "candidato pendente"})
+            if anterior:
+                if slug(anterior["n"]) in vistos:
+                    raise ValueError("Registro anterior ambíguo conflita com outro medicamento: " + anterior["n"])
+                itens.append(anterior)
+                vistos[slug(anterior["n"])] = codigo
+                bloqueados.add(anterior["c"])
+                if anterior.get("f") in marcas_anteriores:
+                    marcas_cat[anterior["f"]] = marcas_anteriores[anterior["f"]]
+                    marcas_bloqueadas.add(anterior["f"])
+            continue
         br = next((anv[k] for k in chaves if k in anv), [])
         s = slug(nome)
-        if s in vistos or not s:
-            continue
-        vistos.add(s)
+        if not s:
+            raise ValueError(f"Nome de medicamento inválido para {codigo}; coleta anterior preservada")
+        if s in vistos:
+            raise ValueError(
+                f"Medicamentos com o mesmo endereço {s!r}: {vistos[s]} e {codigo}; "
+                "coleta anterior preservada, requer validação"
+            )
+        vistos[s] = codigo
         todas = []
         for n in br[:10] + comerciais:
             if chave(n) not in chaves and not any(n.lower() == x.lower() or n.lower().startswith(x.lower() + " ") for x in todas):
                 todas.append(n)
         atc = (m.get("atc_classifications") or [""])[0]
         vias = [v for v, c in (("oral", m.get("oral")), ("injetável", m.get("parenteral")), ("tópico", m.get("topical"))) if c]
-        slug_cat = next((cat[k] for k in chaves if k in cat), None)
         it = {"n": nome, "e": en.title(), "m": todas[:30], "a": atc, "y": m.get("first_approval"), "v": vias, "c": m["molecule_chembl_id"]}
         if m.get("molecule_type") != "Small molecule":
             it["b"] = 1
@@ -308,22 +399,35 @@ def main():
             it["r"] = 1
         if slug_cat:
             it["f"] = slug_cat
-            marcas_cat[slug_cat] = todas[:30]
+            if slug_cat not in marcas_bloqueadas:
+                marcas_cat[slug_cat] = todas[:30]
         itens.append(it)
-    relacionar_formas(itens, cat_nomes)
+    relacionar_formas(itens, cat_nomes, bloqueados)
     itens.sort(key=lambda i: slug(i["n"]))
     # associacoes: marca com 2+ principios ativos, ligada as fichas de cada ativo
-    alvo_de = {}
+    candidatos_por_chave = {}
     for i in itens:
         for k in {chave(i["e"]), chave(i["n"])} - {""}:
-            alvo_de.setdefault(k, i.get("g") or i.get("f") or slug(i["n"]))
+            candidatos_por_chave.setdefault(k, set()).add(i.get("g") or i.get("f") or slug(i["n"]))
+    alvo_de = {k: next(iter(ids)) if len(ids) == 1 else None for k, ids in candidatos_por_chave.items()}
     existentes = {slug(i["n"]) for i in itens}
     combos, vistos_c = [], set()
     for marca, ings in combos_br + ([] if "--sem-fda" in sys.argv else fda_combos()):
+        s = slug(marca)
+        if not s or s in existentes:
+            continue
+        if any((chave(x) in cat and cat[chave(x)] is None)
+               or (chave(x) in alvo_de and alvo_de[chave(x)] is None) for x in ings):
+            anterior = combos_anteriores.get(s)
+            conflitos.append({"associacao": marca, "ingredientes": ings,
+                              "acao": "associação anterior preservada" if anterior else "associação pendente"})
+            if anterior:
+                combos.append(anterior)
+                existentes.add(s)
+            continue
         ids = list(dict.fromkeys(alvo_de[chave(x)] for x in ings if chave(x) in alvo_de))
         faltam = [titulo(x.lower()) for x in ings if chave(x) not in alvo_de]
-        s = slug(marca)
-        if len(ids) < 2 or not s or s in existentes or (s, tuple(sorted(ids))) in vistos_c or chave(marca).startswith(chave(ings[0])[:6]):
+        if len(ids) < 2 or (s, tuple(sorted(ids))) in vistos_c or chave(marca).startswith(chave(ings[0])[:6]):
             continue
         vistos_c.add((s, tuple(sorted(ids))))
         existentes.add(s)
@@ -332,11 +436,15 @@ def main():
     print("associacoes:", len(combos))
     saida = {"geradoEm": time.strftime("%Y-%m-%d"), "fontes": ["ChEMBL", "Anvisa (dados abertos)", "openFDA"], "combos": combos,
              "atc1": ATC1, "atc2": {k: v for k, v in ATC2.items() if any(i["a"].startswith(k) for i in itens)}, "itens": itens}
+    relatorio = RAIZ / "tools" / "novos" / "conflitos-medicamentos.json"
+    relatorio.parent.mkdir(parents=True, exist_ok=True)
+    relatorio.write_text(json.dumps({"aviso": "Correspondências ambíguas não foram resolvidas automaticamente.",
+                                     "candidatos": conflitos}, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    if conflitos:
+        print("PENDENTES: %d conflitos de identidade em medicamentos; veja %s" % (len(conflitos), relatorio))
     (RAIZ / "dados" / "medicamentos.js").write_text("const MEDICAMENTOS = " + json.dumps(saida, ensure_ascii=False, separators=(",", ":")) + ";\n", "utf-8")
     print("medicamentos:", len(itens), "| ligados a fichas:", len(marcas_cat), "| com marcas:", sum(1 for i in itens if i["m"]))
 
-    core = RAIZ / "js" / "core.js"
-    t = core.read_bytes().decode("utf-8")
     bloco = INI + "\nconst MARCAS_AUTO = " + json.dumps({k: v for k, v in sorted(marcas_cat.items()) if v}, ensure_ascii=False, separators=(",", ":")) + ";\n" + FIM
     if INI in t:
         t = re.sub(re.escape(INI) + r".*?" + re.escape(FIM), lambda _: bloco, t, flags=re.S)

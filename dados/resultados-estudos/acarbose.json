@@ -5,6 +5,7 @@
       "nct": "NCT01177384",
       "titulo": "Clinical Trial to Evaluate the Safety and Efficacy of the Addition of Sitagliptin in Participants With Type 2 Diabetes Mellitus Receiving Acarbose Monotherapy (MK-0431-130)",
       "atualizado_em": "2018-08-16",
+      "nivel_evidencia": "humanos",
       "linhas": [
         "Condições registradas: Type 2 Diabetes Mellitus",
         "Participantes inscritos: 380. Sexo: ALL; idade mínima: 18 Years; idade máxima: não informada.",
@@ -15,7 +16,275 @@
         "Grupo Placebo: Placebo q.d. + acarbose (continuing the current stable dose of at least 50 mg t.i.d.)",
         "Desfecho primário: Change From Baseline in Hemoglobin A1c (A1C) at Week 24; período: Baseline and Week 24; medida: LEAST_SQUARES_MEAN; unidade: Percent. Sitagliptin: -0.76; Placebo: -0.14",
         "Denominadores registrados (grupo, Participants): Sitagliptin: 185; Placebo: 180"
-      ]
+      ],
+      "preservado": false,
+      "consultado_em_registro": "2026-12-03T20:10:59.732938+00:00",
+      "contexto_original": {
+        "fonte": "https://clinicaltrials.gov/study/NCT01177384",
+        "condicoes": [
+          "Type 2 Diabetes Mellitus"
+        ],
+        "intervencoes": [
+          {
+            "type": "DRUG",
+            "name": "Sitagliptin phosphate",
+            "description": "Sitagliptin, 100 mg tablet once daily, orally for 24 weeks",
+            "armGroupLabels": [
+              "Sitagliptin"
+            ],
+            "otherNames": [
+              "Januvia"
+            ]
+          },
+          {
+            "type": "DRUG",
+            "name": "Comparator: Placebo",
+            "description": "Placebo, to match sitagliptin tablet, once daily, orally for 24 weeks",
+            "armGroupLabels": [
+              "Placebo"
+            ]
+          },
+          {
+            "type": "DRUG",
+            "name": "Acarbose",
+            "description": "Acarbose 50 mg or 100 mg tablet, 3 times daily, orally (continuing on the stable dose established prior to screening) for 24 weeks",
+            "armGroupLabels": [
+              "Placebo",
+              "Sitagliptin"
+            ],
+            "otherNames": [
+              "Precose"
+            ]
+          },
+          {
+            "type": "DRUG",
+            "name": "Glimepiride",
+            "description": "Participants not meeting specific glycemic goals during the study will use glimepiride as rescue therapy. For countries where glimepiride is not available, participants will receive a sulfonylurea marketed in that country as rescue therapy.",
+            "armGroupLabels": [
+              "Placebo",
+              "Sitagliptin"
+            ],
+            "otherNames": [
+              "Amaryl®",
+              "Glimy"
+            ]
+          }
+        ],
+        "desenho": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE3"
+          ],
+          "designInfo": {
+            "allocation": "RANDOMIZED",
+            "interventionModel": "PARALLEL",
+            "primaryPurpose": "TREATMENT",
+            "maskingInfo": {
+              "masking": "DOUBLE",
+              "whoMasked": [
+                "PARTICIPANT",
+                "INVESTIGATOR"
+              ]
+            }
+          },
+          "enrollmentInfo": {
+            "count": 380,
+            "type": "ACTUAL"
+          }
+        },
+        "elegibilidade": {
+          "eligibilityCriteria": "Inclusion Criteria:\n\n* has T2DM and is on acarbose alone at a stable dose of at least 50 mg t.i.d.(three times a day) for at least 10 weeks or on acarbose at a stable dose of at least 50 mg t.i.d. (three times a day) for at least 10 weeks in combination with another antihyperglycemic agent (AHA)\n* is at least 18 years of age (for participants in India: between 18 and 65 years of age)\n* male or female who is unlikely to conceive (not of reproductive potential, or agrees to remain abstinent or use \\[or have partner use\\] acceptable birth control if of reproductive potential)\n\nExclusion Criteria:\n\n* has a history of type 1 diabetes mellitus\n* use of thiazolidinedione (TZD), dipeptidyl peptidase-4 (DPP-4) inhibitors, glucagon-like peptide-1 (GLP-1) receptor agonists, or insulin\n* has the following cardiovascular disorders: acute coronary syndrome; new or worsening symptoms of coronary heart disease; coronary artery intervention; stroke or transient ischemic neurological disorder\n* has liver or kidney disease\n* has cancer or any clinically significant disease or disorder as judged by the Investigator",
+          "healthyVolunteers": false,
+          "sex": "ALL",
+          "minimumAge": "18 Years",
+          "stdAges": [
+            "ADULT",
+            "OLDER_ADULT"
+          ]
+        },
+        "desfechos_primarios": [
+          {
+            "title": "Change From Baseline in Hemoglobin A1c (A1C) at Week 24",
+            "description": "A1C is measured as a percent. Thus, this change from baseline reflects the Week 24 A1C percent minus the Week 0 A1C percent. Efficacy analyses treated data as missing after the initiation of rescue therapy.",
+            "populationDescription": "Full Analysis Set, all randomized participants except those who: failed to take at least 1 dose of study treatment, lacked all post-randomization data for the A1C subsequent to at least 1 dose of study treatment, or lacked baseline data for the A1C. Last observation carried forward (missing data approach).",
+            "timeFrame": "Baseline and Week 24",
+            "unitOfMeasure": "Percent",
+            "paramType": "LEAST_SQUARES_MEAN",
+            "dispersionType": "95% Confidence Interval",
+            "groups": [
+              {
+                "id": "OG000",
+                "title": "Sitagliptin",
+                "description": "Sitagliptin 100 mg daily (q.d.) + acarbose (continuing the current stable dose of at least 50 mg three times daily \\[t.i.d.\\])"
+              },
+              {
+                "id": "OG001",
+                "title": "Placebo",
+                "description": "Placebo q.d. + acarbose (continuing the current stable dose of at least 50 mg t.i.d.)"
+              }
+            ],
+            "denoms": [
+              {
+                "units": "Participants",
+                "counts": [
+                  {
+                    "groupId": "OG000",
+                    "value": "185"
+                  },
+                  {
+                    "groupId": "OG001",
+                    "value": "180"
+                  }
+                ]
+              }
+            ],
+            "classes": [
+              {
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "-0.76",
+                        "lowerLimit": "-0.93",
+                        "upperLimit": "-0.59"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "-0.14",
+                        "lowerLimit": "-0.32",
+                        "upperLimit": "0.03"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "analyses": [
+              {
+                "groupIds": [
+                  "OG000",
+                  "OG001"
+                ],
+                "nonInferiorityType": "SUPERIORITY_OR_OTHER",
+                "pValue": "<.001",
+                "pValueComment": "The ANCOVA model included terms for treatment and prior antihyperglycemic agent (AHA) therapy status (on acarbose monotherapy, or on acarbose in combination with other AHA(s)) and a covariate for baseline A1C.",
+                "statisticalMethod": "ANCOVA",
+                "paramType": "Difference in least squares mean",
+                "paramValue": "-0.62",
+                "ciPctValue": "95",
+                "ciNumSides": "TWO_SIDED",
+                "ciLowerLimit": "-0.79",
+                "ciUpperLimit": "-0.44"
+              }
+            ]
+          },
+          {
+            "title": "Number of Participants Who Experienced at Least One Adverse Event",
+            "populationDescription": "All participants as treated population defined as all randomized participants who received at least one dose of study drug. Data were excluded after the initiation of rescue therapy.",
+            "timeFrame": "Up to Week 24 + 14 Day Post-Study Follow-up",
+            "unitOfMeasure": "Participants",
+            "paramType": "NUMBER",
+            "groups": [
+              {
+                "id": "OG000",
+                "title": "Sitagliptin",
+                "description": "Sitagliptin 100 mg daily (q.d.) + acarbose (continuing the current stable dose of at least 50 mg three times daily \\[t.i.d.\\])"
+              },
+              {
+                "id": "OG001",
+                "title": "Placebo",
+                "description": "Placebo q.d. + acarbose (continuing the current stable dose of at least 50 mg t.i.d.)"
+              }
+            ],
+            "denoms": [
+              {
+                "units": "Participants",
+                "counts": [
+                  {
+                    "groupId": "OG000",
+                    "value": "191"
+                  },
+                  {
+                    "groupId": "OG001",
+                    "value": "189"
+                  }
+                ]
+              }
+            ],
+            "classes": [
+              {
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "62"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "58"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "title": "Number of Participants Who Discontinued Study Drug Due to an Adverse Event",
+            "populationDescription": "All participants as treated population defined as all randomized participants who received at least one dose of study drug. Data were excluded after the initiation of rescue therapy.",
+            "timeFrame": "Up to 24 Weeks",
+            "unitOfMeasure": "Participants",
+            "paramType": "NUMBER",
+            "groups": [
+              {
+                "id": "OG000",
+                "title": "Sitagliptin",
+                "description": "Sitagliptin 100 mg daily (q.d.) + acarbose (continuing the current stable dose of at least 50 mg three times daily \\[t.i.d.\\])"
+              },
+              {
+                "id": "OG001",
+                "title": "Placebo",
+                "description": "Placebo q.d. + acarbose (continuing the current stable dose of at least 50 mg t.i.d.)"
+              }
+            ],
+            "denoms": [
+              {
+                "units": "Participants",
+                "counts": [
+                  {
+                    "groupId": "OG000",
+                    "value": "191"
+                  },
+                  {
+                    "groupId": "OG001",
+                    "value": "189"
+                  }
+                ]
+              }
+            ],
+            "classes": [
+              {
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "5"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "2"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
     }
   ]
 }

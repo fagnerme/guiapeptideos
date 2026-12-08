@@ -13,6 +13,22 @@ EXC = re.compile(r"(cog\b|theophylline|aminophylline|dactinomycin|carfilzomib|pr
                  r"efgartigimod|tagraxofusp|cenegermin|fusp\b|\bLH \(|menotropins|lutropin|follitropin|trafermin|desirudin)", re.I)
 
 
+def gravar_candidatos(pasta, nome, texto):
+    base = Path(nome)
+    if base.name != nome or base.suffix != ".py":
+        raise ValueError("Nome de arquivo de candidatos inválido")
+    numero = 1
+    while True:
+        sufixo = "" if numero == 1 else f"_{numero}"
+        caminho = pasta / f"{base.stem}{sufixo}.py"
+        try:
+            with caminho.open("x", encoding="utf-8") as arquivo:
+                arquivo.write(texto)
+            return caminho
+        except FileExistsError:
+            numero += 1
+
+
 def cat_de(moa, ind, fase):
     t = (moa + " " + ind).lower()
     if re.search(r"bacteri|antibiotic|cell wall|ribosom", t):
@@ -65,7 +81,8 @@ def ficha(x, mol, moas, inds, bio=False):
     if fase_n == 4:
         status = "Aprovado em pelo menos um país segundo o ChEMBL%s; o status varia por país, então confira o órgão regulador (FDA, EMA, Anvisa)." % (" (primeira aprovação registrada: %s)" % ano if ano else "")
     else:
-        status = "Em desenvolvimento clínico (fase máxima registrada no ChEMBL: %d); não aprovado segundo esta base. Confira o ClinicalTrials.gov." % fase_n
+        status = ("O ChEMBL registra fase máxima de desenvolvimento %d; isso não confirma aprovação, desenvolvimento ativo "
+                  "ou situação regulatória atual para uma indicação ou país. Consulte os registros oficiais.") % fase_n
     if retirado:
         status = "Retirado do mercado em pelo menos um país segundo o ChEMBL. " + status
     mec = ("Segundo o ChEMBL: %s." % moa_txt) if moa_txt else "O mecanismo não está catalogado no ChEMBL para este item; consulte as fontes."
@@ -75,7 +92,8 @@ def ficha(x, mol, moas, inds, bio=False):
     if caixa:
         riscos = "O ChEMBL registra alerta de caixa preta (boxed warning) para este composto; leia a bula. " + riscos
     return {
-        "nome": nome, "termo_en": x["nome"].lower(), "categoria": cat_de(moa_txt, ind_txt, fase_n), "fase": fase,
+        "nome": nome, "termo_en": x["nome"].lower(), "sinonimos": x.get("sinonimos", []),
+        "categoria": cat_de(moa_txt, ind_txt, fase_n), "fase": fase,
         "status": status, "mecanismo": mec, "evidencia": ev, "riscos": riscos,
         "fontes": ["ChEMBL %s (https://www.ebi.ac.uk/chembl/compound_report_card/%s/)" % (x["chembl"], x["chembl"]), "ClinicalTrials.gov", "openFDA / EMA"],
         "oque": ("Proteína terapêutica (biológico, molécula grande) catalogada no ChEMBL%s." if bio else "Peptídeo ou composto peptídico catalogado no ChEMBL%s.") % ((", indicada em: %s" % ind_txt) if ind_txt else ""),
@@ -108,13 +126,11 @@ def main():
     with ThreadPoolExecutor(6) as ex:
         res = list(ex.map(uma, lista))
     pref = "novos_pep2_" if pep2 else "novos_bio_" if bio else "novos_auto_"
-    for f in NOVOS.glob(pref + "*.py"):
-        f.unlink()
     fichas = [ficha(*r, bio=bio) for r in res]
     for i in range(0, len(fichas), 25):
         txt = "# gerado por tools/auto_fichas.py (dados do ChEMBL)\nNOVOS = " + json.dumps(fichas[i:i + 25], ensure_ascii=False, indent=1) + "\n"
         txt = txt.replace(": true", ": True").replace(": false", ": False").replace(": null", ": None")
-        (NOVOS / ("%s%d.py" % (pref, i // 25 + 1))).write_text(txt, "utf-8")
+        gravar_candidatos(NOVOS, "%s%d.py" % (pref, i // 25 + 1), txt)
     print("arquivos:", (len(fichas) + 24) // 25)
 
 

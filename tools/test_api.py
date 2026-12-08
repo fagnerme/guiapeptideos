@@ -4,12 +4,33 @@ import tempfile
 import unittest
 from unittest.mock import patch
 
-from tools.gerar_api import construir
+from tools.gerar_api import carregar_resultados, construir
 from tools import atualizar
 from tools.atualizar import _status_fontes
 
 
 class ApiTests(unittest.TestCase):
+    def test_api_preserva_resultados_e_nao_atribui_estudo_a_ficha_ambigua(self):
+        nomes = [("Exemplo", "Fase 2", "example"), ("CJC-1295 sem DAC", "Em investigação", "cjc")]
+        peptideos = [{"nome": "Exemplo"}, {"nome": "CJC-1295 sem DAC", "_coletaAmbigua": True}]
+        estudo = {"queriedAt": "2026-01-01", "studies": [{"id": "NCT12345678", "level": "humanos",
+                   "source": "https://clinicaltrials.gov/study/NCT12345678", "context": ["Placebo: 2"]}]}
+        resultados = {"exemplo": estudo, "cjc-1295-sem-dac": estudo}
+        itens = {x["name"]: x for x in construir({}, peptideos, nomes, resultados)["items"]}
+        self.assertEqual(estudo, itens["Exemplo"]["research"]["clinicalTrials"]["structuredResults"])
+        self.assertIsNone(itens["CJC-1295 sem DAC"]["research"]["clinicalTrials"]["structuredResults"])
+
+    def test_resultado_invalido_interrompe_exportacao(self):
+        with tempfile.TemporaryDirectory() as pasta:
+            raiz = pathlib.Path(pasta)
+            (raiz / "index.json").write_text('["exemplo"]', encoding="utf-8")
+            (raiz / "exemplo.json").write_text(json.dumps({
+                "consultado_em": "2026-01-01",
+                "estudos": [{"nct": "invalid", "titulo": "Estudo", "linhas": []}],
+            }), encoding="utf-8")
+            with self.assertRaisesRegex(ValueError, "estudo estruturado inválido"):
+                carregar_resultados(raiz)
+
     def test_dados_ambiguos_nao_sao_atribuidos_as_fichas_cjc_ou_endereco_antigo(self):
         nomes = ("Ipamorelina / CJC-1295", "CJC-1295 com DAC", "CJC-1295 sem DAC", "Ipamorelina")
         flags = ("_desambiguacao", "_coletaAmbigua", "_coletaAmbigua", None)

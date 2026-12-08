@@ -5,6 +5,7 @@
       "nct": "NCT00924703",
       "titulo": "Long-Term Extension of Previous rAvPAL-PEG Protocols in Subjects With PKU (PAL-003)",
       "atualizado_em": "2021-10-12",
+      "nivel_evidencia": "humanos",
       "linhas": [
         "Condições registradas: Phenylketonuria",
         "Participantes inscritos: 68. Sexo: ALL; idade mínima: 16 Years; idade máxima: 55 Years.",
@@ -19,12 +20,244 @@
         "Denominadores registrados (Change from Baseline to Week 144, Participants): rAvPAL-PEG: 44",
         "Denominadores registrados (Change from Baseline to Week 216, Participants): rAvPAL-PEG: 31",
         "Denominadores registrados (Change from Baseline to Week 240, Participants): rAvPAL-PEG: 29"
-      ]
+      ],
+      "preservado": false,
+      "consultado_em_registro": "2026-12-03T18:12:41.589851+00:00",
+      "contexto_original": {
+        "fonte": "https://clinicaltrials.gov/study/NCT00924703",
+        "condicoes": [
+          "Phenylketonuria"
+        ],
+        "intervencoes": [
+          {
+            "type": "DRUG",
+            "name": "rAvPAL-PEG",
+            "description": "The doses are planned to be in the same range as those tested in PAL-002 or PAL-004 and then modified either by increasing or decreasing the dose, adhering to an upper limit up to 5.0 mg/kg per week or 375 mg/week, considering each subject's individual responses related to safety and efficacy.",
+            "armGroupLabels": [
+              "rAvPAL-PEG"
+            ],
+            "otherNames": [
+              "Pegvaliase"
+            ]
+          }
+        ],
+        "desenho": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE2"
+          ],
+          "designInfo": {
+            "allocation": "NA",
+            "interventionModel": "SINGLE_GROUP",
+            "primaryPurpose": "TREATMENT",
+            "maskingInfo": {
+              "masking": "NONE"
+            }
+          },
+          "enrollmentInfo": {
+            "count": 68,
+            "type": "ACTUAL"
+          }
+        },
+        "elegibilidade": {
+          "eligibilityCriteria": "Inclusion Criteria:\n\n* Must have completed participation in previous rAvPAL-PEG studies.\n* Willing and able to provide written, signed informed consent, or, in the case of participants under the age of 18, provide written assent (if required) and written informed consent by a parent or legal guardian, after the nature of the study has been explained, and prior to any research-related procedures.\n* Willing and able to comply with all study procedures.\n* Females of childbearing potential must have a negative pregnancy test at Screening and be willing to have additional pregnancy tests during the study. Females considered not of childbearing potential include those who have been in menopause at least 2 years, or had tubal ligation at least 1 year prior to Screening, or who have had total hysterectomy.\n* Sexually active subjects must be willing to use an acceptable method of contraception while participating in the study.\n* Maintained a stable diet.\n* In generally good health as evidenced by physical examination, clinical laboratory evaluations (hematology, chemistry, and urinalysis), and electrocardiogram (ECG) at Screening.\n\nExclusion Criteria:\n\n* Use of any investigational product (with the exception of rAvPAL-PEG) or investigational medical device within 30 days prior to Screening, or requirement for any investigational agent prior to completion of all scheduled study assessments.\n* Use of any medication that is intended to treat PKU within 14 days prior to the administration of study drug.\n* Use or planned use of any injectable drugs containing PEG (other than rAvPAL-PEG), including Depo-Provera during study participation.\n* A prior reaction that included systemic symptoms (eg, generalized hives, respiratory or gastrointestinal problems, hypotension, angioedema, anaphylaxis) to rAvPAL-PEG or a PEG-containing product.\n* Pregnant or breastfeeding at Screening or planning to become pregnant (self or partner) or to breastfeed at any time during the study.Concurrent disease or condition that would interfere with study participation or safety (eg, history or presence of clinically significant cardiovascular, pulmonary, hepatic, renal, hematologic, gastrointestinal, endocrine, immunologic, dermatologic, neurological, oncologic, or psychiatric disease).\n* Any condition that, in the view of the PI, places the subject at high risk of poor treatment compliance or of not completing the study.\n* Known hypersensitivity to rAvPAL-PEG or its excipients, including hypersensitivity reactions that necessitated early termination from previous rAvPAL-PEG studies.\n* Alanine aminotransferase (ALT) concentration \\> 2 times the upper limit of normal.\n* Creatinine \\> 1.5 times the upper limit of normal.",
+          "healthyVolunteers": false,
+          "sex": "ALL",
+          "minimumAge": "16 Years",
+          "maximumAge": "55 Years",
+          "stdAges": [
+            "CHILD",
+            "ADULT"
+          ]
+        },
+        "desfechos_primarios": [
+          {
+            "title": "Change From Baseline in the Blood Phenylalanine (Phe) Concentration",
+            "description": "Blood Phe Concentration (Change from Baseline) and Daily Dose in PAL-003 Subjects by Disposition (PAL-003 Population)",
+            "populationDescription": "Efficacy population consisted of all subjects who received at least one dose of study drug and have post-treatment blood Phe concentration measurements.",
+            "timeFrame": "At Baseline and Change from Baseline to Week 48, Week 96, Week 144, Week 216, and Week 240",
+            "unitOfMeasure": "μmol/L",
+            "paramType": "MEAN",
+            "dispersionType": "Standard Deviation",
+            "groups": [
+              {
+                "id": "OG000",
+                "title": "rAvPAL-PEG",
+                "description": "rAvPAL-PEG 0.001 to a maximum dose of 5.0 mg/kg/week or 375 mg/week by subcutaneous injection"
+              }
+            ],
+            "denoms": [
+              {
+                "units": "Participants",
+                "counts": [
+                  {
+                    "groupId": "OG000",
+                    "value": "68"
+                  }
+                ]
+              }
+            ],
+            "classes": [
+              {
+                "title": "Baseline",
+                "denoms": [
+                  {
+                    "units": "Participants",
+                    "counts": [
+                      {
+                        "groupId": "OG000",
+                        "value": "68"
+                      }
+                    ]
+                  }
+                ],
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "1022.4",
+                        "spread": "530.39"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "Change from Baseline to Week 48",
+                "denoms": [
+                  {
+                    "units": "Participants",
+                    "counts": [
+                      {
+                        "groupId": "OG000",
+                        "value": "60"
+                      }
+                    ]
+                  }
+                ],
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "-553.5",
+                        "spread": "652.95"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "Change from Baseline to Week 96",
+                "denoms": [
+                  {
+                    "units": "Participants",
+                    "counts": [
+                      {
+                        "groupId": "OG000",
+                        "value": "53"
+                      }
+                    ]
+                  }
+                ],
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "-653.3",
+                        "spread": "637.81"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "Change from Baseline to Week 144",
+                "denoms": [
+                  {
+                    "units": "Participants",
+                    "counts": [
+                      {
+                        "groupId": "OG000",
+                        "value": "44"
+                      }
+                    ]
+                  }
+                ],
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "-672.3",
+                        "spread": "621.06"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "Change from Baseline to Week 216",
+                "denoms": [
+                  {
+                    "units": "Participants",
+                    "counts": [
+                      {
+                        "groupId": "OG000",
+                        "value": "31"
+                      }
+                    ]
+                  }
+                ],
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "-535.9",
+                        "spread": "573.08"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "Change from Baseline to Week 240",
+                "denoms": [
+                  {
+                    "units": "Participants",
+                    "counts": [
+                      {
+                        "groupId": "OG000",
+                        "value": "29"
+                      }
+                    ]
+                  }
+                ],
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "-574.9",
+                        "spread": "549.90"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
     },
     {
       "nct": "NCT03694353",
       "titulo": "Safety and Efficacy of Self Administered Injections of Pegvaliase (>40mg/Day Dose) in Adults With PKU",
       "atualizado_em": "2022-02-17",
+      "nivel_evidencia": "humanos",
       "linhas": [
         "Condições registradas: Phenylketonuria (PKU)",
         "Participantes inscritos: 37. Sexo: ALL; idade mínima: 18 Years; idade máxima: 70 Years.",
@@ -59,7 +292,594 @@
         "Denominadores registrados (Change from Baseline at Week 105, Participants): All Subjects: 18",
         "Denominadores registrados (Change from Baseline at Week 113, Participants): All Subjects: 2",
         "Denominadores registrados (Change from Baseline at Week 121, Participants): All Subjects: 1"
-      ]
+      ],
+      "preservado": false,
+      "consultado_em_registro": "2026-12-03T18:12:41.589851+00:00",
+      "contexto_original": {
+        "fonte": "https://clinicaltrials.gov/study/NCT03694353",
+        "condicoes": [
+          "Phenylketonuria (PKU)"
+        ],
+        "intervencoes": [
+          {
+            "type": "DRUG",
+            "name": "Pegvaliase",
+            "description": "40-60mg/day",
+            "armGroupLabels": [
+              "Pegvaliase"
+            ],
+            "otherNames": [
+              "rAvPAL-PEG"
+            ]
+          }
+        ],
+        "desenho": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE3"
+          ],
+          "designInfo": {
+            "allocation": "NA",
+            "interventionModel": "SINGLE_GROUP",
+            "primaryPurpose": "TREATMENT",
+            "maskingInfo": {
+              "masking": "NONE"
+            }
+          },
+          "enrollmentInfo": {
+            "count": 37,
+            "type": "ACTUAL"
+          }
+        },
+        "elegibilidade": {
+          "eligibilityCriteria": "Inclusion criteria:\n\n* Must be enrolled in PAL-003 or 165-302 Part 4 at the time of screening for 165-304 and most recently receiving pegvaliase at a dose \\> 40 mg/day.\n* Has identified a competent person or persons ≥ 18 years of age who can observe the subject during study drug administration and for a minimum of 1 hour following administration in situations required per protocol.\n* For females with childbearing potential, must have negative pregnancy test at screening and be willing to have additional pregnancy tests during the study.\n* If sexually active and not planning to become pregnant (self or partner), must be willing to use 2 acceptable methods of contraception while participating in the study and for 4 weeks after the study.\n* Is willing and able to provide written, signed informed consent after the nature of the study has been explained and prior to any research-related procedures; a legally authorized representative may provide written consent and assent may be requested.\n* Is willing and able to comply with all study procedures.\n* Is in generally good health, as evidenced by physical examination and/or clinical laboratory evaluations (hematology, chemistry, and urinalysis).\n\nExclusion criteria:\n\n* Use of any investigational product (except pegvaliase) or investigational medical device within 30 days prior to screening or requirement for any investigational agent prior to completion of all scheduled study assessments.\n* Use of any medication (except pegvaliase) intended to treat PKU, including the use of large neutral amino acids, within 2 days prior to the administration of pegvaliase (Day 1).\n* Use or planned use of any injectable drugs containing PEG (other than pegvaliase), including medroxyprogesterone injection, within 3 months prior to screening and during study participation.\n* A history of organ transplantation or on chronic immunosuppressive therapy\n* A history of substance abuse (as defined by the American Psychiatric Association: Diagnostic and Statistical Manual of Mental Disorders \\[DSM\\]) in the past 12 months or current alcohol or drug abuse\n* Current participation in the Kuvan® registry study (PKU Demographics, Outcomes and Safety \\[PKUDOS\\])\n* Concurrent disease or condition that would interfere with study participation or safety (eg, history or presence of clinically significant cardiovascular, pulmonary, hepatic, renal, hematologic, gastrointestinal, endocrine, immunologic, dermatologic, neurological, oncologic, or psychiatric disease)\n* Any condition that, in the view of the investigator, places the subject at high risk of poor treatment compliance or terminating early from the study",
+          "healthyVolunteers": false,
+          "sex": "ALL",
+          "minimumAge": "18 Years",
+          "maximumAge": "70 Years",
+          "stdAges": [
+            "ADULT",
+            "OLDER_ADULT"
+          ]
+        },
+        "desfechos_primarios": [
+          {
+            "title": "Number of Participants With Treatment-emergent Adverse Events (TEAEs) as Assessed by CTCAE v5.0",
+            "description": "A treatment-emergent AE was defined as any adverse event (AE) newly appearing or worsened in severity following initiation of study drug until 4 weeks after last dose of pegvaliase",
+            "populationDescription": "Population consisted of all subjects receiving at least one dose of pegvaliase during the study.",
+            "timeFrame": "Up to Day 741 (approximately Week 106)",
+            "unitOfMeasure": "Participants",
+            "paramType": "COUNT_OF_PARTICIPANTS",
+            "groups": [
+              {
+                "id": "OG000",
+                "title": "All Subjects",
+                "description": "Self administered subcutaneous pegvaliase injection using a prefilled syringe."
+              }
+            ],
+            "denoms": [
+              {
+                "units": "Participants",
+                "counts": [
+                  {
+                    "groupId": "OG000",
+                    "value": "37"
+                  }
+                ]
+              }
+            ],
+            "classes": [
+              {
+                "title": "TEAE",
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "36"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "Related TEAE",
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "17"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "Serious TEAE",
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "7"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "Related Serious TEAE",
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "1"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "title": "Change in Blood Phe Concentration",
+            "description": "Change in blood phenylalanine (Phe) concentration from Parent Study baseline (naïve/pretreatment).",
+            "populationDescription": "Efficacy population consisted of all subjects receiving at least one dose of pegvaliase during the study and having a post-treatment blood Phe concentration measurement.",
+            "timeFrame": "The Outcome Measure Data Table below uses the 'analysis visit' as defined by the mapping rule in the SAP. The last Phe measurement was mapped to 'analysis visit' week 121. The actual date of the last Phe measurement was day 836 (approximately Week 119).",
+            "unitOfMeasure": "µmol/L",
+            "paramType": "MEAN",
+            "dispersionType": "Standard Deviation",
+            "groups": [
+              {
+                "id": "OG000",
+                "title": "All Subjects",
+                "description": "Self administered subcutaneous pegvaliase injection using a prefilled syringe."
+              }
+            ],
+            "denoms": [
+              {
+                "units": "Participants",
+                "counts": [
+                  {
+                    "groupId": "OG000",
+                    "value": "37"
+                  }
+                ]
+              }
+            ],
+            "classes": [
+              {
+                "title": "Parent Study Baseline (naïve/pretreatment)",
+                "denoms": [
+                  {
+                    "units": "Participants",
+                    "counts": [
+                      {
+                        "groupId": "OG000",
+                        "value": "37"
+                      }
+                    ]
+                  }
+                ],
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "1376.9",
+                        "spread": "289.77"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "Change from Baseline to Screening/Day 1",
+                "denoms": [
+                  {
+                    "units": "Participants",
+                    "counts": [
+                      {
+                        "groupId": "OG000",
+                        "value": "30"
+                      }
+                    ]
+                  }
+                ],
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "-761",
+                        "spread": "506.7"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "Change from Baseline at week 9",
+                "denoms": [
+                  {
+                    "units": "Participants",
+                    "counts": [
+                      {
+                        "groupId": "OG000",
+                        "value": "37"
+                      }
+                    ]
+                  }
+                ],
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "-970.6",
+                        "spread": "513.6"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "Change from Baseline at Week 17",
+                "denoms": [
+                  {
+                    "units": "Participants",
+                    "counts": [
+                      {
+                        "groupId": "OG000",
+                        "value": "37"
+                      }
+                    ]
+                  }
+                ],
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "-963.4",
+                        "spread": "454"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "Change from Baseline at Week 25",
+                "denoms": [
+                  {
+                    "units": "Participants",
+                    "counts": [
+                      {
+                        "groupId": "OG000",
+                        "value": "33"
+                      }
+                    ]
+                  }
+                ],
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "-830.6",
+                        "spread": "599.8"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "Change from Baseline at Week 33",
+                "denoms": [
+                  {
+                    "units": "Participants",
+                    "counts": [
+                      {
+                        "groupId": "OG000",
+                        "value": "35"
+                      }
+                    ]
+                  }
+                ],
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "-999.8",
+                        "spread": "528"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "Change from Baseline at Week 41",
+                "denoms": [
+                  {
+                    "units": "Participants",
+                    "counts": [
+                      {
+                        "groupId": "OG000",
+                        "value": "36"
+                      }
+                    ]
+                  }
+                ],
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "-984.1",
+                        "spread": "545.6"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "Change from Baseline at Week 49",
+                "denoms": [
+                  {
+                    "units": "Participants",
+                    "counts": [
+                      {
+                        "groupId": "OG000",
+                        "value": "33"
+                      }
+                    ]
+                  }
+                ],
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "-1001.7",
+                        "spread": "518.3"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "Change from Baseline at Week 57",
+                "denoms": [
+                  {
+                    "units": "Participants",
+                    "counts": [
+                      {
+                        "groupId": "OG000",
+                        "value": "33"
+                      }
+                    ]
+                  }
+                ],
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "-867",
+                        "spread": "569.2"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "Change from Baseline at Week 65",
+                "denoms": [
+                  {
+                    "units": "Participants",
+                    "counts": [
+                      {
+                        "groupId": "OG000",
+                        "value": "25"
+                      }
+                    ]
+                  }
+                ],
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "-913.2",
+                        "spread": "445"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "Change from Baseline at Week 73",
+                "denoms": [
+                  {
+                    "units": "Participants",
+                    "counts": [
+                      {
+                        "groupId": "OG000",
+                        "value": "13"
+                      }
+                    ]
+                  }
+                ],
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "-896",
+                        "spread": "582.8"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "Change from Baseline at Week 81",
+                "denoms": [
+                  {
+                    "units": "Participants",
+                    "counts": [
+                      {
+                        "groupId": "OG000",
+                        "value": "26"
+                      }
+                    ]
+                  }
+                ],
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "-847.8",
+                        "spread": "504"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "Change from Baseline at Week 89",
+                "denoms": [
+                  {
+                    "units": "Participants",
+                    "counts": [
+                      {
+                        "groupId": "OG000",
+                        "value": "26"
+                      }
+                    ]
+                  }
+                ],
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "-962.3",
+                        "spread": "482.6"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "Change from Baseline at Week 97",
+                "denoms": [
+                  {
+                    "units": "Participants",
+                    "counts": [
+                      {
+                        "groupId": "OG000",
+                        "value": "27"
+                      }
+                    ]
+                  }
+                ],
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "-865.6",
+                        "spread": "567.4"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "Change from Baseline at Week 105",
+                "denoms": [
+                  {
+                    "units": "Participants",
+                    "counts": [
+                      {
+                        "groupId": "OG000",
+                        "value": "18"
+                      }
+                    ]
+                  }
+                ],
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "-817.4",
+                        "spread": "584.9"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "Change from Baseline at Week 113",
+                "denoms": [
+                  {
+                    "units": "Participants",
+                    "counts": [
+                      {
+                        "groupId": "OG000",
+                        "value": "2"
+                      }
+                    ]
+                  }
+                ],
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "-1319",
+                        "spread": "123"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "Change from Baseline at Week 121",
+                "denoms": [
+                  {
+                    "units": "Participants",
+                    "counts": [
+                      {
+                        "groupId": "OG000",
+                        "value": "1"
+                      }
+                    ]
+                  }
+                ],
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "-1123",
+                        "spread": "NA",
+                        "comment": "Only one subject at Week 121 therefore standard deviation is not applicable."
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
     }
   ]
 }

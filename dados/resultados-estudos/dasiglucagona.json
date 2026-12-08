@@ -5,9 +5,165 @@
       "nct": "NCT03777176",
       "titulo": "A Two-Period Open-label Trial Evaluating Efficacy and Safety of Dasiglucagon in Children With Congenital Hyperinsulinism",
       "atualizado_em": "2023-12-13",
+      "nivel_evidencia": "humanos",
       "linhas": [
         "O registro foi encontrado, mas faltam dados estruturados suficientes para apresentar resultados com contexto. Consulte a fonte."
-      ]
+      ],
+      "preservado": false,
+      "consultado_em_registro": "2026-12-03T17:21:48.459070+00:00",
+      "contexto_original": {
+        "fonte": "https://clinicaltrials.gov/study/NCT03777176",
+        "condicoes": [
+          "Congenital Hyperinsulinism"
+        ],
+        "intervencoes": [
+          {
+            "type": "DRUG",
+            "name": "Dasiglucagon",
+            "description": "Glucagon analog",
+            "armGroupLabels": [
+              "Standard of Care + dasiglucagon",
+              "Standard of Care Only"
+            ],
+            "otherNames": [
+              "ZP4207"
+            ]
+          },
+          {
+            "type": "OTHER",
+            "name": "Standard of Care",
+            "description": "Standard of care according to site and/or country",
+            "armGroupLabels": [
+              "Standard of Care + dasiglucagon",
+              "Standard of Care Only"
+            ]
+          }
+        ],
+        "desenho": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE3"
+          ],
+          "designInfo": {
+            "allocation": "RANDOMIZED",
+            "interventionModel": "PARALLEL",
+            "primaryPurpose": "TREATMENT",
+            "maskingInfo": {
+              "masking": "NONE"
+            }
+          },
+          "enrollmentInfo": {
+            "count": 32,
+            "type": "ACTUAL"
+          }
+        },
+        "elegibilidade": {
+          "eligibilityCriteria": "Inclusion Criteria:\n\n* Established and documented diagnosis of CHI based on standard of care\n* Experiencing ≥3 events of hypoglycemia per week (plasma glucose \\[PG\\] \\<70 mg/dL \\[\\<3.9 mmol/L\\]) according to the investigator's evaluation\n* Previously undergone near-total pancreatectomy or being treated with a non-surgical approach, having been evaluated as not eligible for pancreatic surgery\n* If somatostatin analogues or sirolimus are used, the therapy should be well established as judged by the investigator, especially when considering their biological half-life\n\nExclusion Criteria:\n\n* Previous administration of dasiglucagon\n* Known or suspected allergy to the trial drug or related products\n* Previous participation (randomization) in this trial\n* Circulatory instability requiring supportive medication or presence of pheochromocytoma\n* Requires exogenous insulin\n* Body weight of \\<4 kg (8.8 lbs.)\n* Documented HbA1c ≥7% subsequent to near-total pancreatectomy and within 6 months prior to screening\n* Known or suspected presence of significant central nervous system disease/injury such that in the investigator's opinion will affect trial participation\n* Use of systemic corticosteroids, e.g., hydrocortisone \\>20 mg/m2 body surface area or equivalent in the 5 days before screening\n* Use of anti-inflammatory biological agents, or other immune modulating agents in the 3 months prior to screening\n* Any clinically significant abnormality identified on echocardiogram that in the opinion of the investigator would affect the patient's ability to participate in the trial\n* Any recognized clotting or bleeding disorders\n* Has participated in an interventional clinical trial (investigational or marketed product) within 3 months of screening or 5 half-lives of the drug under investigation (whichever comes first), or plans to participate in another clinical trial.",
+          "healthyVolunteers": false,
+          "sex": "ALL",
+          "minimumAge": "3 Months",
+          "maximumAge": "12 Years",
+          "stdAges": [
+            "CHILD"
+          ]
+        },
+        "desfechos_primarios": [
+          {
+            "title": "Hypoglycemia Episode Rate",
+            "description": "Hypoglycemia episode rate, defined as average weekly number of hypoglycemic episodes (PG \\<70 mg/dL \\[3.9 mmol/L\\]) during Weeks 2-4 as detected by self-monitored plasma glucose (SMPG). The Week 2-4 value is the average weekly number of hypoglycemic episodes across the last 3 weeks of the treatment period. The change from Baseline to Week 2-4 is also provided. The Baseline value is the average weekly number of hypoglycemic episodes during the 2-week baseline period.",
+            "timeFrame": "Baseline, Week 2-4 (Treatment Period 1)",
+            "unitOfMeasure": "episodes per week",
+            "paramType": "MEAN",
+            "dispersionType": "Standard Deviation",
+            "groups": [
+              {
+                "id": "OG000",
+                "title": "Standard of Care + Dasiglucagon",
+                "description": "4 weeks (Treatment Period 1) + 4 weeks (Treatment Period 2) of dasiglucagon treatment as an SC infusion starting at 10 µg/hr on top of standard of care\n\nDasiglucagon: Glucagon analog\n\nStandard of care: Standard of care according to site and/or country"
+              },
+              {
+                "id": "OG001",
+                "title": "Standard of Care Only",
+                "description": "4 weeks (Treatment Period 1) of standard of care only + 4 weeks (Treatment Period 2) of dasiglucagon treatment as an SC infusion starting at 10 µg/hr on top of standard of care\n\nDasiglucagon: Glucagon analog\n\nStandard of care: Standard of care according to site and/or country"
+              }
+            ],
+            "denoms": [
+              {
+                "units": "Participants",
+                "counts": [
+                  {
+                    "groupId": "OG000",
+                    "value": "16"
+                  },
+                  {
+                    "groupId": "OG001",
+                    "value": "16"
+                  }
+                ]
+              }
+            ],
+            "classes": [
+              {
+                "title": "Weekly number of episodes in Weeks 2-4",
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "5.29",
+                        "spread": "5.256"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "5.85",
+                        "spread": "2.767"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "Change from Baseline",
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "-3.05",
+                        "spread": "4.343"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "-3.15",
+                        "spread": "4.753"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "analyses": [
+              {
+                "groupIds": [
+                  "OG000",
+                  "OG001"
+                ],
+                "groupDescription": "The primary analysis was performed as a negative binominal regression analysis on the difference of the SMPG-detected hypoglycemia episode rate between treatment groups over the Weeks 2-4.",
+                "nonInferiorityType": "SUPERIORITY",
+                "nonInferiorityComment": "The negative binomial regression used region and treatment group as fixed effects, and Baseline hypoglycemic rate as covariate and number of hypoglycemic events during Weeks 2-4 as dependent variable.",
+                "pValue": "0.5028",
+                "statisticalMethod": "Negative binomial regression",
+                "paramType": "Event rate ratio",
+                "paramValue": "0.85",
+                "ciPctValue": "95",
+                "ciNumSides": "TWO_SIDED",
+                "ciLowerLimit": "0.54",
+                "ciUpperLimit": "1.36"
+              }
+            ]
+          }
+        ]
+      }
     }
   ]
 }

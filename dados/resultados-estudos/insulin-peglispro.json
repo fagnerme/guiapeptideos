@@ -5,6 +5,7 @@
       "nct": "NCT02109029",
       "titulo": "A Study of LY2605541 (Insulin Peglispro) and Human Insulin Concentrations in Fat Tissue",
       "atualizado_em": "2019-03-06",
+      "nivel_evidencia": "humanos",
       "linhas": [
         "Condições registradas: Diabetes Mellitus, Type 1",
         "Participantes inscritos: 24. Sexo: ALL; idade mínima: 18 Years; idade máxima: 65 Years.",
@@ -15,12 +16,181 @@
         "Grupo Human Insulin: Participants received 6 pmol/kg/min constant IV infusion of human insulin for up to 36 hours.",
         "Desfecho primário: Part B: Pharmacokinetics: ISF-to-Serum Concentrations; período: 16, 20, 24, and 28 hours postdose; medida: NUMBER; unidade: picomol per liter (pmol/L). Insulin Peglispro: 1428.4; Human Insulin: 137.9",
         "Denominadores registrados (grupo, Participants): Insulin Peglispro: 10; Human Insulin: 11"
-      ]
+      ],
+      "preservado": false,
+      "consultado_em_registro": "2026-12-03T18:12:37.526678+00:00",
+      "contexto_original": {
+        "fonte": "https://clinicaltrials.gov/study/NCT02109029",
+        "condicoes": [
+          "Diabetes Mellitus, Type 1"
+        ],
+        "intervencoes": [
+          {
+            "type": "DRUG",
+            "name": "Insulin Peglispro",
+            "description": "Administered IV",
+            "armGroupLabels": [
+              "Insulin Peglispro (LY2605541)"
+            ],
+            "otherNames": [
+              "LY2605541"
+            ]
+          },
+          {
+            "type": "DRUG",
+            "name": "Human Insulin",
+            "description": "Administered IV",
+            "armGroupLabels": [
+              "Human Insulin"
+            ]
+          }
+        ],
+        "desenho": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE1"
+          ],
+          "designInfo": {
+            "allocation": "RANDOMIZED",
+            "interventionModel": "CROSSOVER",
+            "primaryPurpose": "BASIC_SCIENCE",
+            "maskingInfo": {
+              "masking": "NONE"
+            }
+          },
+          "enrollmentInfo": {
+            "count": 24,
+            "type": "ACTUAL"
+          }
+        },
+        "elegibilidade": {
+          "eligibilityCriteria": "Inclusion Criteria:\n\n* Have a diagnosis of Type 1 Diabetes Mellitus (T1DM) based on medical history for at least 1 year prior to enrollment\n* Have a c-peptide value ≤0.3 nanomoles per liter (nmol/L) at screening\n* Have a serum creatinine value within normal limits at screening\n* Have a haemoglobin A1c (HbA1c) value ≤75 millimoles per mole (mmol/mol) (9.0%) at screening\n* Have a body mass index (BMI) of 20.0-30.0 kilograms per meter squared (kg/m\\^2), inclusive, at screening\n\nExclusion Criteria:\n\n* Have known or suspected allergies or hypersensitivities to LY2605541, human insulin, sinistrin, related compounds or any components of the formulations\n* Are women who are pregnant or lactating\n* Have an abnormal blood pressure for the population as determined by the investigator\n* Have renal insufficiency or major renal disorders\n* Have proliferative retinopathy or maculopathy\n* Have lipodystrophy\n* Have any wound healing disorder or are prone to keloid or hypertrophic scar formation\n* Have results of screening prothrombin time (PT) and international normalized ratio (INR) tests that are significantly prolonged\n* Have a fasting triglycerides value \\> 4.52 millimoles per liter (mmol/L) (400 milligrams/deciliter (mg/dL))\n* Are receiving chronic systemic or inhaled glucocorticoid or have received such therapy within the 4 weeks before dosing\n* Have a total daily insulin dose greater than 1.2 units per kilogram (U/kg)\n* Regular use or intended use of any over-the-counter or prescription medications or nutritional supplements that affect blood glucose or the body's sensitivity to insulin or that promote weight loss within 14 days prior to dosing\n* Regular use or intended use of non-selective beta blockers\n* Regular use or intended use of monoamine oxidase (MAO) inhibitors\n* Are currently participating in a weight loss program or plan to do so during the course of the study\n* Are unwilling to avoid excessive sun exposure, steam baths, saunas, and swimming during the study. Sun cream should be used during sun bathing for the 6-month period following the study\n* Are unwilling to avoid extensive consumption of food containing inulin during the study and in the 48-hour period leading up to the clamp",
+          "healthyVolunteers": false,
+          "sex": "ALL",
+          "minimumAge": "18 Years",
+          "maximumAge": "65 Years",
+          "stdAges": [
+            "ADULT",
+            "OLDER_ADULT"
+          ]
+        },
+        "desfechos_primarios": [
+          {
+            "title": "Part B: Pharmacokinetics: Steady-State Concentrations in Adipose Tissue Interstitial Fluid (ISF)",
+            "populationDescription": "All participants who received at least 1 dose of study drug in Part B and had evaluable pharmacokinetic data.",
+            "timeFrame": "16, 20, 24, and 28 hours postdose",
+            "unitOfMeasure": "picomol per liter (pmol/L)",
+            "paramType": "GEOMETRIC_MEAN",
+            "dispersionType": "Geometric Coefficient of Variation",
+            "groups": [
+              {
+                "id": "OG000",
+                "title": "Insulin Peglispro",
+                "description": "Participants received a priming dose of 2.00 U LY2605541 followed by a constant infusion of 0.92 U/h for up to 36 hours."
+              },
+              {
+                "id": "OG001",
+                "title": "Human Insulin",
+                "description": "Participants received 6 pmol/kg/min constant IV infusion of human insulin for up to 36 hours"
+              }
+            ],
+            "denoms": [
+              {
+                "units": "Participants",
+                "counts": [
+                  {
+                    "groupId": "OG000",
+                    "value": "10"
+                  },
+                  {
+                    "groupId": "OG001",
+                    "value": "11"
+                  }
+                ]
+              }
+            ],
+            "classes": [
+              {
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "11200",
+                        "spread": "23"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "425",
+                        "spread": "15"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "title": "Part B: Pharmacokinetics: ISF-to-Serum Concentrations",
+            "description": "Absolute concentration of ISF of insulin peglispro and human insulin.",
+            "populationDescription": "All participants who received at least 1 dose of study drug in Part B and had evaluable pharmacokinetic data.",
+            "timeFrame": "16, 20, 24, and 28 hours postdose",
+            "unitOfMeasure": "picomol per liter (pmol/L)",
+            "paramType": "NUMBER",
+            "groups": [
+              {
+                "id": "OG000",
+                "title": "Insulin Peglispro",
+                "description": "Participants received a priming dose of 2.00 U LY2605541 followed by a constant infusion of 0.92 U/h for up to 36 hours."
+              },
+              {
+                "id": "OG001",
+                "title": "Human Insulin",
+                "description": "Participants received 6 pmol/kg/min constant IV infusion of human insulin for up to 36 hours."
+              }
+            ],
+            "denoms": [
+              {
+                "units": "Participants",
+                "counts": [
+                  {
+                    "groupId": "OG000",
+                    "value": "10"
+                  },
+                  {
+                    "groupId": "OG001",
+                    "value": "11"
+                  }
+                ]
+              }
+            ],
+            "classes": [
+              {
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "1428.4"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "137.9"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
     },
     {
       "nct": "NCT01995526",
       "titulo": "A Study of Insulin Peglispro in Healthy Male Japanese Participants",
       "atualizado_em": "2018-10-19",
+      "nivel_evidencia": "humanos",
       "linhas": [
         "Condições registradas: Healthy Volunteers",
         "Participantes inscritos: 11. Sexo: MALE; idade mínima: 20 Years; idade máxima: 45 Years.",
@@ -30,7 +200,264 @@
         "Grupo Insulin Peglispro: Single subcutaneous dose of 1.3 U/kg insulin peglispro on Day 1.",
         "Desfecho primário: Pharmacokinetics: Area Under the Concentration Curve (AUC) of Insulin Peglispro; período: Predose and 2, 4, 8, 12, 24, 30, 36, 48, 96, 144, and 192 hours postdose; medida: GEOMETRIC_MEAN; unidade: picomoles*hours/liter (pmol*h/L). Insulin Peglispro: 280000",
         "Denominadores registrados (grupo, Participants): Insulin Peglispro: 10"
-      ]
+      ],
+      "preservado": false,
+      "consultado_em_registro": "2026-12-03T18:12:37.526678+00:00",
+      "contexto_original": {
+        "fonte": "https://clinicaltrials.gov/study/NCT01995526",
+        "condicoes": [
+          "Healthy Volunteers"
+        ],
+        "intervencoes": [
+          {
+            "type": "DRUG",
+            "name": "Insulin Peglispro",
+            "armGroupLabels": [
+              "Insulin Peglispro"
+            ],
+            "otherNames": [
+              "LY2605541"
+            ]
+          }
+        ],
+        "desenho": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE1"
+          ],
+          "designInfo": {
+            "allocation": "NA",
+            "interventionModel": "SINGLE_GROUP",
+            "primaryPurpose": "BASIC_SCIENCE",
+            "maskingInfo": {
+              "masking": "NONE"
+            }
+          },
+          "enrollmentInfo": {
+            "count": 11,
+            "type": "ACTUAL"
+          }
+        },
+        "elegibilidade": {
+          "eligibilityCriteria": "Inclusion Criteria:\n\n* Participants are overtly healthy male Japanese.\n* Participants have Body Mass Index (BMI) between 18.5 and 25.0 kilograms per square meter (kg/m\\^2), inclusive.\n\nExclusion Criteria:\n\n* Participants have known allergies to insulin peglispro or related compounds.\n* Participants have a fasting venous blood glucose \\>108 milligrams per deciliter (mg/dL) (\\>6 millimoles per liter \\[mmol/L\\]).",
+          "healthyVolunteers": true,
+          "sex": "MALE",
+          "minimumAge": "20 Years",
+          "maximumAge": "45 Years",
+          "stdAges": [
+            "ADULT"
+          ]
+        },
+        "desfechos_primarios": [
+          {
+            "title": "Pharmacokinetics: Observed Maximum Concentration (Cmax) of Insulin Peglispro",
+            "populationDescription": "All participants who received insulin peglispro and had evaluable Cmax data.",
+            "timeFrame": "Predose and 2, 4, 8, 12, 24, 30, 36, 48, 96, 144, and 192 hours postdose",
+            "unitOfMeasure": "picomoles/liter (pmol/L)",
+            "paramType": "GEOMETRIC_MEAN",
+            "dispersionType": "Geometric Coefficient of Variation",
+            "groups": [
+              {
+                "id": "OG000",
+                "title": "Insulin Peglispro",
+                "description": "Single subcutaneous dose of 1.3 U/kg insulin peglispro on Day 1."
+              }
+            ],
+            "denoms": [
+              {
+                "units": "Participants",
+                "counts": [
+                  {
+                    "groupId": "OG000",
+                    "value": "10"
+                  }
+                ]
+              }
+            ],
+            "classes": [
+              {
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "3720",
+                        "spread": "32"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "title": "Pharmacokinetics: Area Under the Concentration Curve (AUC) of Insulin Peglispro",
+            "description": "AUC from time zero to infinity (AUC\\[0-∞\\]) of insulin peglispro was evaluated.",
+            "populationDescription": "All participants who received insulin peglispro and had evaluable AUC(0-∞) data.",
+            "timeFrame": "Predose and 2, 4, 8, 12, 24, 30, 36, 48, 96, 144, and 192 hours postdose",
+            "unitOfMeasure": "picomoles*hours/liter (pmol*h/L)",
+            "paramType": "GEOMETRIC_MEAN",
+            "dispersionType": "Geometric Coefficient of Variation",
+            "groups": [
+              {
+                "id": "OG000",
+                "title": "Insulin Peglispro",
+                "description": "Single subcutaneous dose of 1.3 U/kg insulin peglispro on Day 1."
+              }
+            ],
+            "denoms": [
+              {
+                "units": "Participants",
+                "counts": [
+                  {
+                    "groupId": "OG000",
+                    "value": "10"
+                  }
+                ]
+              }
+            ],
+            "classes": [
+              {
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "280000",
+                        "spread": "18"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "title": "Pharmacokinetics: Time of Maximum Observed Drug Concentration (Tmax) of Insulin Peglispro",
+            "populationDescription": "All participants who received insulin peglispro and had evaluable Tmax data.",
+            "timeFrame": "Predose and 2, 4, 8, 12, 24, 30, 36, 48, 96, 144, and 192 hours postdose",
+            "unitOfMeasure": "hours",
+            "paramType": "MEDIAN",
+            "dispersionType": "Full Range",
+            "groups": [
+              {
+                "id": "OG000",
+                "title": "Insulin Peglispro",
+                "description": "Single subcutaneous dose of 1.3 U/kg insulin peglispro on Day 1."
+              }
+            ],
+            "denoms": [
+              {
+                "units": "Participants",
+                "counts": [
+                  {
+                    "groupId": "OG000",
+                    "value": "10"
+                  }
+                ]
+              }
+            ],
+            "classes": [
+              {
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "39.00",
+                        "lowerLimit": "8.00",
+                        "upperLimit": "48.00"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "title": "Glucodynamics: Maximum Glucose Infusion Rate (Rmax)",
+            "populationDescription": "All participants who received insulin peglispro and had evaluable Rmax data.",
+            "timeFrame": "Predose up to 36 hours post clamp procedure",
+            "unitOfMeasure": "milligrams/minute/kilogram (mg/min/kg)",
+            "paramType": "GEOMETRIC_MEAN",
+            "dispersionType": "Geometric Coefficient of Variation",
+            "groups": [
+              {
+                "id": "OG000",
+                "title": "Insulin Peglispro",
+                "description": "Single subcutaneous dose of 1.3 U/kg insulin peglispro on Day 1."
+              }
+            ],
+            "denoms": [
+              {
+                "units": "Participants",
+                "counts": [
+                  {
+                    "groupId": "OG000",
+                    "value": "10"
+                  }
+                ]
+              }
+            ],
+            "classes": [
+              {
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "1.75",
+                        "spread": "30"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "title": "Glucodynamics: Total Amount of Glucose Infused (Gtot)",
+            "populationDescription": "All participants who received insulin peglispro and had evaluable Gtot data.",
+            "timeFrame": "Predose up to 36 hours post clamp procedure.",
+            "unitOfMeasure": "milligrams/kilograms (mg/kg)",
+            "paramType": "GEOMETRIC_MEAN",
+            "dispersionType": "Geometric Coefficient of Variation",
+            "groups": [
+              {
+                "id": "OG000",
+                "title": "Insulin Peglispro",
+                "description": "Single subcutaneous dose of 1.3 U/kg insulin peglispro on Day 1."
+              }
+            ],
+            "denoms": [
+              {
+                "units": "Participants",
+                "counts": [
+                  {
+                    "groupId": "OG000",
+                    "value": "10"
+                  }
+                ]
+              }
+            ],
+            "classes": [
+              {
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "2180",
+                        "spread": "48"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
     }
   ]
 }

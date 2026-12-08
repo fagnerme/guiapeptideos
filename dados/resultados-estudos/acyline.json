@@ -5,22 +5,1161 @@
       "nct": "NCT01327495",
       "titulo": "PROS-2 Dose Response Effects of Exogenous Testosterone on the Prostate",
       "atualizado_em": "2017-10-05",
+      "nivel_evidencia": "humanos",
       "linhas": [
         "O registro foi encontrado, mas faltam dados estruturados suficientes para apresentar resultados com contexto. Consulte a fonte."
-      ]
+      ],
+      "preservado": false,
+      "consultado_em_registro": "2026-12-03T21:47:56.385619+00:00",
+      "contexto_original": {
+        "fonte": "https://clinicaltrials.gov/study/NCT01327495",
+        "condicoes": [
+          "Healthy"
+        ],
+        "intervencoes": [
+          {
+            "type": "OTHER",
+            "name": "placebo acyline",
+            "description": "Placebo acyline subcutaneous injection every 2 weeks",
+            "armGroupLabels": [
+              "Arm 1: Placebo"
+            ],
+            "otherNames": [
+              "placebo"
+            ]
+          },
+          {
+            "type": "OTHER",
+            "name": "placebo gel",
+            "description": "daily placebo testosterone gel applied transdermally x 12 weeks",
+            "armGroupLabels": [
+              "Arm 1: Placebo"
+            ],
+            "otherNames": [
+              "placebo"
+            ]
+          },
+          {
+            "type": "DRUG",
+            "name": "Testosterone 1% gel 1.25 g",
+            "description": "testosterone 1% gel 1.25 g daily applied transdermally x 12 weeks",
+            "armGroupLabels": [
+              "Arm 2:1.25g Testosterone"
+            ],
+            "otherNames": [
+              "Androgel"
+            ]
+          },
+          {
+            "type": "DRUG",
+            "name": "Testosterone 1% gel 2.5 g",
+            "description": "Testosterone 1% gel 2.5 g daily applied transdermally x 12 weeks",
+            "armGroupLabels": [
+              "Arm 3: 2.5g Testosterone"
+            ],
+            "otherNames": [
+              "Androgel"
+            ]
+          },
+          {
+            "type": "DRUG",
+            "name": "Testosterone 1% gel 5.0 g",
+            "description": "Testosterone 1% gel 5.0 g daily applied transdermally x 12 weeks",
+            "armGroupLabels": [
+              "Arm 4: 5g Testosterone"
+            ],
+            "otherNames": [
+              "Androgel"
+            ]
+          },
+          {
+            "type": "DRUG",
+            "name": "testosterone 1% gel 10 g",
+            "description": "Testosterone 1% gel 10 g daily applied transdermally x 12 weeks",
+            "armGroupLabels": [
+              "Arm 5: 10g Testosterone"
+            ],
+            "otherNames": [
+              "Androgel"
+            ]
+          },
+          {
+            "type": "DRUG",
+            "name": "testosterone 1% gel 15 g",
+            "description": "Testosterone 1% gel 15 g daily applied transdermally x 12 weeks",
+            "armGroupLabels": [
+              "Arm 6: 15g Testosterone"
+            ],
+            "otherNames": [
+              "Androgel"
+            ]
+          },
+          {
+            "type": "DRUG",
+            "name": "Acyline",
+            "description": "300 ug/kg subcutaneous injection every 2 weeks",
+            "armGroupLabels": [
+              "Arm 2:1.25g Testosterone",
+              "Arm 3: 2.5g Testosterone",
+              "Arm 4: 5g Testosterone",
+              "Arm 5: 10g Testosterone",
+              "Arm 6: 15g Testosterone"
+            ],
+            "otherNames": [
+              "GNRH antagonist"
+            ]
+          }
+        ],
+        "desenho": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE2",
+            "PHASE3"
+          ],
+          "designInfo": {
+            "allocation": "RANDOMIZED",
+            "interventionModel": "PARALLEL",
+            "primaryPurpose": "TREATMENT",
+            "maskingInfo": {
+              "masking": "TRIPLE",
+              "whoMasked": [
+                "PARTICIPANT",
+                "CARE_PROVIDER",
+                "INVESTIGATOR"
+              ]
+            }
+          },
+          "enrollmentInfo": {
+            "count": 62,
+            "type": "ACTUAL"
+          }
+        },
+        "elegibilidade": {
+          "eligibilityCriteria": "Inclusion Criteria:\n\nIn good health, without severe systemic illness (i.e., renal, liver, cardiac or lung disease, cancer, insulin dependent diabetes)\n\n* Male between the ages of 25 and 55 years old\n* Able to understand and comply with protocol instructions and requirements\n* International Prostate Symptom Score (IPSS) \\<11\n* Agrees to not donate blood during the study\n* Normal serum total T, LH, FSH, urine analysis, COMP, CBC and sperm count\n\nExclusion Criteria:\n\n* History of, or current breast cancer or prostate cancer\n* Clinically significant findings on digital rectal exam such as nodules, areas of induration or any other malignancy or abnormal prostate ultrasound\n* History of invasive therapy for BPH\n* Current or past treatment with a 5α-reductase inhibitor\n* History of drug or alcohol abuse within the past 12 months\n* History of a bleeding disorder or anticoagulation\n* Skin disease that might interfere with T-gel absorption\n* Participation in another drug study in the past 3 months\n* A first-degree relative (i.e. father, brother) with a history of prostate cancer\n* History of infertility or desire for fertility within 6 months, or current pregnant female partner\n* Weight \\>320 pounds or BMI \\> 40\n* PSA Level \\> 2.1",
+          "healthyVolunteers": true,
+          "sex": "MALE",
+          "minimumAge": "25 Years",
+          "maximumAge": "55 Years",
+          "stdAges": [
+            "ADULT"
+          ]
+        },
+        "desfechos_primarios": [
+          {
+            "title": "Prostate Tissue DHT Concentrations After Treatment",
+            "description": "To measure intraprostatic dihydrotestosterone \\[DHT\\] levels",
+            "timeFrame": "12 weeks",
+            "unitOfMeasure": "ng/g",
+            "paramType": "MEDIAN",
+            "dispersionType": "Inter-Quartile Range",
+            "groups": [
+              {
+                "id": "OG000",
+                "title": "Arm 1/Placebo Acyline Inject & Placebo Testosterone Gel",
+                "description": "Placebo acyline subcutaneous injection every 2 weeks for 12 weeks \\& daily placebo testosterone (T) gel applied transdermally for 12 weeks."
+              },
+              {
+                "id": "OG001",
+                "title": "Arm 2 Acyline Inject Every 2 Weeks & Daily T 1% Gel 1.25g",
+                "description": "Acyline (300ug/kg) subcutaneous injection every 2 weeks for 12 weeks \\& daily 1% testosterone (T) gel 1.25g applied transdermally for 12 weeks."
+              },
+              {
+                "id": "OG002",
+                "title": "Arm 3 Acyline Inject Every 2 Weeks & Daily T 1% Gel 2.5",
+                "description": "Acyline (300ug/kg) subcutaneous injection every 2 weeks for 12 weeks \\& daily 1% testosterone (T) gel 2.5g applied transdermally for 12 weeks."
+              },
+              {
+                "id": "OG003",
+                "title": "Acyline Inject Every 2 Weeks & Daily T 1% Gel 5g",
+                "description": "Acyline (300ug/kg) subcutaneous injection every 2 weeks for 12 weeks \\& daily 1% testosterone (T) gel 5g applied transdermally for 12 weeks."
+              },
+              {
+                "id": "OG004",
+                "title": "Acyline Inject Every 2 Weeks & Daily T 1% Gel 10g",
+                "description": "Acyline (300ug/kg) subcutaneous injection every 2 weeks for 12 weeks \\& daily 1% testosterone (T) gel 10g applied transdermally for 12 weeks."
+              },
+              {
+                "id": "OG005",
+                "title": "Acyline Inject Every 2 Weeks & Daily T 1% Gel 15g",
+                "description": "Acyline (300ug/kg) subcutaneous injection every 2 weeks for 12 weeks \\& daily 1% testosterone (T) gel 15g applied transdermally for 12 weeks."
+              }
+            ],
+            "denoms": [
+              {
+                "units": "Participants",
+                "counts": [
+                  {
+                    "groupId": "OG000",
+                    "value": "8"
+                  },
+                  {
+                    "groupId": "OG001",
+                    "value": "9"
+                  },
+                  {
+                    "groupId": "OG002",
+                    "value": "8"
+                  },
+                  {
+                    "groupId": "OG003",
+                    "value": "9"
+                  },
+                  {
+                    "groupId": "OG004",
+                    "value": "8"
+                  },
+                  {
+                    "groupId": "OG005",
+                    "value": "9"
+                  }
+                ]
+              }
+            ],
+            "classes": [
+              {
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "4.05",
+                        "lowerLimit": "3.75",
+                        "upperLimit": "4.62"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "4.26",
+                        "lowerLimit": "2.7",
+                        "upperLimit": "5.57"
+                      },
+                      {
+                        "groupId": "OG002",
+                        "value": "2.99",
+                        "lowerLimit": "2.57",
+                        "upperLimit": "3.79"
+                      },
+                      {
+                        "groupId": "OG003",
+                        "value": "3.88",
+                        "lowerLimit": "3.61",
+                        "upperLimit": "4.476"
+                      },
+                      {
+                        "groupId": "OG004",
+                        "value": "4.12",
+                        "lowerLimit": "2.04",
+                        "upperLimit": "6.30"
+                      },
+                      {
+                        "groupId": "OG005",
+                        "value": "5.11",
+                        "lowerLimit": "4.4",
+                        "upperLimit": "8.69"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "title": "Serum Testosterone",
+            "timeFrame": "12 weeks",
+            "unitOfMeasure": "ng/mL",
+            "paramType": "MEDIAN",
+            "dispersionType": "Inter-Quartile Range",
+            "groups": [
+              {
+                "id": "OG000",
+                "title": "Arm 1/Placebo Acyline Inject & Placebo Testosterone Gel",
+                "description": "Placebo acyline subcutaneous injection every 2 weeks for 12 weeks \\& daily placebo testosterone (T) gel applied transdermally for 12 weeks."
+              },
+              {
+                "id": "OG001",
+                "title": "Arm 2 Acyline Inject Every 2 Weeks & Daily T 1% Gel 1.25g",
+                "description": "Acyline (300ug/kg) subcutaneous injection every 2 weeks for 12 weeks \\& daily 1% testosterone (T) gel 1.25g applied transdermally for 12 weeks."
+              },
+              {
+                "id": "OG002",
+                "title": "Arm 3 Acyline Inject Every 2 Weeks & Daily T 1% Gel 2.5",
+                "description": "Acyline (300ug/kg) subcutaneous injection every 2 weeks for 12 weeks \\& daily 1% testosterone (T) gel 2.5g applied transdermally for 12 weeks."
+              },
+              {
+                "id": "OG003",
+                "title": "Acyline Inject Every 2 Weeks & Daily T 1% Gel 5g",
+                "description": "Acyline (300ug/kg) subcutaneous injection every 2 weeks for 12 weeks \\& daily 1% testosterone (T) gel 5g applied transdermally for 12 weeks."
+              },
+              {
+                "id": "OG004",
+                "title": "Acyline Inject Every 2 Weeks & Daily T 1% Gel 10g",
+                "description": "Acyline (300ug/kg) subcutaneous injection every 2 weeks for 12 weeks \\& daily 1% testosterone (T) gel 10g applied transdermally for 12 weeks."
+              },
+              {
+                "id": "OG005",
+                "title": "Acyline Inject Every 2 Weeks & Daily T 1% Gel 15g",
+                "description": "Acyline (300ug/kg) subcutaneous injection every 2 weeks for 12 weeks \\& daily 1% testosterone (T) gel 15g applied transdermally for 12 weeks."
+              }
+            ],
+            "denoms": [
+              {
+                "units": "Participants",
+                "counts": [
+                  {
+                    "groupId": "OG000",
+                    "value": "8"
+                  },
+                  {
+                    "groupId": "OG001",
+                    "value": "9"
+                  },
+                  {
+                    "groupId": "OG002",
+                    "value": "8"
+                  },
+                  {
+                    "groupId": "OG003",
+                    "value": "9"
+                  },
+                  {
+                    "groupId": "OG004",
+                    "value": "8"
+                  },
+                  {
+                    "groupId": "OG005",
+                    "value": "9"
+                  }
+                ]
+              }
+            ],
+            "classes": [
+              {
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "4.6",
+                        "lowerLimit": "3.1",
+                        "upperLimit": "5.0"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "1.9",
+                        "lowerLimit": "1.3",
+                        "upperLimit": "3.8"
+                      },
+                      {
+                        "groupId": "OG002",
+                        "value": "3.4",
+                        "lowerLimit": "2.5",
+                        "upperLimit": "4.4"
+                      },
+                      {
+                        "groupId": "OG003",
+                        "value": "3.5",
+                        "lowerLimit": "2.9",
+                        "upperLimit": "6.4"
+                      },
+                      {
+                        "groupId": "OG004",
+                        "value": "6.1",
+                        "lowerLimit": "2.7",
+                        "upperLimit": "9.9"
+                      },
+                      {
+                        "groupId": "OG005",
+                        "value": "7.7",
+                        "lowerLimit": "5.3",
+                        "upperLimit": "10.9"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "title": "Dihydrotestosterone (DHT)",
+            "timeFrame": "12 weeks",
+            "unitOfMeasure": "ng/mL",
+            "paramType": "MEDIAN",
+            "dispersionType": "Inter-Quartile Range",
+            "groups": [
+              {
+                "id": "OG000",
+                "title": "Arm 1/Placebo Acyline Inject & Placebo Testosterone Gel",
+                "description": "Placebo acyline subcutaneous injection every 2 weeks for 12 weeks \\& daily placebo testosterone (T) gel applied transdermally for 12 weeks."
+              },
+              {
+                "id": "OG001",
+                "title": "Arm 2 Acyline Inject Every 2 Weeks & Daily T 1% Gel 1.25g",
+                "description": "Acyline (300ug/kg) subcutaneous injection every 2 weeks for 12 weeks \\& daily 1% testosterone (T) gel 1.25g applied transdermally for 12 weeks."
+              },
+              {
+                "id": "OG002",
+                "title": "Arm 3 Acyline Inject Every 2 Weeks & Daily T 1% Gel 2.5",
+                "description": "Acyline (300ug/kg) subcutaneous injection every 2 weeks for 12 weeks \\& daily 1% testosterone (T) gel 2.5g applied transdermally for 12 weeks."
+              },
+              {
+                "id": "OG003",
+                "title": "Acyline Inject Every 2 Weeks & Daily T 1% Gel 5g",
+                "description": "Acyline (300ug/kg) subcutaneous injection every 2 weeks for 12 weeks \\& daily 1% testosterone (T) gel 5g applied transdermally for 12 weeks."
+              },
+              {
+                "id": "OG004",
+                "title": "Acyline Inject Every 2 Weeks & Daily T 1% Gel 10g",
+                "description": "Acyline (300ug/kg) subcutaneous injection every 2 weeks for 12 weeks \\& daily 1% testosterone (T) gel 10g applied transdermally for 12 weeks."
+              },
+              {
+                "id": "OG005",
+                "title": "Acyline Inject Every 2 Weeks & Daily T 1% Gel 15g",
+                "description": "Acyline (300ug/kg) subcutaneous injection every 2 weeks for 12 weeks \\& daily 1% testosterone (T) gel 15g applied transdermally for 12 weeks."
+              }
+            ],
+            "denoms": [
+              {
+                "units": "Participants",
+                "counts": [
+                  {
+                    "groupId": "OG000",
+                    "value": "8"
+                  },
+                  {
+                    "groupId": "OG001",
+                    "value": "9"
+                  },
+                  {
+                    "groupId": "OG002",
+                    "value": "8"
+                  },
+                  {
+                    "groupId": "OG003",
+                    "value": "9"
+                  },
+                  {
+                    "groupId": "OG004",
+                    "value": "8"
+                  },
+                  {
+                    "groupId": "OG005",
+                    "value": "9"
+                  }
+                ]
+              }
+            ],
+            "classes": [
+              {
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "0.3",
+                        "lowerLimit": "0.3",
+                        "upperLimit": "0.5"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "0.6",
+                        "lowerLimit": "0.3",
+                        "upperLimit": "0.7"
+                      },
+                      {
+                        "groupId": "OG002",
+                        "value": "0.9",
+                        "lowerLimit": "0.5",
+                        "upperLimit": "1.2"
+                      },
+                      {
+                        "groupId": "OG003",
+                        "value": "1.0",
+                        "lowerLimit": "0.7",
+                        "upperLimit": "1.2"
+                      },
+                      {
+                        "groupId": "OG004",
+                        "value": "1.5",
+                        "lowerLimit": "0.6",
+                        "upperLimit": "2.5"
+                      },
+                      {
+                        "groupId": "OG005",
+                        "value": "1.8",
+                        "lowerLimit": "1.0",
+                        "upperLimit": "3.6"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "title": "Prostate Tissue Testosterone Concentrations After Treatment",
+            "description": "To measure intraprostatic testosterone levels",
+            "timeFrame": "12 weeks",
+            "unitOfMeasure": "ng/g",
+            "paramType": "MEDIAN",
+            "dispersionType": "Inter-Quartile Range",
+            "groups": [
+              {
+                "id": "OG000",
+                "title": "Arm 1/Placebo Acyline Inject & Placebo Testosterone Gel",
+                "description": "Placebo acyline subcutaneous injection every 2 weeks for 12 weeks \\& daily placebo testosterone (T) gel applied transdermally for 12 weeks."
+              },
+              {
+                "id": "OG001",
+                "title": "Arm 2 Acyline Inject Every 2 Weeks & Daily T 1% Gel 1.25g",
+                "description": "Acyline (300ug/kg) subcutaneous injection every 2 weeks for 12 weeks \\& daily 1% testosterone (T) gel 1.25g applied transdermally for 12 weeks."
+              },
+              {
+                "id": "OG002",
+                "title": "Arm 3 Acyline Inject Every 2 Weeks & Daily T 1% Gel 2.5",
+                "description": "Acyline (300ug/kg) subcutaneous injection every 2 weeks for 12 weeks \\& daily 1% testosterone (T) gel 2.5g applied transdermally for 12 weeks."
+              },
+              {
+                "id": "OG003",
+                "title": "Acyline Inject Every 2 Weeks & Daily T 1% Gel 5g",
+                "description": "Acyline (300ug/kg) subcutaneous injection every 2 weeks for 12 weeks \\& daily 1% testosterone (T) gel 5g applied transdermally for 12 weeks."
+              },
+              {
+                "id": "OG004",
+                "title": "Acyline Inject Every 2 Weeks & Daily T 1% Gel 10g",
+                "description": "Acyline (300ug/kg) subcutaneous injection every 2 weeks for 12 weeks \\& daily 1% testosterone (T) gel 10g applied transdermally for 12 weeks."
+              },
+              {
+                "id": "OG005",
+                "title": "Acyline Inject Every 2 Weeks & Daily T 1% Gel 15g",
+                "description": "Acyline (300ug/kg) subcutaneous injection every 2 weeks for 12 weeks \\& daily 1% testosterone (T) gel 15g applied transdermally for 12 weeks."
+              }
+            ],
+            "denoms": [
+              {
+                "units": "Participants",
+                "counts": [
+                  {
+                    "groupId": "OG000",
+                    "value": "8"
+                  },
+                  {
+                    "groupId": "OG001",
+                    "value": "9"
+                  },
+                  {
+                    "groupId": "OG002",
+                    "value": "8"
+                  },
+                  {
+                    "groupId": "OG003",
+                    "value": "9"
+                  },
+                  {
+                    "groupId": "OG004",
+                    "value": "8"
+                  },
+                  {
+                    "groupId": "OG005",
+                    "value": "9"
+                  }
+                ]
+              }
+            ],
+            "classes": [
+              {
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "0.3",
+                        "lowerLimit": "0.2275",
+                        "upperLimit": "0.535"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "0.13",
+                        "lowerLimit": "0.11",
+                        "upperLimit": "0.24"
+                      },
+                      {
+                        "groupId": "OG002",
+                        "value": "0.125",
+                        "lowerLimit": "0.1075",
+                        "upperLimit": "0.165"
+                      },
+                      {
+                        "groupId": "OG003",
+                        "value": "0.18",
+                        "lowerLimit": "0.15",
+                        "upperLimit": "0.35"
+                      },
+                      {
+                        "groupId": "OG004",
+                        "value": "0.195",
+                        "lowerLimit": "0.1275",
+                        "upperLimit": "0.77"
+                      },
+                      {
+                        "groupId": "OG005",
+                        "value": "0.3",
+                        "lowerLimit": "0.22",
+                        "upperLimit": "1.72"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
     },
     {
       "nct": "NCT00839319",
       "titulo": "HOP-3 Manipulation of the Intratesticular Hormonal Milieu With Exogenous Testosterone",
       "atualizado_em": "2016-01-11",
+      "nivel_evidencia": "humanos",
       "linhas": [
         "O registro foi encontrado, mas faltam dados estruturados suficientes para apresentar resultados com contexto. Consulte a fonte."
-      ]
+      ],
+      "preservado": false,
+      "consultado_em_registro": "2026-12-03T21:47:56.385619+00:00",
+      "contexto_original": {
+        "fonte": "https://clinicaltrials.gov/study/NCT00839319",
+        "condicoes": [
+          "Healthy Males"
+        ],
+        "intervencoes": [
+          {
+            "type": "DRUG",
+            "name": "Acyline",
+            "description": "300 ug/kg subcutaneous injections on Day 1.",
+            "armGroupLabels": [
+              "Acyline plus 125 IU hCG",
+              "Acyline plus 15 IU hCG",
+              "Acyline plus 60 IU hCG",
+              "Acyline plus Placebo",
+              "Acyline plus Testosterone gel"
+            ],
+            "otherNames": [
+              "Acyline GhRH antagonist"
+            ]
+          },
+          {
+            "type": "OTHER",
+            "name": "placebo hCG (no active ingredient)",
+            "description": "placebo hCG",
+            "armGroupLabels": [
+              "Acyline plus Placebo"
+            ],
+            "otherNames": [
+              "placebo drug"
+            ]
+          },
+          {
+            "type": "DRUG",
+            "name": "hCG (human chorionic gonadotropin)",
+            "description": "15 IU subcutaneous injection every other day for 10 days (5 doses)",
+            "armGroupLabels": [
+              "Acyline plus 15 IU hCG"
+            ],
+            "otherNames": [
+              "Pregnyl"
+            ]
+          },
+          {
+            "type": "DRUG",
+            "name": "hCG (human chorionic gonadotropin)",
+            "description": "60 IU subcutaneous injection",
+            "armGroupLabels": [
+              "Acyline plus 60 IU hCG"
+            ],
+            "otherNames": [
+              "Pregnyl"
+            ]
+          },
+          {
+            "type": "DRUG",
+            "name": "hCG (human chorionic gonadotropin)",
+            "description": "125 IU subcutaneous injection",
+            "armGroupLabels": [
+              "Acyline plus 125 IU hCG"
+            ],
+            "otherNames": [
+              "Pregnyl"
+            ]
+          },
+          {
+            "type": "DRUG",
+            "name": "Testosterone gel",
+            "description": "75 mg testosterone gel applied transdermally for 10 days",
+            "armGroupLabels": [
+              "Acyline plus Testosterone gel"
+            ],
+            "otherNames": [
+              "Testim"
+            ]
+          }
+        ],
+        "desenho": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE1",
+            "PHASE2"
+          ],
+          "designInfo": {
+            "allocation": "RANDOMIZED",
+            "interventionModel": "PARALLEL",
+            "primaryPurpose": "TREATMENT",
+            "maskingInfo": {
+              "masking": "NONE"
+            }
+          },
+          "enrollmentInfo": {
+            "count": 59,
+            "type": "ACTUAL"
+          }
+        },
+        "elegibilidade": {
+          "eligibilityCriteria": "Inclusion Criteria:\n\n* Males age 18-50\n* Normal serum testosterone, LH and FSH\n* PSA \\< 4.0\n* Agrees not to donate blood or participate in another research study during the study\n* Informed consent\n* In general good health based on normal screening evaluation (consisting of a medical history, physical exam, normal sperm count, normal serum chemistry and hematology)\n* Must be willing to use a reliable form of contraception during the study\n\nExclusion Criteria:\n\n* Oligospermia (sperm count \\< 15 million/mL after 48 hours of abstinence) and/or abnormal motility or morphology.\n* Participation in a long-term male contraceptive study within the past three months\n* History of testosterone or anabolic steroid abuse in the past\n* Poor general health with significantly abnormal blood results\n* History of or current testicular disease\n* History of a bleeding disorder or need for anticoagulation\n* History of sleep apnea and/or major psychiatric problems\n* BMI \\> 32\n* Subjects with a skin condition that might interfere or be exacerbated by testosterone gel use\n* Subject's with alcohol or drug use",
+          "healthyVolunteers": true,
+          "sex": "MALE",
+          "minimumAge": "18 Years",
+          "maximumAge": "50 Years",
+          "stdAges": [
+            "ADULT"
+          ]
+        },
+        "desfechos_primarios": [
+          {
+            "title": "Serum Testosterone (T)",
+            "populationDescription": "Analysis per protocol. Due to nonnormality, the data were expressed as medians and 25th and 75 percentiles. Analysis of both baseline and end of treatment hormone concentrations performed on 31 subjects who completed all study procedures and who suppressed serum LH below the lower limit of normal at end of treatment.",
+            "timeFrame": "10 days",
+            "unitOfMeasure": "nmol/liter",
+            "paramType": "MEDIAN",
+            "dispersionType": "Inter-Quartile Range",
+            "groups": [
+              {
+                "id": "OG000",
+                "title": "Acyline Plus Placebo",
+                "description": "Acyline (ACY) 300 ug/kg subcutaneous (SQ) injections on Day 1 plus SQ placebo hCG every other day(q.o.d) (5 doses) for 10 days"
+              },
+              {
+                "id": "OG001",
+                "title": "Acyline Plus 15 IU hCG",
+                "description": "ACY 300 ug/kg SQ on Day 1 plus SQ 15 IU hCG q.o.d (5 doses) for 10 days"
+              },
+              {
+                "id": "OG002",
+                "title": "Acyline Plus 60 IU hCG",
+                "description": "ACY 300 ug/kg SQ Day 1 + 60 IU hCG SQ q.o.d (5 doses) for 10 days"
+              },
+              {
+                "id": "OG003",
+                "title": "Acyline Plus 125 IU hCG",
+                "description": "ACY 300 ug/kg SQ Day 1 + 125 IU hCG SQ q.o.d (5 doses) for 10 days"
+              },
+              {
+                "id": "OG004",
+                "title": "Acyline Plus Testosterone Gel",
+                "description": "ACY 300 ug/kg SQ on Day 1 + Testosterone gel 75 mg/day daily for 10 days"
+              }
+            ],
+            "denoms": [
+              {
+                "units": "Participants",
+                "counts": [
+                  {
+                    "groupId": "OG000",
+                    "value": "6"
+                  },
+                  {
+                    "groupId": "OG001",
+                    "value": "7"
+                  },
+                  {
+                    "groupId": "OG002",
+                    "value": "5"
+                  },
+                  {
+                    "groupId": "OG003",
+                    "value": "5"
+                  },
+                  {
+                    "groupId": "OG004",
+                    "value": "8"
+                  }
+                ]
+              }
+            ],
+            "classes": [
+              {
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "0.43",
+                        "lowerLimit": "0.35",
+                        "upperLimit": "0.76"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "1.5",
+                        "lowerLimit": "0.79",
+                        "upperLimit": "4.9"
+                      },
+                      {
+                        "groupId": "OG002",
+                        "value": "3.7",
+                        "lowerLimit": "1",
+                        "upperLimit": "8.5"
+                      },
+                      {
+                        "groupId": "OG003",
+                        "value": "8.4",
+                        "lowerLimit": "4.9",
+                        "upperLimit": "11"
+                      },
+                      {
+                        "groupId": "OG004",
+                        "value": "16",
+                        "lowerLimit": "13",
+                        "upperLimit": "20"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "analyses": [
+              {
+                "groupIds": [
+                  "OG000",
+                  "OG001",
+                  "OG002",
+                  "OG003"
+                ],
+                "testedNonInferiority": false,
+                "nonInferiorityType": "SUPERIORITY_OR_OTHER",
+                "pValue": "<0.05",
+                "statisticalMethod": "ANOVA",
+                "statisticalComment": "Correlations between serum hormone levels and IT hormones, and between IT hormones were performed on 23 subjects in 4 groups using Spearmen technique.",
+                "ciPctValue": "95"
+              }
+            ]
+          },
+          {
+            "title": "Serum Luteinizing Hormone (LH)",
+            "timeFrame": "10 days",
+            "unitOfMeasure": "IU/L",
+            "paramType": "MEDIAN",
+            "dispersionType": "Inter-Quartile Range",
+            "groups": [
+              {
+                "id": "OG000",
+                "title": "Acyline Plus Placebo",
+                "description": "Acyline (ACY) 300 ug/kg subcutaneous (SQ) injections on Day 1 plus SQ placebo hCG every other day(q.o.d) (5 doses) for 10 days"
+              },
+              {
+                "id": "OG001",
+                "title": "Acyline Plus 15 IU hCG",
+                "description": "ACY 300 ug/kg SQ on Day 1 plus SQ 15 IU hCG q.o.d (5 doses) for 10 days"
+              },
+              {
+                "id": "OG002",
+                "title": "Acyline Plus 60 IU hCG",
+                "description": "ACY 300 ug/kg SQ Day 1 + 60 IU hCG SQ q.o.d (5 doses) for 10 days"
+              },
+              {
+                "id": "OG003",
+                "title": "Acyline Plus 125 IU hCG",
+                "description": "ACY 300 ug/kg SQ Day 1 + 125 IU hCG SQ q.o.d (5 doses) for 10 days"
+              },
+              {
+                "id": "OG004",
+                "title": "Acyline Plus Testosterone Gel",
+                "description": "ACY 300 ug/kg SQ on Day 1 + Testosterone gel 75 mg/day daily for 10 days"
+              }
+            ],
+            "denoms": [
+              {
+                "units": "Participants",
+                "counts": [
+                  {
+                    "groupId": "OG000",
+                    "value": "6"
+                  },
+                  {
+                    "groupId": "OG001",
+                    "value": "7"
+                  },
+                  {
+                    "groupId": "OG002",
+                    "value": "5"
+                  },
+                  {
+                    "groupId": "OG003",
+                    "value": "5"
+                  },
+                  {
+                    "groupId": "OG004",
+                    "value": "8"
+                  }
+                ]
+              }
+            ],
+            "classes": [
+              {
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "0.13",
+                        "lowerLimit": "0.07",
+                        "upperLimit": "0.23"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "0.28",
+                        "lowerLimit": "0.2",
+                        "upperLimit": "1.63"
+                      },
+                      {
+                        "groupId": "OG002",
+                        "value": "0.49",
+                        "lowerLimit": "0.16",
+                        "upperLimit": "1.3"
+                      },
+                      {
+                        "groupId": "OG003",
+                        "value": "0.39",
+                        "lowerLimit": "0.28",
+                        "upperLimit": "1.7"
+                      },
+                      {
+                        "groupId": "OG004",
+                        "value": "0.14",
+                        "lowerLimit": "0.05",
+                        "upperLimit": "0.62"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "title": "Serum Follicle Stimulating Hormone (FSH)",
+            "timeFrame": "10 days",
+            "unitOfMeasure": "IU/L",
+            "paramType": "MEDIAN",
+            "dispersionType": "Inter-Quartile Range",
+            "groups": [
+              {
+                "id": "OG000",
+                "title": "Acyline Plus Placebo",
+                "description": "Acyline (ACY) 300 ug/kg subcutaneous (SQ) injections on Day 1 plus SQ placebo hCG every other day(q.o.d) (5 doses) for 10 days"
+              },
+              {
+                "id": "OG001",
+                "title": "Acyline Plus 15 IU hCG",
+                "description": "ACY 300 ug/kg SQ on Day 1 plus SQ 15 IU hCG q.o.d (5 doses) for 10 days"
+              },
+              {
+                "id": "OG002",
+                "title": "Acyline Plus 60 IU hCG",
+                "description": "ACY 300 ug/kg SQ Day 1 + 60 IU hCG SQ q.o.d (5 doses) for 10 days"
+              },
+              {
+                "id": "OG003",
+                "title": "Acyline Plus 125 IU hCG",
+                "description": "ACY 300 ug/kg SQ Day 1 + 125 IU hCG SQ q.o.d (5 doses) for 10 days"
+              },
+              {
+                "id": "OG004",
+                "title": "Acyline Plus Testosterone Gel",
+                "description": "ACY 300 ug/kg SQ on Day 1 + Testosterone gel 75 mg/day daily for 10 days"
+              }
+            ],
+            "denoms": [
+              {
+                "units": "Participants",
+                "counts": [
+                  {
+                    "groupId": "OG000",
+                    "value": "6"
+                  },
+                  {
+                    "groupId": "OG001",
+                    "value": "7"
+                  },
+                  {
+                    "groupId": "OG002",
+                    "value": "5"
+                  },
+                  {
+                    "groupId": "OG003",
+                    "value": "5"
+                  },
+                  {
+                    "groupId": "OG004",
+                    "value": "8"
+                  }
+                ]
+              }
+            ],
+            "classes": [
+              {
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "0.41",
+                        "lowerLimit": "0.17",
+                        "upperLimit": "0.46"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "0.41",
+                        "lowerLimit": "0.27",
+                        "upperLimit": "0.6"
+                      },
+                      {
+                        "groupId": "OG002",
+                        "value": "0.29",
+                        "lowerLimit": "0.24",
+                        "upperLimit": "1.0"
+                      },
+                      {
+                        "groupId": "OG003",
+                        "value": "0.28",
+                        "lowerLimit": "0.25",
+                        "upperLimit": "1.1"
+                      },
+                      {
+                        "groupId": "OG004",
+                        "value": "0.21",
+                        "lowerLimit": "0.18",
+                        "upperLimit": "0.27"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "title": "Intratesticular Testosterone (ITT-T)",
+            "timeFrame": "10 days",
+            "unitOfMeasure": "IU/L",
+            "paramType": "MEDIAN",
+            "dispersionType": "Inter-Quartile Range",
+            "groups": [
+              {
+                "id": "OG000",
+                "title": "Acyline Plus Placebo",
+                "description": "Acyline (ACY) 300 ug/kg subcutaneous (SQ) injections on Day 1 plus SQ placebo hCG every other day(q.o.d) (5 doses) for 10 days"
+              },
+              {
+                "id": "OG001",
+                "title": "Acyline Plus 15 IU hCG",
+                "description": "ACY 300 ug/kg SQ on Day 1 plus SQ 15 IU hCG q.o.d (5 doses) for 10 days"
+              },
+              {
+                "id": "OG002",
+                "title": "Acyline Plus 60 IU hCG",
+                "description": "ACY 300 ug/kg SQ Day 1 + 60 IU hCG SQ q.o.d (5 doses) for 10 days"
+              },
+              {
+                "id": "OG003",
+                "title": "Acyline Plus 125 IU hCG",
+                "description": "ACY 300 ug/kg SQ Day 1 + 125 IU hCG SQ q.o.d (5 doses) for 10 days"
+              },
+              {
+                "id": "OG004",
+                "title": "Acyline Plus Testosterone Gel",
+                "description": "ACY 300 ug/kg SQ on Day 1 + Testosterone gel 75 mg/day daily for 10 days"
+              }
+            ],
+            "denoms": [
+              {
+                "units": "Participants",
+                "counts": [
+                  {
+                    "groupId": "OG000",
+                    "value": "6"
+                  },
+                  {
+                    "groupId": "OG001",
+                    "value": "7"
+                  },
+                  {
+                    "groupId": "OG002",
+                    "value": "5"
+                  },
+                  {
+                    "groupId": "OG003",
+                    "value": "5"
+                  },
+                  {
+                    "groupId": "OG004",
+                    "value": "8"
+                  }
+                ]
+              }
+            ],
+            "classes": [
+              {
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "77",
+                        "lowerLimit": "40",
+                        "upperLimit": "223"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "136",
+                        "lowerLimit": "79",
+                        "upperLimit": "258"
+                      },
+                      {
+                        "groupId": "OG002",
+                        "value": "319",
+                        "lowerLimit": "139",
+                        "upperLimit": "2455"
+                      },
+                      {
+                        "groupId": "OG003",
+                        "value": "987",
+                        "lowerLimit": "895",
+                        "upperLimit": "1250"
+                      },
+                      {
+                        "groupId": "OG004",
+                        "value": "73",
+                        "lowerLimit": "34",
+                        "upperLimit": "264"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
     },
     {
       "nct": "NCT01686828",
       "titulo": "T-IR- Study to Understand the Effects of Testosterone and Estrogen on the Body's Response to the Hormone Insulin",
       "atualizado_em": "2018-05-08",
+      "nivel_evidencia": "humanos",
       "linhas": [
         "Condições registradas: Insulin Resistance; Type 2 Diabetes Mellitus; Obesity; Androgen Deficiency; Metabolic Disease",
         "Participantes inscritos: 53. Sexo: MALE; idade mínima: 25 Years; idade máxima: 55 Years.",
@@ -33,7 +1172,211 @@
         "Grupo Acyline & Testosterone Gel & Letrozole: Acyline (300mcg/kg at Day 0 \\& week 2, by injections) + Testosterone transdermal 1.62% gel (5g) daily + letrozole (5mg) aromatase inhibitor pill daily for 4 weeks\n\nAcyline: 300 mcg/mL administered subcutaneously (at Day 0, Week 2)\n\nTestosterone 1.62% gel: Transdermal Testosterone Gel (either 3.75g or 5g/d) for 4 weeks\n\nLetrozole: Letrozole oral aromatase inhibitor 5mg daily for 4 weeks",
         "Desfecho primário: Insulin Sensitivity Quantified by Matsuda Index; período: 4 weeks; medida: MEDIAN; unidade: units on a scale. Acyline & Placebo Gel & Placebo Pill: 5.0; Acyline & Testosterone Gel 1.25g/d & Placebo Pill: 9.4; Acyline & Testosterone Gel 5g/d & Placebo Pill: 7.2; Acyline & Testosterone Gel & Letrozole: 7.3",
         "Denominadores registrados (grupo, Participants): Acyline & Placebo Gel & Placebo Pill: 10; Acyline & Testosterone Gel 1.25g/d & Placebo Pill: 11; Acyline & Testosterone Gel 5g/d & Placebo Pill: 11; Acyline & Testosterone Gel & Letrozole: 13"
-      ]
+      ],
+      "preservado": false,
+      "consultado_em_registro": "2026-12-03T21:47:56.385619+00:00",
+      "contexto_original": {
+        "fonte": "https://clinicaltrials.gov/study/NCT01686828",
+        "condicoes": [
+          "Insulin Resistance",
+          "Type 2 Diabetes Mellitus",
+          "Obesity",
+          "Androgen Deficiency",
+          "Metabolic Disease"
+        ],
+        "intervencoes": [
+          {
+            "type": "DRUG",
+            "name": "Acyline",
+            "description": "300 mcg/mL administered subcutaneously (at Day 0, Week 2)",
+            "armGroupLabels": [
+              "Acyline & Testosterone & Letrozole",
+              "Acyline & Testosterone 1.25g & placebo pill",
+              "Acyline & Testosterone 5g & placebo pill",
+              "Acyline & placebo gel & placebo pill"
+            ]
+          },
+          {
+            "type": "DRUG",
+            "name": "Testosterone 1.62% gel",
+            "description": "Transdermal Testosterone Gel (either 1.25g or 5g/d) for 4 weeks",
+            "armGroupLabels": [
+              "Acyline & Testosterone & Letrozole",
+              "Acyline & Testosterone 1.25g & placebo pill",
+              "Acyline & Testosterone 5g & placebo pill"
+            ],
+            "otherNames": [
+              "Androgel"
+            ]
+          },
+          {
+            "type": "DRUG",
+            "name": "Letrozole",
+            "description": "Letrozole oral aromatase inhibitor 5mg daily for 4 weeks",
+            "armGroupLabels": [
+              "Acyline & Testosterone & Letrozole"
+            ],
+            "otherNames": [
+              "Femara"
+            ]
+          },
+          {
+            "type": "DRUG",
+            "name": "Placebo gel (for Testosterone 1.62% gel)",
+            "description": "placebo gel manufactured to mimic Testosterone 1.62% gel",
+            "armGroupLabels": [
+              "Acyline & placebo gel & placebo pill"
+            ]
+          },
+          {
+            "type": "DRUG",
+            "name": "Placebo pill (for Letrozole)",
+            "description": "Oral placebo aromatase inhibitor to mimic Letrozole 5mg/d",
+            "armGroupLabels": [
+              "Acyline & Testosterone 1.25g & placebo pill",
+              "Acyline & Testosterone 5g & placebo pill",
+              "Acyline & placebo gel & placebo pill"
+            ]
+          }
+        ],
+        "desenho": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE1",
+            "PHASE2"
+          ],
+          "designInfo": {
+            "allocation": "RANDOMIZED",
+            "interventionModel": "PARALLEL",
+            "primaryPurpose": "TREATMENT",
+            "maskingInfo": {
+              "masking": "DOUBLE",
+              "whoMasked": [
+                "PARTICIPANT",
+                "INVESTIGATOR"
+              ]
+            }
+          },
+          "enrollmentInfo": {
+            "count": 53,
+            "type": "ACTUAL"
+          }
+        },
+        "elegibilidade": {
+          "eligibilityCriteria": "Inclusion Criteria:\n\n* Prostate-specific antigen (PSA) ≤ 3 ng/mL\n* Age 25-55 years\n* Ability to understand the study, study procedures and provide informed consent\n* Serum total T \\> 300 ng/dL\n* Normal reproductive history and exam\n* International Prostate Symptom Score (IPSS) \\< 11\n\nExclusion Criteria:\n\n* A history of prostate cancer including suspicious digital rectal exam (DRE) or history of highgrade prostatic intraepithelial neoplasia (PIN) on prostate biopsy\n* Invasive therapy for benign prostatic hyperplasia (BPH) in the past\n* History of acute urinary retention in the previous 3 months\n* Current or recent past use of androgenic or anti-androgenic drugs, steroids or drugs which interfere with steroid metabolism (within the last 3 months)\n* Current use of statins or glucocorticoids\n* Severe systemic illness (renal, liver, cardiac, lung disease, cancer, diabetes mellitus) or skin disease\n* A history of or current breast cancer\n* Known, untreated obstructive sleep apnea\n* Hematocrit \\> 50 or \\< 34\n* Hypersensitivity to any of the drugs used in the study\n* History of a bleeding disorder or anticoagulation\n* Participation in any other drug study within past 90 days\n* History of drug or alcohol abuse within the last 12 months\n* Weight \\> 280 lbs. or BMI ≥ 33\n* Desire for fertility in the next 6 months or current pregnant partner\n* Sperm concentration \\<14 million/ml\n* Significant, uncontrolled hypertension (BP \\>160/100 mmHg); subjects with well-controlled BP on medical therapy will be eligible to participate",
+          "healthyVolunteers": true,
+          "sex": "MALE",
+          "minimumAge": "25 Years",
+          "maximumAge": "55 Years",
+          "stdAges": [
+            "ADULT"
+          ]
+        },
+        "desfechos_primarios": [
+          {
+            "title": "Insulin Sensitivity Quantified by Matsuda Index",
+            "description": "Whole body insulin sensitivity as quantified by Matsuda Index at the end of the treatment period, calculated by the following equation: 10,000/square root of(FPG\\*FI)\\*(FPG+PG30\\*2+PG60\\*2+PG90\\*2+PG120)/8\\*(FPI+PI30\\*2+PI60\\*2+PI90\\*2+PI)/8). FPG=fasting plasma glucose level; FPI=fasting plasma insulin level; PG30,60,90, and 120=plasma glucose levels sampled at 30,60,90, and 120 minutes after oral glucose load; PI30,60,90, and 120=plasma insulin levels sampled at 30,60,90, and 120 minutes after the oral glucose load",
+            "populationDescription": "Of the 53 subjects who attended the baseline study visit, 2 withdrew from the study and 1 was discontinued due to a protocol violation. 50 subjects completed the week 10 study visit. Of these, 5 subjects were excluded from the final analyses; 1 was found to have undiagnosed diabetes, and 4 subjects were excluded due to study drug non-adherence.",
+            "timeFrame": "4 weeks",
+            "unitOfMeasure": "units on a scale",
+            "paramType": "MEDIAN",
+            "dispersionType": "Inter-Quartile Range",
+            "groups": [
+              {
+                "id": "OG000",
+                "title": "Acyline & Placebo Gel & Placebo Pill",
+                "description": "Acyline (300mcg/kg at Day 0 \\& week 2, by injections) + placebo transdermal gel + placebo aromatase inhibitor daily for 4 weeks\n\nAcyline: 300 mcg/mL administered subcutaneously (at Day 0, Week 2)\n\nPlacebo gel (for Testosterone 1.62% gel): placebo gel manufactured to mimic Testosterone 1.62% gel\n\nPlacebo pill (for Letrozole): Oral placebo aromatase inhibitor to mimic Letrozole 5mg/d"
+              },
+              {
+                "id": "OG001",
+                "title": "Acyline & Testosterone Gel 1.25g/d & Placebo Pill",
+                "description": "Acyline (300mcg/kg at Day 0 \\& week 2, by injections) + Testosterone 1.62% gel (1.25g) daily + placebo aromatase inhibitor pill daily for 4 weeks\n\nAcyline: 300 mcg/mL administered subcutaneously (at Day 0, Week 2)\n\nTestosterone 1.62% gel: Transdermal Testosterone Gel (either 3.75g or 5g/d) for 4 weeks\n\nPlacebo pill (for Letrozole): Oral placebo aromatase inhibitor to mimic Letrozole 5mg/d"
+              },
+              {
+                "id": "OG002",
+                "title": "Acyline & Testosterone Gel 5g/d & Placebo Pill",
+                "description": "Acyline (300mcg/kg every 2 weeks, by injections) + Testosterone 1.62% gel (5g) daily + placebo aromatase inhibitor pill daily for 4 weeks\n\nAcyline: 300 mcg/mL administered subcutaneously (at Day 0, Week 2)\n\nTestosterone 1.62% gel: Transdermal Testosterone Gel (either 3.75g or 5g/d) for 4 weeks\n\nPlacebo pill (for Letrozole): Oral placebo aromatase inhibitor to mimic Letrozole 5mg/d"
+              },
+              {
+                "id": "OG003",
+                "title": "Acyline & Testosterone Gel & Letrozole",
+                "description": "Acyline (300mcg/kg at Day 0 \\& week 2, by injections) + Testosterone transdermal 1.62% gel (5g) daily + letrozole (5mg) aromatase inhibitor pill daily for 4 weeks\n\nAcyline: 300 mcg/mL administered subcutaneously (at Day 0, Week 2)\n\nTestosterone 1.62% gel: Transdermal Testosterone Gel (either 3.75g or 5g/d) for 4 weeks\n\nLetrozole: Letrozole oral aromatase inhibitor 5mg daily for 4 weeks"
+              }
+            ],
+            "denoms": [
+              {
+                "units": "Participants",
+                "counts": [
+                  {
+                    "groupId": "OG000",
+                    "value": "10"
+                  },
+                  {
+                    "groupId": "OG001",
+                    "value": "11"
+                  },
+                  {
+                    "groupId": "OG002",
+                    "value": "11"
+                  },
+                  {
+                    "groupId": "OG003",
+                    "value": "13"
+                  }
+                ]
+              }
+            ],
+            "classes": [
+              {
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "5.0",
+                        "lowerLimit": "3.9",
+                        "upperLimit": "6.3"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "9.4",
+                        "lowerLimit": "4.5",
+                        "upperLimit": "14.0"
+                      },
+                      {
+                        "groupId": "OG002",
+                        "value": "7.2",
+                        "lowerLimit": "4.6",
+                        "upperLimit": "15.0"
+                      },
+                      {
+                        "groupId": "OG003",
+                        "value": "7.3",
+                        "lowerLimit": "5.9",
+                        "upperLimit": "10.0"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "analyses": [
+              {
+                "groupIds": [
+                  "OG000",
+                  "OG001",
+                  "OG002",
+                  "OG003"
+                ],
+                "nonInferiorityType": "SUPERIORITY_OR_OTHER",
+                "pValue": "0.164",
+                "pValueComment": "The a prior threshold for statistical significance was p\\<0.05.",
+                "statisticalMethod": "RM-ANOVA"
+              }
+            ]
+          }
+        ]
+      }
     }
   ]
 }

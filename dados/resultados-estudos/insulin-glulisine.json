@@ -5,9 +5,133 @@
       "nct": "NCT02432716",
       "titulo": "Investigation of the Safety of Intranasal Glulisine in Down Syndrome",
       "atualizado_em": "2019-12-06",
+      "nivel_evidencia": "humanos",
       "linhas": [
         "O registro foi encontrado, mas faltam dados estruturados suficientes para apresentar resultados com contexto. Consulte a fonte."
-      ]
+      ],
+      "preservado": false,
+      "consultado_em_registro": "2026-12-03T17:22:02.912205+00:00",
+      "contexto_original": {
+        "fonte": "https://clinicaltrials.gov/study/NCT02432716",
+        "condicoes": [
+          "Down Syndrome"
+        ],
+        "intervencoes": [
+          {
+            "type": "DRUG",
+            "name": "Insulin glulisine",
+            "description": "Insulin (glulisine) Glulisine 20 IU/IN (.1ml/10 units intranasal in each nostril), once per study",
+            "armGroupLabels": [
+              "Insulin (glulisine), then Placebo",
+              "Placebo, then Insulin (glulisine)"
+            ],
+            "otherNames": [
+              "insulin, glulisine, Apidra"
+            ]
+          },
+          {
+            "type": "DRUG",
+            "name": "Saline",
+            "description": "Placebo Comparator: Placebo Sterile Normal Saline 20 IU/IN (.1ml intransal in each nostril), once per study",
+            "armGroupLabels": [
+              "Insulin (glulisine), then Placebo",
+              "Placebo, then Insulin (glulisine)"
+            ],
+            "otherNames": [
+              "Placebo"
+            ]
+          }
+        ],
+        "desenho": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE1"
+          ],
+          "designInfo": {
+            "allocation": "RANDOMIZED",
+            "interventionModel": "CROSSOVER",
+            "primaryPurpose": "TREATMENT",
+            "maskingInfo": {
+              "masking": "QUADRUPLE",
+              "whoMasked": [
+                "PARTICIPANT",
+                "CARE_PROVIDER",
+                "INVESTIGATOR",
+                "OUTCOMES_ASSESSOR"
+              ]
+            }
+          },
+          "enrollmentInfo": {
+            "count": 12,
+            "type": "ACTUAL"
+          }
+        },
+        "elegibilidade": {
+          "eligibilityCriteria": "Inclusion Criteria:\n\n* Male or female aged 35-80 years with a Down syndrome diagnosis that is confirmed by karyotype.\n* Vital signs must be within normal limits for their age. (Medically treated hypertension will be allowed).\n* Must have an electrocardiogram free of clinically significant findings.\n* Must have an authorized representative to provide written informed consent.\n* Level of speech and comprehension of verbal commands are sufficient to understand and to answer simple requests.\n* Must have a reliable caregiver or family member who agrees to accompany the subject to all visits, provide information about the subject as required by this protocol.\n* Must be independent for activities of daily living.\n* Must tolerate the initial IN treatment of placebo and adhere to study procedures.\n\nExclusion Criteria:\n\n* Any current psychiatric or neurologic diagnosis other than Down syndrome or Down syndrome with dementia that is judged to impact cognition.\n* Subjects who currently meet or have within the past five years met DSM-IV (Diagnostic and Statistical Manual) criteria for drug or alcohol abuse or dependence.\n* Subjects residing in a skilled nursing facility or subjects who are anticipated to enter a nursing home within the next 6 months. (Subjects may reside in group homes, assisted living, or other residential settings where they do not require 24 hour skilled nursing.)\n* Subjects receiving any experimental drug for Down syndrome within the past 30 days of screening visit.\n* Subjects with significant allergies to or other significant intolerance insulin.\n* Presence of active seizure disorder.\n* Presence of significant aggression or agitation that may impact participation with testing and IN administration. All subjects must have NPI-C aggression and agitation subscore ≤ 4 (severity ≤ 2; frequency ≤ 2).\n* Significant cerebrovascular disease with Modified Hachinski Score\\>4.\n* Subjects who may not be able to comply with the protocol or perform the outcomes measures due to significant hearing or visual impairment or other issues judged relevant by the investigators.\n* Subject has been diagnosed with any form of diabetes mellitus, actively takes insulin, or has HbA1c \\> 6.1% at screening.",
+          "healthyVolunteers": false,
+          "sex": "ALL",
+          "minimumAge": "35 Years",
+          "maximumAge": "80 Years",
+          "stdAges": [
+            "ADULT",
+            "OLDER_ADULT"
+          ]
+        },
+        "desfechos_primarios": [
+          {
+            "title": "Safety Measured by Adverse Events",
+            "description": "Number of adverse and/or serious events",
+            "timeFrame": "1 year",
+            "unitOfMeasure": "Participants",
+            "paramType": "COUNT_OF_PARTICIPANTS",
+            "groups": [
+              {
+                "id": "OG000",
+                "title": "Insulin (Glulisine), Then Placebo",
+                "description": "Participants first receive one dose of Glulisine 20 IU/IN (.1ml/10 units intranasal in each nostril). After a washout period of 2 weeks, they then receive one dose of placebo, Sterile Normal Saline 20 IU/IN (.1ml intranasal in each nostril).\n\nInsulin glulisine: Insulin (glulisine) Glulisine 20 IU/IN (.1ml/10 units intranasal in each nostril), once per study\n\nSaline: Placebo Comparator: Placebo Sterile Normal Saline 20 IU/IN (.1ml intransal in each nostril), once per study"
+              },
+              {
+                "id": "OG001",
+                "title": "Placebo, Then Insulin (Glulisine)",
+                "description": "Participants first receive one dose of placebo, Sterile Normal Saline 20 IU/IN (.1ml intransal in each nostril). After a washout period of 2 weeks, they then receive one dose of Glulisine 20 IU/IN (.1ml/10 units intranasal in each nostril).\n\nInsulin glulisine: Insulin (glulisine) Glulisine 20 IU/IN (.1ml/10 units intranasal in each nostril), once per study\n\nSaline: Placebo Comparator: Placebo Sterile Normal Saline 20 IU/IN (.1ml intransal in each nostril), once per study"
+              }
+            ],
+            "denoms": [
+              {
+                "units": "Participants",
+                "counts": [
+                  {
+                    "groupId": "OG000",
+                    "value": "6"
+                  },
+                  {
+                    "groupId": "OG001",
+                    "value": "6"
+                  }
+                ]
+              }
+            ],
+            "classes": [
+              {
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "0"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "0"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
     }
   ]
 }

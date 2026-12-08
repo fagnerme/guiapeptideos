@@ -5,6 +5,7 @@ from pathlib import Path
 
 RAIZ = Path(__file__).resolve().parent.parent
 OUT = Path(__file__).resolve().parent / "novos" / "_chembl_faltam.json"
+CONFLITOS = Path(__file__).resolve().parent / "novos" / "conflitos-chaves-chembl.json"
 API = "https://www.ebi.ac.uk/chembl/api/data/"
 
 
@@ -60,33 +61,43 @@ def chaves_catalogo():
 
 def main():
     cat = chaves_catalogo()
-    faltam, total, vistos = [], 0, set()
+    faltam, conflitos, total, vistos = [], [], 0, set()
     for tipo in ("Protein",):  # moleculas pequenas (hormonios/suplementos) ficam com a lista curada
         off = 0
         while True:
             d = get(API + "molecule.json?max_phase__gte=1&molecule_type=%s&limit=200&offset=%d" % (tipo, off))
-            for m in d.get("molecules", []):
+            if (not isinstance(d, dict) or not isinstance(d.get("molecules"), list)
+                    or not isinstance(d.get("page_meta"), dict) or "next" not in d["page_meta"]):
+                raise RuntimeError(f"Consulta ChEMBL incompleta no deslocamento {off}; relatórios anteriores preservados")
+            for m in d["molecules"]:
                 total += 1
-                nome = base((m.get("pref_name") or "").strip())
+                nome = (m.get("pref_name") or "").strip()
                 if not nome or re.search(r"(technetium|indium|gallium|lutetium|copper|yttrium|iodine|\bI ?1[23]\d|oxodotreotide|pentetreotide|vipivotide|mertiatide|apcitide|depreotide)", nome, re.I):
                     continue
-                if nome.upper() in vistos:
-                    continue
-                vistos.add(nome.upper())
+                identificador = m.get("molecule_chembl_id")
+                if not isinstance(identificador, str) or not re.fullmatch(r"CHEMBL\d+", identificador) or identificador in vistos:
+                    raise ValueError(f"Identificador ChEMBL inválido ou duplicado: {identificador!r}")
+                vistos.add(identificador)
                 sins = [s["molecule_synonym"] for s in (m.get("molecule_synonyms") or [])]
-                if any(stem(base(x)) in cat for x in [nome] + sins if x):
+                termos = [x for x in [nome] + sins if x and stem(base(x)) in cat]
+                if termos:
+                    conflitos.append({"nome": nome, "chembl": identificador, "termos": termos, "sinonimos": sins})
                     continue
                 seq = ""
                 for bc in (m.get("biotherapeutic") or {}).get("biocomponents") or []:
                     seq = bc.get("sequence") or seq
-                faltam.append({"nome": nome, "chembl": m["molecule_chembl_id"], "fase": m.get("max_phase"),
+                faltam.append({"nome": nome, "chembl": identificador, "fase": m.get("max_phase"),
                                "aprov": m.get("first_approval"), "seq": seq, "tam": len(seq),
-                               "sinonimos": sins[:6]})
-            if not d.get("page_meta", {}).get("next"):
+                               "sinonimos": sins})
+            if not d["page_meta"]["next"]:
                 break
             off += 200
     OUT.write_text(json.dumps(faltam, ensure_ascii=False, indent=1), "utf-8")
-    print("analisados:", total, "faltam:", len(faltam))
+    CONFLITOS.write_text(json.dumps({
+        "aviso": "Correspondências normalizadas são indícios, não demonstram equivalência entre formas.",
+        "candidatos": conflitos,
+    }, ensure_ascii=False, indent=1) + "\n", "utf-8")
+    print("analisados:", total, "faltam:", len(faltam), "correspondências pendentes:", len(conflitos))
 
 
 if __name__ == "__main__":

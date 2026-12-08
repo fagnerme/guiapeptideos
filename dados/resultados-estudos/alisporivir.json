@@ -5,6 +5,7 @@
       "nct": "NCT01318694",
       "titulo": "Efficacy and Safety of Alisporivir Triple Therapy in Chronic Hepatitis C Genotype 1 Treatment-naïve Participants",
       "atualizado_em": "2016-09-30",
+      "nivel_evidencia": "humanos",
       "linhas": [
         "Condições registradas: Hepatitis C",
         "Participantes inscritos: 1081. Sexo: ALL; idade mínima: 18 Years; idade máxima: 70 Years.",
@@ -17,12 +18,192 @@
         "Grupo Treatment Arm D: ALV Placebo with PEG and RBV for 48 weeks",
         "Desfecho primário: Percentage of Participants Who Achieved Sustained Virologic Response (SVR) 12 Weeks After the End of Treatment (SVR12); período: 12 weeks after the end of treatment; medida: NUMBER; unidade: percentage of participants. Treatment Arm A: 68.6; Treatment Arm B: 68.9; Treatment Arm C: 69.4; Treatment Arm D: 52.5",
         "Denominadores registrados (grupo, Participants): Treatment Arm A: 274; Treatment Arm B: 270; Treatment Arm C: 265; Treatment Arm D: 268"
-      ]
+      ],
+      "preservado": false,
+      "consultado_em_registro": "2026-12-03T21:47:59.147297+00:00",
+      "contexto_original": {
+        "fonte": "https://clinicaltrials.gov/study/NCT01318694",
+        "condicoes": [
+          "Hepatitis C"
+        ],
+        "intervencoes": [
+          {
+            "type": "DRUG",
+            "name": "Alisporivir",
+            "description": "ALV 200 mg soft gel capsules administered orally",
+            "armGroupLabels": [
+              "Treatment Arm A",
+              "Treatment Arm B",
+              "Treatment Arm C"
+            ],
+            "otherNames": [
+              "DEB025",
+              "ALV"
+            ]
+          },
+          {
+            "type": "DRUG",
+            "name": "Peginterferon alfa-2a",
+            "description": "PEG 180 μg administered via subcutaneous (s.c.) injection once weekly",
+            "armGroupLabels": [
+              "Treatment Arm A",
+              "Treatment Arm B",
+              "Treatment Arm C",
+              "Treatment Arm D"
+            ],
+            "otherNames": [
+              "Pegasys®",
+              "PEG"
+            ]
+          },
+          {
+            "type": "DRUG",
+            "name": "Ribavirin",
+            "description": "RBV 200 mg tablets (weight-based dose: \\< 75 mg = 1000 mg/day; ≥ 75 kg = 1200 mg/day) administered orally in a divided daily dose",
+            "armGroupLabels": [
+              "Treatment Arm A",
+              "Treatment Arm B",
+              "Treatment Arm C",
+              "Treatment Arm D"
+            ],
+            "otherNames": [
+              "Copegus®",
+              "RBV"
+            ]
+          },
+          {
+            "type": "DRUG",
+            "name": "ALV Placebo",
+            "description": "ALV placebo soft gel capsules administered orally",
+            "armGroupLabels": [
+              "Treatment Arm D"
+            ],
+            "otherNames": [
+              "Placebo"
+            ]
+          }
+        ],
+        "desenho": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE3"
+          ],
+          "designInfo": {
+            "allocation": "RANDOMIZED",
+            "interventionModel": "PARALLEL",
+            "primaryPurpose": "TREATMENT",
+            "maskingInfo": {
+              "masking": "DOUBLE",
+              "whoMasked": [
+                "PARTICIPANT",
+                "INVESTIGATOR"
+              ]
+            }
+          },
+          "enrollmentInfo": {
+            "count": 1081,
+            "type": "ACTUAL"
+          }
+        },
+        "elegibilidade": {
+          "eligibilityCriteria": "Inclusion criteria:\n\n* Chronic HCV infection\n* HCV genotype 1\n* No previous treatment for hepatitis C infection\n* Serum HCV RNA level ≥ 1000 IU/ml assessed by quantitative polymerase chain reaction or equivalent at screening, no upper limit\n* Liver evaluation prior to baseline: liver biopsy within 3 years or Fibroscan within 6 months\n\nExclusion criteria:\n\n* HCV genotype different from genotype 1 or co-infection with other HCV genotype\n* Co-infection with Hepatitis B or HIV\n* Any other cause of relevant liver disease other than HCV\n* Presence or history of hepatic decompensation\n* Alanine aminotransferase (ALT) ≥ 10 times upper limit of normal (ULN), more than 1 episode of elevated bilirubin (\\> ULN) in past 6 months\n\nOther protocol-defined inclusion/exclusion criteria may apply.",
+          "healthyVolunteers": false,
+          "sex": "ALL",
+          "minimumAge": "18 Years",
+          "maximumAge": "70 Years",
+          "stdAges": [
+            "ADULT",
+            "OLDER_ADULT"
+          ]
+        },
+        "desfechos_primarios": [
+          {
+            "title": "Percentage of Participants Who Achieved Sustained Virologic Response (SVR) 12 Weeks After the End of Treatment (SVR12)",
+            "description": "SVR12 was defined as hepatitis C virus (HCV) RNA laboratory value below the level of quantification (\\< LOQ; i.e., 25 IU/ml) 12 weeks after the end of treatment.",
+            "populationDescription": "Full Analysis Set",
+            "timeFrame": "12 weeks after the end of treatment",
+            "unitOfMeasure": "percentage of participants",
+            "paramType": "NUMBER",
+            "groups": [
+              {
+                "id": "OG000",
+                "title": "Treatment Arm A",
+                "description": "Alisporivir (ALV) 600 mg BID with PEG and RBV for 1 week, followed by an additional 23 or 47 weeks according to RGT"
+              },
+              {
+                "id": "OG001",
+                "title": "Treatment Arm B",
+                "description": "Alisporivir (ALV) 400 mg BID with PEG and RBV for 24 or 48 weeks according to RGT"
+              },
+              {
+                "id": "OG002",
+                "title": "Treatment Arm C",
+                "description": "Alisporivir (ALV) 600 mg BID with PEG and RBV for 1 week, followed by 600 mg QD for 47 weeks"
+              },
+              {
+                "id": "OG003",
+                "title": "Treatment Arm D",
+                "description": "ALV Placebo with PEG and RBV for 48 weeks"
+              }
+            ],
+            "denoms": [
+              {
+                "units": "Participants",
+                "counts": [
+                  {
+                    "groupId": "OG000",
+                    "value": "274"
+                  },
+                  {
+                    "groupId": "OG001",
+                    "value": "270"
+                  },
+                  {
+                    "groupId": "OG002",
+                    "value": "265"
+                  },
+                  {
+                    "groupId": "OG003",
+                    "value": "268"
+                  }
+                ]
+              }
+            ],
+            "classes": [
+              {
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "68.6"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "68.9"
+                      },
+                      {
+                        "groupId": "OG002",
+                        "value": "69.4"
+                      },
+                      {
+                        "groupId": "OG003",
+                        "value": "52.5"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
     },
     {
       "nct": "NCT01183169",
       "titulo": "Efficacy and Safety of Adding Alisporivir (DEB025) to Peginterferon (IFN) Alfa-2a (Peg-IFN Alfa-2a) and Ribavirin in Chronic HCV Genotype 1 Patients Who Relapsed or Did Not Respond to Previous Treatment",
       "atualizado_em": "2016-08-25",
+      "nivel_evidencia": "humanos",
       "linhas": [
         "Condições registradas: Hepatitis C",
         "Participantes inscritos: 459. Sexo: ALL; idade mínima: 18 Years; idade máxima: 70 Years.",
@@ -37,12 +218,223 @@
         "Grupo Treatment C2A: ALV 400 mg BID with PEG and RBV in participants not achieving cEVR in Treatment C subset C2.",
         "Desfecho primário: Percentage of Participants With Complete Early Viral Response Below the Limit of Quantification (cEVR-LOQ); período: after 12 weeks of treatment; medida: NUMBER; unidade: percentage of participants. Treatment A: 48.2; Treatment B: 61.1; Treatment C: 35.5; Treatment D: 74.3; Treatment C1A: 45.5; Treatment C2A: 80.0",
         "Denominadores registrados (grupo, Participants): Treatment A: 110; Treatment B: 108; Treatment C: 110; Treatment D: 109; Treatment C1A: 33; Treatment C2A: 30"
-      ]
+      ],
+      "preservado": false,
+      "consultado_em_registro": "2026-12-03T21:47:59.147297+00:00",
+      "contexto_original": {
+        "fonte": "https://clinicaltrials.gov/study/NCT01183169",
+        "condicoes": [
+          "Hepatitis C"
+        ],
+        "intervencoes": [
+          {
+            "type": "DRUG",
+            "name": "Alisporivir",
+            "description": "ALV 200 mg soft gel capsules administered orally",
+            "armGroupLabels": [
+              "Treatment A: ALV 600 mg QD",
+              "Treatment B: ALV 800 mg QD",
+              "Treatment C1: ALV Placebo - 600 mg QD",
+              "Treatment C2: ALV Placebo - 400 mg BID",
+              "Treatment D: ALV 400 mg BID"
+            ],
+            "otherNames": [
+              "DEB025",
+              "ALV"
+            ]
+          },
+          {
+            "type": "DRUG",
+            "name": "Peginterferon alfa-2a",
+            "description": "PEG 180 μg administered via subcutaneous (s.c.) injection once weekly",
+            "armGroupLabels": [
+              "Treatment A: ALV 600 mg QD",
+              "Treatment B: ALV 800 mg QD",
+              "Treatment C1: ALV Placebo - 600 mg QD",
+              "Treatment C2: ALV Placebo - 400 mg BID",
+              "Treatment D: ALV 400 mg BID"
+            ],
+            "otherNames": [
+              "Pegasys®",
+              "PEG"
+            ]
+          },
+          {
+            "type": "DRUG",
+            "name": "Ribavirin",
+            "description": "RBV 200 mg tablets (weight-based dose: \\< 75 mg = 1000 mg/day; ≥ 75 kg = 1200 mg/day) administered orally in a divided daily dose",
+            "armGroupLabels": [
+              "Treatment A: ALV 600 mg QD",
+              "Treatment B: ALV 800 mg QD",
+              "Treatment C1: ALV Placebo - 600 mg QD",
+              "Treatment C2: ALV Placebo - 400 mg BID",
+              "Treatment D: ALV 400 mg BID"
+            ],
+            "otherNames": [
+              "Copegus®",
+              "RBV"
+            ]
+          },
+          {
+            "type": "DRUG",
+            "name": "Placebo",
+            "description": "ALV placebo soft gel capsules administered orally",
+            "armGroupLabels": [
+              "Treatment C1: ALV Placebo - 600 mg QD",
+              "Treatment C2: ALV Placebo - 400 mg BID"
+            ],
+            "otherNames": [
+              "ALV Placebo"
+            ]
+          }
+        ],
+        "desenho": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE2"
+          ],
+          "designInfo": {
+            "allocation": "RANDOMIZED",
+            "interventionModel": "PARALLEL",
+            "primaryPurpose": "TREATMENT",
+            "maskingInfo": {
+              "masking": "DOUBLE",
+              "whoMasked": [
+                "PARTICIPANT",
+                "INVESTIGATOR"
+              ]
+            }
+          },
+          "enrollmentInfo": {
+            "count": 459,
+            "type": "ACTUAL"
+          }
+        },
+        "elegibilidade": {
+          "eligibilityCriteria": "Inclusion criteria:\n\n* Chronic HCV genotype 1 viral infection\n* HCV RNA ≥ 1,000 IU/ml assessed by quantitative polymerase chain reaction (qPCR) or equivalent at screening\n* Previous non-responders/relapsers to PEG and RBV after treatment for at least 12 weeks\n\nExclusion criteria:\n\n* Treatment with any anti-HCV drug (whether approved or investigational) within 3 months prior to screening\n* Women of child-bearing potential unless using highly effective\n* Any other cause of relevant liver disease other than HCV\n* Other protocol-defined inclusion/exclusion criteria may apply",
+          "healthyVolunteers": false,
+          "sex": "ALL",
+          "minimumAge": "18 Years",
+          "maximumAge": "70 Years",
+          "stdAges": [
+            "ADULT",
+            "OLDER_ADULT"
+          ]
+        },
+        "desfechos_primarios": [
+          {
+            "title": "Percentage of Participants With Complete Early Viral Response Below the Limit of Quantification (cEVR-LOQ)",
+            "description": "cEVR-LOQ was defined as serum HCV RNA below the limit of quantification (\\< LOQ; i.e., 25 IU/mL) after 12 weeks of treatment. Post-switch groups were assessed 12 weeks after the switch.",
+            "populationDescription": "Full Analysis Set (FAS) For Efficacy, defined as all randomized participants who were randomized after the 2nd protocol amendment",
+            "timeFrame": "after 12 weeks of treatment",
+            "unitOfMeasure": "percentage of participants",
+            "paramType": "NUMBER",
+            "groups": [
+              {
+                "id": "OG000",
+                "title": "Treatment A",
+                "description": "ALV 600 mg QD with PEG and RBV for up to 48 weeks."
+              },
+              {
+                "id": "OG001",
+                "title": "Treatment B",
+                "description": "ALV 800 mg QD with PEG and RBV for up to 48 weeks."
+              },
+              {
+                "id": "OG002",
+                "title": "Treatment C",
+                "description": "ALV placebo with PEG and RBV for up to 48 weeks; participants not achieving cEVR could switch to active ALV."
+              },
+              {
+                "id": "OG003",
+                "title": "Treatment D",
+                "description": "ALV 400 mg BID with PEG and RBV for up to 48 weeks."
+              },
+              {
+                "id": "OG004",
+                "title": "Treatment C1A",
+                "description": "ALV 600 mg QD with PEG and RBV in participants not achieving cEVR in Treatment C subset C1."
+              },
+              {
+                "id": "OG005",
+                "title": "Treatment C2A",
+                "description": "ALV 400 mg BID with PEG and RBV in participants not achieving cEVR in Treatment C subset C2."
+              }
+            ],
+            "denoms": [
+              {
+                "units": "Participants",
+                "counts": [
+                  {
+                    "groupId": "OG000",
+                    "value": "110"
+                  },
+                  {
+                    "groupId": "OG001",
+                    "value": "108"
+                  },
+                  {
+                    "groupId": "OG002",
+                    "value": "110"
+                  },
+                  {
+                    "groupId": "OG003",
+                    "value": "109"
+                  },
+                  {
+                    "groupId": "OG004",
+                    "value": "33"
+                  },
+                  {
+                    "groupId": "OG005",
+                    "value": "30"
+                  }
+                ]
+              }
+            ],
+            "classes": [
+              {
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "48.2"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "61.1"
+                      },
+                      {
+                        "groupId": "OG002",
+                        "value": "35.5"
+                      },
+                      {
+                        "groupId": "OG003",
+                        "value": "74.3"
+                      },
+                      {
+                        "groupId": "OG004",
+                        "value": "45.5"
+                      },
+                      {
+                        "groupId": "OG005",
+                        "value": "80.0"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
     },
     {
       "nct": "NCT01215643",
       "titulo": "Efficacy and Safety of Alisporivir Alone or Combined With RBV or PEG in Chronic Hepatitis C Genotype 2 and 3 Treatment-naïve Participants",
       "atualizado_em": "2016-08-30",
+      "nivel_evidencia": "humanos",
       "linhas": [
         "Condições registradas: Hepatitis C; Chronic Pain",
         "Participantes inscritos: 340. Sexo: ALL; idade mínima: 18 Years; idade máxima: 70 Years.",
@@ -56,7 +448,183 @@
         "Grupo PEG+RBV: PEG and RBV during Weeks 1 to 24.",
         "Desfecho primário: Percentage of Participants With Rapid Viral Response (RVR) After 4 Weeks of Treatment < the Limit of Quantification (RVR4LOQ); período: after 4 weeks of treatment; medida: NUMBER; unidade: percentage of participants. ALV 1000 mg: 28.4; ALV 600 mg+RBV: 36.9; ALV 800 mg+RBV: 41.9; ALV 600 mg+PEG: 84.6; PEG+RBV: 72.5",
         "Denominadores registrados (grupo, Participants): ALV 1000 mg: 81; ALV 600 mg+RBV: 84; ALV 800 mg+RBV: 93; ALV 600 mg+PEG: 39; PEG+RBV: 40"
-      ]
+      ],
+      "preservado": false,
+      "consultado_em_registro": "2026-12-03T21:47:59.147297+00:00",
+      "contexto_original": {
+        "fonte": "https://clinicaltrials.gov/study/NCT01215643",
+        "condicoes": [
+          "Hepatitis C",
+          "Chronic Pain"
+        ],
+        "intervencoes": [
+          {
+            "type": "DRUG",
+            "name": "Alisporivir",
+            "description": "ALV 200 mg soft gel capsules administered orally",
+            "armGroupLabels": [
+              "ALV 1000 mg",
+              "ALV 600 mg+PEG",
+              "ALV 600 mg+RBV",
+              "ALV 800 mg+RBV"
+            ],
+            "otherNames": [
+              "DEB025",
+              "ALV"
+            ]
+          },
+          {
+            "type": "DRUG",
+            "name": "Peginterferon alfa-2a",
+            "description": "PEG 180 μg administered via subcutaneous (s.c.) injection once weekly",
+            "armGroupLabels": [
+              "ALV 600 mg+PEG",
+              "PEG+RBV"
+            ],
+            "otherNames": [
+              "Pegasys®",
+              "PEG"
+            ]
+          },
+          {
+            "type": "DRUG",
+            "name": "Ribavirin",
+            "description": "RBV 400 mg (2 x 200 mg tablets) administered orally twice daily (BID)",
+            "armGroupLabels": [
+              "ALV 600 mg+RBV",
+              "ALV 800 mg+RBV",
+              "PEG+RBV"
+            ],
+            "otherNames": [
+              "Copegus®",
+              "RBV"
+            ]
+          }
+        ],
+        "desenho": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE2"
+          ],
+          "designInfo": {
+            "allocation": "RANDOMIZED",
+            "interventionModel": "PARALLEL",
+            "primaryPurpose": "TREATMENT",
+            "maskingInfo": {
+              "masking": "NONE"
+            }
+          },
+          "enrollmentInfo": {
+            "count": 340,
+            "type": "ACTUAL"
+          }
+        },
+        "elegibilidade": {
+          "eligibilityCriteria": "Inclusion criteria:\n\n* Chronic hepatitis C viral infection\n* Plasma HCV RNA level lower limit ≥ 10,000 IU/ml assessed by quantitative polymerase chain reaction (qPCR) or equivalent at screening (no upper limit)\n* HCV genotype 2 or 3\n* No previous treatment for hepatitis C infection\n\nExclusion criteria:\n\n* Evidence of cirrhosis at the time of screening\n* Evidence of hepatocellular carcinoma at the time of screening\n* Any other cause of relevant liver disease other than HCV\n* Alanine aminotransferase (ALT) ≥ 10 times upper limit of normal (ULN)\n* Other protocol-defined inclusion/exclusion criteria may apply",
+          "healthyVolunteers": false,
+          "sex": "ALL",
+          "minimumAge": "18 Years",
+          "maximumAge": "70 Years",
+          "stdAges": [
+            "ADULT",
+            "OLDER_ADULT"
+          ]
+        },
+        "desfechos_primarios": [
+          {
+            "title": "Percentage of Participants With Rapid Viral Response (RVR) After 4 Weeks of Treatment < the Limit of Quantification (RVR4LOQ)",
+            "description": "RVR4LOQ was defined as RVR \\[serum hepatitis C virus (HCV) ribonucleic acid (RNA) \\< the limit of quantification (LOQ), i.e., \\< 25 IU/mL\\], after 4 weeks of treatment.",
+            "populationDescription": "Full Analysis Set (FAS), defined as all participants to whom study treatment was correctly assigned.",
+            "timeFrame": "after 4 weeks of treatment",
+            "unitOfMeasure": "percentage of participants",
+            "paramType": "NUMBER",
+            "groups": [
+              {
+                "id": "OG000",
+                "title": "ALV 1000 mg",
+                "description": "ALV 600 mg BID for 1 week, followed by ALV 1000 mg QD during Weeks 2 to 24."
+              },
+              {
+                "id": "OG001",
+                "title": "ALV 600 mg+RBV",
+                "description": "ALV 600 mg BID with RBV for 1 week, followed by ALV 600 mg QD with RBV during Weeks 2 to 24."
+              },
+              {
+                "id": "OG002",
+                "title": "ALV 800 mg+RBV",
+                "description": "ALV 600 mg BID with RBV for 1 week, followed by ALV 800 mg QD with RBV during Weeks 2 to 24."
+              },
+              {
+                "id": "OG003",
+                "title": "ALV 600 mg+PEG",
+                "description": "ALV 600 mg BID with PEG for 1 week, followed by ALV 600 mg QD with PEG during Weeks 2 to 24."
+              },
+              {
+                "id": "OG004",
+                "title": "PEG+RBV",
+                "description": "PEG and RBV during Weeks 1 to 24."
+              }
+            ],
+            "denoms": [
+              {
+                "units": "Participants",
+                "counts": [
+                  {
+                    "groupId": "OG000",
+                    "value": "81"
+                  },
+                  {
+                    "groupId": "OG001",
+                    "value": "84"
+                  },
+                  {
+                    "groupId": "OG002",
+                    "value": "93"
+                  },
+                  {
+                    "groupId": "OG003",
+                    "value": "39"
+                  },
+                  {
+                    "groupId": "OG004",
+                    "value": "40"
+                  }
+                ]
+              }
+            ],
+            "classes": [
+              {
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "28.4"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "36.9"
+                      },
+                      {
+                        "groupId": "OG002",
+                        "value": "41.9"
+                      },
+                      {
+                        "groupId": "OG003",
+                        "value": "84.6"
+                      },
+                      {
+                        "groupId": "OG004",
+                        "value": "72.5"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
     }
   ]
 }

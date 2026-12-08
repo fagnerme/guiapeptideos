@@ -5,14 +5,154 @@
       "nct": "NCT00066573",
       "titulo": "Exemestane or Anastrozole in Treating Postmenopausal Women Who Have Undergone Surgery for Primary Breast Cancer",
       "atualizado_em": "2023-08-25",
+      "nivel_evidencia": "humanos",
       "linhas": [
         "O registro foi encontrado, mas faltam dados estruturados suficientes para apresentar resultados com contexto. Consulte a fonte."
-      ]
+      ],
+      "preservado": false,
+      "consultado_em_registro": "2026-12-03T21:48:00.329764+00:00",
+      "contexto_original": {
+        "fonte": "https://clinicaltrials.gov/study/NCT00066573",
+        "condicoes": [
+          "Breast Cancer"
+        ],
+        "intervencoes": [
+          {
+            "type": "DRUG",
+            "name": "anastrozole",
+            "description": "Given orally",
+            "armGroupLabels": [
+              "Anastrozole"
+            ]
+          },
+          {
+            "type": "DRUG",
+            "name": "exemestane",
+            "description": "Given orally",
+            "armGroupLabels": [
+              "Exemestane"
+            ]
+          }
+        ],
+        "desenho": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE3"
+          ],
+          "designInfo": {
+            "allocation": "RANDOMIZED",
+            "interventionModel": "PARALLEL",
+            "primaryPurpose": "TREATMENT",
+            "maskingInfo": {
+              "masking": "QUADRUPLE",
+              "whoMasked": [
+                "PARTICIPANT",
+                "CARE_PROVIDER",
+                "INVESTIGATOR",
+                "OUTCOMES_ASSESSOR"
+              ]
+            }
+          },
+          "enrollmentInfo": {
+            "count": 7576,
+            "type": "ACTUAL"
+          }
+        },
+        "elegibilidade": {
+          "eligibilityCriteria": "DISEASE CHARACTERISTICS:\n\n* Histologically confirmed invasive breast cancer\n\n  * pT1-3; pNX, pN0-2 or pN3\\*; M0\n  * Neoadjuvant patients are eligible no earlier than 3 weeks or later than 3 months after excisional surgery, provided both the clinical-diagnostic staging of cancer and postsurgical resection-pathologic staging of cancer meet the requirements for primary tumor, regional lymph nodes, and distant metastasis classification NOTE: \\*Only when the sole basis for this classification is the presence of 10 or more involved axillary lymph nodes\n* Completely resected disease\n\n  * Primary surgery performed at least 3 weeks but no more than 3 months before study entry (if no chemotherapy was given)\n\n    * Primary surgery is defined as the last surgery at which histologic evidence of invasive or in situ disease was present in the pathology specimen\n  * Patients with positive sentinel lymph node biopsy are eligible provided they have had a subsequent axillary lymph node dissection\n* No metachronous breast cancer\n* Bilateral mammogram within the past 12 months unless initial surgery was a total mastectomy, in which case only a mammogram of the remaining breast is required\n* No metastases confirmed by 1 of the following methods:\n\n  * Bone scan\\* (required only if alkaline phosphatase is at least 2 times normal and/or there are symptoms of metastatic disease)\n  * Abdominal ultrasound or CT scan (required only if AST/ALT or alkaline phosphatase is at least 2 times normal, unless the elevation is in the bone fraction)\n  * Chest x-ray NOTE: \\*Confirmatory x-ray, CT scan, or MRI required if the bone scan results are questionable\n* No locally recurrent disease\n* No prior or concurrent carcinoma in situ of the contralateral breast treated with partial mastectomy and/or hormonal therapy\n\n  * Patients with prior or concurrent carcinoma in situ of the ipsilateral breast are eligible provided the tumor was completely excised AND they have not received prior hormonal therapy\n* Hormone receptor status:\n\n  * Estrogen receptor- and/or progesterone receptor-positive by immunohistochemistry or tumor receptor content ≥ 10 fmol/mg protein\n\nPATIENT CHARACTERISTICS:\n\nAge\n\n* Postmenopausal\n\nSex\n\n* Female\n\nMenopausal status\n\n* Postmenopausal prior to chemotherapy, defined as 1 of the following:\n\n  * Over 60 years of age\n  * Age 45-59 with spontaneous cessation of menses for more than 1 year prior to study entry\n  * Age 45-59 with menses ceasing (secondary to hysterectomy or spontaneously) within the past year AND a follicle-stimulating hormone (FSH) level prior to study entry in the postmenopausal range\\*\n  * Age 45-59, previously on hormone replacement therapy (HRT) and have discontinued HRT upon diagnosis of this malignancy AND has an FSH level prior to study entry in the postmenopausal range\\*\n  * Has undergone bilateral oophorectomy NOTE: \\*By institutional standards OR \\> 34.4 IU/L if institutional range is not available)\n\nPerformance status\n\n* ECOG 0-2\n\nLife expectancy\n\n* At least 5 years\n\nHematopoietic\n\n* WBC at least 3,000/mm\\^3 OR\n* Granulocyte count at least 1,500/mm\\^3 AND\n* Platelet count at least 100,000/mm\\^3\n\nHepatic\n\n* See Disease Characteristics\n* AST and/or ALT less than 2 times upper limit of normal (ULN)\\*\n* Alkaline phosphatase less than 2 times ULN\\* NOTE: \\*Unless imaging examinations have ruled out metastatic disease\n\nRenal\n\n* Not specified\n\nOther\n\n* Able to swallow study medication and have adequate unassisted oral intake in order to maintain reasonable nutrition status\n* No other non-breast malignancy within the past 5 years except adequately treated nonmelanoma skin cancer, curatively treated carcinoma in situ of the cervix, or other curatively treated solid tumors with no evidence of disease for at least 5 years\n* No other concurrent medical or psychiatric condition that would preclude study participation and/or interfere with results\n\nPRIOR CONCURRENT THERAPY:\n\nBiologic therapy\n\n* Prior and concurrent trastuzumab (Herceptin®) allowed\n\nChemotherapy\n\n* See Disease Characteristics\n* At least 3 weeks but no more than 3 months since prior chemotherapy\n* Prior adjuvant chemotherapy allowed\n\nEndocrine therapy\n\n* See Disease Characteristics\n* No prior aromatase inhibitor\n* No prior tamoxifen or other selective estrogen receptor modulators (SERMs) except raloxifene\n\n  * At least 3 weeks since prior raloxifene\n* At least 3 weeks since prior and no concurrent over-the-counter products or supplements considered to have an estrogenic effect, including any of the following:\n\n  * Ginseng\n  * Ginkgo biloba\n  * Black cohosh\n  * Dong quai\n  * Fortified soy supplements (e.g., phytoestrogen preparations)\n* At least 3 weeks since other prior hormonal therapy or steroids considered to have an estrogenic effect\n* No concurrent estrogens, progesterones, androgens, or SERMs\n\n  * Concurrent intermittent vaginal estrogens (e.g., vagifem, estrogen vaginal cream, testosterone, estradiol vaginal gel, or Estring) allowed if other local measures for intractable vaginal atrophy are insufficient\n* No other concurrent therapy that would have an estrogenic effect, including endocrine therapy, hormonal therapy, or steroid therapy\n\nRadiotherapy\n\n* See Disease Characteristics\n* Prior adjuvant radiotherapy allowed\n* Concurrent radiotherapy allowed\n\nSurgery\n\n* See Disease Characteristics",
+          "healthyVolunteers": false,
+          "sex": "FEMALE",
+          "minimumAge": "18 Years",
+          "maximumAge": "120 Years",
+          "stdAges": [
+            "ADULT",
+            "OLDER_ADULT"
+          ]
+        },
+        "desfechos_primarios": [
+          {
+            "title": "Event-free Survival",
+            "description": "Event free survival, the primary endpoint of this study, is defined as the time from randomization to the time of documented locoregional or distant recurrence, new primary breast cancer, or death from any cause.",
+            "timeFrame": "5 years",
+            "unitOfMeasure": "percentage of participants",
+            "paramType": "NUMBER",
+            "dispersionType": "95% Confidence Interval",
+            "groups": [
+              {
+                "id": "OG000",
+                "title": "Exemestane",
+                "description": "Patients receive oral exemestane (25 mg) once daily for 5 years.\n\nexemestane: Given orally"
+              },
+              {
+                "id": "OG001",
+                "title": "Anastrozole",
+                "description": "Patients receive oral anastrozole (1 mg) once daily for 5 years.\n\nanastrozole: Given orally"
+              }
+            ],
+            "denoms": [
+              {
+                "units": "Participants",
+                "counts": [
+                  {
+                    "groupId": "OG000",
+                    "value": "3789"
+                  },
+                  {
+                    "groupId": "OG001",
+                    "value": "3787"
+                  }
+                ]
+              }
+            ],
+            "classes": [
+              {
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "88",
+                        "lowerLimit": "87",
+                        "upperLimit": "89"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "89",
+                        "lowerLimit": "88",
+                        "upperLimit": "90"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "analyses": [
+              {
+                "groupIds": [
+                  "OG000",
+                  "OG001"
+                ],
+                "nonInferiorityType": "SUPERIORITY",
+                "nonInferiorityComment": "To detect a hazard ratio (HR) of 0.80 between exemestane and anastrozole (ie, an improvement in 5-year EFS from 87.5% to 89.9%, with a two-sided 5% level test and 80% power, 6,840 patients and 630 events were needed for final analysis.",
+                "pValue": "0.85",
+                "statisticalMethod": "Log Rank",
+                "paramType": "Hazard Ratio (HR)",
+                "paramValue": "1.02",
+                "ciPctValue": "95",
+                "ciNumSides": "TWO_SIDED",
+                "ciLowerLimit": "0.87",
+                "ciUpperLimit": "1.18"
+              }
+            ]
+          }
+        ]
+      }
     },
     {
       "nct": "NCT00248170",
       "titulo": "Comparison Trial of Letrozole to Anastrozole in the Adjuvant Treatment of Postmenopausal Women With Hormone Receptor and Node Positive Breast Cancer",
       "atualizado_em": "2016-04-19",
+      "nivel_evidencia": "humanos",
       "linhas": [
         "Condições registradas: Breast Cancer",
         "Participantes inscritos: 4172. Sexo: FEMALE; idade mínima: 33 Years; idade máxima: 96 Years.",
@@ -23,12 +163,142 @@
         "Grupo Anastrozole: 1 mg p.o. once daily",
         "Desfecho primário: Disease Free Survival; período: 84 months; medida: MEDIAN; unidade: Months. Letrozole: NA; Anastrozole: NA",
         "Denominadores registrados (grupo, Participants): Letrozole: 2061; Anastrozole: 2075"
-      ]
+      ],
+      "preservado": false,
+      "consultado_em_registro": "2026-12-03T21:48:00.329764+00:00",
+      "contexto_original": {
+        "fonte": "https://clinicaltrials.gov/study/NCT00248170",
+        "condicoes": [
+          "Breast Cancer"
+        ],
+        "intervencoes": [
+          {
+            "type": "DRUG",
+            "name": "Letrozole",
+            "description": "2.5 mg tablets",
+            "armGroupLabels": [
+              "Letrozole"
+            ]
+          },
+          {
+            "type": "DRUG",
+            "name": "Anastrozole",
+            "description": "1 mg tablets",
+            "armGroupLabels": [
+              "Anastrozole"
+            ]
+          }
+        ],
+        "desenho": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE3"
+          ],
+          "designInfo": {
+            "allocation": "RANDOMIZED",
+            "interventionModel": "PARALLEL",
+            "primaryPurpose": "TREATMENT",
+            "maskingInfo": {
+              "masking": "NONE"
+            }
+          },
+          "enrollmentInfo": {
+            "count": 4172,
+            "type": "ACTUAL"
+          }
+        },
+        "elegibilidade": {
+          "eligibilityCriteria": "Inclusion Criteria:\n\n* Recent primary surgery for breast cancer\n* Early stage breast cancer\n* Postmenopausal\n* Hormone receptor positive\n* Positive lymph node involvement\n\nExclusion Criteria:\n\n* Metastatic disease\n* Presence of contralateral breast cancer including DCIS\n* Progression\n\nOther protocol-defined inclusion/exclusion criteria may apply.",
+          "healthyVolunteers": false,
+          "sex": "FEMALE",
+          "minimumAge": "33 Years",
+          "maximumAge": "96 Years",
+          "stdAges": [
+            "ADULT",
+            "OLDER_ADULT"
+          ]
+        },
+        "desfechos_primarios": [
+          {
+            "title": "Disease Free Survival",
+            "description": "Disease-free survival was defined as the time from the date of randomization to the date of the first documentation of re-occurrence of invasive breast cancer in local, regional or distant sites, new invasive breast cancer in the contra-lateral breast, or death from any cause.",
+            "populationDescription": "Intent-to-treat (ITT) - the ITT contained randomized participants who had no protocol deviations.",
+            "timeFrame": "84 months",
+            "unitOfMeasure": "Months",
+            "paramType": "MEDIAN",
+            "dispersionType": "95% Confidence Interval",
+            "groups": [
+              {
+                "id": "OG000",
+                "title": "Letrozole",
+                "description": "2.5 mg by mouth (p.o.) once daily"
+              },
+              {
+                "id": "OG001",
+                "title": "Anastrozole",
+                "description": "1 mg p.o. once daily"
+              }
+            ],
+            "denoms": [
+              {
+                "units": "Participants",
+                "counts": [
+                  {
+                    "groupId": "OG000",
+                    "value": "2061"
+                  },
+                  {
+                    "groupId": "OG001",
+                    "value": "2075"
+                  }
+                ]
+              }
+            ],
+            "classes": [
+              {
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "NA",
+                        "lowerLimit": "84.14",
+                        "upperLimit": "NA",
+                        "comment": "The median was not reached and therefore, could not be calculated."
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "NA",
+                        "lowerLimit": "NA",
+                        "upperLimit": "NA",
+                        "comment": "The median was not reached and therefore, could not be calculated."
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "analyses": [
+              {
+                "groupIds": [
+                  "OG000",
+                  "OG001"
+                ],
+                "testedNonInferiority": false,
+                "nonInferiorityType": "SUPERIORITY_OR_OTHER",
+                "pValue": "0.3150",
+                "statisticalMethod": "Log Rank"
+              }
+            ]
+          }
+        ]
+      }
     },
     {
       "nct": "NCT00295620",
       "titulo": "Secondary Adjuvant Long Term Study With Arimidex",
       "atualizado_em": "2019-10-02",
+      "nivel_evidencia": "humanos",
       "linhas": [
         "Condições registradas: Breast Cancer",
         "Participantes inscritos: 3484. Sexo: FEMALE; idade mínima: 18 Years; idade máxima: 80 Years.",
@@ -39,7 +309,138 @@
         "Grupo Arm B: Anastrozol: 1 mg per day for 5 years",
         "Desfecho primário: Disease-free Survival After Prolonged Endocrine Treatment; período: DFS was defined as the time from two years after randomization to the earliest occurrence of loco-regional recurrence, distant recurrence, contralateral new breast cancer, second cancer or death from any cause, assessed up to a maximum of 8.5 years; medida: MEDIAN; unidade: Years. Arm A: Anastrozol: NA; Arm B: Anastrozol: NA",
         "Denominadores registrados (grupo, Participants): Arm A: Anastrozol: 1281; Arm B: Anastrozol: 1323"
-      ]
+      ],
+      "preservado": false,
+      "consultado_em_registro": "2026-12-03T21:48:00.329764+00:00",
+      "contexto_original": {
+        "fonte": "https://clinicaltrials.gov/study/NCT00295620",
+        "condicoes": [
+          "Breast Cancer"
+        ],
+        "intervencoes": [
+          {
+            "type": "DRUG",
+            "name": "Anastrozole",
+            "description": "1mg tablet daily",
+            "armGroupLabels": [
+              "Arm A: Anastrozol",
+              "Arm B: Anastrozol"
+            ],
+            "otherNames": [
+              "Arimidex"
+            ]
+          }
+        ],
+        "desenho": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE3"
+          ],
+          "designInfo": {
+            "allocation": "RANDOMIZED",
+            "interventionModel": "PARALLEL",
+            "primaryPurpose": "TREATMENT",
+            "maskingInfo": {
+              "masking": "NONE"
+            }
+          },
+          "enrollmentInfo": {
+            "count": 3484,
+            "type": "ACTUAL"
+          }
+        },
+        "elegibilidade": {
+          "eligibilityCriteria": "Inclusion criteria:\n\n1. Postmenopausal patients with histologically confirmed, local radically treated invasive or minimal-invasiv Mammacarcinom with or without previous chemotherapie and/or radiotherapie.\n2. No distant metastasis at randomization\n3. No relapse at randomization\n4. TNM- classification at time of diagnosis: T1-3, N0 and N+, M0\n5. Estrogen- and or progesterone positive before the beginningof primary endocrine therapy\n6. Endocrine therapy for 5 years (maximum deviation ±12 months)\n7. Therapy break (from the preliminary therapie) maximum 12 months.\n8. Informed Consent before the randomisation\n\nExclusion criteria:\n\n1. Premenopausal patients or patients with non definable menopausal statusat time of randomisation\n2. Apparent secondary malignant tumor or status after secondary malignant tumor (Exceptions: simultaniously appearing bilateral breast carcinoma, estrogen- and or progesteronereceptor positive on both sides at the time of diagnosis; in situ carcinomaof the cervix and basal cell carcinoma of the skin)\n3. General contraindication respectively hypersensitivity to Anastrozol.\n4. In-situ carcinoma of any size with or without Mb. Paget of the Mamilla respectively T4 tumor at the time of first diagnosis.\n5. Receptor unknown or negative at time of diagnosis respectively at beginning of primary endocrine therapy\n6. Known liver- and/or kidneyinsufficiency\n7. Performance Index \\>2 according to WHO\n8. Regular intake of hormon supplement as well as Hormone Replacement Therapy (HRT) more than 6 months since primary surgery of the mamma carcinoma\n9. Serious accessory disease, that prevents the adjuvant therapy according to protocol and/or the regular follow-up care.\n10. Lacking compliance of the patient\n11. Legal incompetence and/or other circumstances, that prevent the patient from understanding the nature, meaning and consequences of the clinical trial\n12. Existing psychiatrical diseaseaccording to ICD (especially alcohol addiction) et the time of admission into the study",
+          "healthyVolunteers": false,
+          "sex": "FEMALE",
+          "minimumAge": "18 Years",
+          "maximumAge": "80 Years",
+          "stdAges": [
+            "ADULT",
+            "OLDER_ADULT"
+          ]
+        },
+        "desfechos_primarios": [
+          {
+            "title": "Disease-free Survival After Prolonged Endocrine Treatment",
+            "description": "To determine whether 5 years of additional Anastrozole was more effective than 2 years of additional Anastrozole after 5 years of adjuvant endocrine therapy in terms of disease-free survival.",
+            "populationDescription": "Per-Protocol (PP) Population, defined as all randomized patients who signed the informed consent who complied with the inclusion and exclusion criteria, who had at least one follow-up examination after randomization and who survived without recurrence for two years.",
+            "timeFrame": "DFS was defined as the time from two years after randomization to the earliest occurrence of loco-regional recurrence, distant recurrence, contralateral new breast cancer, second cancer or death from any cause, assessed up to a maximum of 8.5 years",
+            "unitOfMeasure": "Years",
+            "paramType": "MEDIAN",
+            "dispersionType": "Inter-Quartile Range",
+            "groups": [
+              {
+                "id": "OG000",
+                "title": "Arm A: Anastrozol",
+                "description": "1 mg per day for 2 years"
+              },
+              {
+                "id": "OG001",
+                "title": "Arm B: Anastrozol",
+                "description": "1 mg per day for 5 years"
+              }
+            ],
+            "denoms": [
+              {
+                "units": "Participants",
+                "counts": [
+                  {
+                    "groupId": "OG000",
+                    "value": "1281"
+                  },
+                  {
+                    "groupId": "OG001",
+                    "value": "1323"
+                  }
+                ]
+              }
+            ],
+            "classes": [
+              {
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "NA",
+                        "lowerLimit": "7.7",
+                        "upperLimit": "NA",
+                        "comment": "NA - Not applicable, estimates cannot be calculated due to too few events."
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "NA",
+                        "lowerLimit": "8.1",
+                        "upperLimit": "NA",
+                        "comment": "NA - Not applicable, estimates cannot be calculated due to too few events."
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "analyses": [
+              {
+                "groupIds": [
+                  "OG000",
+                  "OG001"
+                ],
+                "groupDescription": "Arm A: Anastrozole for 2 yerars Arm B: Anastrozole for 5 years Null hypothesis: there is no difference between the two treatment arms in the probability of a DFS event",
+                "nonInferiorityType": "SUPERIORITY",
+                "pValue": "0.425",
+                "statisticalMethod": "Log Rank",
+                "paramType": "Hazard Ratio (HR)",
+                "paramValue": "0.93",
+                "ciPctValue": "95",
+                "ciNumSides": "TWO_SIDED",
+                "ciLowerLimit": "0.79",
+                "ciUpperLimit": "1.11"
+              }
+            ]
+          }
+        ]
+      }
     }
   ]
 }

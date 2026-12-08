@@ -5,6 +5,7 @@
       "nct": "NCT04652479",
       "titulo": "Avexitide Safety and Efficacy to Treat Acquired Hyperinsulinemic Hypoglycemia",
       "atualizado_em": "2023-06-09",
+      "nivel_evidencia": "humanos",
       "linhas": [
         "Condições registradas: Acquired Hyperinsulinemic Hypoglycemia",
         "Participantes inscritos: 25. Sexo: ALL; idade mínima: 18 Years; idade máxima: não informada.",
@@ -16,7 +17,154 @@
         "Desfecho primário: Diurnal Level 2 Hypoglycemia Events (ADA, <54 mg/dL) as Measured by CGM in Patients With Severe Hyperinsulinemic Hypoglycemia (HH); período: Run-in period (14 days), treatment period 1 (14 days), and treatment period 2 (14 days); medida: MEAN; unidade: events per 14 days. Run-in period: Avexitide 45 mg Twice Daily: 5.2; Avexitide 90 mg Once Daily: 5.2 | Treatment period: Avexitide 45 mg Twice Daily: 2.7; Avexitide 90 mg Once Daily: 2.1",
         "Denominadores registrados (Run-in period, Participants): Avexitide 45 mg Twice Daily: 16; Avexitide 90 mg Once Daily: 16",
         "Denominadores registrados (Treatment period, Participants): Avexitide 45 mg Twice Daily: 16; Avexitide 90 mg Once Daily: 16"
-      ]
+      ],
+      "preservado": false,
+      "consultado_em_registro": "2026-12-03T17:21:41.328972+00:00",
+      "contexto_original": {
+        "fonte": "https://clinicaltrials.gov/study/NCT04652479",
+        "condicoes": [
+          "Acquired Hyperinsulinemic Hypoglycemia"
+        ],
+        "intervencoes": [
+          {
+            "type": "DRUG",
+            "name": "Avexitide",
+            "description": "Avexitide (exendin 9-39) is a competitive antagonist of GLP-1 at its receptor",
+            "armGroupLabels": [
+              "Avexitide 45 mg once daily then avexitide 90 mg twice daily",
+              "Avexitide 45 mg twice daily then avexitide 90 mg once daily"
+            ]
+          }
+        ],
+        "desenho": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE2"
+          ],
+          "designInfo": {
+            "allocation": "RANDOMIZED",
+            "interventionModel": "CROSSOVER",
+            "primaryPurpose": "TREATMENT",
+            "maskingInfo": {
+              "masking": "NONE"
+            }
+          },
+          "enrollmentInfo": {
+            "count": 25,
+            "type": "ACTUAL"
+          }
+        },
+        "elegibilidade": {
+          "eligibilityCriteria": "Inclusion Criteria:\n\n* History of bariatric or upper-gastrointestinal surgery (RYGB, VSG, gastrectomy, esophagectomy, or Nissen fundoplication) at least 12 months prior to the start of Screening\n* History of recurrent hypoglycemia occurring after bariatric or upper-GI surgery, as documented in the medical record.\n* Body mass index (BMI) of up to 40 kg/m2\n* If female, must not be breastfeeding and must have a negative urine pregnancy test result\n\nExclusion Criteria:\n\n* Major surgery within 6 months before randomization.\n* History of or current hyperinsulinism other than Acquired Hyperinsulinism (e.g., insulin autoimmune hypoglycemia).\n* Use of agents that may interfere with glucose metabolism",
+          "healthyVolunteers": false,
+          "sex": "ALL",
+          "minimumAge": "18 Years",
+          "stdAges": [
+            "ADULT",
+            "OLDER_ADULT"
+          ]
+        },
+        "desfechos_primarios": [
+          {
+            "title": "Diurnal Level 2 Hypoglycemia Events (ADA, <54 mg/dL) as Measured by CGM in Patients With Severe Hyperinsulinemic Hypoglycemia (HH)",
+            "description": "Level 2 hypoglycemia events (ADA, \\<54 mg/dL) as measured by CGM and defined as the number of events captured by CGM with glucose measures \\<54 mg/dL during diurnal hours (8am-10pm) within the run-in period and respective treatment period; for each period data were collected for 14 days, then divided by number of days, then normalized to duration of 14 days.",
+            "populationDescription": "Participants with no major protocol deviations who were allocated to treatment.",
+            "timeFrame": "Run-in period (14 days), treatment period 1 (14 days), and treatment period 2 (14 days)",
+            "unitOfMeasure": "events per 14 days",
+            "paramType": "MEAN",
+            "dispersionType": "Standard Deviation",
+            "groups": [
+              {
+                "id": "OG000",
+                "title": "Avexitide 45 mg Twice Daily",
+                "description": "Patients receive avexitide 45 mg twice daily for 14 days"
+              },
+              {
+                "id": "OG001",
+                "title": "Avexitide 90 mg Once Daily",
+                "description": "Patients receive avexitide 90 mg once daily for 14 days"
+              }
+            ],
+            "denoms": [
+              {
+                "units": "Participants",
+                "counts": [
+                  {
+                    "groupId": "OG000",
+                    "value": "16"
+                  },
+                  {
+                    "groupId": "OG001",
+                    "value": "16"
+                  }
+                ]
+              }
+            ],
+            "classes": [
+              {
+                "title": "Run-in period",
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "5.2",
+                        "spread": "3.52"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "5.2",
+                        "spread": "3.52"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "Treatment period",
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "2.7",
+                        "spread": "2.15"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "2.1",
+                        "spread": "2.99"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "analyses": [
+              {
+                "groupIds": [
+                  "OG000"
+                ],
+                "groupDescription": "Within-group analysis",
+                "nonInferiorityType": "OTHER",
+                "pValue": "0.0028",
+                "pValueComment": "A p-value of \\<0.05 would be considered statistically significant",
+                "statisticalMethod": "Mixed effects model"
+              },
+              {
+                "groupIds": [
+                  "OG001"
+                ],
+                "groupDescription": "Within-group analysis",
+                "nonInferiorityType": "OTHER",
+                "pValue": "0.0005",
+                "pValueComment": "A p-value of \\<0.05 would be considered statistically significant",
+                "statisticalMethod": "Mixed effects model"
+              }
+            ]
+          }
+        ]
+      }
     }
   ]
 }

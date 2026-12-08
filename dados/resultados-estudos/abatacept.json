@@ -5,6 +5,7 @@
       "nct": "NCT02504268",
       "titulo": "Effects of Abatacept in Patients With Early Rheumatoid Arthritis",
       "atualizado_em": "2021-06-28",
+      "nivel_evidencia": "humanos",
       "linhas": [
         "Condições registradas: Rheumatoid Arthritis",
         "Participantes inscritos: 994. Sexo: ALL; idade mínima: 18 Years; idade máxima: não informada.",
@@ -22,12 +23,220 @@
         "Grupo Abatacept + Methotrexate (Open Label Extension Period): abatacept SC (125 mg) qw for 24 weeks",
         "Desfecho primário: Percentage of Participants in Simple Disease Activity Index (SDAI) Remission at Week 24; período: Week 24; medida: NUMBER; unidade: Percentage of participants. Combination Therapy: Abatacept + Methotrexate (Cohort 1, IP): 21.3; Placebo + Methotrexate (Cohort 1, IP): 16.0",
         "Denominadores registrados (grupo, Participants): Combination Therapy: Abatacept + Methotrexate (Cohort 1, IP): 225; Placebo + Methotrexate (Cohort 1, IP): 150; Combination Therapy: Abatacept + Methotrexate (Cohort 2, IP): 0; Abatacept + Methotrexate (De-Escalation Period): 0; Abatacept (End of Week) + Methotrexate (De-Escalation Period): 0; Abatacept Monotherapy (De-Escalation Period): 0; Methotrexate Monotherapy (De-Escalation Period): 0; Abatacept + Methotrexate (Open Label Period): 0; Abatacept + Methotrexate (Open Label Extension Period): 0"
-      ]
+      ],
+      "preservado": false,
+      "consultado_em_registro": "2026-12-03T20:10:58.613539+00:00",
+      "contexto_original": {
+        "fonte": "https://clinicaltrials.gov/study/NCT02504268",
+        "condicoes": [
+          "Rheumatoid Arthritis"
+        ],
+        "intervencoes": [
+          {
+            "type": "DRUG",
+            "name": "Abatacept",
+            "armGroupLabels": [
+              "Combination Therapy: Abatacept + Methotrexate"
+            ]
+          },
+          {
+            "type": "DRUG",
+            "name": "Methotrexate",
+            "armGroupLabels": [
+              "Combination Therapy: Abatacept + Methotrexate",
+              "Methotrexate treatment"
+            ]
+          },
+          {
+            "type": "OTHER",
+            "name": "Abatacept Placebo",
+            "armGroupLabels": [
+              "Abatacept Placebo"
+            ]
+          },
+          {
+            "type": "OTHER",
+            "name": "Methotrexate Placebo",
+            "armGroupLabels": [
+              "Methotrexate Placebo"
+            ]
+          }
+        ],
+        "desenho": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE3"
+          ],
+          "designInfo": {
+            "allocation": "RANDOMIZED",
+            "interventionModel": "PARALLEL",
+            "primaryPurpose": "TREATMENT",
+            "maskingInfo": {
+              "masking": "QUADRUPLE",
+              "whoMasked": [
+                "PARTICIPANT",
+                "CARE_PROVIDER",
+                "INVESTIGATOR",
+                "OUTCOMES_ASSESSOR"
+              ]
+            }
+          },
+          "enrollmentInfo": {
+            "count": 994,
+            "type": "ACTUAL"
+          }
+        },
+        "elegibilidade": {
+          "eligibilityCriteria": "For more information regarding BMS clinical trial participation, please visit www.BMSStudyConnect.com\n\nInclusion Criteria:\n\n* Rheumatoid arthritis (RA) diagnosis less than 6 months\n* CRP \\> 3 mg/L or Erythrocyte Sedimentation Rate (ESR) ≥ 28 mm/h\n* At least 3 swollen and 3 tender joints\n* Anti-citrullinated protein antibodies (ACPA) positive\n\nExclusion Criteria:\n\n* At risk for tuberculosis\n* Have acute infection\n* Have chronic or recurrent bacterial or serious latent viral infection\n* History of malignancies in the last 5 years except squamous skin, basal skin or cervical carcinoma\n* Previous treatment with any conventional or biologic Disease-modifying anti rheumatic drugs (DMARD)",
+          "healthyVolunteers": false,
+          "sex": "ALL",
+          "minimumAge": "18 Years",
+          "stdAges": [
+            "ADULT",
+            "OLDER_ADULT"
+          ]
+        },
+        "desfechos_primarios": [
+          {
+            "title": "Percentage of Participants in Simple Disease Activity Index (SDAI) Remission at Week 24",
+            "description": "Simple Disease Activity Index (SDAI) is calculated using the following formula: TJC + SJC + PGA + MDGA + CRP (TJC = number of painful joints from 28 joints, SJC = number of swollen joints from 28 joints, PGA = patient global assessment on a visual analog scale 0-10 cm, MDGA = physician global assessment on a visual analog scale 0-10 cm, and CRP = c-reactive protein in mg/dL) SDAI Remission is defined as SDAI \\<= 3.3.\n\nUsing a logistic regression model that includes treatment arm, randomization stratification factor, and baseline SDAI as continuous variable and point estimate of adjusted ORs, corresponding 95% CI and p-value was provided. SDAI total score range: 0 to 86. SDAI \\<= 3.3 indicates disease remission and SDAI \\>26 = high disease activity.",
+            "populationDescription": "Primary analysis population included the first 50 Japanese and 325 rest of world (ROW) randomized and treated subjects in cohort 1 in the Induction Period. Intention to treat analysis. Non-Responder imputation.",
+            "timeFrame": "Week 24",
+            "unitOfMeasure": "Percentage of participants",
+            "paramType": "NUMBER",
+            "dispersionType": "95% Confidence Interval",
+            "groups": [
+              {
+                "id": "OG000",
+                "title": "Combination Therapy: Abatacept + Methotrexate (Cohort 1, IP)",
+                "description": "Abatacept 125 mg subcutaneous injection once per week + Methotrexate at least 15mg per week tablet or capsule orally once per week"
+              },
+              {
+                "id": "OG001",
+                "title": "Placebo + Methotrexate (Cohort 1, IP)",
+                "description": "Placebo of Abatacept 125 mg subcutaneous injection once per week + Methotrexate at least 15mg per week tablet or capsule orally once per week"
+              },
+              {
+                "id": "OG002",
+                "title": "Combination Therapy: Abatacept + Methotrexate (Cohort 2, IP)",
+                "description": "Active abatacept SC (125 mg) weekly + methotrexate weekly"
+              },
+              {
+                "id": "OG003",
+                "title": "Abatacept + Methotrexate (De-Escalation Period)",
+                "description": "Active Abatacept SC (125 mg) weekly + MTX weekly"
+              },
+              {
+                "id": "OG004",
+                "title": "Abatacept (End of Week) + Methotrexate (De-Escalation Period)",
+                "description": "Active Abatacept SC (125 mg) alternating with placebo for abatacept every other week + MTX weekly"
+              },
+              {
+                "id": "OG005",
+                "title": "Abatacept Monotherapy (De-Escalation Period)",
+                "description": "Active Abatacept SC (125 mg) weekly + placebo MTX weekly"
+              },
+              {
+                "id": "OG006",
+                "title": "Methotrexate Monotherapy (De-Escalation Period)",
+                "description": "Placebo Abatacept SC weekly + methotrexate weekly"
+              },
+              {
+                "id": "OG007",
+                "title": "Abatacept + Methotrexate (Open Label Period)",
+                "description": "weekly abatacept SC 125 mg + methotrexate"
+              },
+              {
+                "id": "OG008",
+                "title": "Abatacept + Methotrexate (Open Label Extension Period)",
+                "description": "abatacept SC (125 mg) qw for 24 weeks"
+              }
+            ],
+            "denoms": [
+              {
+                "units": "Participants",
+                "counts": [
+                  {
+                    "groupId": "OG000",
+                    "value": "225"
+                  },
+                  {
+                    "groupId": "OG001",
+                    "value": "150"
+                  },
+                  {
+                    "groupId": "OG002",
+                    "value": "0"
+                  },
+                  {
+                    "groupId": "OG003",
+                    "value": "0"
+                  },
+                  {
+                    "groupId": "OG004",
+                    "value": "0"
+                  },
+                  {
+                    "groupId": "OG005",
+                    "value": "0"
+                  },
+                  {
+                    "groupId": "OG006",
+                    "value": "0"
+                  },
+                  {
+                    "groupId": "OG007",
+                    "value": "0"
+                  },
+                  {
+                    "groupId": "OG008",
+                    "value": "0"
+                  }
+                ]
+              }
+            ],
+            "classes": [
+              {
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "21.3",
+                        "lowerLimit": "16.0",
+                        "upperLimit": "26.7"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "16.0",
+                        "lowerLimit": "10.1",
+                        "upperLimit": "21.9"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "analyses": [
+              {
+                "groupIds": [
+                  "OG000",
+                  "OG001"
+                ],
+                "nonInferiorityType": "SUPERIORITY",
+                "pValue": "0.2359",
+                "statisticalMethod": "Regression, Logistic"
+              }
+            ]
+          }
+        ]
+      }
     },
     {
       "nct": "NCT00048581",
       "titulo": "Phase III Study of BMS-188667 (CTLA4Ig) in Patients With Rheumatoid Arthritis Who Are Currently Failing Anti-TNF Therapy or Who Have Failed Anti-TNF Therapy in the Past.",
       "atualizado_em": "2011-11-21",
+      "nivel_evidencia": "humanos",
       "linhas": [
         "Condições registradas: Rheumatoid Arthritis",
         "Participantes inscritos: 738. Sexo: ALL; idade mínima: 18 Years; idade máxima: não informada.",
@@ -134,12 +343,1314 @@
         "Denominadores registrados (Day 1093 cohort (n=76, n=41): IgA, Participants): OL: ABA: 201; OL: PLA: 96",
         "Denominadores registrados (Day 1093 cohort (n=76, n=42): IgG, Participants): OL: ABA: 201; OL: PLA: 96",
         "Denominadores registrados (Day 1093 cohort (n=76, n=42): IgM, Participants): OL: ABA: 201; OL: PLA: 96"
-      ]
+      ],
+      "preservado": false,
+      "consultado_em_registro": "2026-12-03T20:10:58.613539+00:00",
+      "contexto_original": {
+        "fonte": "https://clinicaltrials.gov/study/NCT00048581",
+        "condicoes": [
+          "Rheumatoid Arthritis"
+        ],
+        "intervencoes": [
+          {
+            "type": "DRUG",
+            "name": "Abatacept",
+            "description": "Vials, intravenous (IV), \\~10mg/kg abatacept, One every 2 weeks for first month then every 4 weeks thereafter, 6 months.",
+            "armGroupLabels": [
+              "Abatacept"
+            ],
+            "otherNames": [
+              "Orencia",
+              "BMS-188667",
+              "CTLA4Ig"
+            ]
+          },
+          {
+            "type": "DRUG",
+            "name": "Placebo",
+            "description": "Vials, IV, 0mg, One every 2 weeks for first month then every 4 weeks thereafter, 6 months.",
+            "armGroupLabels": [
+              "Placebo"
+            ]
+          },
+          {
+            "type": "DRUG",
+            "name": "Abatacept",
+            "description": "Vials, IV, \\~10mg/kg abatacept, every 4 weeks, 5.5 years",
+            "armGroupLabels": [
+              "Abatacept (Long Term)"
+            ],
+            "otherNames": [
+              "Orencia",
+              "BMS-188667",
+              "CTLA4Ig"
+            ]
+          }
+        ],
+        "desenho": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE3"
+          ],
+          "designInfo": {
+            "allocation": "RANDOMIZED",
+            "interventionModel": "PARALLEL",
+            "primaryPurpose": "TREATMENT",
+            "maskingInfo": {
+              "masking": "DOUBLE",
+              "whoMasked": [
+                "PARTICIPANT",
+                "INVESTIGATOR"
+              ]
+            }
+          },
+          "enrollmentInfo": {
+            "count": 738,
+            "type": "ACTUAL"
+          }
+        },
+        "elegibilidade": {
+          "eligibilityCriteria": "Eligibility Criteria:\n\n* Active rheumatoid arthritis currently failing anti-TNF therapy or have failed anti-TNF therapy in the past.\n\nExclusion Criteria:\n\n* Women who are pregnant or breast feeding\n* Current symptoms of serious medical disease\n* History of cancer in last 5 years other than non-melanoma skin cancer\n* Chronic serious infection\n* Active TB requiring treatment in last 5 years\n* Herpes zoster in last 2 months\n* Any active viral infection including Human Immunodeficiency Virus (HIV)\n* Serious side effects associated with previous anti-TNF therapy",
+          "healthyVolunteers": false,
+          "sex": "ALL",
+          "minimumAge": "18 Years",
+          "stdAges": [
+            "ADULT",
+            "OLDER_ADULT"
+          ]
+        },
+        "desfechos_primarios": [
+          {
+            "title": "Double-blind Period (DB); Number of Participants With American College of Rheumatology (ACR) 20 Response at Day 169",
+            "description": "ACR 20 response requires a participant to have a 20% reduction in the number of swollen and tender joints, and a reduction of 20% in three of the following five parameters: physician global assessment of disease, participant global assessment of disease, participant assessment of pain, C-reactive protein or erythrocyte sedimentation rate, and degree of disability in Health Assessment Questionnaire (HAQ) score. A participant achieved a sustained ACR 20 response if the participant had ACR 20 observed for at least 2 consecutive study visits.",
+            "populationDescription": "Analysis was carried out on the intent-to-treat (ITT) population defined as all randomized participants who received at least one dose of study medication. Two participants were unevaluable for response due to each missing 2 infusions of study drug.",
+            "timeFrame": "Day 169",
+            "unitOfMeasure": "participants",
+            "paramType": "NUMBER",
+            "groups": [
+              {
+                "id": "OG000",
+                "title": "Abatacept (ABA)",
+                "description": "Participants with active RA who met the inclusion/exclusion criteria for this study were randomized to receive abatacept on a background of DMARDs. Participants must have been treated with anti-TNF therapy for at least 3 months and designated as anti-TNF therapy failures due to inadequate efficacy. Participants weighing \\< 60 kg received 500 mg, participants weighing 60 kg to 100 kg received 750 mg, and participants weighing \\> 100 kg received 1 gram. Study medication was administered on Days 1, 15, 29 and every 28 days thereafter for a total of 7 doses. Each dose was infused intravenously over approximately 30 minutes."
+              },
+              {
+                "id": "OG001",
+                "title": "Placebo (PLA)",
+                "description": "Participants with active RA who met the inclusion/exclusion criteria for this study were randomized to receive placebo on a background of DMARDs. Participants must have been treated with anti-TNF therapy for at least 3 months and designated as anti-TNF therapy failures due to inadequate efficacy. Placebo was administered IV on Days 1, 15, 29, 57, 85, 113, and 141."
+              }
+            ],
+            "denoms": [
+              {
+                "units": "Participants",
+                "counts": [
+                  {
+                    "groupId": "OG000",
+                    "value": "256"
+                  },
+                  {
+                    "groupId": "OG001",
+                    "value": "133"
+                  }
+                ]
+              }
+            ],
+            "classes": [
+              {
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "129"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "26"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "analyses": [
+              {
+                "groupIds": [
+                  "OG000",
+                  "OG001"
+                ],
+                "groupDescription": "The first coprimary endpoint efficacy analysis tested for differences in ACR 20 response rate (RR) between the treatment arm receiving ABA plus background DMARDs and the treatment arm receiving placebo plus background DMARDs on Day 169. A 2-sided Cochran-Mantel-Haenszel (CMH) Chi-square test was used to compare these two treatment groups at the .05 level of significance, with stratification based on baseline history of anti-TNF status (current or prior use).",
+                "testedNonInferiority": false,
+                "nonInferiorityType": "SUPERIORITY_OR_OTHER",
+                "pValue": "<0.001",
+                "pValueComment": "The a priori threshold for statistical significance was 5%. ACR 20 RR at 6 mos for PLA was expected to be \\~25%. A sample of 256 in the ABA arm and 128 in PLA arm will yield a 96% power to detect a difference of 20% in ACR 20 at 5% significance level.",
+                "statisticalMethod": "Cochran-Mantel-Haenszel",
+                "statisticalComment": "All statistical tests and CI were 2-sided. Percentage of participants with response compared by estimate of weighted difference (Est of Weighted Diff)",
+                "paramType": "Est. Weighted. Diff: Day 169 ACR 20",
+                "paramValue": "30.8",
+                "ciPctValue": "95",
+                "ciNumSides": "TWO_SIDED",
+                "ciLowerLimit": "20.6",
+                "ciUpperLimit": "41.1",
+                "estimateComment": "Differences in ACR response between the two treatment groups represent the weighted average of the individual stratum differences."
+              }
+            ]
+          },
+          {
+            "title": "DB; Number of Participants Achieving Clinically Meaningful Improvement in Health Assessment Questionnaire (HAQ)",
+            "description": "The disability section of the full HAQ includes 20 questions to assess physical functions in 8 domains: dressing, arising, eating, walking, hygiene, reach, grip and common activities. The questions are evaluated on a 4-point scale: 0=without any difficulty, 1= with some difficulty, 2= with much difficulty, and 3= unable to do. Higher scores= greater dysfunction. A disability index was calculated by summing the worst scores in each domain and dividing by the number of domains answered. Clinically meaningful HAQ response=an improvement of at least 0.3 units from baseline in HAQ disability Index.",
+            "populationDescription": "Analysis was carried out on the intent-to-treat (ITT) population defined as all randomized subjects who received at least one dose of study medication. Two participants were unevaluable for response due to each missing 2 infusions of study drug.",
+            "timeFrame": "Day 169",
+            "unitOfMeasure": "participants",
+            "paramType": "NUMBER",
+            "groups": [
+              {
+                "id": "OG000",
+                "title": "Abatacept (ABA)",
+                "description": "Participants with active RA who met the inclusion/exclusion criteria for this study were randomized to receive abatacept on a background of DMARDs. Participants must have been treated with anti-TNF therapy for at least 3 months and designated as anti-TNF therapy failures due to inadequate efficacy. Participants weighing \\< 60 kg received 500 mg, participants weighing 60 kg to 100 kg received 750 mg, and participants weighing \\> 100 kg received 1 gram. Study medication was administered on Days 1, 15, 29 and every 28 days thereafter for a total of 7 doses. Each dose was infused intravenously over approximately 30 minutes."
+              },
+              {
+                "id": "OG001",
+                "title": "Placebo (PLA)",
+                "description": "Participants with active RA who met the inclusion/exclusion criteria for this study were randomized to receive placebo on a background of DMARDs. Participants must have been treated with anti-TNF therapy for at least 3 months and designated as anti-TNF therapy failures due to inadequate efficacy. Placebo was administered IV on Days 1, 15, 29, 57, 85, 113, and 141."
+              }
+            ],
+            "denoms": [
+              {
+                "units": "Participants",
+                "counts": [
+                  {
+                    "groupId": "OG000",
+                    "value": "256"
+                  },
+                  {
+                    "groupId": "OG001",
+                    "value": "133"
+                  }
+                ]
+              }
+            ],
+            "classes": [
+              {
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "121"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "31"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "analyses": [
+              {
+                "groupIds": [
+                  "OG000",
+                  "OG001"
+                ],
+                "groupDescription": "The two primary efficacy analyses tested first for differences in ACR 20 followed by testing HAQ response rates between the treatment arm receiving ABA plus background DMARDs and the treatment arm receiving PLA plus background DMARDs on Day 169. A 2-sided Cochran-Mantel-Haenszel (CMH) Chi-square test was used to compare these two treatment groups at the .05 level of significance, with stratification based on baseline history of anti-TNF status (current or prior use).",
+                "testedNonInferiority": false,
+                "nonInferiorityType": "SUPERIORITY_OR_OTHER",
+                "pValue": "<0.001",
+                "pValueComment": "If the ACR20 analysis was not significant (5% level), then the comparison for HAQ response was not undertaken. If ACR20 comparison was significant (5% level), then CMH Chi-square test compared HAQ response between groups (5% level).",
+                "statisticalMethod": "Cochran-Mantel-Haenszel",
+                "statisticalComment": "All statistical tests and CI were 2-sided. Percentage of participants with response compared by estimate of weighted difference (Est of Weighted Diff)",
+                "paramType": "Est. of Weighted Diff: Day 169 HAQ",
+                "paramValue": "24.0",
+                "ciPctValue": "95",
+                "ciNumSides": "TWO_SIDED",
+                "ciLowerLimit": "13.8",
+                "ciUpperLimit": "34.2",
+                "estimateComment": "All comparisons of changes from baseline and construction of confidence intervals for continuous measures were based on an ANCOVA model with treatment as the main factor and baseline value as covariate."
+              }
+            ]
+          },
+          {
+            "title": "Open-Label Period (OL); Number of Participants With Death, Serious Adverse Events (SAEs), Related SAEs, SAEs Leading to Discontinuation, AEs, Related AEs, or AEs Leading to Discontinuation",
+            "description": "AE=any new untoward medical occurrence or worsening of a pre-existing medical condition which does not necessarily have a causal relationship with treatment. SAE=any untoward medical occurrence that at any dose: results in death, is life-threatening, requires inpatient hospitalization or causes prolongation of existing hospitalization, results in persistent or significant disability/incapacity, is a congenital anomaly/birth defect, results in development of drug dependency or drug abuse, is an important medical event.Related AE/SAE=Certain,Probable,Possible,or Missing relationship to Drug",
+            "populationDescription": "All treated participants",
+            "timeFrame": "From first day of OL to 5.5 years",
+            "unitOfMeasure": "participants",
+            "paramType": "NUMBER",
+            "groups": [
+              {
+                "id": "OG000",
+                "title": "Open-label ABA",
+                "description": "All participants who completed the double-blind period were eligible to continue in the open-label period. At the beginning of the open-label period (Day 169), all eligible participants were re-allocated to a 10 mg/kg weight-tiered dose of abatacept at their enrollment visit into the open-label period, based on their entry weight into the study. Participant dose was adjusted based on annual anniversary weight. Participants weighing \\> 100 kg received 1 g, participants weighing ≥ 60 kg and ≤ 100 kg received 750 mg, and participants weighing \\< 60 kg received 500 mg on a background of DMARDs (at discretion of the investigator). Concomitant biologic RA therapies were later excluded."
+              }
+            ],
+            "denoms": [
+              {
+                "units": "Participants",
+                "counts": [
+                  {
+                    "groupId": "OG000",
+                    "value": "317"
+                  }
+                ]
+              }
+            ],
+            "classes": [
+              {
+                "title": "Deaths",
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "6"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "SAEs",
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "136"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "Related SAEs",
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "24"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "SAEs Leading to Discontinuation",
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "20"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "AEs",
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "302"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "Related AEs",
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "192"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "AEs Leading to Discontinuation",
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "34"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "title": "OL; Number of Participants AEs of Special Interest",
+            "description": "AE=any new untoward medical occurrence or worsening of a pre-existing medical condition which does not necessarily have a causal relationship with this treatment. AEs of special interest are those AEs that may be associated with the use of immunomodulatory drugs, including all infections, serious infections, and opportunistic infections; autoimmune disorders; neoplasms; acute infusional AEs (pre-specified AEs occurring within 1 hour of start of infusion) and peri-infusional AEs (pre-specified AEs occurring within 24 hours of the start of infusion).",
+            "populationDescription": "All treated participants",
+            "timeFrame": "From first day of OL to 5.5 years",
+            "unitOfMeasure": "participants",
+            "paramType": "NUMBER",
+            "groups": [
+              {
+                "id": "OG000",
+                "title": "Open-label ABA",
+                "description": "All participants who completed the double-blind period were eligible to continue in the open-label period. At the beginning of the open-label period (Day 169), all eligible participants were re-allocated to a 10 mg/kg weight-tiered dose of abatacept at their enrollment visit into the open-label period, based on their entry weight into the study. Participant dose was adjusted based on annual anniversary weight. Participants weighing \\> 100 kg received 1 g, participants weighing ≥ 60 kg and ≤ 100 kg received 750 mg, and participants weighing \\< 60 kg received 500 mg on a background of DMARDs (at discretion of the investigator). Concomitant biologic RA therapies were later excluded."
+              }
+            ],
+            "denoms": [
+              {
+                "units": "Participants",
+                "counts": [
+                  {
+                    "groupId": "OG000",
+                    "value": "317"
+                  }
+                ]
+              }
+            ],
+            "classes": [
+              {
+                "title": "Infections",
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "254"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "Neoplasms (benign, malignant, and unspecified)",
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "42"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "Malignancies",
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "21"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "Pre-specified autoimmune disorders",
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "17"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "Acute infusional AEs",
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "65"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "Peri-infusional AEs",
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "22"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "title": "OL; Number of Participants With Hematology Laboratories Meeting Marked Abnormality Criteria",
+            "description": "Upper Normal Limit (ULN), Lower Normal Limit (LLN), Baseline (BL). Marked abnormality criteria are: Hemoglobin (HGB): \\>3 g/dL decrease from BL; Hematocrit: \\<0.75 \\* BL; Erythrocytes: \\<0.75 \\* BL; Platelets (PLT): \\<0.67 \\* LLN/\\>1.5 \\* ULN, or if BL \\< LLN then use 0.5 \\* BL/\\<100,000 mm\\^3; Leukocytes: \\<0.75 \\* LLN/ \\>1.25 \\* ULN, or if BL\\<LLN then use \\<0.8 \\* BL/\\>ULN, or if BL\\>ULN then use \\>1.2 \\* BL/\\<LLN; neutrophils+bands: \\<1.0 \\* 10\\^3 c/uL; eosinophils: \\>0.750 \\* 10\\^3 c/uL; basophils: \\> 400 mm\\^3; monocytes: \\>2000 mm\\^3; lymphocytes: \\<0.750 \\* 10\\^3 c/uL/ \\>7.50 \\* 10\\^3 c/uL.",
+            "populationDescription": "All treated participants",
+            "timeFrame": "From first day of OL to 5.5 years",
+            "unitOfMeasure": "participants",
+            "paramType": "NUMBER",
+            "groups": [
+              {
+                "id": "OG000",
+                "title": "Open-label ABA",
+                "description": "All participants who completed the double-blind period were eligible to continue in the open-label period. At the beginning of the open-label period (Day 169), all eligible participants were re-allocated to a 10 mg/kg weight-tiered dose of abatacept at their enrollment visit into the open-label period, based on their entry weight into the study. Participant dose was adjusted based on annual anniversary weight. Participants weighing \\> 100 kg received 1 g, participants weighing ≥ 60 kg and ≤ 100 kg received 750 mg, and participants weighing \\< 60 kg received 500 mg on a background of DMARDs (at discretion of the investigator). Concomitant biologic RA therapies were later excluded."
+              }
+            ],
+            "denoms": [
+              {
+                "units": "Participants",
+                "counts": [
+                  {
+                    "groupId": "OG000",
+                    "value": "315"
+                  }
+                ]
+              }
+            ],
+            "classes": [
+              {
+                "title": "Low HGB (LLN=11.5 g/dL)",
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "12"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "Low hematocrit (LLN=34%)",
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "18"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "Low erythrocytes (LLN=3.8 x10*6 cells/μL)",
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "9"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "Low PLT (LLN=140*10^9 cells/L)",
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "8"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "High PLT (ULN=450*10^9 cells/L)",
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "1"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "Low leukocytes (LLN=3.8*10^3 cells/μL)",
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "6"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "High leukocytes (ULN=10.6*10^3 c/μL)",
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "49"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "Low neutrophils + bands (LLN=1.8*10^3 c/μL))",
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "2"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "Low lymphocytes (LLN=0.7*10^3 cells/μL)",
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "61"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "High lymphocytes (ULN=4.5*10^3 cells/μL)",
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "0"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "High monocytes (ULN=1*10^3 cells/μL)",
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "2"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "High basophils (ULN=0.2*10^3 cells/μL)",
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "0"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "High eosinophils (ULN=7*10^3 cells/μL)",
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "31"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "title": "OL; Number of Participants With Blood Chemistry Laboratories Meeting Marked Abnormality Criteria",
+            "description": "Marked abnormality criteria: Alkaline phosphatase (ALP): \\>2\\* ULN, or if BL\\>ULN then use \\>3\\* BL; aspartate aminotransferase (AST): \\>3\\* ULN, or if BL\\>ULN then use \\>4\\* BL; alanine aminotransferase (ALT): \\>3\\* ULN, or if BL\\>ULN then use \\>4\\* BL; G-Glutamyl transferase (GGT): \\>2\\* ULN, or if BL\\>ULN then use \\>3\\* BL; Bilirubin: \\>2\\* ULN, or if BL\\>ULN then use \\>4\\* BL; blood urea nitrogen (BUN): \\>2\\* BL; creatinine: \\>1.5\\* BL",
+            "populationDescription": "All treated participants",
+            "timeFrame": "From first day of OL to 5.5 years",
+            "unitOfMeasure": "participants",
+            "paramType": "NUMBER",
+            "groups": [
+              {
+                "id": "OG000",
+                "title": "Open-label ABA",
+                "description": "All participants who completed the double-blind period were eligible to continue in the open-label period. At the beginning of the open-label period (Day 169), all eligible participants were re-allocated to a 10 mg/kg weight-tiered dose of abatacept at their enrollment visit into the open-label period, based on their entry weight into the study. Participant dose was adjusted based on annual anniversary weight. Participants weighing \\> 100 kg received 1 g, participants weighing ≥ 60 kg and ≤ 100 kg received 750 mg, and participants weighing \\< 60 kg received 500 mg on a background of DMARDs (at discretion of the investigator). Concomitant biologic RA therapies were later excluded."
+              }
+            ],
+            "denoms": [
+              {
+                "units": "Participants",
+                "counts": [
+                  {
+                    "groupId": "OG000",
+                    "value": "315"
+                  }
+                ]
+              }
+            ],
+            "classes": [
+              {
+                "title": "High ALP (ULN=400 U/L)",
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "3"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "High AST (ULN=44 U/L)",
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "12"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "High ALT (ULN=55 U/L)",
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "12"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "High GGT (ULN=65 U/L)",
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "30"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "High bilirubin (ULN=1.2 mg/dL)",
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "2"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "High BUN (ULN=26 mg/dL)",
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "20"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "High creatinine (ULN=1.5 mg/dL)",
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "77"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "title": "OL; Mean Time-matched Baseline Immunoglobulin (Ig) Levels Over the OL",
+            "description": "Serum samples collected from participants were used to determine serum levels of IgA, IgM, and IgG. Time-matched baseline values were presented by visit and represented the mean baseline value for only that cohort of participants with serum samples available at that visit.",
+            "populationDescription": "All treated participants with available serum samples. N=the total number of participants analyzed, n=the number of participants at that time point with available serum samples. Mean time-matched baseline values reflect changing n-values over time.",
+            "timeFrame": "Baseline and Days 169, 365, 729, and 1093",
+            "unitOfMeasure": "mg/dL",
+            "paramType": "MEAN",
+            "dispersionType": "Standard Deviation",
+            "groups": [
+              {
+                "id": "OG000",
+                "title": "OL: ABA",
+                "description": "Participants treated in the OL who were randomized to receive placebo on a background of DMARDs in the DB. Participants weighing \\> 100 kg received 1 g, participants weighing ≥ 60 kg and ≤ 100 kg received 750 mg, and participants weighing \\< 60 kg received 500 mg on a background of DMARDs IV on Days 1, 15, 29, 57, 85, 113, and 141."
+              },
+              {
+                "id": "OG001",
+                "title": "OL: PLA",
+                "description": "Participants treated in the OL who were randomized to receive placebo on a background of DMARDs in the DB. Placebo was administered IV on Days 1, 15, 29, 57, 85, 113, and 141."
+              }
+            ],
+            "denoms": [
+              {
+                "units": "Participants",
+                "counts": [
+                  {
+                    "groupId": "OG000",
+                    "value": "201"
+                  },
+                  {
+                    "groupId": "OG001",
+                    "value": "96"
+                  }
+                ]
+              }
+            ],
+            "classes": [
+              {
+                "title": "Day 169 cohort (n=201, n=96): IgA",
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "327.9",
+                        "spread": "170.8"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "326.9",
+                        "spread": "203.3"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "Day 169 cohort (n=201, n=96): IgG",
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "1346.0",
+                        "spread": "473.0"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "1364.0",
+                        "spread": "532.2"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "Day 169 cohort (n=201, n=96): IgM",
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "180.1",
+                        "spread": "128.3"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "160.1",
+                        "spread": "86.91"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "Day 365 cohort (n=182, n=84): IgA",
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "337.6",
+                        "spread": "173.0"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "318.6",
+                        "spread": "204.4"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "Day 365 cohort (n=182, n=84): IgG",
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "1320.0",
+                        "spread": "421.2"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "1341.0",
+                        "spread": "525.9"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "Day 365 cohort (n=182, n=84): IgM",
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "175.7",
+                        "spread": "113.5"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "159.5",
+                        "spread": "88.33"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "Day 729 cohort (n=163, n=75): IgA",
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "322.2",
+                        "spread": "156.8"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "327.6",
+                        "spread": "218.5"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "Day 729 cohort (n=163, n=75): IgG",
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "1337.0",
+                        "spread": "421.4"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "1338.0",
+                        "spread": "528.7"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "Day 729 cohort (n=163, n=75): IgM",
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "184.1",
+                        "spread": "137.0"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "165.9",
+                        "spread": "91.12"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "Day 1093 cohort (n=76, n=42): IgG",
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "294.1",
+                        "spread": "128.6"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "329.6",
+                        "spread": "167.8"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "Day 1093 cohort (n=76, n=42): IgG",
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "1374.0",
+                        "spread": "537.3"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "1478.0",
+                        "spread": "562.9"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "Day 1093 cohort (n=76, n=42): IgM",
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "175.5",
+                        "spread": "158.1"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "174.2",
+                        "spread": "89.43"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "title": "OL; Mean Time-matched Change From Baseline in Immunoglobulin (Ig) Levels Over the OL",
+            "description": "Serum samples collected from participants were used to determine serum levels of IgA, IgM, and IgG. Time-matched mean change from baseline = Post-baseline value - time-matched baseline value, where the time-matched baseline value represents the mean baseline value for only that cohort of participants with serum samples available at that visit.",
+            "populationDescription": "All treated participants with available serum samples. N=the total number of participants analyzed, n=the number of participants at that time point with available serum samples. Mean time-matched baseline values reflect changing n-values over time.",
+            "timeFrame": "BL, Days 169, 365, 729, and 1093",
+            "unitOfMeasure": "mg/dL",
+            "paramType": "MEAN",
+            "dispersionType": "Standard Error",
+            "groups": [
+              {
+                "id": "OG000",
+                "title": "OL: ABA",
+                "description": "Participants treated in the OL who were randomized to receive placebo on a background of DMARDs in the DB. Participants weighing \\> 100 kg received 1 g, participants weighing ≥ 60 kg and ≤ 100 kg received 750 mg, and participants weighing \\< 60 kg received 500 mg on a background of DMARDs IV on Days 1, 15, 29, 57, 85, 113, and 141."
+              },
+              {
+                "id": "OG001",
+                "title": "OL: PLA",
+                "description": "Participants treated in the OL who were randomized to receive placebo on a background of DMARDs in the DB. Placebo was administered IV on Days 1, 15, 29, 57, 85, 113, and 141."
+              }
+            ],
+            "denoms": [
+              {
+                "units": "Participants",
+                "counts": [
+                  {
+                    "groupId": "OG000",
+                    "value": "201"
+                  },
+                  {
+                    "groupId": "OG001",
+                    "value": "96"
+                  }
+                ]
+              }
+            ],
+            "classes": [
+              {
+                "title": "Day 169 cohort (n=201, n=96): IgA",
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "-35.3",
+                        "spread": "3.61"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "1.10",
+                        "spread": "8.12"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "Day 169 cohort (n=201, n=96): IgG",
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "-233.0",
+                        "spread": "19.54"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "-72.8",
+                        "spread": "35.74"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "Day 169 cohort (n=201, n=96): IgM",
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "-17.8",
+                        "spread": "3.59"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "-5.42",
+                        "spread": "3.63"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "Day 365 cohort (n=182, n=84): IgA",
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "-37.5",
+                        "spread": "4.93"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "-33.0",
+                        "spread": "10.12"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "Day 365 cohort (n=182, n=84): IgG",
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "-282.0",
+                        "spread": "18.60"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "-251.0",
+                        "spread": "39.41"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "Day 365 cohort (n=182, n=84): IgM",
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "-23.0",
+                        "spread": "4.21"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "-18.3",
+                        "spread": "4.21"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "Day 729 cohort (n=163, n=75): IgA",
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "-37.3",
+                        "spread": "6.13"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "-30.0",
+                        "spread": "10.42"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "Day 729 cohort (n=163, n=75): IgG",
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "-344.0",
+                        "spread": "2.81"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "-257.0",
+                        "spread": "38.30"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "Day 729 cohort (n=163, n=75): IgM",
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "-19.4",
+                        "spread": "6.01"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "-16.1",
+                        "spread": "6.02"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "Day 1093 cohort (n=76, n=41): IgA",
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "-35.6",
+                        "spread": "7.50"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "-69.4",
+                        "spread": "16.83"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "Day 1093 cohort (n=76, n=42): IgG",
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "-396.0",
+                        "spread": "46.77"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "-377.0",
+                        "spread": "55.94"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "Day 1093 cohort (n=76, n=42): IgM",
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "-29.7",
+                        "spread": "9.03"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "-24.7",
+                        "spread": "9.51"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
     },
     {
       "nct": "NCT03086343",
       "titulo": "A Phase 3 Study to Compare Upadacitinib to Abatacept in Subjects With Rheumatoid Arthritis on Stable Dose of Conventional Synthetic Disease- Modifying Antirheumatic Drugs (csDMARDs) Who Have an Inadequate Response or Intolerance to Biologic DMARDs",
       "atualizado_em": "2024-07-18",
+      "nivel_evidencia": "humanos",
       "linhas": [
         "Condições registradas: Rheumatoid Arthritis (RA)",
         "Participantes inscritos: 657. Sexo: ALL; idade mínima: 18 Years; idade máxima: não informada.",
@@ -150,7 +1661,173 @@
         "Grupo Abatacept: 500 mg (for body weight \\<60 kg); 750 mg (for body weight 60-100 kg); and 1000 mg (for body weight \\>100 kg) intravenous (IV) infusion at Baseline, Week 2, Week 4, Week 8, Week 12, Week 16 and Week 20",
         "Desfecho primário: Change From Baseline in Disease Activity Score (DAS) 28 C-Reactive Protein (CRP) at Week 12 (Non-inferiority); período: Baseline and Week 12; medida: LEAST_SQUARES_MEAN; unidade: units on a scale. Upadacitinib 15 mg: -2.52; Abatacept: -2.00",
         "Denominadores registrados (grupo, Participants): Upadacitinib 15 mg: 303; Abatacept: 309"
-      ]
+      ],
+      "preservado": false,
+      "consultado_em_registro": "2026-12-03T20:10:58.613539+00:00",
+      "contexto_original": {
+        "fonte": "https://clinicaltrials.gov/study/NCT03086343",
+        "condicoes": [
+          "Rheumatoid Arthritis (RA)"
+        ],
+        "intervencoes": [
+          {
+            "type": "DRUG",
+            "name": "Abatacept",
+            "description": "IV infusion",
+            "armGroupLabels": [
+              "30 mg Cohort: Abatacept/Upadacitinib 30 mg QD",
+              "Primary Cohort: Abatacept/Upadacitinib 15 mg QD"
+            ]
+          },
+          {
+            "type": "DRUG",
+            "name": "Placebo for abatacept (0.9% Sodium Chloride Injection or Solution for Infusion)",
+            "description": "IV infusion",
+            "armGroupLabels": [
+              "30 mg Cohort: Upadacitinib 30 mg QD/Upadacitinib 30 mg QD",
+              "Primary Cohort: Upadacitinib 15 mg QD/Upadacitinib 15 mg QD"
+            ]
+          },
+          {
+            "type": "DRUG",
+            "name": "Upadacitinib",
+            "description": "15 mg extended release tablet",
+            "armGroupLabels": [
+              "30 mg Cohort: Abatacept/Upadacitinib 30 mg QD",
+              "30 mg Cohort: Upadacitinib 30 mg QD/Upadacitinib 30 mg QD",
+              "Primary Cohort: Abatacept/Upadacitinib 15 mg QD",
+              "Primary Cohort: Upadacitinib 15 mg QD/Upadacitinib 15 mg QD"
+            ],
+            "otherNames": [
+              "ABT-494"
+            ]
+          },
+          {
+            "type": "DRUG",
+            "name": "Placebo for upadacitinib",
+            "description": "Film-coated tablet",
+            "armGroupLabels": [
+              "30 mg Cohort: Abatacept/Upadacitinib 30 mg QD",
+              "Primary Cohort: Abatacept/Upadacitinib 15 mg QD"
+            ]
+          }
+        ],
+        "desenho": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE3"
+          ],
+          "designInfo": {
+            "allocation": "RANDOMIZED",
+            "interventionModel": "PARALLEL",
+            "primaryPurpose": "TREATMENT",
+            "maskingInfo": {
+              "masking": "QUADRUPLE",
+              "whoMasked": [
+                "PARTICIPANT",
+                "CARE_PROVIDER",
+                "INVESTIGATOR",
+                "OUTCOMES_ASSESSOR"
+              ]
+            }
+          },
+          "enrollmentInfo": {
+            "count": 657,
+            "type": "ACTUAL"
+          }
+        },
+        "elegibilidade": {
+          "eligibilityCriteria": "Main Inclusion Criteria:\n\n* Diagnosis of rheumatoid arthritis (RA) for ≥ 3 months who also fulfill the 2010 American College of Rheumatology (ACR)/European League Against Rheumatism (EULAR) classification criteria for RA\n* Participants have been treated for ≥ 3 months prior to the screening visit with ≥ 1 bDMARD therapy, but continue to exhibit active RA or had to discontinue due to intolerability or toxicity, irrespective of treatment duration and have never received abatacept prior to the first dose of study drug\n* Participants have been receiving csDMARD therapy ≥ 3 months and on a stable dose for ≥ 4 weeks prior to the first dose of study drug. The following csDMARDs are allowed: methotrexate (MTX), sulfasalazine, hydroxychloroquine, chloroquine, and leflunomide. A combination of up to two background csDMARDs is allowed except the combination of MTX and leflunomide\n* Meets the following criteria: ≥ 6 swollen joints (based on 66 joint counts) and ≥ 6 tender joints (based on 68 joint counts) at Screening and Baseline Visits and high-sensitivity C-reactive protein (hsCRP) ≥ 3 mg/L at Screening\n\nMain Exclusion Criteria:\n\n* Prior exposure to any Janus kinase (JAK) inhibitor (including but not limited to upadacitinib, tofacitinib, baricitinib and filgotinib)\n* Prior exposure to abatacept\n* History of any arthritis with onset prior to age 17 years or current diagnosis of inflammatory joint disease other than RA. Current diagnosis of secondary Sjogren's Syndrome is permitted\n* Laboratory values meeting the following criteria within the Screening period prior to the first dose of study drug: serum aspartate transaminase \\> 2 × upper limit of normal (ULN); serum alanine transaminase \\> 2 × ULN; estimated glomerular filtration rate by simplified 4-variable Modification of Diet in Renal Disease formula \\< 40 mL/minute/1.73 meter (m)\\^2; total white blood cell count \\< 2,500/ μL; absolute neutrophil count \\< 1,500/μL; platelet count \\< 100,000/μL; absolute lymphocyte count \\< 800/μL; and hemoglobin \\< 10 g/dL",
+          "healthyVolunteers": false,
+          "sex": "ALL",
+          "minimumAge": "18 Years",
+          "stdAges": [
+            "ADULT",
+            "OLDER_ADULT"
+          ]
+        },
+        "desfechos_primarios": [
+          {
+            "title": "Change From Baseline in Disease Activity Score (DAS) 28 C-Reactive Protein (CRP) at Week 12 (Non-inferiority)",
+            "description": "The Disease Activity Score (DAS) 28 is a composite index used to assess rheumatoid arthritis disease activity, calculated based on the tender joint count (out of 28 evaluated joints), swollen joint count (out of 28 evaluated joints), Patient's Global Assessment of Disease Activity (0-100 mm), and high-sensitivity C-reactive protein (hsCRP; in mg/L). Scores on the DAS28 range from 0 to approximately 10, where higher scores indicate more disease activity. A negative change from Baseline indicates improvement in disease activity.",
+            "populationDescription": "Full Analysis Set: all randomized participants who received at least one dose of study drug; multiple imputation was used for missing data. (The Statistical Analysis Plan (SAP) excluded the the 30 mg Cohorts from these efficacy analyses.)",
+            "timeFrame": "Baseline and Week 12",
+            "unitOfMeasure": "units on a scale",
+            "paramType": "LEAST_SQUARES_MEAN",
+            "dispersionType": "95% Confidence Interval",
+            "groups": [
+              {
+                "id": "OG000",
+                "title": "Upadacitinib 15 mg",
+                "description": "One 15 mg tablet taken once per day by mouth for 24 weeks"
+              },
+              {
+                "id": "OG001",
+                "title": "Abatacept",
+                "description": "500 mg (for body weight \\<60 kg); 750 mg (for body weight 60-100 kg); and 1000 mg (for body weight \\>100 kg) intravenous (IV) infusion at Baseline, Week 2, Week 4, Week 8, Week 12, Week 16 and Week 20"
+              }
+            ],
+            "denoms": [
+              {
+                "units": "Participants",
+                "counts": [
+                  {
+                    "groupId": "OG000",
+                    "value": "303"
+                  },
+                  {
+                    "groupId": "OG001",
+                    "value": "309"
+                  }
+                ]
+              }
+            ],
+            "classes": [
+              {
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "-2.52",
+                        "lowerLimit": "-2.66",
+                        "upperLimit": "-2.37"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "-2.00",
+                        "lowerLimit": "-2.14",
+                        "upperLimit": "-1.85"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "analyses": [
+              {
+                "groupIds": [
+                  "OG000",
+                  "OG001"
+                ],
+                "groupDescription": "In order to preserve Type I error, a step-down approach was used to test the primary and ranked secondary endpoints in a pre-specified order where statistical significance at the 0.05 level could be claimed for a lower ranked endpoint only if the previous endpoint in the sequence met the requirements of significance.",
+                "nonInferiorityType": "NON_INFERIORITY",
+                "nonInferiorityComment": "The non-inferiority of upadacitinib 15 mg versus abatacept was tested using the 95% confidence interval (CI) of treatment difference against a non-inferiority margin of 0.6.",
+                "pValue": "< 0.001",
+                "pValueComment": "The ANCOVA model included treatment as the fixed factor; corresponding baseline value and the stratification factor of prior bDMARD used as covariates.",
+                "statisticalMethod": "ANCOVA",
+                "paramType": "LS Mean Difference",
+                "paramValue": "-0.52",
+                "ciPctValue": "95",
+                "ciNumSides": "TWO_SIDED",
+                "ciLowerLimit": "-0.69",
+                "ciUpperLimit": "-0.35",
+                "estimateComment": "Treatment Difference = Upadacitinib 15 mg - Abatacept"
+              }
+            ]
+          }
+        ]
+      }
     }
   ]
 }
