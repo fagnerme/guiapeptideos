@@ -1,0 +1,314 @@
+{
+  "consultado_em": "2026-12-08T18:16:29.697856+00:00",
+  "estudos": [
+    {
+      "nct": "NCT06662539",
+      "titulo": "Once-weekly Petrelintide Versus Placebo for Obesity or Overweight With Co-morbidities",
+      "atualizado_em": "2026-12-08",
+      "nivel_evidencia": "humanos",
+      "linhas": [
+        "Condições registradas: Obesity",
+        "Participantes inscritos: 493. Sexo: ALL; idade mínima: 18 Years; idade máxima: não informada.",
+        "Desfecho primário: Percent Change From Baseline in Body Weight to Week 28. Período: From Baseline (Day 1) to Week 28. Medida: MEAN; unidade: Percentage change in body weight.",
+        "Descrição do desfecho: The dose-response of increasing doses of petrelintide versus placebo on body weight, when added as an adjunct to a reduced-calorie diet and increased physical activity after 28 weeks of exposure was compared.",
+        "População analisada: The FAS consisted of all randomized participants who received at least one dose of IMP (petrelintide or placebo). Here, the overall number of participants analyzed field represents the number of participants analyzed with an observation at Week 28 for this particular outcome measure.",
+        "Grupo Petrelintide 1.0 mg: Participants self-injected petrelintide 1.0 mg subcutaneously once a week.",
+        "Grupo Petrelintide 2.5 mg: Participants self-injected petrelintide 2.5 mg subcutaneously once a week.",
+        "Grupo Petrelintide 5.0 mg: Participants self-injected petrelintide 5.0 mg subcutaneously once a week.",
+        "Grupo Petrelintide 7.0 mg: Participants self-injected petrelintide 7.0 mg subcutaneously once a week.",
+        "Grupo Petrelintide 9.0 mg: Participants self-injected petrelintide 9.0 mg subcutaneously once a week.",
+        "Grupo Pooled Placebo: Participants self-injected matching placebo to petrelintide subcutaneously once a week.",
+        "Desfecho primário: Percent Change From Baseline in Body Weight to Week 28; período: From Baseline (Day 1) to Week 28; medida: MEAN; unidade: Percentage change in body weight. Petrelintide 1.0 mg: -8.4; Petrelintide 2.5 mg: -8.0; Petrelintide 5.0 mg: -9.9; Petrelintide 7.0 mg: -9.1; Petrelintide 9.0 mg: -9.1; Pooled Placebo: -2.2",
+        "Denominadores registrados (grupo, Participants): Petrelintide 1.0 mg: 70; Petrelintide 2.5 mg: 76; Petrelintide 5.0 mg: 80; Petrelintide 7.0 mg: 75; Petrelintide 9.0 mg: 77; Pooled Placebo: 66"
+      ],
+      "preservado": false,
+      "consultado_em_registro": "2026-12-08T18:16:29.697856+00:00",
+      "contexto_original": {
+        "fonte": "https://clinicaltrials.gov/study/NCT06662539",
+        "condicoes": [
+          "Obesity"
+        ],
+        "intervencoes": [
+          {
+            "type": "DRUG",
+            "name": "Petrelintide",
+            "description": "Petrelintide will be taken by participants once weekly as a self-administered subcutaneous injection.",
+            "armGroupLabels": [
+              "Petrelintide 1.0 mg",
+              "Petrelintide 2.5 mg",
+              "Petrelintide 5.0 mg",
+              "Petrelintide 7.0 mg",
+              "Petrelintide 9.0 mg"
+            ],
+            "otherNames": [
+              "ZP8396"
+            ]
+          },
+          {
+            "type": "DRUG",
+            "name": "Placebo",
+            "description": "Matching placebo to petrelintide will be taken by participants once weekly as a self-administered subcutaneous injection.",
+            "armGroupLabels": [
+              "Placebo"
+            ]
+          }
+        ],
+        "desenho": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE2"
+          ],
+          "designInfo": {
+            "allocation": "RANDOMIZED",
+            "interventionModel": "PARALLEL",
+            "primaryPurpose": "TREATMENT",
+            "maskingInfo": {
+              "masking": "DOUBLE",
+              "whoMasked": [
+                "PARTICIPANT",
+                "INVESTIGATOR"
+              ]
+            }
+          },
+          "enrollmentInfo": {
+            "count": 493,
+            "type": "ACTUAL"
+          }
+        },
+        "elegibilidade": {
+          "eligibilityCriteria": "Inclusion Criteria:\n\n* Male or female participants having body mass index (BMI) ≥30.0 kg/m2 or BMI ≥27.0 kg/m2 with the presence of at least one of the following comorbidities: hypertension or dyslipidemia (treated or untreated).\n* A female participant is eligible to participate if she is:\n\n  * A woman of nonchildbearing potential. OR\n  * A woman of childbearing potential (WOCBP) who is not pregnant, does not intend to be pregnant, is not lactating and is willing to use highly effective contraceptive methods (as required by local regulation or practice) throughout the trial and for 10 weeks after the last injection of the investigational medicinal product (IMP).\n* Ability to comply with the protocol requirements including self-administration of IMP with vial and syringe.\n\nExclusion Criteria:\n\n* Glycated hemoglobin (HbA1c) ≥48 mmol/mol (6.5%), as measured at screening.\n* History of type 1 or type 2 diabetes mellitus.\n* Treatment with glucose lowering agent(s) within 90 days prior to screening.\n* A self-reported change in body weight \\>5% within 90 days prior to screening.\n* Treatment with any medication (prescribed or over-the-counter) or alternative remedies (herbal or nutritional supplements) intended to promote weight loss within 6 months prior to screening.\n* Previous or planned (during the trial period) obesity treatment with surgery or a body weight loss device. However, liposuction or surgical removal of fat depots more than 1 year prior to screening or device-based interventions (e.g. sleeve, banding or similar) that have been removed more than 6 months prior to screening, are allowed.\n* Uncontrolled thyroid disease defined as thyroid stimulating hormone \\>4.20 mIU/L or \\<0.27 mIU/L as measured by the central laboratory at screening.\n* Lifetime history of a suicidal attempt.\n* History of major depressive disorder or other severe psychiatric disorders (e.g. schizophrenia or bipolar disorder).\n* Estimated glomerular filtration rate value \\<60.0 mL/min/1.73m2, calculated by the Chronic Kidney Disease-Epidemiology (CKD-EPI) Creatinine Equation17, measured at screening.\n* Impaired liver function, defined as alanine aminotransferase and/or aspartate aminotransferase ≥2.0 times or bilirubin \\>1.5 times upper normal limit, measured at screening.\n* Presence or history of acute or chronic pancreatitis.\n* Known clinically significant gastric emptying abnormality (for example, severe gastroparesis or gastric outlet obstruction) or chronic treatment that affects gastrointestinal (GI) motility.\n* Presence or history of cardiovascular disease including stable and unstable angina pectoris, myocardial infarction, transient ischemic attack, stroke, cardiac decompensation.\n* Presence or history of clinically significant arrhythmias or clinically significant conduction disorders.\n* Known or suspected hypersensitivity to amylin analogs or related products.\n* History of malignant neoplasms (except for basal or squamous cell skin cancer) within 5 years prior to screening.\n* Known or suspected abuse of alcohol or recreational drugs.\n* Participant previously treated with petrelintide or any other amylin analog.",
+          "healthyVolunteers": false,
+          "sex": "ALL",
+          "minimumAge": "18 Years",
+          "stdAges": [
+            "ADULT",
+            "OLDER_ADULT"
+          ]
+        },
+        "desfechos_primarios": [
+          {
+            "title": "Percent Change From Baseline in Body Weight to Week 28",
+            "description": "The dose-response of increasing doses of petrelintide versus placebo on body weight, when added as an adjunct to a reduced-calorie diet and increased physical activity after 28 weeks of exposure was compared.",
+            "populationDescription": "The FAS consisted of all randomized participants who received at least one dose of IMP (petrelintide or placebo). Here, the overall number of participants analyzed field represents the number of participants analyzed with an observation at Week 28 for this particular outcome measure.",
+            "timeFrame": "From Baseline (Day 1) to Week 28",
+            "unitOfMeasure": "Percentage change in body weight",
+            "paramType": "MEAN",
+            "dispersionType": "Standard Deviation",
+            "groups": [
+              {
+                "id": "OG000",
+                "title": "Petrelintide 1.0 mg",
+                "description": "Participants self-injected petrelintide 1.0 mg subcutaneously once a week."
+              },
+              {
+                "id": "OG001",
+                "title": "Petrelintide 2.5 mg",
+                "description": "Participants self-injected petrelintide 2.5 mg subcutaneously once a week."
+              },
+              {
+                "id": "OG002",
+                "title": "Petrelintide 5.0 mg",
+                "description": "Participants self-injected petrelintide 5.0 mg subcutaneously once a week."
+              },
+              {
+                "id": "OG003",
+                "title": "Petrelintide 7.0 mg",
+                "description": "Participants self-injected petrelintide 7.0 mg subcutaneously once a week."
+              },
+              {
+                "id": "OG004",
+                "title": "Petrelintide 9.0 mg",
+                "description": "Participants self-injected petrelintide 9.0 mg subcutaneously once a week."
+              },
+              {
+                "id": "OG005",
+                "title": "Pooled Placebo",
+                "description": "Participants self-injected matching placebo to petrelintide subcutaneously once a week."
+              }
+            ],
+            "denoms": [
+              {
+                "units": "Participants",
+                "counts": [
+                  {
+                    "groupId": "OG000",
+                    "value": "70"
+                  },
+                  {
+                    "groupId": "OG001",
+                    "value": "76"
+                  },
+                  {
+                    "groupId": "OG002",
+                    "value": "80"
+                  },
+                  {
+                    "groupId": "OG003",
+                    "value": "75"
+                  },
+                  {
+                    "groupId": "OG004",
+                    "value": "77"
+                  },
+                  {
+                    "groupId": "OG005",
+                    "value": "66"
+                  }
+                ]
+              }
+            ],
+            "classes": [
+              {
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "-8.4",
+                        "spread": "4.81",
+                        "lowerLimit": "-9.0",
+                        "upperLimit": "-6.7"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "-8.0",
+                        "spread": "4.62",
+                        "lowerLimit": "-9.0",
+                        "upperLimit": "-6.7"
+                      },
+                      {
+                        "groupId": "OG002",
+                        "value": "-9.9",
+                        "spread": "5.44",
+                        "lowerLimit": "-10.9",
+                        "upperLimit": "-8.6"
+                      },
+                      {
+                        "groupId": "OG003",
+                        "value": "-9.1",
+                        "spread": "4.72",
+                        "lowerLimit": "-10.5",
+                        "upperLimit": "-8.2"
+                      },
+                      {
+                        "groupId": "OG004",
+                        "value": "-9.1",
+                        "spread": "6.43",
+                        "lowerLimit": "-10.5",
+                        "upperLimit": "-8.3"
+                      },
+                      {
+                        "groupId": "OG005",
+                        "value": "-2.2",
+                        "spread": "5.38",
+                        "lowerLimit": "-2.8",
+                        "upperLimit": "-0.5"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "analyses": [
+              {
+                "groupIds": [
+                  "OG000",
+                  "OG005"
+                ],
+                "groupDescription": "Statistical comparison of percentage change in body weight: Petrelintide 1.0 mg versus placebo",
+                "nonInferiorityType": "OTHER",
+                "pValue": "<0.001",
+                "statisticalMethod": "Mixed Models Analysis",
+                "statisticalComment": "Mixed Model for Repeated Measures (MMRM)",
+                "paramType": "Difference in Least-squares (LS) Mean",
+                "paramValue": "-6.2",
+                "ciPctValue": "95",
+                "ciNumSides": "TWO_SIDED",
+                "ciLowerLimit": "-7.9",
+                "ciUpperLimit": "-4.5",
+                "estimateComment": "Results were calculated from a MMRM with treatment, visit, treatment-by-visit interaction, and sex as fixed effects (factors), and the baseline body weight and baseline body weight -by-visit interaction as continuous fixed effects.",
+                "otherAnalysisDescription": "Estimated value presented above represents the difference in LS Mean between petrelintide 1.0 mg and placebo."
+              },
+              {
+                "groupIds": [
+                  "OG001",
+                  "OG005"
+                ],
+                "groupDescription": "Statistical comparison of percentage change in body weight: Petrelintide 2.5 mg versus placebo",
+                "nonInferiorityType": "OTHER",
+                "pValue": "<0.001",
+                "statisticalMethod": "Mixed Models Analysis",
+                "statisticalComment": "MRMM",
+                "paramType": "Difference in LS Mean",
+                "paramValue": "-6.2",
+                "ciPctValue": "95",
+                "ciNumSides": "TWO_SIDED",
+                "ciLowerLimit": "-7.8",
+                "ciUpperLimit": "-4.5",
+                "estimateComment": "Results were calculated from a MMRM with treatment, visit, treatment-by-visit interaction, and sex as fixed effects (factors), and the baseline body weight and baseline body weight -by-visit interaction as continuous fixed effects.",
+                "otherAnalysisDescription": "Estimated value presented above represents the difference in LS Mean between petrelintide 2.5 mg and placebo."
+              },
+              {
+                "groupIds": [
+                  "OG002",
+                  "OG005"
+                ],
+                "groupDescription": "Statistical comparison of percentage change in body weight: Petrelintide 5.0 mg versus placebo",
+                "nonInferiorityType": "OTHER",
+                "pValue": "<0.001",
+                "statisticalMethod": "Mixed Models Analysis",
+                "statisticalComment": "MRMM",
+                "paramType": "Difference in LS Mean",
+                "paramValue": "-8.1",
+                "ciPctValue": "95",
+                "ciNumSides": "TWO_SIDED",
+                "ciLowerLimit": "-9.7",
+                "ciUpperLimit": "-6.5",
+                "estimateComment": "Results were calculated from a MMRM with treatment, visit, treatment-by-visit interaction, and sex as fixed effects (factors), and the baseline body weight and baseline body weight -by-visit interaction as continuous fixed effects.",
+                "otherAnalysisDescription": "Estimated value presented above represents the difference in LS Mean between petrelintide 5.0 mg and placebo."
+              },
+              {
+                "groupIds": [
+                  "OG003",
+                  "OG005"
+                ],
+                "groupDescription": "Statistical comparison of percentage change in body weight: Petrelintide 7.0 mg versus placebo",
+                "nonInferiorityType": "OTHER",
+                "pValue": "<0.001",
+                "statisticalMethod": "Mixed Models Analysis",
+                "statisticalComment": "MRMM",
+                "paramType": "Difference in LS Mean",
+                "paramValue": "-7.7",
+                "ciPctValue": "95",
+                "ciNumSides": "TWO_SIDED",
+                "ciLowerLimit": "-9.3",
+                "ciUpperLimit": "-6.0",
+                "estimateComment": "Results were calculated from a MMRM with treatment, visit, treatment-by-visit interaction, and sex as fixed effects (factors), and the baseline body weight and baseline body weight -by-visit interaction as continuous fixed effects.",
+                "otherAnalysisDescription": "Estimated value presented above represents the difference in LS Mean between petrelintide 7.0 mg and placebo."
+              },
+              {
+                "groupIds": [
+                  "OG004",
+                  "OG005"
+                ],
+                "groupDescription": "Statistical comparison of percentage change in body weight: Petrelintide 9.0 mg versus placebo",
+                "nonInferiorityType": "OTHER",
+                "pValue": "<0.001",
+                "statisticalMethod": "Mixed Models Analysis",
+                "statisticalComment": "MRMM",
+                "paramType": "Difference in LS Mean",
+                "paramValue": "-7.7",
+                "ciPctValue": "95",
+                "ciNumSides": "TWO_SIDED",
+                "ciLowerLimit": "-9.4",
+                "ciUpperLimit": "-6.1",
+                "estimateComment": "Results were calculated from a MMRM with treatment, visit, treatment-by-visit interaction, and sex as fixed effects (factors), and the baseline body weight and baseline body weight -by-visit interaction as continuous fixed effects.",
+                "otherAnalysisDescription": "Estimated value presented above represents the difference in LS Mean between petrelintide 9.0 mg and placebo."
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

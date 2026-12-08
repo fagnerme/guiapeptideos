@@ -1,1 +1,104 @@
-[{"nct":"NCT01606384","titulo":"Evaluation of the Potential Effects of SSR149415 on the Hypothalamic-pituitary-adrenal Axis in Outpatients With Major Depressive Disorder","fase":"Fase 2","n":100,"inicio":"2006","fim":"2007","condicoes":["Transtorno Depressivo Maior"],"doses":["100, 250 mg"],"frequencia":["2×/dia"],"via":["oral"],"duracao":"4 semanas","duracaoOrigem":"desfecho","braco":{"nome":"SSR149415 - 100mg","texto":"Twice daily","textoPt":"Duas vezes ao dia","nomePt":"SSR149415 - 100mg"},"bracos":3,"esquema":{"tags":["Pausa entre períodos (washout)","Fase de extensão ou seguimento"],"trechos":["Segment A was a 1 to 4-week, drug-free, screening and baseline period.","After the last dose of double-blind study medication in Segment B, all patients had to enter Segment C, a 1-week drug-free, follow-up period."],"trechosPt":["O segmento A foi um período de triagem e linha de base de 1 a 4 semanas, sem drogas.","Após a última dose da medicação do estudo duplo-cego no Segmento B, todos os pacientes tiveram que entrar no Segmento C, um período de acompanhamento de 1 semana sem medicamento."]},"condPt":true,"tituloPt":"Avaliação dos efeitos potenciais do SSR149415 no eixo hipotálamo-hipófise-adrenal em pacientes ambulatoriais com transtorno depressivo maior"},{"nct":"NCT01327027","titulo":"Vasopressin Effects on Human Social Communication","fase":"Fase 1","n":225,"inicio":"2011","fim":"2015","condicoes":["Voluntários saudáveis"],"doses":["20, 40 UI"],"frequencia":[],"via":["nasal"],"duracao":null,"duracaoOrigem":null,"braco":{"nome":"Vasopressin, Arginine, ADH","texto":"We will test how vasopressin affects emotional responses to facial stimuli in healthy men and women.","textoPt":"Testaremos como a vasopressina afeta as respostas emocionais aos estímulos faciais em homens e mulheres saudáveis.","nomePt":"Vasopressina, Arginina, ADH"},"bracos":2,"esquema":null,"condPt":true,"tituloPt":"Efeitos da vasopressina na comunicação social humana"},{"nct":"NCT04501861","titulo":"Hemodynamic Effect of Norepinephrine Versus Vasopressin on the Pulmonary Circulation in Cardiac Surgery Patients:","fase":"Fase 3","n":153,"inicio":"2020","fim":"2023","condicoes":["Cardiac Disease"],"doses":["20 UI"],"frequencia":[],"via":["intravenosa"],"duracao":null,"duracaoOrigem":null,"braco":{"nome":"use of norepinephrine","texto":"Hemodynamic effect of norepinephrine on the pulmonary circulation in cardiac surgery patients","textoPt":"","nomePt":""},"bracos":2,"esquema":null,"condPt":true,"tituloPt":""}]
+[
+  {
+    "nct": "NCT04501861",
+    "titulo": "Hemodynamic Effect of Norepinephrine Versus Vasopressin on the Pulmonary Circulation in Cardiac Surgery Patients:",
+    "fase": "Fase 3",
+    "n": 153,
+    "inicio": "2020",
+    "fim": "2023",
+    "condicoes": [
+      "Cardiac Disease"
+    ],
+    "doses": [
+      "20 UI"
+    ],
+    "frequencia": [],
+    "via": [
+      "intravenosa"
+    ],
+    "duracao": null,
+    "duracaoOrigem": null,
+    "braco": {
+      "nome": "use of norepinephrine",
+      "texto": "Hemodynamic effect of norepinephrine on the pulmonary circulation in cardiac surgery patients",
+      "textoPt": "",
+      "nomePt": ""
+    },
+    "bracos": 2,
+    "intervencaoVerificada": true,
+    "esquema": null,
+    "condPt": true,
+    "tituloPt": ""
+  },
+  {
+    "nct": "NCT00628550",
+    "titulo": "Trial of Vasopressin and Epinephrine to Epinephrine Only for In-Hospital Pediatric Cardiopulmonary Resuscitation",
+    "fase": "Fase 1",
+    "n": 130,
+    "inicio": "2008",
+    "fim": "2010",
+    "condicoes": [
+      "Cardiopulmonary Arrest",
+      "Parada cardíaca"
+    ],
+    "doses": [
+      "0,01 mg/kg",
+      "0,8 unidades"
+    ],
+    "frequencia": [],
+    "via": [
+      "intravenosa"
+    ],
+    "duracao": null,
+    "duracaoOrigem": null,
+    "braco": {
+      "nome": "1",
+      "texto": "Pediatric patients that experience in-hospital CPA who remain in cardiac arrest despite CPR and an initial, standard dose of epinephrine (0.01 mg/kg), will be randomly assigned to receive vasopressin (0.8 units/kg) rescue as the second vasopressor medication.",
+      "textoPt": "",
+      "nomePt": "1"
+    },
+    "bracos": 2,
+    "intervencaoVerificada": true,
+    "esquema": null,
+    "condPt": true,
+    "tituloPt": ""
+  },
+  {
+    "nct": "NCT01611935",
+    "titulo": "AVERT Shock: Arginine Vasopressin During the Early Resuscitation of Traumatic Shock",
+    "fase": "Fase 2",
+    "n": 101,
+    "inicio": "2013",
+    "fim": "2016",
+    "condicoes": [
+      "Traumatic Shock"
+    ],
+    "doses": [
+      "0,04, 4 unidades"
+    ],
+    "frequencia": [],
+    "via": [
+      "intravenosa"
+    ],
+    "duracao": null,
+    "duracaoOrigem": null,
+    "braco": {
+      "nome": "Vasopressin",
+      "texto": "Vasopressin will be given as an initial bolus (4 Units) followed by an infusion titrated between 0 units/min to 0.04 units per min to maintain a mean arterial blood pressure greater than or equal to 65 mmHg",
+      "textoPt": "",
+      "nomePt": "Vasopressina"
+    },
+    "bracos": 2,
+    "intervencaoVerificada": true,
+    "esquema": {
+      "tags": [
+        "Aumento gradual da dose"
+      ],
+      "trechos": [
+        "Subjects will receive an initial 4 unit bolus followed by an infusion of 0 to 0.04 units titrated to maintain a mean arterial blood pressure of equal to or greater than 65 mmHg for a total of 48 hours."
+      ]
+    },
+    "condPt": true,
+    "tituloPt": ""
+  }
+]

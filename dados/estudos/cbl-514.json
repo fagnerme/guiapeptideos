@@ -1,1 +1,93 @@
-[{"nct":"NCT04575467","titulo":"A Study to Evaluate the Efficacy, Safety and Tolerability of CBL-514 Injection for Reducing Subcutaneous Fat (Stage 1)","fase":"Fase 2","n":25,"inicio":"2020","fim":"2021","condicoes":["Subcutaneous Fat"],"doses":["320, 480, 640, 800 mg"],"frequencia":[],"via":["subcutânea"],"duracao":null,"duracaoOrigem":null,"braco":{"nome":"CBL-514 480 mg","texto":"CBL-514 will be administered via injection into the abdomen subcutaneous adipose layer.","textoPt":"","nomePt":""},"bracos":4,"esquema":null,"condPt":true,"tituloPt":""},{"nct":"NCT06303570","titulo":"A Study to Evaluate the Efficacy and Safety of CBL-514 Compared to Placebo in Participants With Dercum's Disease Lipomas","fase":"Fase 2","n":19,"inicio":"2024","fim":"2026","condicoes":["Dercum's Disease"],"doses":["5, 15, 25, 40, 60 mg"],"frequencia":[],"via":[],"duracao":"20 semanas","duracaoOrigem":"desfecho","braco":{"nome":"CBL-514 injection","texto":"Eligible participants will receive CBL-514 administered in doses ranging from 1 mL to a maximum of 12 mL per lipoma, with treatments scheduled at intervals of approximately 4 weeks, up to 5 treatments.","textoPt":"","nomePt":""},"bracos":2,"esquema":null,"condPt":true,"tituloPt":""},{"nct":"NCT05632926","titulo":"A Study to Evaluate the Efficacy and Safety of CBL-514 in Participants With EFP; Cellulite (Stage 1)","fase":"Fase 2","n":12,"inicio":"2023","fim":"2023","condicoes":["Cellulite"],"doses":["40, 60, 80 mg"],"frequencia":[],"via":[],"duracao":"4 semanas","duracaoOrigem":"desfecho","braco":{"nome":"CBL-514 40mg","texto":"","nomePt":""},"bracos":3,"esquema":{"tags":["Aumento gradual da dose"],"trechos":["The Stage 1 will include a total of 12 participants enrolled in 3 sequential escalating CBL-514 dose groups.The groups will be open label and each group will enroll 4 participants."]},"condPt":true,"tituloPt":""}]
+[
+  {
+    "nct": "NCT04575467",
+    "titulo": "A Study to Evaluate the Efficacy, Safety and Tolerability of CBL-514 Injection for Reducing Subcutaneous Fat (Stage 1)",
+    "fase": "Fase 2",
+    "n": 25,
+    "inicio": "2020",
+    "fim": "2021",
+    "condicoes": [
+      "Subcutaneous Fat"
+    ],
+    "doses": [
+      "320, 480, 640, 800 mg"
+    ],
+    "frequencia": [],
+    "via": [
+      "subcutânea"
+    ],
+    "duracao": null,
+    "duracaoOrigem": null,
+    "braco": {
+      "nome": "CBL-514 480 mg",
+      "texto": "CBL-514 will be administered via injection into the abdomen subcutaneous adipose layer.",
+      "textoPt": "",
+      "nomePt": ""
+    },
+    "bracos": 4,
+    "intervencaoVerificada": true,
+    "esquema": null,
+    "condPt": true,
+    "tituloPt": ""
+  },
+  {
+    "nct": "NCT05234736",
+    "titulo": "A Study to Evaluate the Pharmacokinetic Profile of CBL-514 Injection in Healthy Volunteers",
+    "fase": "Fase 2",
+    "n": 10,
+    "inicio": "2022",
+    "fim": "2022",
+    "condicoes": [
+      "Subcutaneous Fat"
+    ],
+    "doses": [
+      "2, 800 mg"
+    ],
+    "frequencia": [],
+    "via": [
+      "subcutânea"
+    ],
+    "duracao": null,
+    "duracaoOrigem": null,
+    "braco": {
+      "nome": "CBL-514",
+      "texto": "All 10 participants enrolled in the study will receive a single course of treatment with CBL-514 800 mg (unit dose: 2.0 mg/cm\\^2) on the abdomen (administered as multiple subcutaneous injections) on Day 1 only.",
+      "textoPt": "",
+      "nomePt": ""
+    },
+    "bracos": 1,
+    "intervencaoVerificada": true,
+    "esquema": null,
+    "condPt": true,
+    "tituloPt": ""
+  },
+  {
+    "nct": "NCT04698642",
+    "titulo": "A Study to Evaluate the Safety, Tolerability, and Preliminary Efficacy of CBL-514 Injection for Reducing Convexity or Fullness of Abdominal Subcutaneous Fat",
+    "fase": "Fase 2",
+    "n": 43,
+    "inicio": "2020",
+    "fim": "2020",
+    "condicoes": [
+      "Subcutaneous Fat"
+    ],
+    "doses": [
+      "1,2, 1,6, 2, 180, 240, 300 mg"
+    ],
+    "frequencia": [],
+    "via": [],
+    "duracao": null,
+    "duracaoOrigem": null,
+    "braco": {
+      "nome": "CBL-514 180 mg, 1.2 mg/cm^2",
+      "texto": "CBL-514 will be administrated with the grid spacing of 2.5 cm\\^2",
+      "textoPt": "",
+      "nomePt": ""
+    },
+    "bracos": 3,
+    "intervencaoVerificada": true,
+    "esquema": null,
+    "condPt": true,
+    "tituloPt": ""
+  }
+]

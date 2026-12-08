@@ -1,0 +1,164 @@
+{
+  "consultado_em": "2026-12-08T18:16:35.735430+00:00",
+  "estudos": [
+    {
+      "nct": "NCT06173531",
+      "titulo": "Study of Carbetocin Nasal Spray for the Treatment of Hyperphagia in Prader-Willi Syndrome",
+      "atualizado_em": "2026-10-15",
+      "nivel_evidencia": "humanos",
+      "linhas": [
+        "Condições registradas: Hyperphagia in Prader-Willi Syndrome",
+        "Participantes inscritos: 175. Sexo: ALL; idade mínima: 5 Years; idade máxima: 30 Years.",
+        "Desfecho primário: Change From Baseline at Week 12 in Hyperphagia Questionnaire for Clinical Trials (HQ-CT) Score. Período: Baseline to Week 12. Medida: LEAST_SQUARES_MEAN; unidade: Score on a scale.",
+        "Descrição do desfecho: The HQ-CT is a caregiver-reported, 9-item assessment of observable hyperphagia-related behaviors in participants with PWS. The questionnaire is administered to the caregiver by a trained rater using standardized prompts, and the same caregiver is expected to complete the assessment throughout the study whenever possible. Each item is scored from 0 to 4, resulting in a total score ranging from 0 to 36, with higher scores indicating greater severity of hyperphagia. A decrease from baseline reflects improvement, and a reduction of 7.7 points has been identified as a clinically meaningful within-participant improvement.",
+        "População analisada: Efficacy outcomes were analyzed in the Full Analysis Set (FAS), defined as all randomized participants with PWS who received at least one dose of study drug and had a Baseline HQ-CT assessment.\n\nAnalyses are presented for enrolled participants with PWS only. Caregivers completed assessments as informants regarding the participant with PWS but were not enrolled study participants, were not randomized, did not receive study treatment, and were not included in the analysis population.",
+        "Grupo Carbetocin: Carbetocin nasal spray 3.2 mg administered intranasally three times daily (TID). Each dose consisted of four sprays (two per nostril) of study drug during the 12-week double-blind treatment period.",
+        "Grupo Placebo: Matching placebo nasal spray administered intranasally three times daily (TID). Each dose consisted of four sprays (two per nostril) during the 12-week double-blind treatment period.",
+        "Desfecho primário: Change From Baseline at Week 12 in Hyperphagia Questionnaire for Clinical Trials (HQ-CT) Score; período: Baseline to Week 12; medida: LEAST_SQUARES_MEAN; unidade: Score on a scale. Carbetocin: -4.8; Placebo: -5.1",
+        "Denominadores registrados (grupo, Participants): Carbetocin: 83; Placebo: 88"
+      ],
+      "preservado": false,
+      "consultado_em_registro": "2026-12-08T18:16:35.735430+00:00",
+      "contexto_original": {
+        "fonte": "https://clinicaltrials.gov/study/NCT06173531",
+        "condicoes": [
+          "Hyperphagia in Prader-Willi Syndrome"
+        ],
+        "intervencoes": [
+          {
+            "type": "DRUG",
+            "name": "Carbetocin",
+            "description": "Carbetocin nasal spray 3.2 mg administered TID",
+            "armGroupLabels": [
+              "Carbetocin"
+            ],
+            "otherNames": [
+              "ACP-101"
+            ]
+          },
+          {
+            "type": "DRUG",
+            "name": "Placebo",
+            "description": "Matching placebo nasal spray administered TID",
+            "armGroupLabels": [
+              "Placebo"
+            ]
+          }
+        ],
+        "desenho": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE3"
+          ],
+          "designInfo": {
+            "allocation": "RANDOMIZED",
+            "interventionModel": "PARALLEL",
+            "primaryPurpose": "TREATMENT",
+            "maskingInfo": {
+              "masking": "QUADRUPLE",
+              "whoMasked": [
+                "PARTICIPANT",
+                "CARE_PROVIDER",
+                "INVESTIGATOR",
+                "OUTCOMES_ASSESSOR"
+              ]
+            }
+          },
+          "enrollmentInfo": {
+            "count": 175,
+            "type": "ACTUAL"
+          }
+        },
+        "elegibilidade": {
+          "eligibilityCriteria": "Inclusion Criteria\n\n* Male or female participants aged 5 to 30 years\n* Diagnosis of Prader-Willi syndrome with a documented disease-causing genetic mutation\n* Evidence of hyperphagia, including increased appetite and decreased satiety with food-seeking behaviors\n* Meeting minimum severity thresholds for hyperphagia based on validated clinical assessments at Screening and Baseline\n* Residing with a caregiver who is able and willing to comply with study procedures and participate in study visits\n\nExclusion Criteria\n\n* Diagnosis of Schaaf-Yang syndrome or another genetic, hormonal, or chromosomal disorder other than Prader-Willi syndrome\n* Active upper respiratory infection at Screening or Baseline\n* Clinically significant medical conditions that could interfere with study participation or interpretation of results (e.g., cardiovascular, renal, hepatic, gastrointestinal, or respiratory disease)\n* History of significant neurological conditions (e.g., cerebrovascular disease, brain trauma, epilepsy, or frequent migraines), except for a history of febrile seizures\n* Recent or planned nasal surgery that could affect intranasal drug administration\n* Unwillingness to restrict use of intranasal medications that may interfere with study treatment\n* Recent clinically significant psychiatric instability, including irritability or agitation requiring changes in antipsychotic therapy\n* Use of medications or treatments that may interfere with the evaluation of hyperphagia or study endpoints within a defined period prior to Screening Active psychotic disorder or history of significant psychotic symptoms\n* History of suicide attempt or inpatient psychiatric hospitalization\n* Recent changes in food-related behavioral or environmental interventions that may confound assessment of hyperphagia\n\nAdditional inclusion and exclusion criteria apply. Participants will be evaluated at Screening to ensure all eligibility requirements are met.",
+          "healthyVolunteers": false,
+          "sex": "ALL",
+          "minimumAge": "5 Years",
+          "maximumAge": "30 Years",
+          "stdAges": [
+            "CHILD",
+            "ADULT"
+          ]
+        },
+        "desfechos_primarios": [
+          {
+            "title": "Change From Baseline at Week 12 in Hyperphagia Questionnaire for Clinical Trials (HQ-CT) Score",
+            "description": "The HQ-CT is a caregiver-reported, 9-item assessment of observable hyperphagia-related behaviors in participants with PWS. The questionnaire is administered to the caregiver by a trained rater using standardized prompts, and the same caregiver is expected to complete the assessment throughout the study whenever possible. Each item is scored from 0 to 4, resulting in a total score ranging from 0 to 36, with higher scores indicating greater severity of hyperphagia. A decrease from baseline reflects improvement, and a reduction of 7.7 points has been identified as a clinically meaningful within-participant improvement.",
+            "populationDescription": "Efficacy outcomes were analyzed in the Full Analysis Set (FAS), defined as all randomized participants with PWS who received at least one dose of study drug and had a Baseline HQ-CT assessment.\n\nAnalyses are presented for enrolled participants with PWS only. Caregivers completed assessments as informants regarding the participant with PWS but were not enrolled study participants, were not randomized, did not receive study treatment, and were not included in the analysis population.",
+            "timeFrame": "Baseline to Week 12",
+            "unitOfMeasure": "Score on a scale",
+            "paramType": "LEAST_SQUARES_MEAN",
+            "dispersionType": "Standard Error",
+            "groups": [
+              {
+                "id": "OG000",
+                "title": "Carbetocin",
+                "description": "Carbetocin nasal spray 3.2 mg administered intranasally three times daily (TID). Each dose consisted of four sprays (two per nostril) of study drug during the 12-week double-blind treatment period."
+              },
+              {
+                "id": "OG001",
+                "title": "Placebo",
+                "description": "Matching placebo nasal spray administered intranasally three times daily (TID). Each dose consisted of four sprays (two per nostril) during the 12-week double-blind treatment period."
+              }
+            ],
+            "denoms": [
+              {
+                "units": "Participants",
+                "counts": [
+                  {
+                    "groupId": "OG000",
+                    "value": "83"
+                  },
+                  {
+                    "groupId": "OG001",
+                    "value": "88"
+                  }
+                ]
+              }
+            ],
+            "classes": [
+              {
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "-4.8",
+                        "spread": "0.78"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "-5.1",
+                        "spread": "0.75"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "analyses": [
+              {
+                "groupIds": [
+                  "OG000",
+                  "OG001"
+                ],
+                "nonInferiorityType": "SUPERIORITY",
+                "pValue": "0.7889",
+                "statisticalMethod": "Mixed-effects model for repeated measure",
+                "paramType": "LSM difference",
+                "paramValue": "0.3",
+                "ciPctValue": "95",
+                "ciNumSides": "TWO_SIDED",
+                "ciLowerLimit": "-1.8",
+                "ciUpperLimit": "2.4",
+                "dispersionType": "STANDARD_ERROR_OF_MEAN",
+                "dispersionValue": "1.08",
+                "estimateComment": "Estimated using a mixed-effects model for repeated measures (MMRM) based on the Full Analysis Set; missing data handled under a missing at random assumption."
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,828 @@
+{
+  "consultado_em": "2026-12-08T18:16:35.347497+00:00",
+  "estudos": [
+    {
+      "nct": "NCT02962102",
+      "titulo": "Activated Vitamin D for the Prevention and Treatment of Acute Kidney Injury",
+      "atualizado_em": "2025-09-29",
+      "nivel_evidencia": "humanos",
+      "linhas": [
+        "O registro foi encontrado, mas faltam dados estruturados suficientes para apresentar resultados com contexto. Consulte a fonte."
+      ],
+      "preservado": false,
+      "consultado_em_registro": "2026-12-08T18:16:35.347497+00:00",
+      "contexto_original": {
+        "fonte": "https://clinicaltrials.gov/study/NCT02962102",
+        "condicoes": [
+          "Critically Ill",
+          "Acute Kidney Injury"
+        ],
+        "intervencoes": [
+          {
+            "type": "DRUG",
+            "name": "Calcifediol",
+            "description": "Calcifediol 400mcg orally x 1, followed by 200mcg orally daily x 4",
+            "armGroupLabels": [
+              "Calcifediol"
+            ]
+          },
+          {
+            "type": "DRUG",
+            "name": "Calcitriol",
+            "description": "Calcitriol 4mcg orally daily x 5",
+            "armGroupLabels": [
+              "Calcitriol"
+            ]
+          },
+          {
+            "type": "DRUG",
+            "name": "Placebos",
+            "description": "Placebo (medium chain triglyceride oil) orally daily x 5",
+            "armGroupLabels": [
+              "Placebo"
+            ]
+          }
+        ],
+        "desenho": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE2"
+          ],
+          "designInfo": {
+            "allocation": "RANDOMIZED",
+            "interventionModel": "PARALLEL",
+            "primaryPurpose": "PREVENTION",
+            "maskingInfo": {
+              "masking": "QUADRUPLE",
+              "whoMasked": [
+                "PARTICIPANT",
+                "CARE_PROVIDER",
+                "INVESTIGATOR",
+                "OUTCOMES_ASSESSOR"
+              ]
+            }
+          },
+          "enrollmentInfo": {
+            "count": 150,
+            "type": "ACTUAL"
+          }
+        },
+        "elegibilidade": {
+          "eligibilityCriteria": "Inclusion Criteria:\n\n* Age ≥ 18\n* Admitted to the ICU within 48h prior to enrollment\n* Likely to remain in the ICU (alive) for ≥72h\n* Naso/orogastric tube or ability to swallow\n* High risk of severe AKI\n\nExclusion Criteria:\n\n* Serum total calcium \\> 9.0 mg/dl or phosphate \\> 6.0 mg/dL within previous 48h\n* Currently receiving oral calcium supplementation\n* Ingestion of vitamin D3 \\>1,000 IU/day or any 25-hydroxyvitamin D or 1,25-dihydroxyvitamin D during the previous 7 days\n* AKI stage 2 or 3 (based on KDIGO serum creatinine and/or urine output criteria)\n* History of transplantation or receiving chronic (\\>7days) of immunosuppressive medications (not including glucocorticoid steroids at a dose less than or equivalent to prednisone 20 mg/day)\n* Neutropenia in the previous 48h\n* Active primary parathyroid disease, active granulomatous disease, or symptomatic nephrolithiasis in the previous 3 months\n* Receiving cytochrome P450 inhibitors\n* Chronic Kidney Disease stage V or End Stage Renal Disease\n* Hemoglobin \\< 7 g/dL\n* GI malabsorption\n* Prisoner\n* Pregnancy or breast feeding",
+          "healthyVolunteers": false,
+          "sex": "ALL",
+          "minimumAge": "18 Years",
+          "stdAges": [
+            "ADULT",
+            "OLDER_ADULT"
+          ]
+        },
+        "desfechos_primarios": [
+          {
+            "title": "Death Within 7 Days",
+            "description": "All-cause mortality within 7 days following randomization",
+            "timeFrame": "7 days",
+            "unitOfMeasure": "Participants",
+            "paramType": "COUNT_OF_PARTICIPANTS",
+            "groups": [
+              {
+                "id": "OG000",
+                "title": "Calcifediol",
+                "description": "Calcifediol 400mcg PO/NGT/OGT x 1, followed by 200mcg PO/NGT/OGT daily x 4\n\nCalcifediol: Calcifediol 400mcg PO/NGT/OGT x 1, followed by 200mcg PO/NGT/OGT daily x 4"
+              },
+              {
+                "id": "OG001",
+                "title": "Calcitriol",
+                "description": "Calcitriol 4mcg PO/NGT/OGT daily x 5 days\n\nCalcitriol: Calcitriol 4mcg PO/NGT/OGT daily x 5"
+              },
+              {
+                "id": "OG002",
+                "title": "Placebo",
+                "description": "Equal volume of medium chain triglyceride (MCT) oil daily x 5 days\n\nPlacebos: Placebo (medium chain triglyceride oil) daily x 5"
+              }
+            ],
+            "denoms": [
+              {
+                "units": "Participants",
+                "counts": [
+                  {
+                    "groupId": "OG000",
+                    "value": "51"
+                  },
+                  {
+                    "groupId": "OG001",
+                    "value": "50"
+                  },
+                  {
+                    "groupId": "OG002",
+                    "value": "49"
+                  }
+                ]
+              }
+            ],
+            "classes": [
+              {
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "4"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "9"
+                      },
+                      {
+                        "groupId": "OG002",
+                        "value": "6"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "analyses": [
+              {
+                "groupIds": [
+                  "OG000",
+                  "OG002"
+                ],
+                "nonInferiorityType": "SUPERIORITY",
+                "pValue": "0.52",
+                "statisticalMethod": "Fisher Exact"
+              },
+              {
+                "groupIds": [
+                  "OG001",
+                  "OG002"
+                ],
+                "nonInferiorityType": "SUPERIORITY",
+                "pValue": "0.58",
+                "statisticalMethod": "Fisher Exact"
+              }
+            ]
+          },
+          {
+            "title": "Number of Participants Who Received Renal Replacement Therapy Within 7 Days",
+            "description": "Number of participants who received renal replacement therapy within 7 days following randomization",
+            "timeFrame": "7 days",
+            "unitOfMeasure": "Participants",
+            "paramType": "COUNT_OF_PARTICIPANTS",
+            "groups": [
+              {
+                "id": "OG000",
+                "title": "Calcifediol",
+                "description": "Calcifediol 400mcg PO/NGT/OGT x 1, followed by 200mcg PO/NGT/OGT daily x 4\n\nCalcifediol: Calcifediol 400mcg PO/NGT/OGT x 1, followed by 200mcg PO/NGT/OGT daily x 4"
+              },
+              {
+                "id": "OG001",
+                "title": "Calcitriol",
+                "description": "Calcitriol 4mcg PO/NGT/OGT daily x 5 days\n\nCalcitriol: Calcitriol 4mcg PO/NGT/OGT daily x 5"
+              },
+              {
+                "id": "OG002",
+                "title": "Placebo",
+                "description": "Equal volume of medium chain triglyceride (MCT) oil daily x 5 days\n\nPlacebos: Placebo (medium chain triglyceride oil) daily x 5"
+              }
+            ],
+            "denoms": [
+              {
+                "units": "Participants",
+                "counts": [
+                  {
+                    "groupId": "OG000",
+                    "value": "51"
+                  },
+                  {
+                    "groupId": "OG001",
+                    "value": "50"
+                  },
+                  {
+                    "groupId": "OG002",
+                    "value": "49"
+                  }
+                ]
+              }
+            ],
+            "classes": [
+              {
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "1"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "1"
+                      },
+                      {
+                        "groupId": "OG002",
+                        "value": "4"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "analyses": [
+              {
+                "groupIds": [
+                  "OG000",
+                  "OG002"
+                ],
+                "nonInferiorityType": "SUPERIORITY",
+                "pValue": "0.20",
+                "statisticalMethod": "Fisher Exact"
+              },
+              {
+                "groupIds": [
+                  "OG001",
+                  "OG002"
+                ],
+                "nonInferiorityType": "SUPERIORITY",
+                "pValue": "0.20",
+                "statisticalMethod": "Fisher Exact"
+              }
+            ]
+          },
+          {
+            "title": "Relative Average Change in Serum Creatinine From Day 0 to Days 1-7",
+            "description": "Average percentage change in serum creatinine assessed on days 1-7 as compared to day 0",
+            "timeFrame": "7 days",
+            "unitOfMeasure": "Relative average percent increase",
+            "paramType": "MEDIAN",
+            "dispersionType": "Inter-Quartile Range",
+            "groups": [
+              {
+                "id": "OG000",
+                "title": "Calcifediol",
+                "description": "Calcifediol 400mcg PO/NGT/OGT x 1, followed by 200mcg PO/NGT/OGT daily x 4\n\nCalcifediol: Calcifediol 400mcg PO/NGT/OGT x 1, followed by 200mcg PO/NGT/OGT daily x 4"
+              },
+              {
+                "id": "OG001",
+                "title": "Calcitriol",
+                "description": "Calcitriol 4mcg PO/NGT/OGT daily x 5 days\n\nCalcitriol: Calcitriol 4mcg PO/NGT/OGT daily x 5"
+              },
+              {
+                "id": "OG002",
+                "title": "Placebo",
+                "description": "Equal volume of medium chain triglyceride (MCT) oil daily x 5 days\n\nPlacebos: Placebo (medium chain triglyceride oil) daily x 5"
+              }
+            ],
+            "denoms": [
+              {
+                "units": "Participants",
+                "counts": [
+                  {
+                    "groupId": "OG000",
+                    "value": "51"
+                  },
+                  {
+                    "groupId": "OG001",
+                    "value": "50"
+                  },
+                  {
+                    "groupId": "OG002",
+                    "value": "49"
+                  }
+                ]
+              }
+            ],
+            "classes": [
+              {
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "-2.3",
+                        "lowerLimit": "-20.7",
+                        "upperLimit": "18.3"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "-7.1",
+                        "lowerLimit": "-18.1",
+                        "upperLimit": "12.3"
+                      },
+                      {
+                        "groupId": "OG002",
+                        "value": "-7.4",
+                        "lowerLimit": "-21.5",
+                        "upperLimit": "10.4"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "analyses": [
+              {
+                "groupIds": [
+                  "OG000",
+                  "OG002"
+                ],
+                "nonInferiorityType": "SUPERIORITY",
+                "pValue": "0.44",
+                "statisticalMethod": "Wilcoxon (Mann-Whitney)"
+              },
+              {
+                "groupIds": [
+                  "OG001",
+                  "OG002"
+                ],
+                "nonInferiorityType": "SUPERIORITY",
+                "pValue": "0.29",
+                "statisticalMethod": "Wilcoxon (Mann-Whitney)"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "nct": "NCT01384539",
+      "titulo": "Vitamin D and Arterial Function in Patients With Chronic Kidney Disease",
+      "atualizado_em": "2018-09-28",
+      "nivel_evidencia": "humanos",
+      "linhas": [
+        "O registro foi encontrado, mas faltam dados estruturados suficientes para apresentar resultados com contexto. Consulte a fonte."
+      ],
+      "preservado": false,
+      "consultado_em_registro": "2026-12-08T18:16:35.347497+00:00",
+      "contexto_original": {
+        "fonte": "https://clinicaltrials.gov/study/NCT01384539",
+        "condicoes": [
+          "Arterial Dysfunction",
+          "Chronic Kidney Disease"
+        ],
+        "intervencoes": [
+          {
+            "type": "DRUG",
+            "name": "Cholecalciferol",
+            "armGroupLabels": [
+              "Cholecalciferol"
+            ]
+          },
+          {
+            "type": "DRUG",
+            "name": "Calcitriol",
+            "armGroupLabels": [
+              "Calcitriol"
+            ]
+          }
+        ],
+        "desenho": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE3"
+          ],
+          "designInfo": {
+            "allocation": "RANDOMIZED",
+            "interventionModel": "PARALLEL",
+            "primaryPurpose": "TREATMENT",
+            "maskingInfo": {
+              "masking": "QUADRUPLE",
+              "whoMasked": [
+                "PARTICIPANT",
+                "CARE_PROVIDER",
+                "INVESTIGATOR",
+                "OUTCOMES_ASSESSOR"
+              ]
+            }
+          },
+          "enrollmentInfo": {
+            "count": 128,
+            "type": "ACTUAL"
+          }
+        },
+        "elegibilidade": {
+          "eligibilityCriteria": "Inclusion Criteria:\n\n* Age ≥ 18 years\n* Chronic kidney disease stage IIIB or IV by 4 parameter Modified Diet in Renal Diseases Formula (Estimated Glomerular Filtration Rate \\[GFR\\] 44-15 ml/min/1.73m2)\n* Vitamin D (D2 + D3) deficient, defined as serum 25(OH)D level \\< 30 ng/mL\n* Corrected serum calcium \\< 10.2 mg/dL\n* Serum phosphate \\< 4.6 mg/dL\n* Serum albumin \\> 3.0 g/dL\n* Body mass index \\< 40 kg/m2\n* Ability to give informed consent\n\nExclusion Criteria:\n\n* Significant co-morbid conditions that lead the investigator to conclude that life expectancy is less than 1 year\n* Expected to undergo living related kidney transplant in next 6 months\n* Pregnant, breastfeeding, or unwilling to use adequate birth control\n* History of severe liver disease\n* Nephrotic range proteinuria (\\> 3.5 gm/day)\n* Use of active vitamin D analogs within 30 days of randomization",
+          "healthyVolunteers": false,
+          "sex": "ALL",
+          "minimumAge": "18 Years",
+          "maximumAge": "80 Years",
+          "stdAges": [
+            "ADULT",
+            "OLDER_ADULT"
+          ]
+        },
+        "desfechos_primarios": [
+          {
+            "title": "Compare the Difference Between the Calcitriol and Cholecalciferol Groups in Conduit Artery Endothelium-dependent Dilation (EDD) in Response to Treatment.",
+            "description": "EDD will be measured by brachial artery flow-mediated dilation (FMD). The mean change in percent FMD from baseline will be documented.",
+            "timeFrame": "6 months",
+            "unitOfMeasure": "percent change in FMD",
+            "paramType": "MEAN",
+            "dispersionType": "Standard Deviation",
+            "groups": [
+              {
+                "id": "OG000",
+                "title": "Cholecalciferol",
+                "description": "Cholecalciferol 4000 IU capsule by mouth daily x 1 month then 2000 IU capsule by mouth daily x 5 months\n\nCholecalciferol"
+              },
+              {
+                "id": "OG001",
+                "title": "Calcitriol",
+                "description": "Calcitriol 0.25 mcg capsule by mouth daily x 1 month then 0.5 mcg capsule by mouth daily x 5 months\n\nCalcitriol"
+              }
+            ],
+            "denoms": [
+              {
+                "units": "Participants",
+                "counts": [
+                  {
+                    "groupId": "OG000",
+                    "value": "58"
+                  },
+                  {
+                    "groupId": "OG001",
+                    "value": "57"
+                  }
+                ]
+              }
+            ],
+            "classes": [
+              {
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "-0.5",
+                        "spread": "4.2"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "0.3",
+                        "spread": "3.5"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "nct": "NCT00763555",
+      "titulo": "Efficacy and Safety Study of CD 2027 Spray in Subjects With Plaque-type Psoriasis",
+      "atualizado_em": "2022-08-23",
+      "nivel_evidencia": "humanos",
+      "linhas": [
+        "Condições registradas: Psoriasis",
+        "Participantes inscritos: 88. Sexo: ALL; idade mínima: 18 Years; idade máxima: não informada.",
+        "Desfecho primário: Percentage of Participants With Success Rate 1 (SR1) at Week 8. Período: Week 8. Medida: NUMBER; unidade: percentage of participants.",
+        "Descrição do desfecho: Success Rate 1 was defined as percentage of participants who achieved at least 2-grade improvement from Baseline on Global Severity Score (GSS) at Week 8. GSS is a 5-point scale which ranges from 0-4, where 0 = clear, 1 = almost clear, 2 = mild, 3 = moderate, 4 = severe, higher score indicated higher severity. All missing values were imputed by last observation carried forward (LOCF).",
+        "População analisada: ITT population is defined as all participants who were randomized and to whom medication is dispensed.",
+        "Grupo Calcitriol 3 mcg/g Spray: Participants applied Calcitriol 3 mcg/g spray topically to the affected areas twice daily for 8 weeks.",
+        "Grupo Calcitriol Vehicle: Participants applied placebo matched to Calcitriol 3 mcg/g spray topically to the affected areas twice daily for 8 weeks.",
+        "Desfecho primário: Percentage of Participants With Success Rate 1 (SR1) at Week 8; período: Week 8; medida: NUMBER; unidade: percentage of participants. Calcitriol 3 mcg/g Spray: 4.5; Calcitriol Vehicle: 0.0",
+        "Denominadores registrados (grupo, Participants): Calcitriol 3 mcg/g Spray: 44; Calcitriol Vehicle: 44",
+        "Desfecho primário: Percentage of Participants With Success Rate 2 (SR2) at Week 8. Período: Week 8. Medida: NUMBER; unidade: percentage of participants.",
+        "Descrição do desfecho: Success Rate 2 was defined as percentage of participants who achieved \"clear\" or \"almost clear\" on GSS at Week 8. GSS is a 5-point scale which ranges from 0-4, where 0 = clear, 1 = almost clear, 2 = mild, 3 = moderate, 4 = severe, higher score indicated higher severity. All missing values were imputed by last observation carried forward (LOCF).",
+        "População analisada: ITT population is defined as all participants who were randomized and to whom medication is dispensed.",
+        "Grupo Calcitriol 3 mcg/g Spray: Participants applied Calcitriol 3 mcg/g spray topically to the affected areas twice daily for 8 weeks.",
+        "Grupo Calcitriol Vehicle: Participants applied placebo matched to Calcitriol 3 mcg/g spray topically to the affected areas twice daily for 8 weeks.",
+        "Desfecho primário: Percentage of Participants With Success Rate 2 (SR2) at Week 8; período: Week 8; medida: NUMBER; unidade: percentage of participants. Calcitriol 3 mcg/g Spray: 4.5; Calcitriol Vehicle: 0.0",
+        "Denominadores registrados (grupo, Participants): Calcitriol 3 mcg/g Spray: 44; Calcitriol Vehicle: 44",
+        "Desfecho primário: Change From Baseline in Dermatologic Sum Score (DSS) at Week 8. Período: Baseline, Week 8. Medida: MEAN; unidade: score on a scale.",
+        "Descrição do desfecho: DSS is the sum of all the individual score of evaluated target lesion that includes plaque elevation (abnormal thickness of the psoriasis lesion), erythema (abnormal redness of the skin), and scaling (shedding of the stratum corneum). Each individual parameters evaluated the affected area by using a 5-point scale ranging from 0 to 4, that is, 0 = None; 1 = Mild; 2 = Moderate; 3 = Severe and 4 =Very severe, where higher score indicated worst condition. All missing values were imputed by last observation carried forward (LOCF). The total score of each parameter ranges from 0-12, where higher score indicated worst condition.",
+        "População analisada: ITT population is defined as all participants who were randomized and to whom medication is dispensed.",
+        "Grupo Calcitriol 3 mcg/g Spray: Participants applied Calcitriol 3 mcg/g spray topically to the affected areas twice daily for 8 weeks.",
+        "Grupo Calcitriol Vehicle: Participants applied placebo matched to Calcitriol 3 mcg/g spray topically to the affected areas twice daily for 8 weeks.",
+        "Desfecho primário: Change From Baseline in Dermatologic Sum Score (DSS) at Week 8; período: Baseline, Week 8; medida: MEAN; unidade: score on a scale. Calcitriol 3 mcg/g Spray: -1.2; Calcitriol Vehicle: -1.0",
+        "Denominadores registrados (grupo, Participants): Calcitriol 3 mcg/g Spray: 44; Calcitriol Vehicle: 44",
+        "Desfecho primário: Percentage of Participants With at Least 1-Grade Improvement From Baseline in Erythema, Scaling and Plaque Elevation. Período: Baseline, Week 8. Medida: NUMBER; unidade: percentage of participants.",
+        "Descrição do desfecho: Erythema (abnormal redness of skin) score is a 5-point scale: 0=None (No detectable erythema. Skin of normal color); 1=Mild (Slight pinkness present); 2=Moderate (Definite redness, easily recognized); 3=Severe (Intense redness) and 4=Severe (Very Intense redness). Scaling (shedding of stratum corneum) score is a 5- point scale: 0=None (No shedding); 1=Mild (Barely perceptible shedding, noticeable only on light scratching or rubbing); 2=Moderate (Obvious but not profuse shedding); 3=Severe (heavy scale production) and 4=Very severe (very thick scales). Plaque elevation (abnormal thickness of psoriasis lesion) score was a 5- point scale: 0=None (Normal skin thickness. No elevation of skin); 1=Mild (Barely perceptible elevation (by touching) of psoriasis plaques); 2=Moderate (Obvious elevation above normal skin level; moderate thickening); 3=Severe (definite thick elevation above normal skin level) and 4=Severe (Very thick elevation).",
+        "População analisada: ITT population is defined as all participants who were randomized and to whom medication is dispensed.",
+        "Grupo Calcitriol 3 mcg/g Spray: Participants applied Calcitriol 3 mcg/g spray topically to the affected areas twice daily for 8 weeks.",
+        "Grupo Calcitriol Vehicle: Participants applied placebo matched to Calcitriol 3 mcg/g spray topically to the affected areas twice daily for 8 weeks.",
+        "Desfecho primário: Percentage of Participants With at Least 1-Grade Improvement From Baseline in Erythema, Scaling and Plaque Elevation; período: Baseline, Week 8; medida: NUMBER; unidade: percentage of participants. Erythema: Calcitriol 3 mcg/g Spray: 38.6; Calcitriol Vehicle: 25.0 | Scaling: Calcitriol 3 mcg/g Spray: 40.9; Calcitriol Vehicle: 36.4 | Plaque elevation: Calcitriol 3 mcg/g Spray: 34.1; Calcitriol Vehicle: 36.4",
+        "Denominadores registrados (Erythema, Participants): Calcitriol 3 mcg/g Spray: 44; Calcitriol Vehicle: 44",
+        "Denominadores registrados (Scaling, Participants): Calcitriol 3 mcg/g Spray: 44; Calcitriol Vehicle: 44",
+        "Denominadores registrados (Plaque elevation, Participants): Calcitriol 3 mcg/g Spray: 44; Calcitriol Vehicle: 44"
+      ],
+      "preservado": false,
+      "consultado_em_registro": "2026-12-08T18:16:35.347497+00:00",
+      "contexto_original": {
+        "fonte": "https://clinicaltrials.gov/study/NCT00763555",
+        "condicoes": [
+          "Psoriasis"
+        ],
+        "intervencoes": [
+          {
+            "type": "DRUG",
+            "name": "CD 2027",
+            "description": "Participants applied Calcitriol 3 mcg/g spray topically to the affected areas twice daily for 8 weeks.",
+            "armGroupLabels": [
+              "Calcitriol 3 mcg/g Spray"
+            ],
+            "otherNames": [
+              "Calcitriol"
+            ]
+          },
+          {
+            "type": "DRUG",
+            "name": "Calcitriol Vehicle",
+            "description": "Participants applied placebo matched to Calcitriol 3 mcg/g spray topically to the affected areas twice daily for 8 weeks.",
+            "armGroupLabels": [
+              "Calcitriol Vehicle"
+            ]
+          }
+        ],
+        "desenho": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE2"
+          ],
+          "designInfo": {
+            "allocation": "RANDOMIZED",
+            "interventionModel": "PARALLEL",
+            "primaryPurpose": "TREATMENT",
+            "maskingInfo": {
+              "masking": "QUADRUPLE",
+              "whoMasked": [
+                "PARTICIPANT",
+                "CARE_PROVIDER",
+                "INVESTIGATOR",
+                "OUTCOMES_ASSESSOR"
+              ]
+            }
+          },
+          "enrollmentInfo": {
+            "count": 88,
+            "type": "ACTUAL"
+          }
+        },
+        "elegibilidade": {
+          "eligibilityCriteria": "Inclusion Criteria:\n\n* Participant has a diagnosis of plaque-type psoriasis up to 20% of body surface area (BSA) involved excluding the scalp, with a Global Severity Score of at least 3 (moderate) at Screening\n* Participant presents with a representative target lesion that is at least 16 cm² in area, is located on the non-bony areas of the skin, has a Scaling Score up to 2 (moderate), has a DSS of at least 4\n\nExclusion Criteria:\n\n* Other type of psoriasis (other than plaque)\n* Significant abnormal lab findings\n* Hypercalcemia",
+          "healthyVolunteers": false,
+          "sex": "ALL",
+          "minimumAge": "18 Years",
+          "stdAges": [
+            "ADULT",
+            "OLDER_ADULT"
+          ]
+        },
+        "desfechos_primarios": [
+          {
+            "title": "Percentage of Participants With Success Rate 1 (SR1) at Week 8",
+            "description": "Success Rate 1 was defined as percentage of participants who achieved at least 2-grade improvement from Baseline on Global Severity Score (GSS) at Week 8. GSS is a 5-point scale which ranges from 0-4, where 0 = clear, 1 = almost clear, 2 = mild, 3 = moderate, 4 = severe, higher score indicated higher severity. All missing values were imputed by last observation carried forward (LOCF).",
+            "populationDescription": "ITT population is defined as all participants who were randomized and to whom medication is dispensed.",
+            "timeFrame": "Week 8",
+            "unitOfMeasure": "percentage of participants",
+            "paramType": "NUMBER",
+            "groups": [
+              {
+                "id": "OG000",
+                "title": "Calcitriol 3 mcg/g Spray",
+                "description": "Participants applied Calcitriol 3 mcg/g spray topically to the affected areas twice daily for 8 weeks."
+              },
+              {
+                "id": "OG001",
+                "title": "Calcitriol Vehicle",
+                "description": "Participants applied placebo matched to Calcitriol 3 mcg/g spray topically to the affected areas twice daily for 8 weeks."
+              }
+            ],
+            "denoms": [
+              {
+                "units": "Participants",
+                "counts": [
+                  {
+                    "groupId": "OG000",
+                    "value": "44"
+                  },
+                  {
+                    "groupId": "OG001",
+                    "value": "44"
+                  }
+                ]
+              }
+            ],
+            "classes": [
+              {
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "4.5"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "0.0"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "title": "Percentage of Participants With Success Rate 2 (SR2) at Week 8",
+            "description": "Success Rate 2 was defined as percentage of participants who achieved \"clear\" or \"almost clear\" on GSS at Week 8. GSS is a 5-point scale which ranges from 0-4, where 0 = clear, 1 = almost clear, 2 = mild, 3 = moderate, 4 = severe, higher score indicated higher severity. All missing values were imputed by last observation carried forward (LOCF).",
+            "populationDescription": "ITT population is defined as all participants who were randomized and to whom medication is dispensed.",
+            "timeFrame": "Week 8",
+            "unitOfMeasure": "percentage of participants",
+            "paramType": "NUMBER",
+            "groups": [
+              {
+                "id": "OG000",
+                "title": "Calcitriol 3 mcg/g Spray",
+                "description": "Participants applied Calcitriol 3 mcg/g spray topically to the affected areas twice daily for 8 weeks."
+              },
+              {
+                "id": "OG001",
+                "title": "Calcitriol Vehicle",
+                "description": "Participants applied placebo matched to Calcitriol 3 mcg/g spray topically to the affected areas twice daily for 8 weeks."
+              }
+            ],
+            "denoms": [
+              {
+                "units": "Participants",
+                "counts": [
+                  {
+                    "groupId": "OG000",
+                    "value": "44"
+                  },
+                  {
+                    "groupId": "OG001",
+                    "value": "44"
+                  }
+                ]
+              }
+            ],
+            "classes": [
+              {
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "4.5"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "0.0"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "title": "Change From Baseline in Dermatologic Sum Score (DSS) at Week 8",
+            "description": "DSS is the sum of all the individual score of evaluated target lesion that includes plaque elevation (abnormal thickness of the psoriasis lesion), erythema (abnormal redness of the skin), and scaling (shedding of the stratum corneum). Each individual parameters evaluated the affected area by using a 5-point scale ranging from 0 to 4, that is, 0 = None; 1 = Mild; 2 = Moderate; 3 = Severe and 4 =Very severe, where higher score indicated worst condition. All missing values were imputed by last observation carried forward (LOCF). The total score of each parameter ranges from 0-12, where higher score indicated worst condition.",
+            "populationDescription": "ITT population is defined as all participants who were randomized and to whom medication is dispensed.",
+            "timeFrame": "Baseline, Week 8",
+            "unitOfMeasure": "score on a scale",
+            "paramType": "MEAN",
+            "dispersionType": "Standard Deviation",
+            "groups": [
+              {
+                "id": "OG000",
+                "title": "Calcitriol 3 mcg/g Spray",
+                "description": "Participants applied Calcitriol 3 mcg/g spray topically to the affected areas twice daily for 8 weeks."
+              },
+              {
+                "id": "OG001",
+                "title": "Calcitriol Vehicle",
+                "description": "Participants applied placebo matched to Calcitriol 3 mcg/g spray topically to the affected areas twice daily for 8 weeks."
+              }
+            ],
+            "denoms": [
+              {
+                "units": "Participants",
+                "counts": [
+                  {
+                    "groupId": "OG000",
+                    "value": "44"
+                  },
+                  {
+                    "groupId": "OG001",
+                    "value": "44"
+                  }
+                ]
+              }
+            ],
+            "classes": [
+              {
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "-1.2",
+                        "spread": "1.66"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "-1.0",
+                        "spread": "1.55"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "title": "Percentage of Participants With at Least 1-Grade Improvement From Baseline in Erythema, Scaling and Plaque Elevation",
+            "description": "Erythema (abnormal redness of skin) score is a 5-point scale: 0=None (No detectable erythema. Skin of normal color); 1=Mild (Slight pinkness present); 2=Moderate (Definite redness, easily recognized); 3=Severe (Intense redness) and 4=Severe (Very Intense redness). Scaling (shedding of stratum corneum) score is a 5- point scale: 0=None (No shedding); 1=Mild (Barely perceptible shedding, noticeable only on light scratching or rubbing); 2=Moderate (Obvious but not profuse shedding); 3=Severe (heavy scale production) and 4=Very severe (very thick scales). Plaque elevation (abnormal thickness of psoriasis lesion) score was a 5- point scale: 0=None (Normal skin thickness. No elevation of skin); 1=Mild (Barely perceptible elevation (by touching) of psoriasis plaques); 2=Moderate (Obvious elevation above normal skin level; moderate thickening); 3=Severe (definite thick elevation above normal skin level) and 4=Severe (Very thick elevation).",
+            "populationDescription": "ITT population is defined as all participants who were randomized and to whom medication is dispensed.",
+            "timeFrame": "Baseline, Week 8",
+            "unitOfMeasure": "percentage of participants",
+            "paramType": "NUMBER",
+            "groups": [
+              {
+                "id": "OG000",
+                "title": "Calcitriol 3 mcg/g Spray",
+                "description": "Participants applied Calcitriol 3 mcg/g spray topically to the affected areas twice daily for 8 weeks."
+              },
+              {
+                "id": "OG001",
+                "title": "Calcitriol Vehicle",
+                "description": "Participants applied placebo matched to Calcitriol 3 mcg/g spray topically to the affected areas twice daily for 8 weeks."
+              }
+            ],
+            "denoms": [
+              {
+                "units": "Participants",
+                "counts": [
+                  {
+                    "groupId": "OG000",
+                    "value": "44"
+                  },
+                  {
+                    "groupId": "OG001",
+                    "value": "44"
+                  }
+                ]
+              }
+            ],
+            "classes": [
+              {
+                "title": "Erythema",
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "38.6"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "25.0"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "Scaling",
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "40.9"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "36.4"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "Plaque elevation",
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "34.1"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "36.4"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

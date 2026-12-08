@@ -1,1 +1,105 @@
-[{"nct":"NCT00894803","titulo":"Study of the Combination Therapy of Rt-PA and Eptifibatide to Treat Acute Ischemic Stroke","fase":"Fase 2","n":126,"inicio":"2009","fim":"2012","condicoes":["AVC isquêmico","AVC","Infarto cerebral"],"doses":["0,9 mg/kg","0,75, 135 mcg/kg"],"frequencia":[],"via":["intravenosa"],"duracao":"90 dias","duracaoOrigem":"desfecho","braco":{"nome":"rt-PA and Eptifibatide","texto":"Subject will receive the standard dose (0.9mg/kg) of IV rt-PA. This IV dose will be discontinued at 40 minutes. The subject will immediately receive an IV bolus of 135mcg/kg eptifibatide followed by an IV infusion of 0.75 mcg/kg/min eptifibatide for 2 hours. Five out of six subjects will be in this group.","textoPt":"O sujeito receberá a dose padrão (0,9mg/kg) de rt-PA IV. Esta dose IV será interrompida em 40 minutos. O sujeito receberá imediatamente um bolus IV de 135mcg/kg de eptifibatida seguido por uma infusão IV de 0,75 mcg/kg/min de eptifibatida por 2 horas. Cinco dos seis sujeitos estarão neste grupo.","nomePt":"rt-PA e Eptifibatida"},"bracos":2,"esquema":{"tags":["Retirada / interrupção"],"trechos":["This IV dose will be discontinued at 40 minutes."],"trechosPt":["Esta dose IV será interrompida em 40 minutos."]},"condPt":true,"tituloPt":"Estudo da terapia combinada de Rt-PA e Eptifibatide para tratar acidente vascular cerebral isquêmico agudo"},{"nct":"NCT01076764","titulo":"Effect of Otamixaban Versus Unfractionated Heparin + Eptifibatide in Patients With Unstable Angina/Non ST Elevation Myocardial Infarction Undergoing Early Invasive Strategy","fase":"Fase 3","n":13220,"inicio":"2010","fim":"2013","condicoes":["Síndrome Coronariana Aguda"],"doses":["0,08, 0,1, 0,14 mg/kg","12, 60 UI","2, 180 mcg/kg"],"frequencia":[],"via":["intravenosa"],"duracao":null,"duracaoOrigem":null,"braco":{"nome":"UFH + Eptifibatide","texto":"From randomization until the end of the PCI or, if no PCI, up to Day 4 or hospital discharge whichever comes first:\n\n* Drug A: Placebo (for Otamixaban)\n* Drug B: UFH (60 IU/kg bolus followed by 12 IU/kg/h infusion)\n\nFrom PCI (downstream use) until 18-24 hour post PCI or hospital discharge whichever comes first:\n\n* Drug C: Eptifibatide (180 mcg/kg bolus followed by 2 mcg/kg/min infusion)","textoPt":"Desde a randomização até o final da ICP ou, se não houver ICP, até o Dia 4 ou alta hospitalar, o que ocorrer primeiro:\n\n* Medicamento A: Placebo (para Otamixaban)\n* Medicamento B: HNF (bólus de 60 UI/kg seguido de infusão de 12 UI/kg/h)\n\nDesde a ICP (uso posterior) até 18-24 horas após a ICP ou alta hospitalar, o que ocorrer primeiro:\n\n* Medicamento C: Eptifibatide (bólus de 180 mcg/kg seguido de infusão de 2 mcg/kg/min)","nomePt":"HNF + Eptifibatida"},"bracos":3,"esquema":null,"condPt":true,"tituloPt":"Efeito da otamixaban versus heparina não fracionada + eptifibatida em pacientes com angina instável/infarto do miocárdio sem elevação do segmento ST submetidos a estratégia invasiva precoce"},{"nct":"NCT00089895","titulo":"EARLY ACS: Early Glycoprotein IIb/IIIa Inhibition in Patients With Non-ST-segment Elevation Acute Coronary Syndrome (Study P03684AM2)(COMPLETED)","fase":"Fase 3","n":9406,"inicio":"2004","fim":"2008","condicoes":["Isquemia Miocárdica","Síndrome Coronariana Aguda"],"doses":["2, 180 mcg/kg"],"frequencia":[],"via":["intravenosa"],"duracao":null,"duracaoOrigem":null,"braco":{"nome":"Eptifibatide","texto":"Eptifibatide in addition to standard of care such as standard doses of aspirin, unfractionated heparin or low-molecular-weight heparin.","textoPt":"Eptifibatida em adição ao tratamento padrão, como doses padrão de aspirina, heparina não fracionada ou heparina de baixo peso molecular.","nomePt":"Eptifibatida"},"bracos":2,"esquema":null,"condPt":true,"tituloPt":"SCA PRECOCE: Inibição precoce da glicoproteína IIb/IIIa em pacientes com síndrome coronariana aguda sem elevação do segmento ST (estudo P03684AM2) (CONCLUÍDO)"}]
+[
+  {
+    "nct": "NCT01522417",
+    "titulo": "Shortened Aggrastat® Versus Integrilin in Percutaneous Coronary Intervention",
+    "fase": "Fase 2",
+    "n": 535,
+    "inicio": "2012",
+    "fim": "2018",
+    "condicoes": [
+      "Infarto do Miocárdio",
+      "Acute Coronary Syndromes",
+      "Unstable Angina"
+    ],
+    "doses": [
+      "2, 180 mcg/kg"
+    ],
+    "frequencia": [],
+    "via": [
+      "intravenosa",
+      "oral"
+    ],
+    "duracao": null,
+    "duracaoOrigem": null,
+    "braco": {
+      "nome": "Eptifibatide (Integrilin)",
+      "texto": "Eptifibatide (Integrilin) will be dosed as a 180 mcg/kg bolus followed by a 2.0 mcg/kg/min infusion for 12 to 18 hours, with a second 180 mcg/kg bolus 10 min after the first.\n\nPatients will receive eptifibatide (Integrilin) on a background of dual oral anti-platelet agents and unfractionated heparin (50 U/kg and repeat dosing per protocol guidelines).",
+      "textoPt": "",
+      "nomePt": ""
+    },
+    "bracos": 3,
+    "intervencaoVerificada": true,
+    "esquema": null,
+    "condPt": true,
+    "tituloPt": ""
+  },
+  {
+    "nct": "NCT03735979",
+    "titulo": "Multi-arm Optimization of Stroke Thrombolysis",
+    "fase": "Fase 3",
+    "n": 514,
+    "inicio": "2019",
+    "fim": "2023",
+    "condicoes": [
+      "Acute Ischemic Stroke"
+    ],
+    "doses": [
+      "0,75, 135 mcg/kg"
+    ],
+    "frequencia": [],
+    "via": [
+      "intravenosa"
+    ],
+    "duracao": null,
+    "duracaoOrigem": null,
+    "braco": {
+      "nome": "Eptifibatide",
+      "texto": "135µg/kg bolus followed by 0.75µg/kg/min infusion for two hours",
+      "textoPt": "",
+      "nomePt": "Eptifibatida"
+    },
+    "bracos": 3,
+    "intervencaoVerificada": true,
+    "esquema": {
+      "tags": [
+        "Retirada / interrupção"
+      ],
+      "trechos": [
+        "Eptifibatide was specifically developed to ensure rapid inhibition of platelet aggregation (within 15 minutes), a short half-life (\\~2 hours) and rapid dissociation from platelets with 50% restoration of platelet function within 2-4 hours of discontinuation."
+      ]
+    },
+    "condPt": true,
+    "tituloPt": ""
+  },
+  {
+    "nct": "NCT00426751",
+    "titulo": "Efficacy Of Eptifibatide Compared To Abciximab In Primary Percutaneous Coronary Intervention (PCI) For Acute ST Elevation Myocardial Infarction (STEMI)",
+    "fase": "Fase 3",
+    "n": 429,
+    "inicio": "2006",
+    "fim": "2007",
+    "condicoes": [
+      "Infarction, Myocardial"
+    ],
+    "doses": [
+      "2, 180 mcg/kg"
+    ],
+    "frequencia": [],
+    "via": [
+      "intravenosa"
+    ],
+    "duracao": null,
+    "duracaoOrigem": null,
+    "braco": {
+      "nome": "Eptifibatide",
+      "texto": "Intravenous bolus of 180 mcg/kg followed immediately by a continuous infusion of 2.0 mcg/kg/ min for 20-24 h after end of PCI, and a second bolus of 180 mcg/kg administered 10 min after the first bolus.",
+      "textoPt": "",
+      "nomePt": "Eptifibatida"
+    },
+    "bracos": 2,
+    "intervencaoVerificada": true,
+    "esquema": null,
+    "condPt": true,
+    "tituloPt": ""
+  }
+]

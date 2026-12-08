@@ -1,1 +1,78 @@
-[{"nct":"NCT01534208","titulo":"Safety Study of Enclomiphene Citrate in the Treatment of Men With Secondary Hypogonadism","fase":"Fase 3","n":499,"inicio":"2012","fim":"2013","condicoes":["Hipogonadismo Secundário"],"doses":["12,5, 25 mg"],"frequencia":["1×/dia"],"via":["oral"],"duracao":"6 meses","duracaoOrigem":"desfecho","braco":{"nome":"Androxal 12.5 mg","texto":"Androxal 12.5 mg daily","textoPt":"Androxal 12,5 mg por dia","nomePt":"Androxal 12,5 mg"},"bracos":2,"esquema":{"tags":["Aumento gradual da dose"],"trechos":["All subjects will be started at 12.5 mg Androxal and titrated to 25 mg if needed."],"trechosPt":["Todos os indivíduos serão iniciados com 12,5 mg de Androxal e titulados para 25 mg, se necessário."]},"condPt":true,"tituloPt":"Estudo de segurança do citrato de enclomifeno no tratamento de homens com hipogonadismo secundário"},{"nct":"NCT00796289","titulo":"Study to Assess the Efficacy and Safety of Three Dosage Strengths of Pulsatile GnRH Delivered From a Iontophoretic Patch Compared to Oral Treatment With Clomiphene or Placebo in Infertile Females","fase":"Fase 2","n":350,"inicio":"2009","fim":"2009","condicoes":["Infertilidade"],"doses":["10, 50 mg"],"frequencia":["1×/dia"],"via":["tópica/transdérmica","oral"],"duracao":"30 dias","duracaoOrigem":"desfecho","braco":{"nome":"Clomiphene Citrate","texto":"Placebo GnRH iontophoretic transdermal Lutrepatch with a high target delivery of pulsatile current (every 90 minutes) for 21 days and oral 50 mg clomiphene citrate for 5 days","textoPt":"Lutrepatch transdérmico iontoforético de GnRH placebo com alta administração de corrente pulsátil (a cada 90 minutos) por 21 dias e 50 mg de citrato de clomifeno oral por 5 dias","nomePt":"Citrato de Clomifeno"},"bracos":5,"esquema":null,"condPt":true,"tituloPt":"Estudo para avaliar a eficácia e segurança de três dosagens de GnRH pulsátil administradas a partir de um adesivo iontoforético em comparação ao tratamento oral com clomifeno ou placebo em mulheres inférteis"},{"nct":"NCT01619683","titulo":"Assessment of the Effects of Enclomiphene Citrate on Bone Mineral Density in Men With Secondary Hypogonadism","fase":"Fase 3","n":300,"inicio":"2012","fim":"2014","condicoes":["Efeito do tratamento na densidade mineral óssea"],"doses":["12,5, 25 mg"],"frequencia":["1×/dia"],"via":["oral"],"duracao":"52 semanas","duracaoOrigem":"desfecho","braco":{"nome":"Androxal","texto":"","nomePt":"Androxal"},"bracos":2,"esquema":null,"condPt":true,"tituloPt":"Avaliação dos efeitos do citrato de enclomifeno na densidade mineral óssea em homens com hipogonadismo secundário"}]
+[
+  {
+    "nct": "NCT00719186",
+    "titulo": "Pregnancy in Polycystic Ovary Syndrome II",
+    "fase": "Fase 3",
+    "n": 750,
+    "inicio": "2009",
+    "fim": "2013",
+    "condicoes": [
+      "Gravidez",
+      "Síndrome dos ovários policísticos"
+    ],
+    "doses": [
+      "50 mg"
+    ],
+    "frequencia": [
+      "1×/dia"
+    ],
+    "via": [],
+    "duracao": "16 meses",
+    "duracaoOrigem": "desfecho",
+    "braco": {
+      "nome": "A",
+      "texto": "Clomiphene citrate 50 mg every day for 5 days (day 3-7 of cycle), for a total of 5 cycles or 20 weeks",
+      "textoPt": "",
+      "nomePt": "UM"
+    },
+    "bracos": 2,
+    "intervencaoVerificada": true,
+    "esquema": {
+      "tags": [
+        "Ciclos / intermitente"
+      ],
+      "trechos": [
+        "Clomiphene citrate 50 mg every day for 5 days (day 3-7 of cycle), for a total of 5 cycles or 20 weeks Clomiphene citrate 50 mg every day for 5 days (day 3-7 of cycle), for a total of 5 cycles or 20 weeks"
+      ]
+    },
+    "condPt": true,
+    "tituloPt": ""
+  },
+  {
+    "nct": "NCT01044862",
+    "titulo": "Assessment of Multiple Intrauterine Gestations From Ovarian Stimulation",
+    "fase": "Fase 3",
+    "n": 900,
+    "inicio": "2010",
+    "fim": "2013",
+    "condicoes": [
+      "Gravidez",
+      "Unexplained Infertility"
+    ],
+    "doses": [
+      "100, 150 mg"
+    ],
+    "frequencia": [],
+    "via": [],
+    "duracao": null,
+    "duracaoOrigem": null,
+    "braco": {
+      "nome": "Clomiphene Citrate (CC)",
+      "texto": "CC will be administered at a dose of 100 mg/d on cycle days 3-7. Future cycles can be started at 50-150 mg/d.",
+      "textoPt": "",
+      "nomePt": ""
+    },
+    "bracos": 3,
+    "intervencaoVerificada": true,
+    "esquema": {
+      "tags": [
+        "Ciclos / intermitente"
+      ],
+      "trechos": [
+        "CC will be administered at a dose of 100 mg/d on cycle days 3-7."
+      ]
+    },
+    "condPt": true,
+    "tituloPt": ""
+  }
+]

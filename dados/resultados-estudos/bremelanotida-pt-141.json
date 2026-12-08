@@ -1,0 +1,811 @@
+{
+  "consultado_em": "2026-12-08T18:16:31.926714+00:00",
+  "estudos": [
+    {
+      "nct": "NCT02333071",
+      "titulo": "1. Study to Evaluate the Efficacy/Safety of Bremelanotide in Premenopausal Women With Hypoactive Sexual Desire Disorder",
+      "atualizado_em": "2021-04-09",
+      "nivel_evidencia": "humanos",
+      "linhas": [
+        "Condições registradas: Hypoactive Sexual Desire Disorder",
+        "Participantes inscritos: 723. Sexo: FEMALE; idade mínima: 18 Years; idade máxima: não informada.",
+        "Desfecho primário: Efficacy of a Fixed Dose of Bremelanotide as Measured by FSFI (Question Q1 and Q2), 28-day Recall.. Período: 8 weeks baseline plus 24 weeks (Main Study), 52 Weeks (OLE). Medida: MEAN; unidade: score on a scale.",
+        "Descrição do desfecho: As measured by change from baseline to end-of-study in the desire domain from the FSFI (Question Q1 and Q2), 28-day recall, co-primary endpoint - FSFI desire domain.\n\nFSFI = Female Sexual Function Index (FSFI): a multidimensional self-report instrument for the assessment of female sexual function. Its six subscales assess desire, arousal, lubrication, orgasm, satisfaction, and pain, by summing individual items that comprise the subscale and multiplying the sum by a factor, resulting in a score ranging from 1.2 to 6. Increasing scores on this scale represent an increase in sexual desire and is a positive outcome.",
+        "População analisada: A total of 363 of the 464 subjects who completed the Core Study Phase continued into the optional OLE Study Phase, including 124 in the BMT/BMT group and 239 in the PBO/BMT group.",
+        "Grupo Bremelanotide BMT/BMT: (Main Study) Subjects will self-administer a fixed dose (1.75 mg) of bremelanotide (BMT) subcutaneously (SC) via auto-injector on an as needed basis with no more than 1 dose taken every 24 hours for 24 weeks\n\n(OLE Study) Subjects will self-administer a fixed dose (1.75 mg) of bremelanotide (BMT) subcutaneously (SC) via auto-injector on an as needed basis with no more than 1 dose taken every 24 hours for 52 weeks\n\nbremelanotide: A melanocortin agonist and synthetic peptide analog of the naturally occurring hormone alpha-MSH (melanocyte-stimulating hormone)",
+        "Grupo Placebo PBO/BMT: (Main Study) PBO administered SC on an as-desired basis for 24 weeks\n\nPlacebo: Placebo\n\n(OLE Study) subjects will self-administer a fixed dose (1.75 mg) of bremelanotide (BMT) subcutaneously (SC) via auto-injector on an as needed basis with no more than 1 dose taken every 24 hours for 52 weeks\n\nBremelanotide: A melanocortin agonist and synthetic peptide analog of the naturally occurring hormone alpha-MSH (melanocyte-stimulating hormone)",
+        "Desfecho primário: Efficacy of a Fixed Dose of Bremelanotide as Measured by FSFI (Question Q1 and Q2), 28-day Recall.; período: 8 weeks baseline plus 24 weeks (Main Study), 52 Weeks (OLE); medida: MEAN; unidade: score on a scale. Main study: Bremelanotide BMT/BMT: 0.54; Placebo PBO/BMT: 0.24 | Open label extension: Bremelanotide BMT/BMT: 1.30; Placebo PBO/BMT: 0.77",
+        "Denominadores registrados (Main study, Participants): Bremelanotide BMT/BMT: 313; Placebo PBO/BMT: 315",
+        "Denominadores registrados (Open label extension, Participants): Bremelanotide BMT/BMT: 49; Placebo PBO/BMT: 97",
+        "Desfecho primário: Efficacy of a Fixed Dose of Bremelanotide as Measured by FSDS-DAO (Item 13). Período: 8 weeks baseline plus 24 weeks (Main Study), 52 Weeks (OLE). Medida: MEAN; unidade: score on a scale.",
+        "Descrição do desfecho: As measured by the change from baseline to End-of-Study of the Core Study in the bothered by low desire item from the FSDS-DAO (Female Sexual Distress Scale - Desire Arousal Orgasm) (item 13).: co-primary endpoint - FSDS-DAO bothered by low desire item 13.\n\nResponses range from 0 (never) to 4 (always). Decreasing scores on this scale represent an increase in sexual desire (positive outcome).",
+        "População analisada: A total of 363 of the 464 (78.2%) subjects who completed the Core Study Phase continued into the optional OLE Study Phase.",
+        "Grupo Bremelanotide BMT/BMT: (Main Study) Subjects will self-administer a fixed dose (1.75 mg) of bremelanotide (BMT) subcutaneously (SC) via auto-injector on an as needed basis with no more than 1 dose taken every 24 hours for 24 weeks\n\n(OLE Study) Subjects will self-administer a fixed dose (1.75 mg) of bremelanotide (BMT) subcutaneously (SC) via auto-injector on an as needed basis with no more than 1 dose taken every 24 hours for 52 weeks\n\nbremelanotide: A melanocortin agonist and synthetic peptide analog of the naturally occurring hormone alpha-MSH (melanocyte-stimulating hormone)",
+        "Grupo Placebo PBO/BMT: (Main Study) PBO administered SC on an as-desired basis for 24 weeks\n\nPlacebo: Placebo\n\n(OLE Study) subjects will self-administer a fixed dose (1.75 mg) of bremelanotide (BMT) subcutaneously (SC) via auto-injector on an as needed basis with no more than 1 dose taken every 24 hours for 52 weeks\n\nBremelanotide: A melanocortin agonist and synthetic peptide analog of the naturally occurring hormone alpha-MSH (melanocyte-stimulating hormone)",
+        "Desfecho primário: Efficacy of a Fixed Dose of Bremelanotide as Measured by FSDS-DAO (Item 13); período: 8 weeks baseline plus 24 weeks (Main Study), 52 Weeks (OLE); medida: MEAN; unidade: score on a scale. Main study: Bremelanotide BMT/BMT: -0.73; Placebo PBO/BMT: -0.36 | Open label extension: Bremelanotide BMT/BMT: -1.7; Placebo PBO/BMT: -0.9",
+        "Denominadores registrados (Main study, Participants): Bremelanotide BMT/BMT: 313; Placebo PBO/BMT: 314",
+        "Denominadores registrados (Open label extension, Participants): Bremelanotide BMT/BMT: 49; Placebo PBO/BMT: 97"
+      ],
+      "preservado": false,
+      "consultado_em_registro": "2026-12-08T18:16:31.926714+00:00",
+      "contexto_original": {
+        "fonte": "https://clinicaltrials.gov/study/NCT02333071",
+        "condicoes": [
+          "Hypoactive Sexual Desire Disorder"
+        ],
+        "intervencoes": [
+          {
+            "type": "DRUG",
+            "name": "Bremelanotide",
+            "description": "A melanocortin agonist and synthetic peptide analog of the naturally occurring hormone alpha-MSH (melanocyte-stimulating hormone)",
+            "armGroupLabels": [
+              "Bremelanotide (BMT/BMT)",
+              "Placebo (PBO/BMT)"
+            ],
+            "otherNames": [
+              "BMT",
+              "PT-141"
+            ]
+          },
+          {
+            "type": "OTHER",
+            "name": "Placebo",
+            "description": "Placebo",
+            "armGroupLabels": [
+              "Placebo (PBO/BMT)"
+            ],
+            "otherNames": [
+              "PBO"
+            ]
+          }
+        ],
+        "desenho": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE3"
+          ],
+          "designInfo": {
+            "allocation": "RANDOMIZED",
+            "interventionModel": "PARALLEL",
+            "primaryPurpose": "TREATMENT",
+            "maskingInfo": {
+              "masking": "TRIPLE",
+              "whoMasked": [
+                "PARTICIPANT",
+                "INVESTIGATOR",
+                "OUTCOMES_ASSESSOR"
+              ]
+            }
+          },
+          "enrollmentInfo": {
+            "count": 723,
+            "type": "ACTUAL"
+          }
+        },
+        "elegibilidade": {
+          "eligibilityCriteria": "Main Inclusion Criteria:\n\n* Has met diagnostic criteria for HSDD for at least 6 months\n* Is willing and able to understand and comply with all study requirements\n* Has a normal pelvic examination at screening\n\nMain Exclusion Criteria:\n\n* Subjects should be generally healthy premenopausal females with no psychological, gynecological or urological conditions which might contribute to the sexual dysfunction, compromise study participation, or confound interpretation of the study results\n* Not currently under treatment for the sexual dysfunction and willing to forego other treatments through the course of the clinical trial",
+          "healthyVolunteers": false,
+          "sex": "FEMALE",
+          "minimumAge": "18 Years",
+          "stdAges": [
+            "ADULT",
+            "OLDER_ADULT"
+          ]
+        },
+        "desfechos_primarios": [
+          {
+            "title": "Efficacy of a Fixed Dose of Bremelanotide as Measured by FSFI (Question Q1 and Q2), 28-day Recall.",
+            "description": "As measured by change from baseline to end-of-study in the desire domain from the FSFI (Question Q1 and Q2), 28-day recall, co-primary endpoint - FSFI desire domain.\n\nFSFI = Female Sexual Function Index (FSFI): a multidimensional self-report instrument for the assessment of female sexual function. Its six subscales assess desire, arousal, lubrication, orgasm, satisfaction, and pain, by summing individual items that comprise the subscale and multiplying the sum by a factor, resulting in a score ranging from 1.2 to 6. Increasing scores on this scale represent an increase in sexual desire and is a positive outcome.",
+            "populationDescription": "A total of 363 of the 464 subjects who completed the Core Study Phase continued into the optional OLE Study Phase, including 124 in the BMT/BMT group and 239 in the PBO/BMT group.",
+            "timeFrame": "8 weeks baseline plus 24 weeks (Main Study), 52 Weeks (OLE)",
+            "unitOfMeasure": "score on a scale",
+            "paramType": "MEAN",
+            "dispersionType": "Standard Deviation",
+            "groups": [
+              {
+                "id": "OG000",
+                "title": "Bremelanotide BMT/BMT",
+                "description": "(Main Study) Subjects will self-administer a fixed dose (1.75 mg) of bremelanotide (BMT) subcutaneously (SC) via auto-injector on an as needed basis with no more than 1 dose taken every 24 hours for 24 weeks\n\n(OLE Study) Subjects will self-administer a fixed dose (1.75 mg) of bremelanotide (BMT) subcutaneously (SC) via auto-injector on an as needed basis with no more than 1 dose taken every 24 hours for 52 weeks\n\nbremelanotide: A melanocortin agonist and synthetic peptide analog of the naturally occurring hormone alpha-MSH (melanocyte-stimulating hormone)"
+              },
+              {
+                "id": "OG001",
+                "title": "Placebo PBO/BMT",
+                "description": "(Main Study) PBO administered SC on an as-desired basis for 24 weeks\n\nPlacebo: Placebo\n\n(OLE Study) subjects will self-administer a fixed dose (1.75 mg) of bremelanotide (BMT) subcutaneously (SC) via auto-injector on an as needed basis with no more than 1 dose taken every 24 hours for 52 weeks\n\nBremelanotide: A melanocortin agonist and synthetic peptide analog of the naturally occurring hormone alpha-MSH (melanocyte-stimulating hormone)"
+              }
+            ],
+            "denoms": [
+              {
+                "units": "Participants",
+                "counts": [
+                  {
+                    "groupId": "OG000",
+                    "value": "313"
+                  },
+                  {
+                    "groupId": "OG001",
+                    "value": "315"
+                  }
+                ]
+              }
+            ],
+            "classes": [
+              {
+                "title": "Main study",
+                "denoms": [
+                  {
+                    "units": "Participants",
+                    "counts": [
+                      {
+                        "groupId": "OG000",
+                        "value": "313"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "315"
+                      }
+                    ]
+                  }
+                ],
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "0.54",
+                        "spread": "1.106"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "0.24",
+                        "spread": "0.994"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "Open label extension",
+                "denoms": [
+                  {
+                    "units": "Participants",
+                    "counts": [
+                      {
+                        "groupId": "OG000",
+                        "value": "49"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "97"
+                      }
+                    ]
+                  }
+                ],
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "1.30",
+                        "spread": "1.105"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "0.77",
+                        "spread": "1.138"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "title": "Efficacy of a Fixed Dose of Bremelanotide as Measured by FSDS-DAO (Item 13)",
+            "description": "As measured by the change from baseline to End-of-Study of the Core Study in the bothered by low desire item from the FSDS-DAO (Female Sexual Distress Scale - Desire Arousal Orgasm) (item 13).: co-primary endpoint - FSDS-DAO bothered by low desire item 13.\n\nResponses range from 0 (never) to 4 (always). Decreasing scores on this scale represent an increase in sexual desire (positive outcome).",
+            "populationDescription": "A total of 363 of the 464 (78.2%) subjects who completed the Core Study Phase continued into the optional OLE Study Phase.",
+            "timeFrame": "8 weeks baseline plus 24 weeks (Main Study), 52 Weeks (OLE)",
+            "unitOfMeasure": "score on a scale",
+            "paramType": "MEAN",
+            "dispersionType": "Standard Deviation",
+            "groups": [
+              {
+                "id": "OG000",
+                "title": "Bremelanotide BMT/BMT",
+                "description": "(Main Study) Subjects will self-administer a fixed dose (1.75 mg) of bremelanotide (BMT) subcutaneously (SC) via auto-injector on an as needed basis with no more than 1 dose taken every 24 hours for 24 weeks\n\n(OLE Study) Subjects will self-administer a fixed dose (1.75 mg) of bremelanotide (BMT) subcutaneously (SC) via auto-injector on an as needed basis with no more than 1 dose taken every 24 hours for 52 weeks\n\nbremelanotide: A melanocortin agonist and synthetic peptide analog of the naturally occurring hormone alpha-MSH (melanocyte-stimulating hormone)"
+              },
+              {
+                "id": "OG001",
+                "title": "Placebo PBO/BMT",
+                "description": "(Main Study) PBO administered SC on an as-desired basis for 24 weeks\n\nPlacebo: Placebo\n\n(OLE Study) subjects will self-administer a fixed dose (1.75 mg) of bremelanotide (BMT) subcutaneously (SC) via auto-injector on an as needed basis with no more than 1 dose taken every 24 hours for 52 weeks\n\nBremelanotide: A melanocortin agonist and synthetic peptide analog of the naturally occurring hormone alpha-MSH (melanocyte-stimulating hormone)"
+              }
+            ],
+            "denoms": [
+              {
+                "units": "Participants",
+                "counts": [
+                  {
+                    "groupId": "OG000",
+                    "value": "313"
+                  },
+                  {
+                    "groupId": "OG001",
+                    "value": "314"
+                  }
+                ]
+              }
+            ],
+            "classes": [
+              {
+                "title": "Main study",
+                "denoms": [
+                  {
+                    "units": "Participants",
+                    "counts": [
+                      {
+                        "groupId": "OG000",
+                        "value": "313"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "314"
+                      }
+                    ]
+                  }
+                ],
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "-0.73",
+                        "spread": "1.203"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "-0.36",
+                        "spread": "1.082"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "Open label extension",
+                "denoms": [
+                  {
+                    "units": "Participants",
+                    "counts": [
+                      {
+                        "groupId": "OG000",
+                        "value": "49"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "97"
+                      }
+                    ]
+                  }
+                ],
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "-1.7",
+                        "spread": "1.21"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "-0.9",
+                        "spread": "1.10"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "nct": "NCT02338960",
+      "titulo": "2. Study to Evaluate the Efficacy/Safety of Bremelanotide in Premenopausal Women With Hypoactive Sexual Desire Disorder",
+      "atualizado_em": "2021-01-28",
+      "nivel_evidencia": "humanos",
+      "linhas": [
+        "Condições registradas: Hypoactive Sexual Desire Disorder",
+        "Participantes inscritos: 714. Sexo: FEMALE; idade mínima: 18 Years; idade máxima: não informada.",
+        "Desfecho primário: Efficacy of a Fixed Dose of Bremelanotide as Measured by FSFI (Question Q1 and Q2), 28-day Recall.. Período: 8 weeks baseline plus 24 weeks (Main Study), 52 Weeks (OLE). Medida: MEAN; unidade: score on a scale.",
+        "Descrição do desfecho: As measured by change from baseline to end-of-study in the desire domain from the FSFI (Question Q1 and Q2), 28-day recall, co-primary endpoint - FSFI desire domain\n\nThis score is on a scale ranging from 1.2 to 6. A higher score on this scale represent an increase in sexual desire and is a better outcome.",
+        "População analisada: A total 321 of the 392 (81.9%) subjects who completed the Core Study Phase continued into the optional OLE Study Phase.",
+        "Grupo Bremelanotide BMT/BMT: (Main Study) Subjects will self-administer a fixed dose (1.75 mg) of bremelanotide (BMT) subcutaneously (SC) via auto-injector on an as needed basis with no more than 1 dose taken every 24 hours for 24 weeks\n\n(OLE Study) Subjects will self-administer a fixed dose (1.75 mg) of bremelanotide (BMT) subcutaneously (SC) via auto-injector on an as needed basis with no more than 1 dose taken every 24 hours for 52 weeks\n\nBremelanotide: A melanocortin agonist and synthetic peptide analog of the naturally occurring hormone alpha-MSH (melanocyte-stimulating hormone)",
+        "Grupo Placebo PBO/BMT: (Main Study) PBO administered SC on an as-desired basis for 24 weeks\n\nPlacebo: Placebo\n\n(OLE Study) subjects will self-administer a fixed dose (1.75 mg) of bremelanotide (BMT) subcutaneously (SC) via auto-injector on an as needed basis with no more than 1 dose taken every 24 hours for 52 weeks\n\nBremelanotide: A melanocortin agonist and synthetic peptide analog of the naturally occurring hormone alpha-MSH (melanocyte-stimulating hormone)",
+        "Desfecho primário: Efficacy of a Fixed Dose of Bremelanotide as Measured by FSFI (Question Q1 and Q2), 28-day Recall.; período: 8 weeks baseline plus 24 weeks (Main Study), 52 Weeks (OLE); medida: MEAN; unidade: score on a scale. Main study: Bremelanotide BMT/BMT: 0.63; Placebo PBO/BMT: 0.21 | Open label extension: Bremelanotide BMT/BMT: 1.25; Placebo PBO/BMT: 0.70",
+        "Denominadores registrados (Main study, Participants): Bremelanotide BMT/BMT: 282; Placebo PBO/BMT: 288",
+        "Denominadores registrados (Open label extension, Participants): Bremelanotide BMT/BMT: 53; Placebo PBO/BMT: 75",
+        "Desfecho primário: Efficacy of a Fixed Dose of Bremelanotide as Measured by FSDS-DAO (Item 13). Período: 8 weeks baseline plus 24 weeks (Main Study), 52 Weeks (OLE). Medida: MEAN; unidade: score on a scale.",
+        "Descrição do desfecho: As measured by the change from baseline to End-of-Study of the Core Study in the bothered by low desire item from the FSDS-DAO (item 13).\n\nResponses range from 0 (never) to 4 (always). Lower scores on this scale represent an increase in sexual desire and indicate a better outcome.\n\nHigher scores indicate a worse outcome.",
+        "População analisada: A total 321 of the 392 (81.9%) subjects who completed the Core Study Phase continued into the optional OLE Study Phase.",
+        "Grupo Bremelanotide BMT/BMT: (Main Study) Subjects will self-administer a fixed dose (1.75 mg) of bremelanotide (BMT) subcutaneously (SC) via auto-injector on an as needed basis with no more than 1 dose taken every 24 hours for 24 weeks\n\n(OLE Study) Subjects will self-administer a fixed dose (1.75 mg) of bremelanotide (BMT) subcutaneously (SC) via auto-injector on an as needed basis with no more than 1 dose taken every 24 hours for 52 weeks\n\nBremelanotide: A melanocortin agonist and synthetic peptide analog of the naturally occurring hormone alpha-MSH (melanocyte-stimulating hormone)",
+        "Grupo Placebo PBO/BMT: (Main Study) PBO administered SC on an as-desired basis for 24 weeks\n\nPlacebo: Placebo\n\n(OLE Study) subjects will self-administer a fixed dose (1.75 mg) of bremelanotide (BMT) subcutaneously (SC) via auto-injector on an as needed basis with no more than 1 dose taken every 24 hours for 52 weeks\n\nBremelanotide: A melanocortin agonist and synthetic peptide analog of the naturally occurring hormone alpha-MSH (melanocyte-stimulating hormone)",
+        "Desfecho primário: Efficacy of a Fixed Dose of Bremelanotide as Measured by FSDS-DAO (Item 13); período: 8 weeks baseline plus 24 weeks (Main Study), 52 Weeks (OLE); medida: MEAN; unidade: score on a scale. Main study: Bremelanotide BMT/BMT: -0.71; Placebo PBO/BMT: -0.42 | Open label extension: Bremelanotide BMT/BMT: -1.4; Placebo PBO/BMT: -0.9",
+        "Denominadores registrados (Main study, Participants): Bremelanotide BMT/BMT: 282; Placebo PBO/BMT: 285",
+        "Denominadores registrados (Open label extension, Participants): Bremelanotide BMT/BMT: 53; Placebo PBO/BMT: 75"
+      ],
+      "preservado": false,
+      "consultado_em_registro": "2026-12-08T18:16:31.926714+00:00",
+      "contexto_original": {
+        "fonte": "https://clinicaltrials.gov/study/NCT02338960",
+        "condicoes": [
+          "Hypoactive Sexual Desire Disorder"
+        ],
+        "intervencoes": [
+          {
+            "type": "DRUG",
+            "name": "Bremelanotide",
+            "description": "A melanocortin agonist and synthetic peptide analog of the naturally occurring hormone alpha-MSH (melanocyte-stimulating hormone)",
+            "armGroupLabels": [
+              "Bremelanotide (BMT/BMT)",
+              "Placebo (PBO/BMT)"
+            ],
+            "otherNames": [
+              "BMT",
+              "PT-141"
+            ]
+          },
+          {
+            "type": "DRUG",
+            "name": "Placebo",
+            "description": "Placebo",
+            "armGroupLabels": [
+              "Placebo (PBO/BMT)"
+            ],
+            "otherNames": [
+              "PBO"
+            ]
+          }
+        ],
+        "desenho": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE3"
+          ],
+          "designInfo": {
+            "allocation": "RANDOMIZED",
+            "interventionModel": "PARALLEL",
+            "primaryPurpose": "TREATMENT",
+            "maskingInfo": {
+              "masking": "TRIPLE",
+              "whoMasked": [
+                "PARTICIPANT",
+                "INVESTIGATOR",
+                "OUTCOMES_ASSESSOR"
+              ]
+            }
+          },
+          "enrollmentInfo": {
+            "count": 714,
+            "type": "ACTUAL"
+          }
+        },
+        "elegibilidade": {
+          "eligibilityCriteria": "Main Inclusion Criteria:\n\n* Has met diagnostic criteria for HSDD for at least 6 months\n* Is willing and able to understand and comply with all study requirements\n* Has a normal pelvic examination at screening\n\nMain Exclusion Criteria:\n\n* Subjects should be generally healthy premenopausal females with no psychological, gynecological or urological conditions which might contribute to the sexual dysfunction, compromise study participation, or confound interpretation of the study results\n* Not currently under treatment for the sexual dysfunction and willing to forego other treatments through the course of the clinical trial",
+          "healthyVolunteers": false,
+          "sex": "FEMALE",
+          "minimumAge": "18 Years",
+          "stdAges": [
+            "ADULT",
+            "OLDER_ADULT"
+          ]
+        },
+        "desfechos_primarios": [
+          {
+            "title": "Efficacy of a Fixed Dose of Bremelanotide as Measured by FSFI (Question Q1 and Q2), 28-day Recall.",
+            "description": "As measured by change from baseline to end-of-study in the desire domain from the FSFI (Question Q1 and Q2), 28-day recall, co-primary endpoint - FSFI desire domain\n\nThis score is on a scale ranging from 1.2 to 6. A higher score on this scale represent an increase in sexual desire and is a better outcome.",
+            "populationDescription": "A total 321 of the 392 (81.9%) subjects who completed the Core Study Phase continued into the optional OLE Study Phase.",
+            "timeFrame": "8 weeks baseline plus 24 weeks (Main Study), 52 Weeks (OLE)",
+            "unitOfMeasure": "score on a scale",
+            "paramType": "MEAN",
+            "dispersionType": "Standard Deviation",
+            "groups": [
+              {
+                "id": "OG000",
+                "title": "Bremelanotide BMT/BMT",
+                "description": "(Main Study) Subjects will self-administer a fixed dose (1.75 mg) of bremelanotide (BMT) subcutaneously (SC) via auto-injector on an as needed basis with no more than 1 dose taken every 24 hours for 24 weeks\n\n(OLE Study) Subjects will self-administer a fixed dose (1.75 mg) of bremelanotide (BMT) subcutaneously (SC) via auto-injector on an as needed basis with no more than 1 dose taken every 24 hours for 52 weeks\n\nBremelanotide: A melanocortin agonist and synthetic peptide analog of the naturally occurring hormone alpha-MSH (melanocyte-stimulating hormone)"
+              },
+              {
+                "id": "OG001",
+                "title": "Placebo PBO/BMT",
+                "description": "(Main Study) PBO administered SC on an as-desired basis for 24 weeks\n\nPlacebo: Placebo\n\n(OLE Study) subjects will self-administer a fixed dose (1.75 mg) of bremelanotide (BMT) subcutaneously (SC) via auto-injector on an as needed basis with no more than 1 dose taken every 24 hours for 52 weeks\n\nBremelanotide: A melanocortin agonist and synthetic peptide analog of the naturally occurring hormone alpha-MSH (melanocyte-stimulating hormone)"
+              }
+            ],
+            "denoms": [
+              {
+                "units": "Participants",
+                "counts": [
+                  {
+                    "groupId": "OG000",
+                    "value": "282"
+                  },
+                  {
+                    "groupId": "OG001",
+                    "value": "288"
+                  }
+                ]
+              }
+            ],
+            "classes": [
+              {
+                "title": "Main study",
+                "denoms": [
+                  {
+                    "units": "Participants",
+                    "counts": [
+                      {
+                        "groupId": "OG000",
+                        "value": "282"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "288"
+                      }
+                    ]
+                  }
+                ],
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "0.63",
+                        "spread": "1.036"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "0.21",
+                        "spread": "0.922"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "Open label extension",
+                "denoms": [
+                  {
+                    "units": "Participants",
+                    "counts": [
+                      {
+                        "groupId": "OG000",
+                        "value": "53"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "75"
+                      }
+                    ]
+                  }
+                ],
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "1.25",
+                        "spread": "1.158"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "0.70",
+                        "spread": "1.220"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "title": "Efficacy of a Fixed Dose of Bremelanotide as Measured by FSDS-DAO (Item 13)",
+            "description": "As measured by the change from baseline to End-of-Study of the Core Study in the bothered by low desire item from the FSDS-DAO (item 13).\n\nResponses range from 0 (never) to 4 (always). Lower scores on this scale represent an increase in sexual desire and indicate a better outcome.\n\nHigher scores indicate a worse outcome.",
+            "populationDescription": "A total 321 of the 392 (81.9%) subjects who completed the Core Study Phase continued into the optional OLE Study Phase.",
+            "timeFrame": "8 weeks baseline plus 24 weeks (Main Study), 52 Weeks (OLE)",
+            "unitOfMeasure": "score on a scale",
+            "paramType": "MEAN",
+            "dispersionType": "Standard Deviation",
+            "groups": [
+              {
+                "id": "OG000",
+                "title": "Bremelanotide BMT/BMT",
+                "description": "(Main Study) Subjects will self-administer a fixed dose (1.75 mg) of bremelanotide (BMT) subcutaneously (SC) via auto-injector on an as needed basis with no more than 1 dose taken every 24 hours for 24 weeks\n\n(OLE Study) Subjects will self-administer a fixed dose (1.75 mg) of bremelanotide (BMT) subcutaneously (SC) via auto-injector on an as needed basis with no more than 1 dose taken every 24 hours for 52 weeks\n\nBremelanotide: A melanocortin agonist and synthetic peptide analog of the naturally occurring hormone alpha-MSH (melanocyte-stimulating hormone)"
+              },
+              {
+                "id": "OG001",
+                "title": "Placebo PBO/BMT",
+                "description": "(Main Study) PBO administered SC on an as-desired basis for 24 weeks\n\nPlacebo: Placebo\n\n(OLE Study) subjects will self-administer a fixed dose (1.75 mg) of bremelanotide (BMT) subcutaneously (SC) via auto-injector on an as needed basis with no more than 1 dose taken every 24 hours for 52 weeks\n\nBremelanotide: A melanocortin agonist and synthetic peptide analog of the naturally occurring hormone alpha-MSH (melanocyte-stimulating hormone)"
+              }
+            ],
+            "denoms": [
+              {
+                "units": "Participants",
+                "counts": [
+                  {
+                    "groupId": "OG000",
+                    "value": "282"
+                  },
+                  {
+                    "groupId": "OG001",
+                    "value": "288"
+                  }
+                ]
+              }
+            ],
+            "classes": [
+              {
+                "title": "Main study",
+                "denoms": [
+                  {
+                    "units": "Participants",
+                    "counts": [
+                      {
+                        "groupId": "OG000",
+                        "value": "282"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "285"
+                      }
+                    ]
+                  }
+                ],
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "-0.71",
+                        "spread": "1.145"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "-0.42",
+                        "spread": "1.047"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "Open label extension",
+                "denoms": [
+                  {
+                    "units": "Participants",
+                    "counts": [
+                      {
+                        "groupId": "OG000",
+                        "value": "53"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "75"
+                      }
+                    ]
+                  }
+                ],
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "-1.4",
+                        "spread": "1.20"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "-0.9",
+                        "spread": "1.07"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "nct": "NCT01382719",
+      "titulo": "Bremelanotide in Premenopausal Women With Female Sexual Arousal Disorder and/or Hypoactive Sexual Desire Disorder",
+      "atualizado_em": "2014-12-18",
+      "nivel_evidencia": "humanos",
+      "linhas": [
+        "O registro foi encontrado, mas faltam dados estruturados suficientes para apresentar resultados com contexto. Consulte a fonte."
+      ],
+      "preservado": false,
+      "consultado_em_registro": "2026-12-08T18:16:31.926714+00:00",
+      "contexto_original": {
+        "fonte": "https://clinicaltrials.gov/study/NCT01382719",
+        "condicoes": [
+          "Female Sexual Arousal Disorder",
+          "Hypoactive Sexual Desire Disorder"
+        ],
+        "intervencoes": [
+          {
+            "type": "DRUG",
+            "name": "bremelanotide",
+            "description": "Subjects will administer drug on an as needed basis, prior to anticipated sexual activity.\n\nInvestigational product: Bremelanotide aqueous solution for subcutaneous (SC) injection, provided as pre-filled syringes containing 0.75, 1.25, or 1.75 mg in 0.3 mL volume. Subjects will self-administer bremelanotide by SC injection into the anterior thigh or abdomen.\n\nPlacebo: Same formulation as the investigation product but without the active ingredient, provided as pre-filled syringes containing 0.3 mL volume. Subjects will self-administer the placebo by SC injection in the same manner as the investigational product.",
+            "armGroupLabels": [
+              "Placebo",
+              "bremelanotide arm 1",
+              "bremelanotide arm 2",
+              "bremelanotide arm 3"
+            ],
+            "otherNames": [
+              "PT-141"
+            ]
+          }
+        ],
+        "desenho": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE2"
+          ],
+          "designInfo": {
+            "allocation": "RANDOMIZED",
+            "interventionModel": "PARALLEL",
+            "primaryPurpose": "TREATMENT",
+            "maskingInfo": {
+              "masking": "TRIPLE",
+              "whoMasked": [
+                "PARTICIPANT",
+                "INVESTIGATOR",
+                "OUTCOMES_ASSESSOR"
+              ]
+            }
+          },
+          "enrollmentInfo": {
+            "count": 612,
+            "type": "ACTUAL"
+          }
+        },
+        "elegibilidade": {
+          "eligibilityCriteria": "Inclusion Criteria:\n\nFemale, at least 21 years of age, and premenopausal Previously experienced sexual arousal during sexual activity and/or normal level of desire in the past for least 2 years.\n\nWilling to engage in sexual activities Currently in stable relationship with a partner(male or female)for at least 6 months.\n\nIf subject has a male sexual partner, has recorded a score of \"not impotent\" or \"minimally impotent\" on Single-question Assessment of ED.\n\nFor at least 6 months before Screening, has met diagnostic criteria for FSAD, HSDD, or mixed FSAD/HSDD Has a negative serum pregnancy test (hCG) at Screening and, if subject's partner is male, has used a medically acceptable form of contraception for the 3 months before Screening (Visit 1), and is willing to continue for the duration of the trial and 1 month following the last dose of trial drug.\n\nHas a normal pelvic examination. At Screening or documented within 12 months before Screening, has:normal Pap test results with or without history of positive HPV, dysplasia, or ASCUS that has resolved or been treated;Pap test results positive for ASCUS and negative for HPV;Pap test results positive for HPV AND no ASCUS or dysplasia on Pap or condyloma present upon examination.\n\nAt Screening and Visit 2, meets all necessary questionnaire scores.\n\nExclusion Criteria:\n\nMedical condition that is unstable or uncontrolled despite current therapy. History of unresolved sexual trauma or abuse. Pregnant or nursing. Lifelong anorgasmia, vaginismus, sexual pain disorder, sexual aversion disorder, or persistent sexual arousal disorder.\n\nFemale sexual dysfunction caused by untreated endocrine disease. Has or has had any of the following: hepatitis C, other infectious hepatitis, infectious blood disorders such as HIV; myocardial infarction;stroke.\n\nHas or has had any of the following within 12 months before Screening:chronic dyspareunia not attributable to vaginal dryness; pelvic inflammatory disease; chronic or complicated UTI, or an active STD other than herpes and condyloma; cervical dysplasia, including LGSIL and HGSIL and/or ASCUS with HPV; significant cervicitis as manifested by mucopurulent discharge from the cervix.\n\nHas had any of the following within 6 months before Screening:≥ 2 outbreaks of genital herpes; occurrence/recurrence of clinically significant condyloma;clinically unstable angina or clinically unstable arrhythmia;significant CNS diseases;AST or ALT concentrations \\> 3 times the ULN;serum creatinine \\> 2.5 mg/dL;any other clinically significant abnormal laboratory result.\n\nHas used prohibited medications within the 3 months before Screening:\n\nHas currently active moderate to severe vaginitis or a clinically significant vaginal infection.\n\nHas one or more significant gynecologic conditions . Is taking or has received treatment for psychosis, bipolar disorder, depression, and/or alcohol/substance abuse within 6 months before Screening.\n\nIs currently receiving psychotherapy for the treatment of FSAD and/or HSDD. Has any of the following: Uncontrolled hypertension;Systolic BP of ≥ 140 mm Hg at Screening;Diastolic BP of ≥ 90 mm Hg at Screening; Treatment for hypertension that has changed in the 3 months before Screening.\n\nHad a hysterectomy with bilateral oophorectomy. Had a hysterectomy without bilateral oophorectomy AND meets several other criteria.\n\nIs taking contraceptives that have affected the menstrual cycle or caused amenorrhea AND did not have a normal menstrual cycle before starting the contraceptive medication.",
+          "healthyVolunteers": false,
+          "sex": "FEMALE",
+          "minimumAge": "21 Years",
+          "stdAges": [
+            "ADULT",
+            "OLDER_ADULT"
+          ]
+        },
+        "desfechos_primarios": [
+          {
+            "title": "The Primary Efficacy Endpoint is Change From Baseline to End of Study in the Number of Satisfying Sexual Events (SSE)",
+            "description": "The primary efficacy endpoint is change from baseline to end of study in the number of satisfying sexual events (SSEs), computed as the number of events during the last 4 weeks of treatment with FSEP-R Q10 = \"Yes\" minus the number of baseline events with FSEP-R Q10 = \"Yes.\" Efficacy analyses were done with the MITT population which consisted of all randomized subjects who took at least 1 dose of double-blind treatment after the 2 in-clinic doses of double-blind medication and who had at least 1 follow-up visit (Visit 10 or later) to ensure that FSEP-R data were reviewed and confirmed by the investigative site.",
+            "timeFrame": "4 - 12 weeks from baseline to end of study (total study duration 20 weeks). Baseline was the 4-week single-blind placebo period.",
+            "unitOfMeasure": "SSEs",
+            "paramType": "MEAN",
+            "dispersionType": "Standard Deviation",
+            "groups": [
+              {
+                "id": "OG000",
+                "title": "Placebo",
+                "description": "identical formulation without active ingredient"
+              },
+              {
+                "id": "OG001",
+                "title": "Bremelanotide Arm 1",
+                "description": "low dose 0.75 mg BMT"
+              },
+              {
+                "id": "OG002",
+                "title": "Bremelanotide Arm 2",
+                "description": "middle dose 1.25 mg BMT"
+              },
+              {
+                "id": "OG003",
+                "title": "Bremelanotide Arm 3",
+                "description": "high dose 1.75 mg BMT"
+              }
+            ],
+            "denoms": [
+              {
+                "units": "Participants",
+                "counts": [
+                  {
+                    "groupId": "OG000",
+                    "value": "91"
+                  },
+                  {
+                    "groupId": "OG001",
+                    "value": "87"
+                  },
+                  {
+                    "groupId": "OG002",
+                    "value": "75"
+                  },
+                  {
+                    "groupId": "OG003",
+                    "value": "74"
+                  }
+                ]
+              }
+            ],
+            "classes": [
+              {
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "0.2",
+                        "spread": "2.29"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "0.6",
+                        "spread": "3.55"
+                      },
+                      {
+                        "groupId": "OG002",
+                        "value": "0.7",
+                        "spread": "1.81"
+                      },
+                      {
+                        "groupId": "OG003",
+                        "value": "0.8",
+                        "spread": "2.86"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "analyses": [
+              {
+                "groupIds": [
+                  "OG000",
+                  "OG003"
+                ],
+                "testedNonInferiority": false,
+                "nonInferiorityType": "SUPERIORITY_OR_OTHER",
+                "pValue": "<0.05",
+                "statisticalMethod": "Van Elteren",
+                "paramType": "Mean Difference (Final Values)",
+                "paramValue": "0.0215",
+                "ciPctValue": "95",
+                "ciNumSides": "TWO_SIDED",
+                "ciLowerLimit": "0.0",
+                "ciUpperLimit": "1.0",
+                "dispersionType": "STANDARD_DEVIATION",
+                "dispersionValue": "2.9"
+              },
+              {
+                "groupIds": [
+                  "OG000",
+                  "OG001",
+                  "OG002",
+                  "OG003"
+                ],
+                "testedNonInferiority": false,
+                "nonInferiorityType": "SUPERIORITY_OR_OTHER",
+                "pValue": "<0.05",
+                "statisticalMethod": "Van Elteren",
+                "paramType": "Mean Difference (Final Values)",
+                "paramValue": "0.0012",
+                "ciPctValue": "95",
+                "ciNumSides": "TWO_SIDED",
+                "ciLowerLimit": "0.00",
+                "ciUpperLimit": "0.06",
+                "dispersionType": "STANDARD_DEVIATION",
+                "dispersionValue": "0.0012"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

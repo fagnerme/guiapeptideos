@@ -1,0 +1,35 @@
+[
+  {
+    "nct": "NCT06662539",
+    "titulo": "Once-weekly Petrelintide Versus Placebo for Obesity or Overweight With Co-morbidities",
+    "fase": "Fase 2",
+    "n": 493,
+    "inicio": "2024",
+    "fim": "2025",
+    "condicoes": [
+      "Obesidade"
+    ],
+    "doses": [
+      "1, 2,5, 5, 7, 9 mg"
+    ],
+    "frequencia": [
+      "1×/semana"
+    ],
+    "via": [
+      "subcutânea"
+    ],
+    "duracao": "28 semanas",
+    "duracaoOrigem": "desfecho",
+    "braco": {
+      "nome": "Petrelintide 1.0 mg",
+      "texto": "Participants will self-inject petrelintide 1.0 mg subcutaneously once a week.",
+      "textoPt": "",
+      "nomePt": ""
+    },
+    "bracos": 6,
+    "intervencaoVerificada": true,
+    "esquema": null,
+    "condPt": true,
+    "tituloPt": ""
+  }
+]

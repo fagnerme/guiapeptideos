@@ -284,3 +284,7 @@ Object.assign(TIMELINE, {
   "Gozetotide": [[2020, "Primeira aprovação registrada no ChEMBL"]],
   "Urofollitropin": [[1986, "Primeira aprovação registrada no ChEMBL"]],
 });
+
+Object.assign(TIMELINE, {
+
+});

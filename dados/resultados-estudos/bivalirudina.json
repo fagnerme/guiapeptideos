@@ -1,0 +1,155 @@
+{
+  "consultado_em": "2026-12-08T18:16:30.744411+00:00",
+  "estudos": [
+    {
+      "nct": "NCT01087723",
+      "titulo": "European Ambulance Acute Coronary Syndrome (ACS) Angiography Trial",
+      "atualizado_em": "2016-02-12",
+      "nivel_evidencia": "humanos",
+      "linhas": [
+        "Condições registradas: Acute Coronary Syndrome",
+        "Participantes inscritos: 2198. Sexo: ALL; idade mínima: 18 Years; idade máxima: não informada.",
+        "Desfecho primário: The Composite Incidence of Death and Non-coronary Artery Bypass Graft (CABG) Major Bleeding. Período: Within 30 days. Medida: NUMBER; unidade: percentage of participants.",
+        "Descrição do desfecho: A participant was defined to have had a composite event if the participant experienced at least 1 of the 2 components (death or non-CABG major bleeding) of the composite. Incidence=the number of participants to experience the event/total number of at risk participants x 100. Death was defined as death from any cause at any time. Non-CABG major bleeding was defined as any 1 of the following: intra-cranial, retroperitoneal, intraocular, access site hemorrhage requiring radiological or surgical intervention, reduction in hemoglobin (Hb) concentration of \\>4 grams/deciliter (g/dL) without an overt source of bleeding, reduction in hemoglobin concentration of \\>3 g/dL with an overt source of bleeding; re-intervention for bleeding, or use of any blood product transfusion.",
+        "População analisada: Participants who were randomized and signed an ICF; ITT population",
+        "Grupo Bivalirudin: Given immediately upon enrollment as an IV bolus of 0.75 mg/kg, followed immediately by an infusion of 1.75 mg/kg/h. This infusion was to be run continuously until completion of PCI, at which time the infusion was reduced to 0.25 mg/kg/h for at least 4 hours. An optional PCI-dose infusion of 1.75 mg/kg/h was also permitted for up to 4 hours at the discretion of the operator.",
+        "Grupo Standard of Care: Heparins With Optional GPI: Standard-of-care anti-thrombotic therapy as outlined in the European Society of Cardiology Dosing Guidelines for Management of STE-ACS, not including bivalirudin: UFH (100 international IU/kg without GPI and 60 IU/kg with GPI). Any of the following approved GPIs were used either as a routine strategy or as a bail out: eptifibatide (two 180-μg/kg IV boluses with a 10-min interval followed by an infusion of 2.0 μg/kg/min for 72-96 hours); tirofiban (25 μg/kg followed by an infusion of 0.15 μg/kg/min for 18-24 hours); or abciximab (bolus of 0.25 mg/kg followed by an infusion of 0.125 μg/kg/min for 12-24 hours \\[maximum dose of 10 μg/min\\]).\n\nFor this study, the control consisted of treatment with UFH or LMWH with or without GPI and is referred to as \"heparins with optional GPI.\"",
+        "Desfecho primário: The Composite Incidence of Death and Non-coronary Artery Bypass Graft (CABG) Major Bleeding; período: Within 30 days; medida: NUMBER; unidade: percentage of participants. Bivalirudin: 5.1; Standard of Care: Heparins With Optional GPI: 8.5",
+        "Denominadores registrados (grupo, Participants): Bivalirudin: 1089; Standard of Care: Heparins With Optional GPI: 1109"
+      ],
+      "preservado": false,
+      "consultado_em_registro": "2026-12-08T18:16:30.744411+00:00",
+      "contexto_original": {
+        "fonte": "https://clinicaltrials.gov/study/NCT01087723",
+        "condicoes": [
+          "Acute Coronary Syndrome"
+        ],
+        "intervencoes": [
+          {
+            "type": "DRUG",
+            "name": "Bivalirudin",
+            "armGroupLabels": [
+              "Bivalirudin"
+            ],
+            "otherNames": [
+              "Angiox",
+              "Angiomax"
+            ]
+          },
+          {
+            "type": "DRUG",
+            "name": "Heparin",
+            "armGroupLabels": [
+              "Standard of Care: Heparins with Optional GPI"
+            ],
+            "otherNames": [
+              "UFH",
+              "LMWH"
+            ]
+          }
+        ],
+        "desenho": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE3"
+          ],
+          "designInfo": {
+            "allocation": "RANDOMIZED",
+            "interventionModel": "PARALLEL",
+            "primaryPurpose": "TREATMENT",
+            "maskingInfo": {
+              "masking": "NONE"
+            }
+          },
+          "enrollmentInfo": {
+            "count": 2198,
+            "type": "ACTUAL"
+          }
+        },
+        "elegibilidade": {
+          "eligibilityCriteria": "Inclusion Criteria:\n\nThe decision to randomize participants was made by a qualified physician or paramedic who was present at the time.\n\nParticipants were included in the study if they presented either via ambulance or to a center where PCI was not performed and met all of the following criteria:\n\n1. Provided written informed consent before initiation of any study related procedures. Participants randomized in the ambulance may initially have signed an abridged version.\n2. Aged ≥18 years at the time of randomization.\n3. Had a presumed diagnosis of STE-ACS with onset of symptoms of \\>20 minutes and \\<12 hours with one or more of the following:\n\n   * ST segment elevation of ≥1 millimeters (mm) in ≥2 contiguous leads\n   * Presumably new left bundle branch block\n   * An infero-lateral myocardial infarction with ST segment depression of ≥1 mm in ≥2 of leads V1-3 with a positive terminal T wave\n4. All participants would proceed with emergent angiography and primary PCI if indicated \\<2 hours after first medical contact\n\nExclusion Criteria:\n\nParticipants were excluded from the study if any of the following exclusion criteria applied prior to randomization:\n\n1. Any bleeding diathesis or severe hematological disease or history of intra-cerebral mass, aneurysm, arterio-venous malformation, hemorrhagic stroke, intra-cranial hemorrhage, or gastrointestinal or genitourinary bleeding within the last 2 weeks.\n2. Participants who had undergone recent surgery (including biopsy) within the last 2 weeks.\n3. Participants who were on warfarin (not applicable if International Normalized Ratio known to be \\<1.5).\n4. Participants who had received UFH, LMWH, or bivalirudin immediately before randomization.\n5. Thrombolytic therapy within the last 48 hours.\n6. Absolute contra-indications or allergy that could not be pre-medicated to iodinated contrast or to any of the study medications including aspirin or clopidogrel.\n7. Contraindications to angiography, including but not limited to severe peripheral vascular disease.\n8. If it was known, pregnant or nursing mothers. Women of child-bearing age were asked if they were pregnant or thought that they may be pregnant.\n9. If it is known, a creatinine clearance \\<30 milliliter/minute or dialysis dependent.\n10. Previous enrolment in this study.\n11. Treatment with other investigational drugs or devices within the 30 days preceding randomization or planned use of other investigational drugs or devices in this trial.\n12. Participants may not have been enrolled if the duration of randomized investigational medicinal product anti-thrombin infusion was likely to be \\<30 minutes from the time of onset to the commencement of angiography.\n13. Participants may not have been enrolled within a primary PCI-capable hospital (unless at the time of randomization, the catheter laboratory was not available, and the participant required transfer to another primary PCI capable hospital).\n14. Estimated body weight of \\>120 kg",
+          "healthyVolunteers": false,
+          "sex": "ALL",
+          "minimumAge": "18 Years",
+          "stdAges": [
+            "ADULT",
+            "OLDER_ADULT"
+          ]
+        },
+        "desfechos_primarios": [
+          {
+            "title": "The Composite Incidence of Death and Non-coronary Artery Bypass Graft (CABG) Major Bleeding",
+            "description": "A participant was defined to have had a composite event if the participant experienced at least 1 of the 2 components (death or non-CABG major bleeding) of the composite. Incidence=the number of participants to experience the event/total number of at risk participants x 100. Death was defined as death from any cause at any time. Non-CABG major bleeding was defined as any 1 of the following: intra-cranial, retroperitoneal, intraocular, access site hemorrhage requiring radiological or surgical intervention, reduction in hemoglobin (Hb) concentration of \\>4 grams/deciliter (g/dL) without an overt source of bleeding, reduction in hemoglobin concentration of \\>3 g/dL with an overt source of bleeding; re-intervention for bleeding, or use of any blood product transfusion.",
+            "populationDescription": "Participants who were randomized and signed an ICF; ITT population",
+            "timeFrame": "Within 30 days",
+            "unitOfMeasure": "percentage of participants",
+            "paramType": "NUMBER",
+            "groups": [
+              {
+                "id": "OG000",
+                "title": "Bivalirudin",
+                "description": "Given immediately upon enrollment as an IV bolus of 0.75 mg/kg, followed immediately by an infusion of 1.75 mg/kg/h. This infusion was to be run continuously until completion of PCI, at which time the infusion was reduced to 0.25 mg/kg/h for at least 4 hours. An optional PCI-dose infusion of 1.75 mg/kg/h was also permitted for up to 4 hours at the discretion of the operator."
+              },
+              {
+                "id": "OG001",
+                "title": "Standard of Care: Heparins With Optional GPI",
+                "description": "Standard-of-care anti-thrombotic therapy as outlined in the European Society of Cardiology Dosing Guidelines for Management of STE-ACS, not including bivalirudin: UFH (100 international IU/kg without GPI and 60 IU/kg with GPI). Any of the following approved GPIs were used either as a routine strategy or as a bail out: eptifibatide (two 180-μg/kg IV boluses with a 10-min interval followed by an infusion of 2.0 μg/kg/min for 72-96 hours); tirofiban (25 μg/kg followed by an infusion of 0.15 μg/kg/min for 18-24 hours); or abciximab (bolus of 0.25 mg/kg followed by an infusion of 0.125 μg/kg/min for 12-24 hours \\[maximum dose of 10 μg/min\\]).\n\nFor this study, the control consisted of treatment with UFH or LMWH with or without GPI and is referred to as \"heparins with optional GPI.\""
+              }
+            ],
+            "denoms": [
+              {
+                "units": "Participants",
+                "counts": [
+                  {
+                    "groupId": "OG000",
+                    "value": "1089"
+                  },
+                  {
+                    "groupId": "OG001",
+                    "value": "1109"
+                  }
+                ]
+              }
+            ],
+            "classes": [
+              {
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "5.1"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "8.5"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "analyses": [
+              {
+                "groupIds": [
+                  "OG000",
+                  "OG001"
+                ],
+                "testedNonInferiority": false,
+                "nonInferiorityType": "SUPERIORITY_OR_OTHER",
+                "pValue": "0.0014",
+                "statisticalMethod": "Chi-squared",
+                "paramType": "Relative risk",
+                "paramValue": "0.60",
+                "ciPctValue": "95",
+                "ciNumSides": "TWO_SIDED",
+                "ciLowerLimit": "0.43",
+                "ciUpperLimit": "0.82"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}
