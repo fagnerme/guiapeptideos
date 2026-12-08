@@ -1,0 +1,250 @@
+{
+  "consultado_em": "2026-12-07T22:24:33.893569+00:00",
+  "estudos": [
+    {
+      "nct": "NCT04699032",
+      "titulo": "Study of Pharmacokinetics and Safety of Apraglutide in Participants With Normal and Impaired Kidney Function.",
+      "atualizado_em": "2024-10-26",
+      "nivel_evidencia": "humanos",
+      "linhas": [
+        "Condições registradas: Chronic Kidney Disease",
+        "Participantes inscritos: 16. Sexo: ALL; idade mínima: 18 Years; idade máxima: 75 Years.",
+        "Desfecho primário: Maximum Plasma Concentration (Cmax) of Apraglutide. Período: 5 minutes pre-dose up to 240 hours after dosing on Day 1. Medida: MEAN; unidade: ng/mL.",
+        "Descrição do desfecho: Pharmacokinetic (PK) samples collected for the measurement of plasma concentration of apraglutide were analyzed using a validated analytical method in compliance with applicable standard operating procedures.",
+        "População analisada: The PK parameter analysis population included all participants assigned to the investigational medicinal product (IMP) who were treated and had at least one of the PK parameters of primary interest measured.",
+        "Grupo Severely Impaired Renal Function: Participants with eGFR values \\<30 mL/min/1.73 m\\^2, but not requiring hemodialysis, received 5 mg SC apraglutide on Day 1.",
+        "Grupo Normal Renal Function: Participants with eGFR values ≥90 mL/min/1.73 m\\^2 received 5 mg SC apraglutide on Day 1.",
+        "Desfecho primário: Maximum Plasma Concentration (Cmax) of Apraglutide; período: 5 minutes pre-dose up to 240 hours after dosing on Day 1; medida: MEAN; unidade: ng/mL. Severely Impaired Renal Function: 39.5; Normal Renal Function: 65.8",
+        "Denominadores registrados (grupo, Participants): Severely Impaired Renal Function: 8; Normal Renal Function: 8",
+        "Desfecho primário: Area Under the Concentration-time Curve From Time Zero to Infinity (AUCinf) of Apraglutide. Período: 5 minutes pre-dose up to 240 hours after dosing on Day 1. Medida: MEAN; unidade: h*ng/mL.",
+        "Descrição do desfecho: PK samples collected for the measurement of plasma concentration of apraglutide were analyzed using a validated analytical method in compliance with applicable standard operating procedures.",
+        "População analisada: The PK parameter analysis population included all participants assigned to the IMP who were treated and had at least one of the PK parameters of primary interest measured.",
+        "Grupo Severely Impaired Renal Function: Participants with eGFR values \\<30 mL/min/1.73 m\\^2, but not requiring hemodialysis, received 5 mg SC apraglutide on Day 1.",
+        "Grupo Normal Renal Function: Participants with eGFR values ≥90 mL/min/1.73 m\\^2 received 5 mg SC apraglutide on Day 1.",
+        "Desfecho primário: Area Under the Concentration-time Curve From Time Zero to Infinity (AUCinf) of Apraglutide; período: 5 minutes pre-dose up to 240 hours after dosing on Day 1; medida: MEAN; unidade: h*ng/mL. Severely Impaired Renal Function: 3330; Normal Renal Function: 5050",
+        "Denominadores registrados (grupo, Participants): Severely Impaired Renal Function: 8; Normal Renal Function: 8"
+      ],
+      "preservado": false,
+      "consultado_em_registro": "2026-12-07T22:24:33.893569+00:00",
+      "contexto_original": {
+        "fonte": "https://clinicaltrials.gov/study/NCT04699032",
+        "condicoes": [
+          "Chronic Kidney Disease"
+        ],
+        "intervencoes": [
+          {
+            "type": "DRUG",
+            "name": "Apraglutide",
+            "description": "Single dose of apraglutide 5 mg.",
+            "armGroupLabels": [
+              "Mild Renal Impairment",
+              "Moderate Renal Impairment",
+              "Normal Healthy Match",
+              "Severe Renal Impairment"
+            ]
+          }
+        ],
+        "desenho": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE1"
+          ],
+          "designInfo": {
+            "allocation": "NON_RANDOMIZED",
+            "interventionModel": "PARALLEL",
+            "primaryPurpose": "TREATMENT",
+            "maskingInfo": {
+              "masking": "NONE"
+            }
+          },
+          "enrollmentInfo": {
+            "count": 16,
+            "type": "ACTUAL"
+          }
+        },
+        "elegibilidade": {
+          "eligibilityCriteria": "Inclusion Criteria:\n\nAll Participants\n\n* Age between 18 and 75 years inclusive\n* Subjects who are willing and able to comply with the study procedures\n* Subjects able to understand and willing to sign the informed consent\n* Body mass index (BMI) of ≥17.5 to ≤40 kg/m2; and a total body weight of \\>50 kg (110 lb).\n* Women of childbearing potential (WOCBP) on highly effective method of contraception during the trial and for 1 month after the end of trial (EOT) visit. Sterilized or infertile or postmenopausal females.\n* Male subjects with a female partner of childbearing potential: highly effective methods of contraception and no sperm donation during the trial and for 1 month after (EOT) visit.\n\nHealthy participants\n\n* No clinically relevant abnormalities (medical history, vital signs, ECG, safety labs)\n* eGFR measured by CKD-EPI ≥90 mL/min/1.73 m2) at two screening visits\n* Demographically comparable to the group of subjects with impaired renal function:\n\nParticipants with impaired renal function\n\n* Severe renal impairment: eGFR \\<30 mL/min/1.73 m2, but not requiring hemodialysis\n* Moderate renal impairment: eGFR ≥30 mL/min/1.73 m2 and \\<60 mL/min/1.73 m2\n* Mild renal impairment: eGFR ≥60 and \\<90 mL/min/1.73 m2\n\nExclusion Criteria:\n\nAll Subjects\n\n* Renal transplant recipients\n* History of systemic infection\n* Any active malignancies or history of malignancies within the past 2 years\n* Acute or chronic medical or psychiatric condition\n* Treatment with an IMP within 30 days or 5 half-lives (whichever is longer) preceding the dose of IMP\n* Male subjects partners of WOCBP who are unable to comply with the contraceptive measures\n* History of clinically significant intestinal adhesions and/or chronic abdominal pain\n* History of known colon polyps or family history of familial adenomatous polyposis\n* Positive blood screen for hepatitis C antibody, hepatitis B surface antigen or human immunodeficiency virus (HIV)-1 and -2 antibodies\n* Serum albumin concentration \\<25 g/L (2.5 g/dL)\n* Hemoglobin concentration \\<90 g/L (9.0 g/dL)\n* Aspartate amino transaminase (AST) or alanine amino transaminase (ALT) values \\>2 × upper limit of normal (ULN)\n* Proteinuria of \\>3 g total bilirubin \\>1.5 × ULN\n* Positive urine test for alcohol or illicit drugs at either Screening or admission.\n* Clinically significant abnormalities on 12-lead ECG\n* Use of prescription or non-prescription drugs and dietary supplements within 7 days or five half-lives (whichever is longer) prior to Day 1. Stable concomitant medications may be given to subjects with renal impairment, if they are considered necessary for the welfare of the subjects.\n* History of regular alcohol consumption exceeding seven drinks/week for females or 14 drinks/week for males (1 drink = 5 ounces \\[150 mL\\] of wine, or 12 ounces \\[360 mL\\] of beer, or 1.5 ounces \\[45 mL\\] of hard liquor) within 3 months of Screening\n* Female subjects of childbearing potential who are unwilling or unable to use highly effective methods of contraception for the duration of the trial and for at least 1 month after the administration of the IMP; pregnant female subjects; female subjects planning to become pregnant during the duration of the trial and until 1 month after the administration of the IMP; breastfeeding female subjects\n* Blood donation of approximately 500 mL or more within 60 days prior to the dose of IMP. Plasma donations of approximately 500 mL or more within 28 days prior to the dose of IMP\n\nAdditional Exclusion Criteria for Healthy Subjects with Normal Renal Function\n\n* Evidence or history of clinically significant abnormalities\n* Evidence or history of clinically significant dermatological condition\n\nAdditional Exclusion Criteria for Subjects with Impaired Renal Function\n\n* Subjects requiring hemodialysis and/or peritoneal dialysis\n* Subjects with other clinically significant disease\n* Subjects with any significant hepatic, cardiac, or pulmonary disease or subjects who are clinically nephrotic. Hypertension, diabetes mellitus, hyperparathyroidism, ischemic heart disease are not cause for exclusion as long as the subject is medically stable and any drugs that are administered for these conditions are not expected to interfere with the PK of apraglutide.\n* Screening BP ≥180 mmHg (systolic) or ≥110 mmHg (diastolic)",
+          "healthyVolunteers": true,
+          "sex": "ALL",
+          "minimumAge": "18 Years",
+          "maximumAge": "75 Years",
+          "stdAges": [
+            "ADULT",
+            "OLDER_ADULT"
+          ]
+        },
+        "desfechos_primarios": [
+          {
+            "title": "Maximum Plasma Concentration (Cmax) of Apraglutide",
+            "description": "Pharmacokinetic (PK) samples collected for the measurement of plasma concentration of apraglutide were analyzed using a validated analytical method in compliance with applicable standard operating procedures.",
+            "populationDescription": "The PK parameter analysis population included all participants assigned to the investigational medicinal product (IMP) who were treated and had at least one of the PK parameters of primary interest measured.",
+            "timeFrame": "5 minutes pre-dose up to 240 hours after dosing on Day 1",
+            "unitOfMeasure": "ng/mL",
+            "paramType": "MEAN",
+            "dispersionType": "Standard Deviation",
+            "groups": [
+              {
+                "id": "OG000",
+                "title": "Severely Impaired Renal Function",
+                "description": "Participants with eGFR values \\<30 mL/min/1.73 m\\^2, but not requiring hemodialysis, received 5 mg SC apraglutide on Day 1."
+              },
+              {
+                "id": "OG001",
+                "title": "Normal Renal Function",
+                "description": "Participants with eGFR values ≥90 mL/min/1.73 m\\^2 received 5 mg SC apraglutide on Day 1."
+              }
+            ],
+            "denoms": [
+              {
+                "units": "Participants",
+                "counts": [
+                  {
+                    "groupId": "OG000",
+                    "value": "8"
+                  },
+                  {
+                    "groupId": "OG001",
+                    "value": "8"
+                  }
+                ]
+              }
+            ],
+            "classes": [
+              {
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "39.5",
+                        "spread": "13.7"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "65.8",
+                        "spread": "37.5"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "analyses": [
+              {
+                "groupIds": [
+                  "OG000",
+                  "OG001"
+                ],
+                "nonInferiorityType": "OTHER",
+                "nonInferiorityComment": "Analysis of variance (ANOVA) was used to compare the natural log transformed Cmax for apraglutide between normal renal function group (Reference) and the severe impaired renal group (Test). Estimates of the mean differences and corresponding 90% confidence intervals (CIs) were obtained from the model. The mean differences and 90% CIs for the mean differences were exponentiated to provide estimates of the geometric least-square mean ratio (Test/Reference) and 90% CIs for the ratios.",
+                "paramType": "Geometric least-square mean ratio",
+                "paramValue": "0.620",
+                "ciPctValue": "90",
+                "ciNumSides": "TWO_SIDED",
+                "ciLowerLimit": "0.423",
+                "ciUpperLimit": "0.909"
+              }
+            ]
+          },
+          {
+            "title": "Area Under the Concentration-time Curve From Time Zero to Infinity (AUCinf) of Apraglutide",
+            "description": "PK samples collected for the measurement of plasma concentration of apraglutide were analyzed using a validated analytical method in compliance with applicable standard operating procedures.",
+            "populationDescription": "The PK parameter analysis population included all participants assigned to the IMP who were treated and had at least one of the PK parameters of primary interest measured.",
+            "timeFrame": "5 minutes pre-dose up to 240 hours after dosing on Day 1",
+            "unitOfMeasure": "h*ng/mL",
+            "paramType": "MEAN",
+            "dispersionType": "Standard Deviation",
+            "groups": [
+              {
+                "id": "OG000",
+                "title": "Severely Impaired Renal Function",
+                "description": "Participants with eGFR values \\<30 mL/min/1.73 m\\^2, but not requiring hemodialysis, received 5 mg SC apraglutide on Day 1."
+              },
+              {
+                "id": "OG001",
+                "title": "Normal Renal Function",
+                "description": "Participants with eGFR values ≥90 mL/min/1.73 m\\^2 received 5 mg SC apraglutide on Day 1."
+              }
+            ],
+            "denoms": [
+              {
+                "units": "Participants",
+                "counts": [
+                  {
+                    "groupId": "OG000",
+                    "value": "8"
+                  },
+                  {
+                    "groupId": "OG001",
+                    "value": "8"
+                  }
+                ]
+              }
+            ],
+            "classes": [
+              {
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "3330",
+                        "spread": "1150"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "5050",
+                        "spread": "3170"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "analyses": [
+              {
+                "groupIds": [
+                  "OG000",
+                  "OG001"
+                ],
+                "nonInferiorityType": "OTHER",
+                "nonInferiorityComment": "ANOVA was used to compare the natural log transformed AUCinf for apraglutide between normal renal function group (Reference) and the severe impaired renal group (Test). Estimates of the mean differences and corresponding 90% CIs were obtained from the model. The mean differences and 90% CIs for the mean differences were exponentiated to provide estimates of the geometric least-square mean ratio (Test/Reference) and 90% CIs for the ratios.",
+                "paramType": "Geometric least-square mean ratio",
+                "paramValue": "0.694",
+                "ciPctValue": "90",
+                "ciNumSides": "TWO_SIDED",
+                "ciLowerLimit": "0.458",
+                "ciUpperLimit": "1.050"
+              }
+            ]
+          }
+        ]
+      },
+      "historico": [
+        {
+          "nct": "NCT04699032",
+          "titulo": "Study of Pharmacokinetics and Safety of Apraglutide in Participants With Normal and Impaired Kidney Function.",
+          "atualizado_em": "2024-10-26",
+          "linhas": [
+            "Condições registradas: Chronic Kidney Disease",
+            "Participantes inscritos: 16. Sexo: ALL; idade mínima: 18 Years; idade máxima: 75 Years.",
+            "Desfecho primário: Maximum Plasma Concentration (Cmax) of Apraglutide. Período: 5 minutes pre-dose up to 240 hours after dosing on Day 1. Medida: MEAN; unidade: ng/mL.",
+            "Descrição do desfecho: Pharmacokinetic (PK) samples collected for the measurement of plasma concentration of apraglutide were analyzed using a validated analytical method in compliance with applicable standard operating procedures.",
+            "População analisada: The PK parameter analysis population included all participants assigned to the investigational medicinal product (IMP) who were treated and had at least one of the PK parameters of primary interest measured.",
+            "Grupo Severely Impaired Renal Function: Participants with eGFR values \\<30 mL/min/1.73 m\\^2, but not requiring hemodialysis, received 5 mg SC apraglutide on Day 1.",
+            "Grupo Normal Renal Function: Participants with eGFR values ≥90 mL/min/1.73 m\\^2 received 5 mg SC apraglutide on Day 1.",
+            "Desfecho primário: Maximum Plasma Concentration (Cmax) of Apraglutide; período: 5 minutes pre-dose up to 240 hours after dosing on Day 1; medida: MEAN; unidade: ng/mL. Severely Impaired Renal Function: 39.5; Normal Renal Function: 65.8",
+            "Denominadores registrados (grupo, Participants): Severely Impaired Renal Function: 8; Normal Renal Function: 8",
+            "Desfecho primário: Area Under the Concentration-time Curve From Time Zero to Infinity (AUCinf) of Apraglutide. Período: 5 minutes pre-dose up to 240 hours after dosing on Day 1. Medida: MEAN; unidade: h*ng/mL.",
+            "Descrição do desfecho: PK samples collected for the measurement of plasma concentration of apraglutide were analyzed using a validated analytical method in compliance with applicable standard operating procedures.",
+            "População analisada: The PK parameter analysis population included all participants assigned to the IMP who were treated and had at least one of the PK parameters of primary interest measured.",
+            "Grupo Severely Impaired Renal Function: Participants with eGFR values \\<30 mL/min/1.73 m\\^2, but not requiring hemodialysis, received 5 mg SC apraglutide on Day 1.",
+            "Grupo Normal Renal Function: Participants with eGFR values ≥90 mL/min/1.73 m\\^2 received 5 mg SC apraglutide on Day 1.",
+            "Desfecho primário: Area Under the Concentration-time Curve From Time Zero to Infinity (AUCinf) of Apraglutide; período: 5 minutes pre-dose up to 240 hours after dosing on Day 1; medida: MEAN; unidade: h*ng/mL. Severely Impaired Renal Function: 3330; Normal Renal Function: 5050",
+            "Denominadores registrados (grupo, Participants): Severely Impaired Renal Function: 8; Normal Renal Function: 8"
+          ]
+        }
+      ]
+    }
+  ]
+}

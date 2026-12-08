@@ -1,0 +1,659 @@
+{
+  "consultado_em": "2026-12-07T22:24:33.328853+00:00",
+  "estudos": [
+    {
+      "nct": "NCT04575467",
+      "titulo": "A Study to Evaluate the Efficacy, Safety and Tolerability of CBL-514 Injection for Reducing Subcutaneous Fat (Stage 1)",
+      "atualizado_em": "2024-08-09",
+      "nivel_evidencia": "humanos",
+      "linhas": [
+        "Condições registradas: Subcutaneous Fat",
+        "Participantes inscritos: 25. Sexo: ALL; idade mínima: 18 Years; idade máxima: 64 Years.",
+        "Desfecho primário: Number of Treatment Emergent Adverse Events. Período: Up to 4 weeks after treatment. Medida: NUMBER; unidade: number of events.",
+        "Descrição do desfecho: Number of treatment emergent adverse events (TEAEs)",
+        "População analisada: Safety Population",
+        "Grupo CBL-514 320 mg: CBL-514 will be administered via injection into the thigh subcutaneous adipose layer.",
+        "Grupo CBL-514 480 mg: CBL-514 will be administered via injection into the abdomen subcutaneous adipose layer.",
+        "Grupo CBL-514 640 mg: CBL-514 will be administered via injection into the abdomen subcutaneous adipose layer.",
+        "Grupo CBL-514 800 mg: CBL-514 will be administered via injection into the abdomen subcutaneous adipose layer.",
+        "Desfecho primário: Number of Treatment Emergent Adverse Events; período: Up to 4 weeks after treatment; medida: NUMBER; unidade: number of events. CBL-514 320 mg: 103; CBL-514 480 mg: 57; CBL-514 640 mg: 69; CBL-514 800 mg: 61",
+        "Denominadores registrados (grupo, Participants): CBL-514 320 mg: 6; CBL-514 480 mg: 7; CBL-514 640 mg: 6; CBL-514 800 mg: 6",
+        "Desfecho primário: Number of Participants With Clinically Significant Abnormalities in Clinical Laboratory Values. Período: Up to 4 weeks after treatment. Medida: COUNT_OF_PARTICIPANTS; unidade: Participants.",
+        "Descrição do desfecho: The clinical laboratory tests include Biochemistry, Hematology, Coagulation and Urinalysis test",
+        "População analisada: Safety Population",
+        "Grupo CBL-514 320 mg: CBL-514 will be administered via injection into the thigh subcutaneous adipose layer.",
+        "Grupo CBL-514 480 mg: CBL-514 will be administered via injection into the abdomen subcutaneous adipose layer.",
+        "Grupo CBL-514 640 mg: CBL-514 will be administered via injection into the abdomen subcutaneous adipose layer.",
+        "Grupo CBL-514 800 mg: CBL-514 will be administered via injection into the abdomen subcutaneous adipose layer.",
+        "Desfecho primário: Number of Participants With Clinically Significant Abnormalities in Clinical Laboratory Values; período: Up to 4 weeks after treatment; medida: COUNT_OF_PARTICIPANTS; unidade: Participants. CBL-514 320 mg: 0; CBL-514 480 mg: 0; CBL-514 640 mg: 0; CBL-514 800 mg: 1",
+        "Denominadores registrados (grupo, Participants): CBL-514 320 mg: 6; CBL-514 480 mg: 7; CBL-514 640 mg: 6; CBL-514 800 mg: 6",
+        "Desfecho primário: Number of Participants With Clinically Significant Abnormalities in Vital Signs. Período: Up to 4 weeks after treatment. Medida: COUNT_OF_PARTICIPANTS; unidade: Participants.",
+        "Descrição do desfecho: Vital signs measurements include temperature, pulse rate, blood pressure, and respiratory rate",
+        "População analisada: Safety Population",
+        "Grupo CBL-514 320 mg: CBL-514 will be administered via injection into the thigh subcutaneous adipose layer.",
+        "Grupo CBL-514 480 mg: CBL-514 will be administered via injection into the abdomen subcutaneous adipose layer.",
+        "Grupo CBL-514 640 mg: CBL-514 will be administered via injection into the abdomen subcutaneous adipose layer.",
+        "Grupo CBL-514 800 mg: CBL-514 will be administered via injection into the abdomen subcutaneous adipose layer.",
+        "Desfecho primário: Number of Participants With Clinically Significant Abnormalities in Vital Signs; período: Up to 4 weeks after treatment; medida: COUNT_OF_PARTICIPANTS; unidade: Participants. CBL-514 320 mg: 0; CBL-514 480 mg: 0; CBL-514 640 mg: 0; CBL-514 800 mg: 0",
+        "Denominadores registrados (grupo, Participants): CBL-514 320 mg: 6; CBL-514 480 mg: 7; CBL-514 640 mg: 6; CBL-514 800 mg: 6",
+        "Desfecho primário: Number of Participants With Clinically Significant Abnormalities in Electrocardiogram (ECG). Período: Up to 4 weeks after treatment. Medida: COUNT_OF_PARTICIPANTS; unidade: Participants.",
+        "Descrição do desfecho: ECG parameters include heart rate, RR interval, PR interval, QT interval, QTc interval, and QRS interval",
+        "População analisada: Safety Population",
+        "Grupo CBL-514 320 mg: CBL-514 will be administered via injection into the thigh subcutaneous adipose layer.",
+        "Grupo CBL-514 480 mg: CBL-514 will be administered via injection into the abdomen subcutaneous adipose layer.",
+        "Grupo CBL-514 640 mg: CBL-514 will be administered via injection into the abdomen subcutaneous adipose layer.",
+        "Grupo CBL-514 800 mg: CBL-514 will be administered via injection into the abdomen subcutaneous adipose layer.",
+        "Desfecho primário: Number of Participants With Clinically Significant Abnormalities in Electrocardiogram (ECG); período: Up to 4 weeks after treatment; medida: COUNT_OF_PARTICIPANTS; unidade: Participants. CBL-514 320 mg: 0; CBL-514 480 mg: 0; CBL-514 640 mg: 0; CBL-514 800 mg: 0",
+        "Denominadores registrados (grupo, Participants): CBL-514 320 mg: 6; CBL-514 480 mg: 7; CBL-514 640 mg: 6; CBL-514 800 mg: 6",
+        "Desfecho primário: Number of Participants With Clinically Significant Abnormalities in Physical Examination. Período: Up to 4 weeks after treatment. Medida: COUNT_OF_PARTICIPANTS; unidade: Participants.",
+        "Descrição do desfecho: Physical examinations include assessment of cardiovascular, respiratory, gastrointestinal, and neurological systems",
+        "População analisada: ITT Population",
+        "Grupo CBL-514 320 mg: CBL-514 will be administered via injection into the thigh subcutaneous adipose layer.",
+        "Grupo CBL-514 480 mg: CBL-514 will be administered via injection into the abdomen subcutaneous adipose layer.",
+        "Grupo CBL-514 640 mg: CBL-514 will be administered via injection into the abdomen subcutaneous adipose layer.",
+        "Grupo CBL-514 800 mg: CBL-514 will be administered via injection into the abdomen subcutaneous adipose layer.",
+        "Desfecho primário: Number of Participants With Clinically Significant Abnormalities in Physical Examination; período: Up to 4 weeks after treatment; medida: COUNT_OF_PARTICIPANTS; unidade: Participants. CBL-514 320 mg: 0; CBL-514 480 mg: 0; CBL-514 640 mg: 0; CBL-514 800 mg: 0",
+        "Denominadores registrados (grupo, Participants): CBL-514 320 mg: 6; CBL-514 480 mg: 7; CBL-514 640 mg: 6; CBL-514 800 mg: 6",
+        "Desfecho primário: Number of Participants With Injection Site Reactions. Período: Up to 4 weeks after treatment. Medida: COUNT_OF_PARTICIPANTS; unidade: Participants.",
+        "Descrição do desfecho: Injection site reactions include but not limited to redness, swelling, bruising, tenderness, itching, pain, warmth, discoloration and hardness",
+        "População analisada: Safety Population",
+        "Grupo CBL-514 320 mg: CBL-514 will be administered via injection into the thigh subcutaneous adipose layer",
+        "Grupo CBL-514 480 mg: CBL-514 will be administered via injection into the abdomen subcutaneous adipose layer",
+        "Grupo CBL-514 640 mg: CBL-514 will be administered via injection into the abdomen subcutaneous adipose layer.",
+        "Grupo CBL-514 800 mg: CBL-514 will be administered via injection into the abdomen subcutaneous adipose layer.",
+        "Desfecho primário: Number of Participants With Injection Site Reactions; período: Up to 4 weeks after treatment; medida: COUNT_OF_PARTICIPANTS; unidade: Participants. CBL-514 320 mg: 6; CBL-514 480 mg: 7; CBL-514 640 mg: 6; CBL-514 800 mg: 6",
+        "Denominadores registrados (grupo, Participants): CBL-514 320 mg: 6; CBL-514 480 mg: 7; CBL-514 640 mg: 6; CBL-514 800 mg: 6"
+      ],
+      "preservado": false,
+      "consultado_em_registro": "2026-12-07T22:24:33.328853+00:00",
+      "contexto_original": {
+        "fonte": "https://clinicaltrials.gov/study/NCT04575467",
+        "condicoes": [
+          "Subcutaneous Fat"
+        ],
+        "intervencoes": [
+          {
+            "type": "DRUG",
+            "name": "CBL-514",
+            "description": "CBL-514 will be administered via injection into the subcutaneous adipose layer.",
+            "armGroupLabels": [
+              "CBL-514 320 mg",
+              "CBL-514 480 mg",
+              "CBL-514 640 mg",
+              "CBL-514 800 mg"
+            ]
+          }
+        ],
+        "desenho": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE2"
+          ],
+          "designInfo": {
+            "allocation": "NON_RANDOMIZED",
+            "interventionModel": "SEQUENTIAL",
+            "primaryPurpose": "TREATMENT",
+            "maskingInfo": {
+              "masking": "NONE"
+            }
+          },
+          "enrollmentInfo": {
+            "count": 25,
+            "type": "ACTUAL"
+          }
+        },
+        "elegibilidade": {
+          "eligibilityCriteria": "Inclusion Criteria:\n\n1. Body mass index (BMI) \\>18.5 and \\<32 kg/m2 and body weight ≥50 kg at Screening and Day 1.\n2. Subject has sufficient thigh subcutaneous fat thickness of at least 1.50 cm (15.0 mm) and up to 5.00 cm (50.0 mm) measured by ultrasound, surrounding the center of treatment area at Screening and Day 1.\n3. Subject has stable body weight (identified as ≤ 5% weight change) for at least 3 months before Screening and during the study.\n4. Subject who has maintained a stable lifestyle (e.g. exercise, eating patterns, and smoking habit) for at least 3 months before Screening and during the study.\n5. Voluntarily signs the Informed Consent Form (ICF) and, in the opinion of the Investigator or delegate, is physically and mentally capable of participating in the study, and willing to adhere to study procedures.\n\nExclusion Criteria:\n\n1. Female subject of childbearing potential who is not willing to commit to an acceptable contraceptive regimen with her partner from the time of Screening and throughout study participation until 90 days after the last investigational product (IP) dose, or who is currently pregnant or lactating. Male subject who is not willing to commit to an acceptable contraceptive method.\n\n   Females who have been surgically sterilized (hysterectomy or bilateral oophorectomy) or who are post-menopausal (e.g., defined as at least 50 years with ≥12 months of amenorrhea with a follicle stimulating hormone (FSH) \\>40 IU/L) are considered to be of non-childbearing potential. Subjects who are not of childbearing potential are not required to use contraception.\n2. Subject diagnosed with coagulation disorders or is receiving anticoagulant/antiplatelet therapy or medications or dietary supplements, which impede coagulation or platelet aggregation.\n3. Subject has fasting hemoglobin A1c (HbA1c) ≥ 9%, delayed would healing, or any diabetic risks which, in the opinion of Investigator, is inappropriate to participate in the study.\n4. Subject has a clinically significant cardiovascular disease and abnormal findings in electrocardiogram (ECG).\n5. Subject with active or prior history of malignancies within 5 years before Screening or being worked-up for a possible malignancy. Except adequately treated basal cell carcinoma of skin and in situ squamous cell carcinoma of skin would be eligible as per Investigator's discretion.\n6. Subject with a history of human immunodeficiency virus (HIV)-1, infection or subjects with active HIV infection at Screening with positive HIV antigen/antibody (Ag/Ab) combo test.\n7. Subjects with any hepatic medical condition that would interfere with assessment of safety or efficacy or compromise the subject's ability to undergo study procedures or provide informed consent.\n8. Subject has abnormal skin or local skin conditions at the treatment area, which in the opinion of Investigator, is inappropriate to participate in the study, including but not limited to any of the following:\n\n   1. Skin manifestations of a systemic disease,\n   2. Any abnormality of the skin or soft tissues of the area to be treated,\n   3. Grade III cellulite (Nürnberger and Muller scale, Nürnberger F, 1978) at the area to be treated,\n   4. Skin folding on treatment area when the subject is in the supine position,\n   5. Sensory loss or dysesthesia in the area to be treated,\n   6. Evidence of any cause of enlargement in the area to be treated other than localized subcutaneous fat,\n   7. Tattoos on the area to be treated.\n9. Subject who has undergone the following procedures:\n\n   1. Previous surgery in the anticipated treatment area,\n   2. Cardiac pacemakers or any implantable electrical device,\n   3. Metal implants of any type in the area to be treated,\n   4. Esthetic procedure i.e. liposuction to the region to be treated,\n   5. Esthetic procedure e.g. cryolipolysis, ultrasonic lipolysis, low level laser therapy (LLLT), lipolysis injection to the region to be treated within 12 months before Screening or during the study.\n10. Subject is on prescription or over-the-counter (OTC) weight reduction medication or weight reduction programs within 3 months before Screening or during the study.\n11. Subject is undergoing chronic steroid or immunosuppressive therapy.\n12. Requiring continual use of the following therapeutic agents during the study: S mephenytoin (Mesantoin), terfenadine (Teldane), buspirone (Buspar), fexofenadine (Fexotabs, Tefodine, Telfast, Xergic, Allegra, etc.).\n\n    If a subject needs to use the above mentioned therapeutic agents during the study for any reason, these therapeutic agents should not be used at least for 48 hours prior to dosing and until 24 hours post-dose.\n13. Unable to receive topical anesthesia (e.g., history of hypersensitivity to Benzocaine, lidocaine, or Tetracaine).\n14. Subjects with known allergies or sensitivities to the IP or its components.\n15. Subjects with inadequate liver function at Screening defined as aspartate aminotransferase (AST), alanine aminotransferase (ALT), alkaline phosphatase (ALKP), total bilirubin (TBIL), or gamma-glutamyl transferase (GGT) \\>3.0 × upper limit of normal (ULN).\n16. Subjects with inadequate renal function, defined as abnormal serum creatinine, and urea \\>1.5 × ULN or estimated glomerular filtration rate (eGFR) \\<60 mL/min/1.73 m2. Subjects who are currently on dialysis should be excluded.\n17. Use of other investigational drug or device within 4 weeks prior to Screening",
+          "healthyVolunteers": true,
+          "sex": "ALL",
+          "minimumAge": "18 Years",
+          "maximumAge": "64 Years",
+          "stdAges": [
+            "ADULT"
+          ]
+        },
+        "desfechos_primarios": [
+          {
+            "title": "Number of Treatment Emergent Adverse Events",
+            "description": "Number of treatment emergent adverse events (TEAEs)",
+            "populationDescription": "Safety Population",
+            "timeFrame": "Up to 4 weeks after treatment",
+            "unitOfMeasure": "number of events",
+            "paramType": "NUMBER",
+            "groups": [
+              {
+                "id": "OG000",
+                "title": "CBL-514 320 mg",
+                "description": "CBL-514 will be administered via injection into the thigh subcutaneous adipose layer."
+              },
+              {
+                "id": "OG001",
+                "title": "CBL-514 480 mg",
+                "description": "CBL-514 will be administered via injection into the abdomen subcutaneous adipose layer."
+              },
+              {
+                "id": "OG002",
+                "title": "CBL-514 640 mg",
+                "description": "CBL-514 will be administered via injection into the abdomen subcutaneous adipose layer."
+              },
+              {
+                "id": "OG003",
+                "title": "CBL-514 800 mg",
+                "description": "CBL-514 will be administered via injection into the abdomen subcutaneous adipose layer."
+              }
+            ],
+            "denoms": [
+              {
+                "units": "Participants",
+                "counts": [
+                  {
+                    "groupId": "OG000",
+                    "value": "6"
+                  },
+                  {
+                    "groupId": "OG001",
+                    "value": "7"
+                  },
+                  {
+                    "groupId": "OG002",
+                    "value": "6"
+                  },
+                  {
+                    "groupId": "OG003",
+                    "value": "6"
+                  }
+                ]
+              }
+            ],
+            "classes": [
+              {
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "103"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "57"
+                      },
+                      {
+                        "groupId": "OG002",
+                        "value": "69"
+                      },
+                      {
+                        "groupId": "OG003",
+                        "value": "61"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "title": "Number of Participants With Clinically Significant Abnormalities in Clinical Laboratory Values",
+            "description": "The clinical laboratory tests include Biochemistry, Hematology, Coagulation and Urinalysis test",
+            "populationDescription": "Safety Population",
+            "timeFrame": "Up to 4 weeks after treatment",
+            "unitOfMeasure": "Participants",
+            "paramType": "COUNT_OF_PARTICIPANTS",
+            "groups": [
+              {
+                "id": "OG000",
+                "title": "CBL-514 320 mg",
+                "description": "CBL-514 will be administered via injection into the thigh subcutaneous adipose layer."
+              },
+              {
+                "id": "OG001",
+                "title": "CBL-514 480 mg",
+                "description": "CBL-514 will be administered via injection into the abdomen subcutaneous adipose layer."
+              },
+              {
+                "id": "OG002",
+                "title": "CBL-514 640 mg",
+                "description": "CBL-514 will be administered via injection into the abdomen subcutaneous adipose layer."
+              },
+              {
+                "id": "OG003",
+                "title": "CBL-514 800 mg",
+                "description": "CBL-514 will be administered via injection into the abdomen subcutaneous adipose layer."
+              }
+            ],
+            "denoms": [
+              {
+                "units": "Participants",
+                "counts": [
+                  {
+                    "groupId": "OG000",
+                    "value": "6"
+                  },
+                  {
+                    "groupId": "OG001",
+                    "value": "7"
+                  },
+                  {
+                    "groupId": "OG002",
+                    "value": "6"
+                  },
+                  {
+                    "groupId": "OG003",
+                    "value": "6"
+                  }
+                ]
+              }
+            ],
+            "classes": [
+              {
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "0"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "0"
+                      },
+                      {
+                        "groupId": "OG002",
+                        "value": "0"
+                      },
+                      {
+                        "groupId": "OG003",
+                        "value": "1"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "title": "Number of Participants With Clinically Significant Abnormalities in Vital Signs",
+            "description": "Vital signs measurements include temperature, pulse rate, blood pressure, and respiratory rate",
+            "populationDescription": "Safety Population",
+            "timeFrame": "Up to 4 weeks after treatment",
+            "unitOfMeasure": "Participants",
+            "paramType": "COUNT_OF_PARTICIPANTS",
+            "groups": [
+              {
+                "id": "OG000",
+                "title": "CBL-514 320 mg",
+                "description": "CBL-514 will be administered via injection into the thigh subcutaneous adipose layer."
+              },
+              {
+                "id": "OG001",
+                "title": "CBL-514 480 mg",
+                "description": "CBL-514 will be administered via injection into the abdomen subcutaneous adipose layer."
+              },
+              {
+                "id": "OG002",
+                "title": "CBL-514 640 mg",
+                "description": "CBL-514 will be administered via injection into the abdomen subcutaneous adipose layer."
+              },
+              {
+                "id": "OG003",
+                "title": "CBL-514 800 mg",
+                "description": "CBL-514 will be administered via injection into the abdomen subcutaneous adipose layer."
+              }
+            ],
+            "denoms": [
+              {
+                "units": "Participants",
+                "counts": [
+                  {
+                    "groupId": "OG000",
+                    "value": "6"
+                  },
+                  {
+                    "groupId": "OG001",
+                    "value": "7"
+                  },
+                  {
+                    "groupId": "OG002",
+                    "value": "6"
+                  },
+                  {
+                    "groupId": "OG003",
+                    "value": "6"
+                  }
+                ]
+              }
+            ],
+            "classes": [
+              {
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "0"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "0"
+                      },
+                      {
+                        "groupId": "OG002",
+                        "value": "0"
+                      },
+                      {
+                        "groupId": "OG003",
+                        "value": "0"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "title": "Number of Participants With Clinically Significant Abnormalities in Electrocardiogram (ECG)",
+            "description": "ECG parameters include heart rate, RR interval, PR interval, QT interval, QTc interval, and QRS interval",
+            "populationDescription": "Safety Population",
+            "timeFrame": "Up to 4 weeks after treatment",
+            "unitOfMeasure": "Participants",
+            "paramType": "COUNT_OF_PARTICIPANTS",
+            "groups": [
+              {
+                "id": "OG000",
+                "title": "CBL-514 320 mg",
+                "description": "CBL-514 will be administered via injection into the thigh subcutaneous adipose layer."
+              },
+              {
+                "id": "OG001",
+                "title": "CBL-514 480 mg",
+                "description": "CBL-514 will be administered via injection into the abdomen subcutaneous adipose layer."
+              },
+              {
+                "id": "OG002",
+                "title": "CBL-514 640 mg",
+                "description": "CBL-514 will be administered via injection into the abdomen subcutaneous adipose layer."
+              },
+              {
+                "id": "OG003",
+                "title": "CBL-514 800 mg",
+                "description": "CBL-514 will be administered via injection into the abdomen subcutaneous adipose layer."
+              }
+            ],
+            "denoms": [
+              {
+                "units": "Participants",
+                "counts": [
+                  {
+                    "groupId": "OG000",
+                    "value": "6"
+                  },
+                  {
+                    "groupId": "OG001",
+                    "value": "7"
+                  },
+                  {
+                    "groupId": "OG002",
+                    "value": "6"
+                  },
+                  {
+                    "groupId": "OG003",
+                    "value": "6"
+                  }
+                ]
+              }
+            ],
+            "classes": [
+              {
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "0"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "0"
+                      },
+                      {
+                        "groupId": "OG002",
+                        "value": "0"
+                      },
+                      {
+                        "groupId": "OG003",
+                        "value": "0"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "title": "Number of Participants With Clinically Significant Abnormalities in Physical Examination",
+            "description": "Physical examinations include assessment of cardiovascular, respiratory, gastrointestinal, and neurological systems",
+            "populationDescription": "ITT Population",
+            "timeFrame": "Up to 4 weeks after treatment",
+            "unitOfMeasure": "Participants",
+            "paramType": "COUNT_OF_PARTICIPANTS",
+            "groups": [
+              {
+                "id": "OG000",
+                "title": "CBL-514 320 mg",
+                "description": "CBL-514 will be administered via injection into the thigh subcutaneous adipose layer."
+              },
+              {
+                "id": "OG001",
+                "title": "CBL-514 480 mg",
+                "description": "CBL-514 will be administered via injection into the abdomen subcutaneous adipose layer."
+              },
+              {
+                "id": "OG002",
+                "title": "CBL-514 640 mg",
+                "description": "CBL-514 will be administered via injection into the abdomen subcutaneous adipose layer."
+              },
+              {
+                "id": "OG003",
+                "title": "CBL-514 800 mg",
+                "description": "CBL-514 will be administered via injection into the abdomen subcutaneous adipose layer."
+              }
+            ],
+            "denoms": [
+              {
+                "units": "Participants",
+                "counts": [
+                  {
+                    "groupId": "OG000",
+                    "value": "6"
+                  },
+                  {
+                    "groupId": "OG001",
+                    "value": "7"
+                  },
+                  {
+                    "groupId": "OG002",
+                    "value": "6"
+                  },
+                  {
+                    "groupId": "OG003",
+                    "value": "6"
+                  }
+                ]
+              }
+            ],
+            "classes": [
+              {
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "0"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "0"
+                      },
+                      {
+                        "groupId": "OG002",
+                        "value": "0"
+                      },
+                      {
+                        "groupId": "OG003",
+                        "value": "0"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "title": "Number of Participants With Injection Site Reactions",
+            "description": "Injection site reactions include but not limited to redness, swelling, bruising, tenderness, itching, pain, warmth, discoloration and hardness",
+            "populationDescription": "Safety Population",
+            "timeFrame": "Up to 4 weeks after treatment",
+            "unitOfMeasure": "Participants",
+            "paramType": "COUNT_OF_PARTICIPANTS",
+            "groups": [
+              {
+                "id": "OG000",
+                "title": "CBL-514 320 mg",
+                "description": "CBL-514 will be administered via injection into the thigh subcutaneous adipose layer"
+              },
+              {
+                "id": "OG001",
+                "title": "CBL-514 480 mg",
+                "description": "CBL-514 will be administered via injection into the abdomen subcutaneous adipose layer"
+              },
+              {
+                "id": "OG002",
+                "title": "CBL-514 640 mg",
+                "description": "CBL-514 will be administered via injection into the abdomen subcutaneous adipose layer."
+              },
+              {
+                "id": "OG003",
+                "title": "CBL-514 800 mg",
+                "description": "CBL-514 will be administered via injection into the abdomen subcutaneous adipose layer."
+              }
+            ],
+            "denoms": [
+              {
+                "units": "Participants",
+                "counts": [
+                  {
+                    "groupId": "OG000",
+                    "value": "6"
+                  },
+                  {
+                    "groupId": "OG001",
+                    "value": "7"
+                  },
+                  {
+                    "groupId": "OG002",
+                    "value": "6"
+                  },
+                  {
+                    "groupId": "OG003",
+                    "value": "6"
+                  }
+                ]
+              }
+            ],
+            "classes": [
+              {
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "6"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "7"
+                      },
+                      {
+                        "groupId": "OG002",
+                        "value": "6"
+                      },
+                      {
+                        "groupId": "OG003",
+                        "value": "6"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "historico": [
+        {
+          "nct": "NCT04575467",
+          "titulo": "A Study to Evaluate the Efficacy, Safety and Tolerability of CBL-514 Injection for Reducing Subcutaneous Fat (Stage 1)",
+          "atualizado_em": "2024-08-09",
+          "linhas": [
+            "Condições registradas: Subcutaneous Fat",
+            "Participantes inscritos: 25. Sexo: ALL; idade mínima: 18 Years; idade máxima: 64 Years.",
+            "Desfecho primário: Number of Treatment Emergent Adverse Events. Período: Up to 4 weeks after treatment. Medida: NUMBER; unidade: number of events.",
+            "Descrição do desfecho: Number of treatment emergent adverse events (TEAEs)",
+            "População analisada: Safety Population",
+            "Grupo CBL-514 320 mg: CBL-514 will be administered via injection into the thigh subcutaneous adipose layer.",
+            "Grupo CBL-514 480 mg: CBL-514 will be administered via injection into the abdomen subcutaneous adipose layer.",
+            "Grupo CBL-514 640 mg: CBL-514 will be administered via injection into the abdomen subcutaneous adipose layer.",
+            "Grupo CBL-514 800 mg: CBL-514 will be administered via injection into the abdomen subcutaneous adipose layer.",
+            "Desfecho primário: Number of Treatment Emergent Adverse Events; período: Up to 4 weeks after treatment; medida: NUMBER; unidade: number of events. CBL-514 320 mg: 103; CBL-514 480 mg: 57; CBL-514 640 mg: 69; CBL-514 800 mg: 61",
+            "Denominadores registrados (grupo, Participants): CBL-514 320 mg: 6; CBL-514 480 mg: 7; CBL-514 640 mg: 6; CBL-514 800 mg: 6",
+            "Desfecho primário: Number of Participants With Clinically Significant Abnormalities in Clinical Laboratory Values. Período: Up to 4 weeks after treatment. Medida: COUNT_OF_PARTICIPANTS; unidade: Participants.",
+            "Descrição do desfecho: The clinical laboratory tests include Biochemistry, Hematology, Coagulation and Urinalysis test",
+            "População analisada: Safety Population",
+            "Grupo CBL-514 320 mg: CBL-514 will be administered via injection into the thigh subcutaneous adipose layer.",
+            "Grupo CBL-514 480 mg: CBL-514 will be administered via injection into the abdomen subcutaneous adipose layer.",
+            "Grupo CBL-514 640 mg: CBL-514 will be administered via injection into the abdomen subcutaneous adipose layer.",
+            "Grupo CBL-514 800 mg: CBL-514 will be administered via injection into the abdomen subcutaneous adipose layer.",
+            "Desfecho primário: Number of Participants With Clinically Significant Abnormalities in Clinical Laboratory Values; período: Up to 4 weeks after treatment; medida: COUNT_OF_PARTICIPANTS; unidade: Participants. CBL-514 320 mg: 0; CBL-514 480 mg: 0; CBL-514 640 mg: 0; CBL-514 800 mg: 1",
+            "Denominadores registrados (grupo, Participants): CBL-514 320 mg: 6; CBL-514 480 mg: 7; CBL-514 640 mg: 6; CBL-514 800 mg: 6",
+            "Desfecho primário: Number of Participants With Clinically Significant Abnormalities in Vital Signs. Período: Up to 4 weeks after treatment. Medida: COUNT_OF_PARTICIPANTS; unidade: Participants.",
+            "Descrição do desfecho: Vital signs measurements include temperature, pulse rate, blood pressure, and respiratory rate",
+            "População analisada: Safety Population",
+            "Grupo CBL-514 320 mg: CBL-514 will be administered via injection into the thigh subcutaneous adipose layer.",
+            "Grupo CBL-514 480 mg: CBL-514 will be administered via injection into the abdomen subcutaneous adipose layer.",
+            "Grupo CBL-514 640 mg: CBL-514 will be administered via injection into the abdomen subcutaneous adipose layer.",
+            "Grupo CBL-514 800 mg: CBL-514 will be administered via injection into the abdomen subcutaneous adipose layer.",
+            "Desfecho primário: Number of Participants With Clinically Significant Abnormalities in Vital Signs; período: Up to 4 weeks after treatment; medida: COUNT_OF_PARTICIPANTS; unidade: Participants. CBL-514 320 mg: 0; CBL-514 480 mg: 0; CBL-514 640 mg: 0; CBL-514 800 mg: 0",
+            "Denominadores registrados (grupo, Participants): CBL-514 320 mg: 6; CBL-514 480 mg: 7; CBL-514 640 mg: 6; CBL-514 800 mg: 6",
+            "Desfecho primário: Number of Participants With Clinically Significant Abnormalities in Electrocardiogram (ECG). Período: Up to 4 weeks after treatment. Medida: COUNT_OF_PARTICIPANTS; unidade: Participants.",
+            "Descrição do desfecho: ECG parameters include heart rate, RR interval, PR interval, QT interval, QTc interval, and QRS interval",
+            "População analisada: Safety Population",
+            "Grupo CBL-514 320 mg: CBL-514 will be administered via injection into the thigh subcutaneous adipose layer.",
+            "Grupo CBL-514 480 mg: CBL-514 will be administered via injection into the abdomen subcutaneous adipose layer.",
+            "Grupo CBL-514 640 mg: CBL-514 will be administered via injection into the abdomen subcutaneous adipose layer.",
+            "Grupo CBL-514 800 mg: CBL-514 will be administered via injection into the abdomen subcutaneous adipose layer.",
+            "Desfecho primário: Number of Participants With Clinically Significant Abnormalities in Electrocardiogram (ECG); período: Up to 4 weeks after treatment; medida: COUNT_OF_PARTICIPANTS; unidade: Participants. CBL-514 320 mg: 0; CBL-514 480 mg: 0; CBL-514 640 mg: 0; CBL-514 800 mg: 0",
+            "Denominadores registrados (grupo, Participants): CBL-514 320 mg: 6; CBL-514 480 mg: 7; CBL-514 640 mg: 6; CBL-514 800 mg: 6",
+            "Desfecho primário: Number of Participants With Clinically Significant Abnormalities in Physical Examination. Período: Up to 4 weeks after treatment. Medida: COUNT_OF_PARTICIPANTS; unidade: Participants.",
+            "Descrição do desfecho: Physical examinations include assessment of cardiovascular, respiratory, gastrointestinal, and neurological systems",
+            "População analisada: ITT Population",
+            "Grupo CBL-514 320 mg: CBL-514 will be administered via injection into the thigh subcutaneous adipose layer.",
+            "Grupo CBL-514 480 mg: CBL-514 will be administered via injection into the abdomen subcutaneous adipose layer.",
+            "Grupo CBL-514 640 mg: CBL-514 will be administered via injection into the abdomen subcutaneous adipose layer.",
+            "Grupo CBL-514 800 mg: CBL-514 will be administered via injection into the abdomen subcutaneous adipose layer.",
+            "Desfecho primário: Number of Participants With Clinically Significant Abnormalities in Physical Examination; período: Up to 4 weeks after treatment; medida: COUNT_OF_PARTICIPANTS; unidade: Participants. CBL-514 320 mg: 0; CBL-514 480 mg: 0; CBL-514 640 mg: 0; CBL-514 800 mg: 0",
+            "Denominadores registrados (grupo, Participants): CBL-514 320 mg: 6; CBL-514 480 mg: 7; CBL-514 640 mg: 6; CBL-514 800 mg: 6",
+            "Desfecho primário: Number of Participants With Injection Site Reactions. Período: Up to 4 weeks after treatment. Medida: COUNT_OF_PARTICIPANTS; unidade: Participants.",
+            "Descrição do desfecho: Injection site reactions include but not limited to redness, swelling, bruising, tenderness, itching, pain, warmth, discoloration and hardness",
+            "População analisada: Safety Population",
+            "Grupo CBL-514 320 mg: CBL-514 will be administered via injection into the thigh subcutaneous adipose layer",
+            "Grupo CBL-514 480 mg: CBL-514 will be administered via injection into the abdomen subcutaneous adipose layer",
+            "Grupo CBL-514 640 mg: CBL-514 will be administered via injection into the abdomen subcutaneous adipose layer.",
+            "Grupo CBL-514 800 mg: CBL-514 will be administered via injection into the abdomen subcutaneous adipose layer.",
+            "Desfecho primário: Number of Participants With Injection Site Reactions; período: Up to 4 weeks after treatment; medida: COUNT_OF_PARTICIPANTS; unidade: Participants. CBL-514 320 mg: 6; CBL-514 480 mg: 7; CBL-514 640 mg: 6; CBL-514 800 mg: 6",
+            "Denominadores registrados (grupo, Participants): CBL-514 320 mg: 6; CBL-514 480 mg: 7; CBL-514 640 mg: 6; CBL-514 800 mg: 6"
+          ]
+        }
+      ]
+    }
+  ]
+}

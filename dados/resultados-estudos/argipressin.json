@@ -1,0 +1,145 @@
+{
+  "consultado_em": "2026-12-07T22:24:34.322518+00:00",
+  "estudos": [
+    {
+      "nct": "NCT00358579",
+      "titulo": "Comparing Vasopressin and Adrenaline in Patients With Cardiac Arrest",
+      "atualizado_em": "2017-03-17",
+      "nivel_evidencia": "humanos",
+      "linhas": [
+        "O registro foi encontrado, mas faltam dados estruturados suficientes para apresentar resultados com contexto. Consulte a fonte."
+      ],
+      "preservado": false,
+      "consultado_em_registro": "2026-12-07T22:24:34.322518+00:00",
+      "contexto_original": {
+        "fonte": "https://clinicaltrials.gov/study/NCT00358579",
+        "condicoes": [
+          "Cardiac Arrest"
+        ],
+        "intervencoes": [
+          {
+            "type": "DRUG",
+            "name": "Adrenaline",
+            "description": "1 mg",
+            "armGroupLabels": [
+              "Adrenaline"
+            ],
+            "otherNames": [
+              "Epinephrine"
+            ]
+          },
+          {
+            "type": "DRUG",
+            "name": "Vasopressin",
+            "description": "40 IU",
+            "armGroupLabels": [
+              "Vasopressin"
+            ],
+            "otherNames": [
+              "Arginine vasopressin",
+              "argipressin",
+              "antidiuretic hormone"
+            ]
+          }
+        ],
+        "desenho": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE3"
+          ],
+          "designInfo": {
+            "allocation": "RANDOMIZED",
+            "interventionModel": "PARALLEL",
+            "primaryPurpose": "TREATMENT",
+            "maskingInfo": {
+              "masking": "DOUBLE",
+              "whoMasked": [
+                "PARTICIPANT",
+                "INVESTIGATOR"
+              ]
+            }
+          },
+          "enrollmentInfo": {
+            "count": 727,
+            "type": "ACTUAL"
+          }
+        },
+        "elegibilidade": {
+          "eligibilityCriteria": "Inclusion Criteria:\n\n* Patient with cardiac arrest as confirmed by the absence of a pulse, unresponsiveness and apnea\n* Age above 16 (Age 21 and above for CGH only)\n\nExclusion Criteria:\n\n* Traumatic cardiac arrest\n* Age 16 and below (Age 20 and below for CGH only)\n* CPR is contraindicated",
+          "healthyVolunteers": false,
+          "sex": "ALL",
+          "minimumAge": "17 Years",
+          "stdAges": [
+            "CHILD",
+            "ADULT",
+            "OLDER_ADULT"
+          ]
+        },
+        "desfechos_primarios": [
+          {
+            "title": "Survival to Hospital Discharge.",
+            "description": "Survival to hospital discharge is defined as the patient leaving the hospital alive or survival to 30 days post cardiac arrest,whichever came first. This therefore measures the number of participants who was discharged alive or survived to 30 days post cardiac arrest, whichever came first.",
+            "timeFrame": "at 30 days post arrest",
+            "unitOfMeasure": "Participants",
+            "paramType": "NUMBER",
+            "groups": [
+              {
+                "id": "OG000",
+                "title": "Adrenaline",
+                "description": "1 mg Intravenous Adrenaline, administered as the first drug upon cardiac arrest patient's arrival at the Emergency Department"
+              },
+              {
+                "id": "OG001",
+                "title": "Vasopressin",
+                "description": "40 IU Intravenous Vasopressin, administered as the first drug upon cardiac arrest patient's arrival at the Emergency Department"
+              }
+            ],
+            "denoms": [
+              {
+                "units": "Participants",
+                "counts": [
+                  {
+                    "groupId": "OG000",
+                    "value": "353"
+                  },
+                  {
+                    "groupId": "OG001",
+                    "value": "374"
+                  }
+                ]
+              }
+            ],
+            "classes": [
+              {
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "8"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "11"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "historico": [
+        {
+          "nct": "NCT00358579",
+          "titulo": "Comparing Vasopressin and Adrenaline in Patients With Cardiac Arrest",
+          "atualizado_em": "2017-03-17",
+          "linhas": [
+            "O registro foi encontrado, mas faltam dados estruturados suficientes para apresentar resultados com contexto. Consulte a fonte."
+          ]
+        }
+      ]
+    }
+  ]
+}
