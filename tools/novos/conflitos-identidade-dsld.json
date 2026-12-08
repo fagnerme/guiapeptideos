@@ -876,6 +876,30 @@
       ]
     },
     {
+      "id": "7071",
+      "nome": "Carotenoid",
+      "cat": [
+        "non-nutrient/non-botanical"
+      ],
+      "sin": [
+        "betatene",
+        "betatene(r)",
+        "betatene(r) brand mixed natural carotenoids",
+        "betatene(r) d. salina(r) natural beta-carotene with mixed carotenoids",
+        "betatene(tm) brand mixed natural carotenoids",
+        "carotene, natural",
+        "carotenoid blend",
+        "carotenoid complex"
+      ],
+      "fs": 0,
+      "motivos": [
+        "possível correspondência no catálogo"
+      ],
+      "termos": [
+        "Carotenoid"
+      ]
+    },
+    {
       "id": "7097",
       "nome": "Chlorophyllin",
       "cat": [
@@ -2686,6 +2710,33 @@
       ]
     },
     {
+      "id": "2415",
+      "nome": "Isoleucine",
+      "cat": [
+        "amino acid",
+        null
+      ],
+      "sin": [
+        "instantized l-isoleucine",
+        "instant l-isoleucine",
+        "iso-leucine",
+        "isoleucine",
+        "isoleucine ethyl ester",
+        "isoleucine hydrochloride",
+        "isoleucine, instantized",
+        "isoleucine, micronized"
+      ],
+      "fs": 0,
+      "motivos": [
+        "possível correspondência no catálogo"
+      ],
+      "termos": [
+        "Isoleucine",
+        "iso-leucine",
+        "isoleucine"
+      ]
+    },
+    {
       "id": "7457",
       "nome": "Idebenone",
       "cat": [
@@ -3645,6 +3696,27 @@
       "termos": [
         "Oleic Acid",
         "oleic acid"
+      ]
+    },
+    {
+      "id": "2983",
+      "nome": "Omega-3 fatty acids",
+      "cat": [
+        "fatty acid"
+      ],
+      "sin": [
+        "ahiflower oil",
+        "other omega-3 fatty acids",
+        "purealgaeomega3 oil",
+        "pureplantomega3 oil",
+        "total omega-3"
+      ],
+      "fs": 0,
+      "motivos": [
+        "possível correspondência no catálogo"
+      ],
+      "termos": [
+        "Omega-3 fatty acids"
       ]
     },
     {
@@ -104241,6 +104313,55 @@
       ],
       "fs": 0,
       "n": 5324
+    },
+    {
+      "id": "7470",
+      "nome": "IP-6",
+      "cat": "Suplemento e metabólito",
+      "sin": [
+        "calcium magnesium inositol hexaphosphate",
+        "calcium-magnesium inositol hexaphosphate",
+        "calcium magnesium phytate",
+        "cal-mag ip6",
+        "inositol-6-phosphate",
+        "(inositol) hexaphosphate",
+        "{inositol} hexaphosphate",
+        "inositol hexaphosphate"
+      ],
+      "fs": 0,
+      "n": 4543
+    },
+    {
+      "id": "2305",
+      "nome": "Glutamic Acid",
+      "cat": "Suplemento e metabólito",
+      "sin": [
+        "bound glutamic acid",
+        "glutamate",
+        "glutamic acid",
+        "glutamic acid hcl",
+        "glutamic acid hydrochloride",
+        "glutamic acid, powder",
+        "l-glutamate",
+        "l-glutamic acid"
+      ],
+      "fs": 0,
+      "n": 4315
+    },
+    {
+      "id": "4096",
+      "nome": "Docosahexaenoic Acid",
+      "cat": "Suplemento e metabólito",
+      "sin": [
+        "dha",
+        "docosahexaenoic acid",
+        "life's dha",
+        "omega-3 dha",
+        "omega-3 docosahexaenoic acid",
+        "omegah2o"
+      ],
+      "fs": 0,
+      "n": 4254
     }
   ]
 }

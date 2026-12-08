@@ -1,7 +1,7 @@
 {
-  "gerado_em": "2026-12-08T21:11:01.477860+00:00",
+  "gerado_em": "2026-12-08T22:44:34.861996+00:00",
   "origem": "Catálogo executado em navegador, incluindo medicamentos e formas relacionadas.",
-  "registros_analisados": 5887,
+  "registros_analisados": 5867,
   "grupos_de_possivel_conflito": [
     {
       "chave": "abasaglar",
@@ -24,7 +24,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:20:02+00:00",
+                "coletadaEm": "2026-12-08T22:11:00+00:00",
                 "bulas": [
                   {
                     "setid": "d5e07a0c-7e14-4756-9152-9fea485d654a",
@@ -65,7 +65,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:34:26+00:00",
+                "coletadaEm": "2026-12-08T22:27:19+00:00",
                 "bulas": [
                   {
                     "setid": "d5e07a0c-7e14-4756-9152-9fea485d654a",
@@ -166,7 +166,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:38:40+00:00",
+                "coletadaEm": "2026-12-08T22:32:04+00:00",
                 "bulas": [
                   {
                     "setid": "5d0b1256-1981-4519-94f4-a4a2f98bd8a3",
@@ -226,7 +226,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:20:02+00:00",
+                "coletadaEm": "2026-12-08T22:11:00+00:00",
                 "bulas": [
                   {
                     "setid": "d5e07a0c-7e14-4756-9152-9fea485d654a",
@@ -294,7 +294,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:20:02+00:00",
+                "coletadaEm": "2026-12-08T22:11:00+00:00",
                 "bulas": [
                   {
                     "setid": "d5e07a0c-7e14-4756-9152-9fea485d654a",
@@ -335,7 +335,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:34:30+00:00",
+                "coletadaEm": "2026-12-08T22:27:22+00:00",
                 "bulas": [
                   {
                     "setid": "b34cd3ff-d0af-4852-b4ef-2a8b4a93aeae",
@@ -382,7 +382,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:20:02+00:00",
+                "coletadaEm": "2026-12-08T22:11:00+00:00",
                 "bulas": [
                   {
                     "setid": "d5e07a0c-7e14-4756-9152-9fea485d654a",
@@ -423,7 +423,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:34:30+00:00",
+                "coletadaEm": "2026-12-08T22:27:22+00:00",
                 "bulas": [
                   {
                     "setid": "b34cd3ff-d0af-4852-b4ef-2a8b4a93aeae",
@@ -615,7 +615,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:35:30+00:00",
+                "coletadaEm": "2026-12-08T22:28:30+00:00",
                 "bulas": [
                   {
                     "setid": "d35d9fbb-4dd6-4565-9d5a-a14ceaafc021",
@@ -892,7 +892,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:20:02+00:00",
+                "coletadaEm": "2026-12-08T22:11:00+00:00",
                 "bulas": [
                   {
                     "setid": "d5e07a0c-7e14-4756-9152-9fea485d654a",
@@ -1424,7 +1424,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:22:13+00:00",
+                "coletadaEm": "2026-12-08T22:13:28+00:00",
                 "bulas": [
                   {
                     "setid": "25279d46-6bad-471f-8bd6-736d53cfd942",
@@ -1457,7 +1457,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:28:41+00:00",
+                "coletadaEm": "2026-12-08T22:20:45+00:00",
                 "bulas": [
                   {
                     "setid": "cc158d11-f356-4696-8b73-5d2681dcbcf2",
@@ -1896,7 +1896,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:41:59+00:00",
+                "coletadaEm": "2026-12-08T22:35:47+00:00",
                 "bulas": [
                   {
                     "setid": "01411972-df40-4ccf-88f0-d3220e5abda9",
@@ -2676,7 +2676,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:32:29+00:00",
+                "coletadaEm": "2026-12-08T22:25:06+00:00",
                 "bulas": [
                   {
                     "setid": "4c31f28a-b0db-4762-a293-554118b2328f",
@@ -2969,7 +2969,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:20:02+00:00",
+                "coletadaEm": "2026-12-08T22:11:00+00:00",
                 "bulas": [
                   {
                     "setid": "d5e07a0c-7e14-4756-9152-9fea485d654a",
@@ -3011,7 +3011,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:39:41+00:00",
+                "coletadaEm": "2026-12-08T22:33:13+00:00",
                 "bulas": [
                   {
                     "setid": "e7af6a7a-8046-4fb4-9979-4ec4230b23aa",
@@ -3050,7 +3050,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:20:02+00:00",
+                "coletadaEm": "2026-12-08T22:11:00+00:00",
                 "bulas": [
                   {
                     "setid": "d5e07a0c-7e14-4756-9152-9fea485d654a",
@@ -3092,7 +3092,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:39:41+00:00",
+                "coletadaEm": "2026-12-08T22:33:13+00:00",
                 "bulas": [
                   {
                     "setid": "e7af6a7a-8046-4fb4-9979-4ec4230b23aa",
@@ -3132,7 +3132,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:38:38+00:00",
+                "coletadaEm": "2026-12-08T22:32:01+00:00",
                 "bulas": [
                   {
                     "setid": "0fd36cb9-c4f6-4167-93c9-8530865db3f9",
@@ -3279,7 +3279,20 @@
                 "Anvisa (dados abertos)",
                 "DailyMed"
               ],
-              "snapshot_bulas": null
+              "snapshot_bulas": {
+                "fonte": "DailyMed (NIH/NLM)",
+                "coletadaEm": "2026-12-08T22:38:15+00:00",
+                "bulas": [
+                  {
+                    "setid": "8c380328-127b-4ca6-bf56-ef461e704471",
+                    "titulo": "TRIAMCINOLONE ACETONIDE OINTMENT [GLENMARK PHARMACEUTICALS INC., USA]",
+                    "validacao": {
+                      "estado": "nome_compativel",
+                      "termo_referencia": "Triamcinolone Acetonide"
+                    }
+                  }
+                ]
+              }
             }
           ]
         }
@@ -3402,7 +3415,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:20:54+00:00",
+                "coletadaEm": "2026-12-08T22:11:59+00:00",
                 "bulas": [
                   {
                     "setid": "c23d89e9-b00b-4520-e053-2995a90a95af",
@@ -3518,7 +3531,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:28:58+00:00",
+                "coletadaEm": "2026-12-08T22:21:08+00:00",
                 "bulas": [
                   {
                     "setid": "933e28ef-05e8-419e-a786-21eab67f33a2",
@@ -3764,7 +3777,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:38:14+00:00",
+                "coletadaEm": "2026-12-08T22:31:34+00:00",
                 "bulas": [
                   {
                     "setid": "b2a9f856-3ef7-8da4-920c-f738e4f1f7d7",
@@ -3872,7 +3885,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:21:38+00:00",
+                "coletadaEm": "2026-12-08T22:12:48+00:00",
                 "bulas": [
                   {
                     "setid": "7d655d6d-01da-488c-bd4e-c7fbe0ace38c",
@@ -4145,7 +4158,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:20:02+00:00",
+                "coletadaEm": "2026-12-08T22:11:00+00:00",
                 "bulas": [
                   {
                     "setid": "d5e07a0c-7e14-4756-9152-9fea485d654a",
@@ -4186,7 +4199,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:34:36+00:00",
+                "coletadaEm": "2026-12-08T22:27:30+00:00",
                 "bulas": [
                   {
                     "setid": "5162b93e-5775-4581-a5e9-e8783ae0acd7",
@@ -4390,7 +4403,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:21:38+00:00",
+                "coletadaEm": "2026-12-08T22:12:48+00:00",
                 "bulas": [
                   {
                     "setid": "7d655d6d-01da-488c-bd4e-c7fbe0ace38c",
@@ -4958,7 +4971,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:26:12+00:00",
+                "coletadaEm": "2026-12-08T22:17:55+00:00",
                 "bulas": [
                   {
                     "setid": "06c529fc-272c-f889-f5e5-7f3e5ef2c59d",
@@ -4998,7 +5011,28 @@
                 "Anvisa (dados abertos)",
                 "DailyMed"
               ],
-              "snapshot_bulas": null
+              "snapshot_bulas": {
+                "fonte": "DailyMed (NIH/NLM)",
+                "coletadaEm": "2026-12-08T22:36:48+00:00",
+                "bulas": [
+                  {
+                    "setid": "06c529fc-272c-f889-f5e5-7f3e5ef2c59d",
+                    "titulo": "CITRANATAL ASSURE (ASCORBIC ACID, CALCIUM CITRATE, IRON, VITAMIN D, DL- ALPHA- TOCOPHEROL ACETATE, THIAMINE, RIBOFLAVIN, NIACINAMIDE, PYRIDOXINE HYDROCHLORIDE, FOLIC ACID, IODINE, ZINC, COPPER, DOCUSATE SODIUM, DOCONEXENT AND ICOSAPENT) KIT [MISSION PHARMACAL COMPANY]",
+                    "validacao": {
+                      "estado": "falha",
+                      "termo_referencia": "Thiamine"
+                    }
+                  },
+                  {
+                    "setid": "c4896996-cac8-44df-aa36-82e2b567c3b6",
+                    "titulo": "THIAMINE HYDROCHLORIDE (THIAMINE HYDROCHLORIDE) INJECTION, SOLUTION [NORTHSTAR RXLLC]",
+                    "validacao": {
+                      "estado": "nao_confirmada",
+                      "termo_referencia": "Thiamine"
+                    }
+                  }
+                ]
+              }
             }
           ]
         }
@@ -5670,7 +5704,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:33:08+00:00",
+                "coletadaEm": "2026-12-08T22:25:48+00:00",
                 "bulas": [
                   {
                     "setid": "f0a2acff-e9d8-496f-87fa-bc7f13d50712",
@@ -5728,7 +5762,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:20:03+00:00",
+                "coletadaEm": "2026-12-08T22:11:01+00:00",
                 "bulas": [
                   {
                     "setid": "ab322675-4769-45b0-b146-14fbaa3135d0",
@@ -5977,7 +6011,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:30:21+00:00",
+                "coletadaEm": "2026-12-08T22:22:40+00:00",
                 "bulas": [
                   {
                     "setid": "d69003ee-0b6f-47a9-834e-ba59c02f566c",
@@ -6189,7 +6223,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:20:47+00:00",
+                "coletadaEm": "2026-12-08T22:11:51+00:00",
                 "bulas": [
                   {
                     "setid": "e5c21813-4714-4f23-be8b-765bd58f63b3",
@@ -6373,7 +6407,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:23:18+00:00",
+                "coletadaEm": "2026-12-08T22:14:38+00:00",
                 "bulas": [
                   {
                     "setid": "c82eb602-12e1-692b-d660-f8d5b5736b54",
@@ -6534,7 +6568,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:37:07+00:00",
+                "coletadaEm": "2026-12-08T22:30:20+00:00",
                 "bulas": [
                   {
                     "setid": "df918ec2-0907-443f-a52a-b72866959644",
@@ -6576,7 +6610,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:38:13+00:00",
+                "coletadaEm": "2026-12-08T22:31:33+00:00",
                 "bulas": [
                   {
                     "setid": "c48fe1a7-63d7-4dce-bb53-a913cb0ade83",
@@ -6759,7 +6793,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:37:07+00:00",
+                "coletadaEm": "2026-12-08T22:30:20+00:00",
                 "bulas": [
                   {
                     "setid": "df918ec2-0907-443f-a52a-b72866959644",
@@ -6801,7 +6835,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:38:13+00:00",
+                "coletadaEm": "2026-12-08T22:31:33+00:00",
                 "bulas": [
                   {
                     "setid": "c48fe1a7-63d7-4dce-bb53-a913cb0ade83",
@@ -6841,7 +6875,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:35:14+00:00",
+                "coletadaEm": "2026-12-08T22:28:12+00:00",
                 "bulas": [
                   {
                     "setid": "7bb2078d-17c2-4e6a-9f61-26c7ecbce945",
@@ -7149,7 +7183,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:38:49+00:00",
+                "coletadaEm": "2026-12-08T22:32:13+00:00",
                 "bulas": [
                   {
                     "setid": "1e9d5093-fbfc-470a-8520-811c46a8870c",
@@ -7210,7 +7244,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:39:01+00:00",
+                "coletadaEm": "2026-12-08T22:32:28+00:00",
                 "bulas": [
                   {
                     "setid": "1e94155f-19be-4944-b197-be4edbb4faf9",
@@ -7326,7 +7360,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:39:57+00:00",
+                "coletadaEm": "2026-12-08T22:33:30+00:00",
                 "bulas": [
                   {
                     "setid": "b52dfa36-f90b-4e19-9b5e-26db9d04df2b",
@@ -7435,7 +7469,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:38:14+00:00",
+                "coletadaEm": "2026-12-08T22:31:34+00:00",
                 "bulas": [
                   {
                     "setid": "b2a9f856-3ef7-8da4-920c-f738e4f1f7d7",
@@ -7736,7 +7770,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:38:38+00:00",
+                "coletadaEm": "2026-12-08T22:32:01+00:00",
                 "bulas": [
                   {
                     "setid": "0fd36cb9-c4f6-4167-93c9-8530865db3f9",
@@ -7797,7 +7831,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:35:41+00:00",
+                "coletadaEm": "2026-12-08T22:28:42+00:00",
                 "bulas": [
                   {
                     "setid": "3c39dcea-d8f7-8594-01e6-24e8d6fa4d2f",
@@ -8481,7 +8515,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:41:04+00:00",
+                "coletadaEm": "2026-12-08T22:34:45+00:00",
                 "bulas": [
                   {
                     "setid": "fc94baa4-3606-48bc-a781-9617ab6960ef",
@@ -8734,7 +8768,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:41:31+00:00",
+                "coletadaEm": "2026-12-08T22:35:16+00:00",
                 "bulas": [
                   {
                     "setid": "f5070a92-96b8-476a-a2dc-18b22d95e5e0",
@@ -8850,7 +8884,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:41:13+00:00",
+                "coletadaEm": "2026-12-08T22:34:55+00:00",
                 "bulas": [
                   {
                     "setid": "2d9d90a6-63e6-46ef-96ff-dd6519ae7b6c",
@@ -8911,7 +8945,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:36:32+00:00",
+                "coletadaEm": "2026-12-08T22:29:40+00:00",
                 "bulas": [
                   {
                     "setid": "39c9013f-2c63-4369-9dc5-618d18f6ca1c",
@@ -8971,7 +9005,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:36:00+00:00",
+                "coletadaEm": "2026-12-08T22:29:03+00:00",
                 "bulas": [
                   {
                     "setid": "cd270093-c6a8-4596-a4ab-e6aa0a2c8a0c",
@@ -9031,7 +9065,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:41:14+00:00",
+                "coletadaEm": "2026-12-08T22:34:56+00:00",
                 "bulas": [
                   {
                     "setid": "22c56f2a-f73c-60e7-e054-00144ff88e88",
@@ -9092,7 +9126,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:41:32+00:00",
+                "coletadaEm": "2026-12-08T22:35:18+00:00",
                 "bulas": [
                   {
                     "setid": "d53a911f-070d-498a-8a61-baab72b9d0fe",
@@ -9161,7 +9195,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:41:29+00:00",
+                "coletadaEm": "2026-12-08T22:35:13+00:00",
                 "bulas": [
                   {
                     "setid": "7104d9e5-9910-47f5-9a93-741ac50f43b6",
@@ -9422,7 +9456,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:41:48+00:00",
+                "coletadaEm": "2026-12-08T22:35:35+00:00",
                 "bulas": [
                   {
                     "setid": "290ed754-758c-9cae-e063-6294a90ae68b",
@@ -9579,7 +9613,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:41:59+00:00",
+                "coletadaEm": "2026-12-08T22:35:47+00:00",
                 "bulas": [
                   {
                     "setid": "01411972-df40-4ccf-88f0-d3220e5abda9",
@@ -9880,7 +9914,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:39:34+00:00",
+                "coletadaEm": "2026-12-08T22:33:04+00:00",
                 "bulas": [
                   {
                     "setid": "b23ad666-8ce0-4e0b-9eff-c6983ac5f7e6",
@@ -9941,7 +9975,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:39:59+00:00",
+                "coletadaEm": "2026-12-08T22:33:33+00:00",
                 "bulas": [
                   {
                     "setid": "1e9d5093-fbfc-470a-8520-811c46a8870c",
@@ -10017,7 +10051,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:33:52+00:00",
+                "coletadaEm": "2026-12-08T22:26:38+00:00",
                 "bulas": [
                   {
                     "setid": "b4dfe70f-0a86-4488-9ba1-dcd8f86cbfcd",
@@ -10240,7 +10274,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:22:55+00:00",
+                "coletadaEm": "2026-12-08T22:14:24+00:00",
                 "bulas": [
                   {
                     "setid": "f93b2baa-03ac-4650-b35a-20b818d712d6",
@@ -10678,7 +10712,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:31:05+00:00",
+                "coletadaEm": "2026-12-08T22:23:32+00:00",
                 "bulas": [
                   {
                     "setid": "72719958-7454-4c54-9bb4-f3054d0c5d82",
@@ -11056,7 +11090,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:23:57+00:00",
+                "coletadaEm": "2026-12-08T22:15:20+00:00",
                 "bulas": [
                   {
                     "setid": "4c0e1356-d14f-cfb4-e063-6294a90acd27",
@@ -11266,7 +11300,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:28:41+00:00",
+                "coletadaEm": "2026-12-08T22:20:45+00:00",
                 "bulas": [
                   {
                     "setid": "cc158d11-f356-4696-8b73-5d2681dcbcf2",
@@ -11325,7 +11359,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:22:13+00:00",
+                "coletadaEm": "2026-12-08T22:13:28+00:00",
                 "bulas": [
                   {
                     "setid": "25279d46-6bad-471f-8bd6-736d53cfd942",
@@ -11385,7 +11419,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:28:41+00:00",
+                "coletadaEm": "2026-12-08T22:20:45+00:00",
                 "bulas": [
                   {
                     "setid": "cc158d11-f356-4696-8b73-5d2681dcbcf2",
@@ -11444,7 +11478,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:28:41+00:00",
+                "coletadaEm": "2026-12-08T22:20:45+00:00",
                 "bulas": [
                   {
                     "setid": "cc158d11-f356-4696-8b73-5d2681dcbcf2",
@@ -11503,7 +11537,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:28:41+00:00",
+                "coletadaEm": "2026-12-08T22:20:45+00:00",
                 "bulas": [
                   {
                     "setid": "cc158d11-f356-4696-8b73-5d2681dcbcf2",
@@ -11562,7 +11596,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:28:41+00:00",
+                "coletadaEm": "2026-12-08T22:20:45+00:00",
                 "bulas": [
                   {
                     "setid": "cc158d11-f356-4696-8b73-5d2681dcbcf2",
@@ -11868,7 +11902,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:30:21+00:00",
+                "coletadaEm": "2026-12-08T22:22:40+00:00",
                 "bulas": [
                   {
                     "setid": "d69003ee-0b6f-47a9-834e-ba59c02f566c",
@@ -12290,7 +12324,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:36:32+00:00",
+                "coletadaEm": "2026-12-08T22:29:40+00:00",
                 "bulas": [
                   {
                     "setid": "39c9013f-2c63-4369-9dc5-618d18f6ca1c",
@@ -12348,7 +12382,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:23:57+00:00",
+                "coletadaEm": "2026-12-08T22:15:20+00:00",
                 "bulas": [
                   {
                     "setid": "4c0e1356-d14f-cfb4-e063-6294a90acd27",
@@ -12416,7 +12450,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:27:51+00:00",
+                "coletadaEm": "2026-12-08T22:19:50+00:00",
                 "bulas": [
                   {
                     "setid": "a586b484-1b46-40b9-9508-fd28002ad383",
@@ -12798,74 +12832,6 @@
       "estado": "inconclusivo"
     },
     {
-      "chave": "depo-estradiol",
-      "registros": [
-        {
-          "id": "estradiol",
-          "nome": "Estradiol",
-          "termos": [
-            {
-              "termo": "Depo-Estradiol",
-              "origem": "marca"
-            }
-          ],
-          "fontes_cadastradas": [
-            {
-              "nome": "Estradiol",
-              "fontes": [
-                "Diretrizes da Menopause Society",
-                "Bula aprovada"
-              ],
-              "snapshot_bulas": {
-                "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:22:38+00:00",
-                "bulas": [
-                  {
-                    "setid": "5c5f2307-8679-4e34-9bcd-c22219b14a15",
-                    "titulo": "BLISOVI FE 1.5/30 ( NORETHINDRONE ACETATE AND ETHINYL ESTRADIOL ) KIT [LUPIN PHARMACEUTICALS, INC.]",
-                    "validacao": {
-                      "estado": "falha",
-                      "termo_referencia": "estradiol"
-                    }
-                  },
-                  {
-                    "setid": "d28bec8f-762e-4f05-a20d-96a42970d6a7",
-                    "titulo": "ESTRADIOL PATCH [MYLAN PHARMACEUTICALS INC.]",
-                    "validacao": {
-                      "estado": "nome_compativel",
-                      "termo_referencia": "estradiol"
-                    }
-                  }
-                ]
-              }
-            }
-          ]
-        },
-        {
-          "id": "estradiol-cypionate",
-          "nome": "Estradiol Cypionate",
-          "termos": [
-            {
-              "termo": "Depo-Estradiol",
-              "origem": "marca"
-            }
-          ],
-          "fontes_cadastradas": [
-            {
-              "nome": "Estradiol Cypionate",
-              "fontes": [
-                "ChEMBL CHEMBL1200973 (https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL1200973/)",
-                "Anvisa (dados abertos)",
-                "DailyMed"
-              ],
-              "snapshot_bulas": null
-            }
-          ]
-        }
-      ],
-      "estado": "inconclusivo"
-    },
-    {
       "chave": "depo-testosterone",
       "registros": [
         {
@@ -12886,7 +12852,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:21:38+00:00",
+                "coletadaEm": "2026-12-08T22:12:48+00:00",
                 "bulas": [
                   {
                     "setid": "7d655d6d-01da-488c-bd4e-c7fbe0ace38c",
@@ -13293,7 +13259,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:23:57+00:00",
+                "coletadaEm": "2026-12-08T22:15:20+00:00",
                 "bulas": [
                   {
                     "setid": "4c0e1356-d14f-cfb4-e063-6294a90acd27",
@@ -13359,7 +13325,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:23:57+00:00",
+                "coletadaEm": "2026-12-08T22:15:20+00:00",
                 "bulas": [
                   {
                     "setid": "4c0e1356-d14f-cfb4-e063-6294a90acd27",
@@ -13425,7 +13391,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:23:57+00:00",
+                "coletadaEm": "2026-12-08T22:15:20+00:00",
                 "bulas": [
                   {
                     "setid": "4c0e1356-d14f-cfb4-e063-6294a90acd27",
@@ -13868,7 +13834,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:29:04+00:00",
+                "coletadaEm": "2026-12-08T22:21:11+00:00",
                 "bulas": [
                   {
                     "setid": "33de419e-a89b-47e5-952b-87e837f5d531",
@@ -14030,7 +13996,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:33:08+00:00",
+                "coletadaEm": "2026-12-08T22:25:48+00:00",
                 "bulas": [
                   {
                     "setid": "f0a2acff-e9d8-496f-87fa-bc7f13d50712",
@@ -14282,7 +14248,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:33:08+00:00",
+                "coletadaEm": "2026-12-08T22:25:48+00:00",
                 "bulas": [
                   {
                     "setid": "f0a2acff-e9d8-496f-87fa-bc7f13d50712",
@@ -15025,7 +14991,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:29:35+00:00",
+                "coletadaEm": "2026-12-08T22:21:51+00:00",
                 "bulas": [
                   {
                     "setid": "08f23f6e-150d-45ea-098e-f2edf64c21a1",
@@ -15084,7 +15050,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:29:35+00:00",
+                "coletadaEm": "2026-12-08T22:21:51+00:00",
                 "bulas": [
                   {
                     "setid": "08f23f6e-150d-45ea-098e-f2edf64c21a1",
@@ -15143,7 +15109,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:29:35+00:00",
+                "coletadaEm": "2026-12-08T22:21:51+00:00",
                 "bulas": [
                   {
                     "setid": "08f23f6e-150d-45ea-098e-f2edf64c21a1",
@@ -15202,7 +15168,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:29:35+00:00",
+                "coletadaEm": "2026-12-08T22:21:51+00:00",
                 "bulas": [
                   {
                     "setid": "08f23f6e-150d-45ea-098e-f2edf64c21a1",
@@ -15430,7 +15396,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:23:57+00:00",
+                "coletadaEm": "2026-12-08T22:15:20+00:00",
                 "bulas": [
                   {
                     "setid": "4c0e1356-d14f-cfb4-e063-6294a90acd27",
@@ -16116,7 +16082,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:27:51+00:00",
+                "coletadaEm": "2026-12-08T22:19:50+00:00",
                 "bulas": [
                   {
                     "setid": "a586b484-1b46-40b9-9508-fd28002ad383",
@@ -16265,6 +16231,54 @@
       "estado": "inconclusivo"
     },
     {
+      "chave": "dyanavel-xr",
+      "registros": [
+        {
+          "id": "anfetamina",
+          "nome": "Anfetamina",
+          "termos": [
+            {
+              "termo": "Dyanavel Xr",
+              "origem": "marca"
+            }
+          ],
+          "fontes_cadastradas": [
+            {
+              "nome": "Anfetamina",
+              "fontes": [
+                "ChEMBL CHEMBL405 (https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL405/)",
+                "Anvisa (dados abertos)",
+                "DailyMed"
+              ],
+              "snapshot_bulas": null
+            }
+          ]
+        },
+        {
+          "id": "dyanavel-xr",
+          "nome": "Dyanavel Xr",
+          "termos": [
+            {
+              "termo": "Dyanavel Xr",
+              "origem": "nome"
+            }
+          ],
+          "fontes_cadastradas": [
+            {
+              "nome": "Dyanavel Xr",
+              "fontes": [
+                "Anvisa (dados abertos)",
+                "openFDA (Drugs@FDA)",
+                "DailyMed"
+              ],
+              "snapshot_bulas": null
+            }
+          ]
+        }
+      ],
+      "estado": "inconclusivo"
+    },
+    {
       "chave": "dynatra",
       "registros": [
         {
@@ -16285,7 +16299,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:29:35+00:00",
+                "coletadaEm": "2026-12-08T22:21:51+00:00",
                 "bulas": [
                   {
                     "setid": "08f23f6e-150d-45ea-098e-f2edf64c21a1",
@@ -16344,7 +16358,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:37:07+00:00",
+                "coletadaEm": "2026-12-08T22:30:20+00:00",
                 "bulas": [
                   {
                     "setid": "df918ec2-0907-443f-a52a-b72866959644",
@@ -16386,7 +16400,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:38:13+00:00",
+                "coletadaEm": "2026-12-08T22:31:33+00:00",
                 "bulas": [
                   {
                     "setid": "c48fe1a7-63d7-4dce-bb53-a913cb0ade83",
@@ -16713,7 +16727,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:22:13+00:00",
+                "coletadaEm": "2026-12-08T22:13:28+00:00",
                 "bulas": [
                   {
                     "setid": "25279d46-6bad-471f-8bd6-736d53cfd942",
@@ -16746,7 +16760,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:28:41+00:00",
+                "coletadaEm": "2026-12-08T22:20:45+00:00",
                 "bulas": [
                   {
                     "setid": "cc158d11-f356-4696-8b73-5d2681dcbcf2",
@@ -16893,7 +16907,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:20:46+00:00",
+                "coletadaEm": "2026-12-08T22:11:49+00:00",
                 "bulas": [
                   {
                     "setid": "5fc04a39-4024-4d95-a32c-b8ea6cd6f223",
@@ -17279,7 +17293,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:20:54+00:00",
+                "coletadaEm": "2026-12-08T22:11:59+00:00",
                 "bulas": [
                   {
                     "setid": "c23d89e9-b00b-4520-e053-2995a90a95af",
@@ -17455,7 +17469,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:23:57+00:00",
+                "coletadaEm": "2026-12-08T22:15:20+00:00",
                 "bulas": [
                   {
                     "setid": "4c0e1356-d14f-cfb4-e063-6294a90acd27",
@@ -17583,7 +17597,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:32:29+00:00",
+                "coletadaEm": "2026-12-08T22:25:07+00:00",
                 "bulas": [
                   {
                     "setid": "7e9b75e3-eb7c-4227-b953-166ac6897e54",
@@ -17765,7 +17779,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:31:07+00:00",
+                "coletadaEm": "2026-12-08T22:23:33+00:00",
                 "bulas": [
                   {
                     "setid": "e2967d3c-238c-40cf-b3d8-89482a502928",
@@ -18147,7 +18161,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:22:38+00:00",
+                "coletadaEm": "2026-12-08T22:13:47+00:00",
                 "bulas": [
                   {
                     "setid": "5c5f2307-8679-4e34-9bcd-c22219b14a15",
@@ -18793,7 +18807,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:20:02+00:00",
+                "coletadaEm": "2026-12-08T22:11:00+00:00",
                 "bulas": [
                   {
                     "setid": "d5e07a0c-7e14-4756-9152-9fea485d654a",
@@ -18834,7 +18848,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:34:32+00:00",
+                "coletadaEm": "2026-12-08T22:27:23+00:00",
                 "bulas": [
                   {
                     "setid": "1861fcee-7673-4afe-a206-08fa05c0add2",
@@ -18950,7 +18964,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:27:50+00:00",
+                "coletadaEm": "2026-12-08T22:19:47+00:00",
                 "bulas": [
                   {
                     "setid": "ed6657ca-ab68-477a-9968-e12dc928b540",
@@ -19056,7 +19070,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:28:58+00:00",
+                "coletadaEm": "2026-12-08T22:21:08+00:00",
                 "bulas": [
                   {
                     "setid": "933e28ef-05e8-419e-a786-21eab67f33a2",
@@ -19115,7 +19129,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:28:58+00:00",
+                "coletadaEm": "2026-12-08T22:21:08+00:00",
                 "bulas": [
                   {
                     "setid": "933e28ef-05e8-419e-a786-21eab67f33a2",
@@ -19174,7 +19188,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:28:58+00:00",
+                "coletadaEm": "2026-12-08T22:21:08+00:00",
                 "bulas": [
                   {
                     "setid": "933e28ef-05e8-419e-a786-21eab67f33a2",
@@ -19403,7 +19417,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:23:18+00:00",
+                "coletadaEm": "2026-12-08T22:14:38+00:00",
                 "bulas": [
                   {
                     "setid": "c82eb602-12e1-692b-d660-f8d5b5736b54",
@@ -19472,7 +19486,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:33:08+00:00",
+                "coletadaEm": "2026-12-08T22:25:48+00:00",
                 "bulas": [
                   {
                     "setid": "f0a2acff-e9d8-496f-87fa-bc7f13d50712",
@@ -19532,7 +19546,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:33:08+00:00",
+                "coletadaEm": "2026-12-08T22:25:48+00:00",
                 "bulas": [
                   {
                     "setid": "f0a2acff-e9d8-496f-87fa-bc7f13d50712",
@@ -19590,7 +19604,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:20:03+00:00",
+                "coletadaEm": "2026-12-08T22:11:01+00:00",
                 "bulas": [
                   {
                     "setid": "ab322675-4769-45b0-b146-14fbaa3135d0",
@@ -19648,7 +19662,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:20:03+00:00",
+                "coletadaEm": "2026-12-08T22:11:01+00:00",
                 "bulas": [
                   {
                     "setid": "ab322675-4769-45b0-b146-14fbaa3135d0",
@@ -19848,7 +19862,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:33:08+00:00",
+                "coletadaEm": "2026-12-08T22:25:48+00:00",
                 "bulas": [
                   {
                     "setid": "f0a2acff-e9d8-496f-87fa-bc7f13d50712",
@@ -19954,7 +19968,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:23:57+00:00",
+                "coletadaEm": "2026-12-08T22:15:20+00:00",
                 "bulas": [
                   {
                     "setid": "4c0e1356-d14f-cfb4-e063-6294a90acd27",
@@ -20119,7 +20133,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:33:46+00:00",
+                "coletadaEm": "2026-12-08T22:26:29+00:00",
                 "bulas": [
                   {
                     "setid": "9c286f64-8039-44ec-8fdd-d1a2f52b4c3c",
@@ -20154,7 +20168,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:37:14+00:00",
+                "coletadaEm": "2026-12-08T22:30:27+00:00",
                 "bulas": [
                   {
                     "setid": "9c286f64-8039-44ec-8fdd-d1a2f52b4c3c",
@@ -20291,7 +20305,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:33:46+00:00",
+                "coletadaEm": "2026-12-08T22:26:29+00:00",
                 "bulas": [
                   {
                     "setid": "9c286f64-8039-44ec-8fdd-d1a2f52b4c3c",
@@ -20326,7 +20340,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:37:14+00:00",
+                "coletadaEm": "2026-12-08T22:30:27+00:00",
                 "bulas": [
                   {
                     "setid": "9c286f64-8039-44ec-8fdd-d1a2f52b4c3c",
@@ -20367,7 +20381,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:33:46+00:00",
+                "coletadaEm": "2026-12-08T22:26:29+00:00",
                 "bulas": [
                   {
                     "setid": "9c286f64-8039-44ec-8fdd-d1a2f52b4c3c",
@@ -20402,7 +20416,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:37:14+00:00",
+                "coletadaEm": "2026-12-08T22:30:27+00:00",
                 "bulas": [
                   {
                     "setid": "9c286f64-8039-44ec-8fdd-d1a2f52b4c3c",
@@ -20620,7 +20634,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:35:14+00:00",
+                "coletadaEm": "2026-12-08T22:28:12+00:00",
                 "bulas": [
                   {
                     "setid": "7bb2078d-17c2-4e6a-9f61-26c7ecbce945",
@@ -20686,7 +20700,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:19:20+00:00",
+                "coletadaEm": "2026-12-08T22:10:11+00:00",
                 "bulas": [
                   {
                     "setid": "62b01d29-90f0-45b2-a0c4-3a750ba36c8a",
@@ -20848,7 +20862,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:35:28+00:00",
+                "coletadaEm": "2026-12-08T22:28:28+00:00",
                 "bulas": [
                   {
                     "setid": "c265d69a-3efe-4107-9a9e-e6fd3d531c48",
@@ -21121,7 +21135,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:33:08+00:00",
+                "coletadaEm": "2026-12-08T22:25:48+00:00",
                 "bulas": [
                   {
                     "setid": "f0a2acff-e9d8-496f-87fa-bc7f13d50712",
@@ -21181,7 +21195,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:33:08+00:00",
+                "coletadaEm": "2026-12-08T22:25:48+00:00",
                 "bulas": [
                   {
                     "setid": "f0a2acff-e9d8-496f-87fa-bc7f13d50712",
@@ -21241,7 +21255,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:33:08+00:00",
+                "coletadaEm": "2026-12-08T22:25:48+00:00",
                 "bulas": [
                   {
                     "setid": "f0a2acff-e9d8-496f-87fa-bc7f13d50712",
@@ -21301,7 +21315,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:33:08+00:00",
+                "coletadaEm": "2026-12-08T22:25:48+00:00",
                 "bulas": [
                   {
                     "setid": "f0a2acff-e9d8-496f-87fa-bc7f13d50712",
@@ -21361,7 +21375,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:33:08+00:00",
+                "coletadaEm": "2026-12-08T22:25:48+00:00",
                 "bulas": [
                   {
                     "setid": "f0a2acff-e9d8-496f-87fa-bc7f13d50712",
@@ -21421,7 +21435,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:33:08+00:00",
+                "coletadaEm": "2026-12-08T22:25:48+00:00",
                 "bulas": [
                   {
                     "setid": "f0a2acff-e9d8-496f-87fa-bc7f13d50712",
@@ -21481,7 +21495,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:33:08+00:00",
+                "coletadaEm": "2026-12-08T22:25:48+00:00",
                 "bulas": [
                   {
                     "setid": "f0a2acff-e9d8-496f-87fa-bc7f13d50712",
@@ -21587,7 +21601,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:33:08+00:00",
+                "coletadaEm": "2026-12-08T22:25:48+00:00",
                 "bulas": [
                   {
                     "setid": "f0a2acff-e9d8-496f-87fa-bc7f13d50712",
@@ -21647,7 +21661,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:33:08+00:00",
+                "coletadaEm": "2026-12-08T22:25:48+00:00",
                 "bulas": [
                   {
                     "setid": "f0a2acff-e9d8-496f-87fa-bc7f13d50712",
@@ -21752,7 +21766,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:26:53+00:00",
+                "coletadaEm": "2026-12-08T22:18:44+00:00",
                 "bulas": [
                   {
                     "setid": "b1b84d62-a369-a4b7-5c41-dd1f553a18f3",
@@ -21812,7 +21826,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:26:53+00:00",
+                "coletadaEm": "2026-12-08T22:18:44+00:00",
                 "bulas": [
                   {
                     "setid": "b1b84d62-a369-a4b7-5c41-dd1f553a18f3",
@@ -21964,7 +21978,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:35:30+00:00",
+                "coletadaEm": "2026-12-08T22:28:30+00:00",
                 "bulas": [
                   {
                     "setid": "d35d9fbb-4dd6-4565-9d5a-a14ceaafc021",
@@ -22333,7 +22347,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:36:09+00:00",
+                "coletadaEm": "2026-12-08T22:29:14+00:00",
                 "bulas": [
                   {
                     "setid": "12391cc2-38c2-4cf5-86d3-2be9370127fc",
@@ -22509,7 +22523,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:20:02+00:00",
+                "coletadaEm": "2026-12-08T22:11:00+00:00",
                 "bulas": [
                   {
                     "setid": "d5e07a0c-7e14-4756-9152-9fea485d654a",
@@ -22550,7 +22564,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:34:30+00:00",
+                "coletadaEm": "2026-12-08T22:27:22+00:00",
                 "bulas": [
                   {
                     "setid": "b34cd3ff-d0af-4852-b4ef-2a8b4a93aeae",
@@ -22596,7 +22610,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:19:20+00:00",
+                "coletadaEm": "2026-12-08T22:10:11+00:00",
                 "bulas": [
                   {
                     "setid": "62b01d29-90f0-45b2-a0c4-3a750ba36c8a",
@@ -22759,7 +22773,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:22:13+00:00",
+                "coletadaEm": "2026-12-08T22:13:28+00:00",
                 "bulas": [
                   {
                     "setid": "25279d46-6bad-471f-8bd6-736d53cfd942",
@@ -23090,7 +23104,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:27:50+00:00",
+                "coletadaEm": "2026-12-08T22:19:47+00:00",
                 "bulas": [
                   {
                     "setid": "ed6657ca-ab68-477a-9968-e12dc928b540",
@@ -23150,7 +23164,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:27:50+00:00",
+                "coletadaEm": "2026-12-08T22:19:47+00:00",
                 "bulas": [
                   {
                     "setid": "ed6657ca-ab68-477a-9968-e12dc928b540",
@@ -23259,7 +23273,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:42:27+00:00",
+                "coletadaEm": "2026-12-08T22:36:18+00:00",
                 "bulas": [
                   {
                     "setid": "b6253a7b-0f73-36be-e053-2a95a90a9015",
@@ -23318,7 +23332,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:19:59+00:00",
+                "coletadaEm": "2026-12-08T22:10:57+00:00",
                 "bulas": [
                   {
                     "setid": "70c3ccf7-4df0-4c75-ba07-fede9970c8d9",
@@ -23617,7 +23631,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:29:35+00:00",
+                "coletadaEm": "2026-12-08T22:21:51+00:00",
                 "bulas": [
                   {
                     "setid": "08f23f6e-150d-45ea-098e-f2edf64c21a1",
@@ -23724,7 +23738,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:34:32+00:00",
+                "coletadaEm": "2026-12-08T22:27:23+00:00",
                 "bulas": [
                   {
                     "setid": "1861fcee-7673-4afe-a206-08fa05c0add2",
@@ -23792,7 +23806,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:34:36+00:00",
+                "coletadaEm": "2026-12-08T22:27:30+00:00",
                 "bulas": [
                   {
                     "setid": "5162b93e-5775-4581-a5e9-e8783ae0acd7",
@@ -23900,7 +23914,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:22:07+00:00",
+                "coletadaEm": "2026-12-08T22:13:23+00:00",
                 "bulas": [
                   {
                     "setid": "ada639d4-bac0-2ad0-e053-2a95a90afce7",
@@ -23960,7 +23974,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:29:35+00:00",
+                "coletadaEm": "2026-12-08T22:21:51+00:00",
                 "bulas": [
                   {
                     "setid": "08f23f6e-150d-45ea-098e-f2edf64c21a1",
@@ -24272,7 +24286,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:31:52+00:00",
+                "coletadaEm": "2026-12-08T22:24:21+00:00",
                 "bulas": [
                   {
                     "setid": "960797b3-09b1-4d6a-8ece-8b5d918e93e4",
@@ -24428,7 +24442,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:21:38+00:00",
+                "coletadaEm": "2026-12-08T22:12:48+00:00",
                 "bulas": [
                   {
                     "setid": "7d655d6d-01da-488c-bd4e-c7fbe0ace38c",
@@ -24541,7 +24555,28 @@
                 "Anvisa (dados abertos)",
                 "DailyMed"
               ],
-              "snapshot_bulas": null
+              "snapshot_bulas": {
+                "fonte": "DailyMed (NIH/NLM)",
+                "coletadaEm": "2026-12-08T22:38:42+00:00",
+                "bulas": [
+                  {
+                    "setid": "23f3c1f4-0fc8-4804-a9e3-04cf25dd302e",
+                    "titulo": "KADCYLA (ADO-TRASTUZUMAB EMTANSINE) INJECTION, POWDER, LYOPHILIZED, FOR SOLUTION [GENENTECH, INC.]",
+                    "validacao": {
+                      "estado": "nao_confirmada",
+                      "termo_referencia": "Trastuzumab"
+                    }
+                  },
+                  {
+                    "setid": "27dd5e6b-72cd-458d-a015-cf4dab5800da",
+                    "titulo": "PHESGO (PERTUZUMAB, TRASTUZUMAB, AND HYALURONIDASE-ZZXF) INJECTION, SOLUTION [GENENTECH, INC.]",
+                    "validacao": {
+                      "estado": "nao_confirmada",
+                      "termo_referencia": "Trastuzumab"
+                    }
+                  }
+                ]
+              }
             }
           ]
         },
@@ -25158,7 +25193,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:19:16+00:00",
+                "coletadaEm": "2026-12-08T22:10:07+00:00",
                 "bulas": [
                   {
                     "setid": "27f15fac-7d98-4114-a2ec-92494a91da98",
@@ -25199,7 +25234,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:34:36+00:00",
+                "coletadaEm": "2026-12-08T22:27:30+00:00",
                 "bulas": [
                   {
                     "setid": "5162b93e-5775-4581-a5e9-e8783ae0acd7",
@@ -25525,7 +25560,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:20:02+00:00",
+                "coletadaEm": "2026-12-08T22:11:00+00:00",
                 "bulas": [
                   {
                     "setid": "d5e07a0c-7e14-4756-9152-9fea485d654a",
@@ -25566,7 +25601,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:34:26+00:00",
+                "coletadaEm": "2026-12-08T22:27:19+00:00",
                 "bulas": [
                   {
                     "setid": "d5e07a0c-7e14-4756-9152-9fea485d654a",
@@ -25658,7 +25693,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:33:08+00:00",
+                "coletadaEm": "2026-12-08T22:25:48+00:00",
                 "bulas": [
                   {
                     "setid": "f0a2acff-e9d8-496f-87fa-bc7f13d50712",
@@ -25777,7 +25812,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:20:46+00:00",
+                "coletadaEm": "2026-12-08T22:11:49+00:00",
                 "bulas": [
                   {
                     "setid": "5fc04a39-4024-4d95-a32c-b8ea6cd6f223",
@@ -25882,7 +25917,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:20:02+00:00",
+                "coletadaEm": "2026-12-08T22:11:00+00:00",
                 "bulas": [
                   {
                     "setid": "d5e07a0c-7e14-4756-9152-9fea485d654a",
@@ -25923,7 +25958,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:36:52+00:00",
+                "coletadaEm": "2026-12-08T22:30:02+00:00",
                 "bulas": [
                   {
                     "setid": "2b8d9730-686b-444b-9941-7b5877255924",
@@ -25991,7 +26026,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:22:40+00:00",
+                "coletadaEm": "2026-12-08T22:13:52+00:00",
                 "bulas": [
                   {
                     "setid": "0f0c1875-7706-43ec-a9ef-ad82a49e46ec",
@@ -26156,7 +26191,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:33:08+00:00",
+                "coletadaEm": "2026-12-08T22:25:48+00:00",
                 "bulas": [
                   {
                     "setid": "f0a2acff-e9d8-496f-87fa-bc7f13d50712",
@@ -26501,7 +26536,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:42:27+00:00",
+                "coletadaEm": "2026-12-08T22:36:18+00:00",
                 "bulas": [
                   {
                     "setid": "b6253a7b-0f73-36be-e053-2a95a90a9015",
@@ -26952,7 +26987,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:20:46+00:00",
+                "coletadaEm": "2026-12-08T22:11:49+00:00",
                 "bulas": [
                   {
                     "setid": "5fc04a39-4024-4d95-a32c-b8ea6cd6f223",
@@ -27461,7 +27496,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:27:34+00:00",
+                "coletadaEm": "2026-12-08T22:19:30+00:00",
                 "bulas": [
                   {
                     "setid": "aeb30f1a-4815-47ae-a2cb-b6b4e26372e1",
@@ -28054,7 +28089,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:33:08+00:00",
+                "coletadaEm": "2026-12-08T22:25:48+00:00",
                 "bulas": [
                   {
                     "setid": "f0a2acff-e9d8-496f-87fa-bc7f13d50712",
@@ -28367,7 +28402,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:33:08+00:00",
+                "coletadaEm": "2026-12-08T22:25:48+00:00",
                 "bulas": [
                   {
                     "setid": "f0a2acff-e9d8-496f-87fa-bc7f13d50712",
@@ -28523,7 +28558,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:33:08+00:00",
+                "coletadaEm": "2026-12-08T22:25:48+00:00",
                 "bulas": [
                   {
                     "setid": "f0a2acff-e9d8-496f-87fa-bc7f13d50712",
@@ -28583,7 +28618,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:33:08+00:00",
+                "coletadaEm": "2026-12-08T22:25:48+00:00",
                 "bulas": [
                   {
                     "setid": "f0a2acff-e9d8-496f-87fa-bc7f13d50712",
@@ -28642,7 +28677,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:23:18+00:00",
+                "coletadaEm": "2026-12-08T22:14:38+00:00",
                 "bulas": [
                   {
                     "setid": "c82eb602-12e1-692b-d660-f8d5b5736b54",
@@ -28759,7 +28794,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:33:08+00:00",
+                "coletadaEm": "2026-12-08T22:25:48+00:00",
                 "bulas": [
                   {
                     "setid": "f0a2acff-e9d8-496f-87fa-bc7f13d50712",
@@ -28819,7 +28854,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:31:05+00:00",
+                "coletadaEm": "2026-12-08T22:23:32+00:00",
                 "bulas": [
                   {
                     "setid": "72719958-7454-4c54-9bb4-f3054d0c5d82",
@@ -28878,7 +28913,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:23:57+00:00",
+                "coletadaEm": "2026-12-08T22:15:20+00:00",
                 "bulas": [
                   {
                     "setid": "4c0e1356-d14f-cfb4-e063-6294a90acd27",
@@ -29015,7 +29050,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:41:14+00:00",
+                "coletadaEm": "2026-12-08T22:34:56+00:00",
                 "bulas": [
                   {
                     "setid": "22c56f2a-f73c-60e7-e054-00144ff88e88",
@@ -29484,7 +29519,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:20:47+00:00",
+                "coletadaEm": "2026-12-08T22:11:51+00:00",
                 "bulas": [
                   {
                     "setid": "e5c21813-4714-4f23-be8b-765bd58f63b3",
@@ -29620,7 +29655,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:22:38+00:00",
+                "coletadaEm": "2026-12-08T22:13:47+00:00",
                 "bulas": [
                   {
                     "setid": "5c5f2307-8679-4e34-9bcd-c22219b14a15",
@@ -29880,7 +29915,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:21:38+00:00",
+                "coletadaEm": "2026-12-08T22:12:48+00:00",
                 "bulas": [
                   {
                     "setid": "7d655d6d-01da-488c-bd4e-c7fbe0ace38c",
@@ -29996,7 +30031,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:29:35+00:00",
+                "coletadaEm": "2026-12-08T22:21:51+00:00",
                 "bulas": [
                   {
                     "setid": "08f23f6e-150d-45ea-098e-f2edf64c21a1",
@@ -30132,7 +30167,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:29:04+00:00",
+                "coletadaEm": "2026-12-08T22:21:11+00:00",
                 "bulas": [
                   {
                     "setid": "33de419e-a89b-47e5-952b-87e837f5d531",
@@ -30217,7 +30252,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:35:14+00:00",
+                "coletadaEm": "2026-12-08T22:28:12+00:00",
                 "bulas": [
                   {
                     "setid": "7bb2078d-17c2-4e6a-9f61-26c7ecbce945",
@@ -30318,6 +30353,66 @@
                   }
                 ]
               }
+            }
+          ]
+        }
+      ],
+      "estado": "inconclusivo"
+    },
+    {
+      "chave": "nextstellis",
+      "registros": [
+        {
+          "id": "drospirenona",
+          "nome": "Drospirenona",
+          "termos": [
+            {
+              "termo": "Nextstellis",
+              "origem": "marca"
+            }
+          ],
+          "fontes_cadastradas": [
+            {
+              "nome": "Drospirenona",
+              "fontes": [
+                "Bulas de contraceptivos com drospirenona (FDA/EMA)",
+                "Diretrizes de contracepção (ACOG)"
+              ],
+              "snapshot_bulas": {
+                "fonte": "DailyMed (NIH/NLM)",
+                "coletadaEm": "2026-12-08T22:25:06+00:00",
+                "bulas": [
+                  {
+                    "setid": "4c31f28a-b0db-4762-a293-554118b2328f",
+                    "titulo": "NIKKI (DROSPIRENONE AND ETHINYL ESTRADIOL) KIT [LUPIN PHARMACEUTICALS, INC.]",
+                    "validacao": {
+                      "estado": "falha",
+                      "termo_referencia": "drospirenone"
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "nextstellis",
+          "nome": "Nextstellis",
+          "termos": [
+            {
+              "termo": "Nextstellis",
+              "origem": "nome"
+            }
+          ],
+          "fontes_cadastradas": [
+            {
+              "nome": "Nextstellis",
+              "fontes": [
+                "Anvisa (dados abertos)",
+                "openFDA (Drugs@FDA)",
+                "DailyMed"
+              ],
+              "snapshot_bulas": null
             }
           ]
         }
@@ -30440,7 +30535,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:23:57+00:00",
+                "coletadaEm": "2026-12-08T22:15:20+00:00",
                 "bulas": [
                   {
                     "setid": "4c0e1356-d14f-cfb4-e063-6294a90acd27",
@@ -30506,7 +30601,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:23:57+00:00",
+                "coletadaEm": "2026-12-08T22:15:20+00:00",
                 "bulas": [
                   {
                     "setid": "4c0e1356-d14f-cfb4-e063-6294a90acd27",
@@ -30572,7 +30667,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:23:57+00:00",
+                "coletadaEm": "2026-12-08T22:15:20+00:00",
                 "bulas": [
                   {
                     "setid": "4c0e1356-d14f-cfb4-e063-6294a90acd27",
@@ -30688,7 +30783,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:31:04+00:00",
+                "coletadaEm": "2026-12-08T22:23:30+00:00",
                 "bulas": [
                   {
                     "setid": "9b8a4211-120f-4981-ad69-928accb97637",
@@ -30856,7 +30951,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:23:57+00:00",
+                "coletadaEm": "2026-12-08T22:15:20+00:00",
                 "bulas": [
                   {
                     "setid": "4c0e1356-d14f-cfb4-e063-6294a90acd27",
@@ -30922,7 +31017,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:19:20+00:00",
+                "coletadaEm": "2026-12-08T22:10:11+00:00",
                 "bulas": [
                   {
                     "setid": "62b01d29-90f0-45b2-a0c4-3a750ba36c8a",
@@ -31134,7 +31229,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:20:02+00:00",
+                "coletadaEm": "2026-12-08T22:11:00+00:00",
                 "bulas": [
                   {
                     "setid": "d5e07a0c-7e14-4756-9152-9fea485d654a",
@@ -31175,7 +31270,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:34:32+00:00",
+                "coletadaEm": "2026-12-08T22:27:23+00:00",
                 "bulas": [
                   {
                     "setid": "1861fcee-7673-4afe-a206-08fa05c0add2",
@@ -31386,7 +31481,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:19:20+00:00",
+                "coletadaEm": "2026-12-08T22:10:11+00:00",
                 "bulas": [
                   {
                     "setid": "62b01d29-90f0-45b2-a0c4-3a750ba36c8a",
@@ -31453,7 +31548,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:19:20+00:00",
+                "coletadaEm": "2026-12-08T22:10:11+00:00",
                 "bulas": [
                   {
                     "setid": "62b01d29-90f0-45b2-a0c4-3a750ba36c8a",
@@ -31615,7 +31710,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:23:57+00:00",
+                "coletadaEm": "2026-12-08T22:15:20+00:00",
                 "bulas": [
                   {
                     "setid": "4c0e1356-d14f-cfb4-e063-6294a90acd27",
@@ -31681,7 +31776,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:23:57+00:00",
+                "coletadaEm": "2026-12-08T22:15:20+00:00",
                 "bulas": [
                   {
                     "setid": "4c0e1356-d14f-cfb4-e063-6294a90acd27",
@@ -31747,7 +31842,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:20:47+00:00",
+                "coletadaEm": "2026-12-08T22:11:51+00:00",
                 "bulas": [
                   {
                     "setid": "e5c21813-4714-4f23-be8b-765bd58f63b3",
@@ -31822,7 +31917,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:20:47+00:00",
+                "coletadaEm": "2026-12-08T22:11:51+00:00",
                 "bulas": [
                   {
                     "setid": "e5c21813-4714-4f23-be8b-765bd58f63b3",
@@ -32197,7 +32292,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:19:20+00:00",
+                "coletadaEm": "2026-12-08T22:10:11+00:00",
                 "bulas": [
                   {
                     "setid": "62b01d29-90f0-45b2-a0c4-3a750ba36c8a",
@@ -32430,7 +32525,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:41:13+00:00",
+                "coletadaEm": "2026-12-08T22:34:55+00:00",
                 "bulas": [
                   {
                     "setid": "2d9d90a6-63e6-46ef-96ff-dd6519ae7b6c",
@@ -32730,7 +32825,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:38:49+00:00",
+                "coletadaEm": "2026-12-08T22:32:13+00:00",
                 "bulas": [
                   {
                     "setid": "1e9d5093-fbfc-470a-8520-811c46a8870c",
@@ -32791,7 +32886,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:33:08+00:00",
+                "coletadaEm": "2026-12-08T22:25:48+00:00",
                 "bulas": [
                   {
                     "setid": "f0a2acff-e9d8-496f-87fa-bc7f13d50712",
@@ -32900,7 +32995,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:33:46+00:00",
+                "coletadaEm": "2026-12-08T22:26:29+00:00",
                 "bulas": [
                   {
                     "setid": "9c286f64-8039-44ec-8fdd-d1a2f52b4c3c",
@@ -32935,7 +33030,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:37:14+00:00",
+                "coletadaEm": "2026-12-08T22:30:27+00:00",
                 "bulas": [
                   {
                     "setid": "9c286f64-8039-44ec-8fdd-d1a2f52b4c3c",
@@ -33070,7 +33165,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:22:55+00:00",
+                "coletadaEm": "2026-12-08T22:14:24+00:00",
                 "bulas": [
                   {
                     "setid": "f93b2baa-03ac-4650-b35a-20b818d712d6",
@@ -33104,7 +33199,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:39:01+00:00",
+                "coletadaEm": "2026-12-08T22:32:28+00:00",
                 "bulas": [
                   {
                     "setid": "1e94155f-19be-4944-b197-be4edbb4faf9",
@@ -33173,7 +33268,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:39:01+00:00",
+                "coletadaEm": "2026-12-08T22:32:28+00:00",
                 "bulas": [
                   {
                     "setid": "1e94155f-19be-4944-b197-be4edbb4faf9",
@@ -33481,7 +33576,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:28:58+00:00",
+                "coletadaEm": "2026-12-08T22:21:08+00:00",
                 "bulas": [
                   {
                     "setid": "933e28ef-05e8-419e-a786-21eab67f33a2",
@@ -33586,7 +33681,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:20:03+00:00",
+                "coletadaEm": "2026-12-08T22:11:01+00:00",
                 "bulas": [
                   {
                     "setid": "ab322675-4769-45b0-b146-14fbaa3135d0",
@@ -33645,7 +33740,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:30:21+00:00",
+                "coletadaEm": "2026-12-08T22:22:40+00:00",
                 "bulas": [
                   {
                     "setid": "d69003ee-0b6f-47a9-834e-ba59c02f566c",
@@ -33801,7 +33896,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:36:00+00:00",
+                "coletadaEm": "2026-12-08T22:29:03+00:00",
                 "bulas": [
                   {
                     "setid": "cd270093-c6a8-4596-a4ab-e6aa0a2c8a0c",
@@ -34016,7 +34111,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:20:54+00:00",
+                "coletadaEm": "2026-12-08T22:11:59+00:00",
                 "bulas": [
                   {
                     "setid": "c23d89e9-b00b-4520-e053-2995a90a95af",
@@ -34084,7 +34179,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:33:33+00:00",
+                "coletadaEm": "2026-12-08T22:26:17+00:00",
                 "bulas": [
                   {
                     "setid": "3cbb485b-6df1-49ce-8747-592b395b1988",
@@ -34383,7 +34478,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:19:19+00:00",
+                "coletadaEm": "2026-12-08T22:10:10+00:00",
                 "bulas": [
                   {
                     "setid": "6e5a66fc-e507-497c-b5ce-44a8c95898ad",
@@ -34739,7 +34834,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:22:13+00:00",
+                "coletadaEm": "2026-12-08T22:13:28+00:00",
                 "bulas": [
                   {
                     "setid": "25279d46-6bad-471f-8bd6-736d53cfd942",
@@ -34772,7 +34867,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:28:41+00:00",
+                "coletadaEm": "2026-12-08T22:20:45+00:00",
                 "bulas": [
                   {
                     "setid": "cc158d11-f356-4696-8b73-5d2681dcbcf2",
@@ -34860,7 +34955,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:35:30+00:00",
+                "coletadaEm": "2026-12-08T22:28:30+00:00",
                 "bulas": [
                   {
                     "setid": "d35d9fbb-4dd6-4565-9d5a-a14ceaafc021",
@@ -34920,7 +35015,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:35:30+00:00",
+                "coletadaEm": "2026-12-08T22:28:30+00:00",
                 "bulas": [
                   {
                     "setid": "d35d9fbb-4dd6-4565-9d5a-a14ceaafc021",
@@ -34980,7 +35075,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:35:30+00:00",
+                "coletadaEm": "2026-12-08T22:28:30+00:00",
                 "bulas": [
                   {
                     "setid": "d35d9fbb-4dd6-4565-9d5a-a14ceaafc021",
@@ -35040,7 +35135,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:35:30+00:00",
+                "coletadaEm": "2026-12-08T22:28:30+00:00",
                 "bulas": [
                   {
                     "setid": "d35d9fbb-4dd6-4565-9d5a-a14ceaafc021",
@@ -35464,7 +35559,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:22:55+00:00",
+                "coletadaEm": "2026-12-08T22:14:24+00:00",
                 "bulas": [
                   {
                     "setid": "f93b2baa-03ac-4650-b35a-20b818d712d6",
@@ -35571,7 +35666,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:23:57+00:00",
+                "coletadaEm": "2026-12-08T22:15:20+00:00",
                 "bulas": [
                   {
                     "setid": "4c0e1356-d14f-cfb4-e063-6294a90acd27",
@@ -35686,7 +35781,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:27:08+00:00",
+                "coletadaEm": "2026-12-08T22:19:02+00:00",
                 "bulas": [
                   {
                     "setid": "57376a5b-4530-9018-e063-6394a90a9afe",
@@ -36022,7 +36117,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:22:55+00:00",
+                "coletadaEm": "2026-12-08T22:14:24+00:00",
                 "bulas": [
                   {
                     "setid": "f93b2baa-03ac-4650-b35a-20b818d712d6",
@@ -36240,7 +36335,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:38:49+00:00",
+                "coletadaEm": "2026-12-08T22:32:13+00:00",
                 "bulas": [
                   {
                     "setid": "1e9d5093-fbfc-470a-8520-811c46a8870c",
@@ -36368,7 +36463,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:24:17+00:00",
+                "coletadaEm": "2026-12-08T22:16:01+00:00",
                 "bulas": [
                   {
                     "setid": "06c529fc-272c-f889-f5e5-7f3e5ef2c59d",
@@ -36428,7 +36523,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:31:07+00:00",
+                "coletadaEm": "2026-12-08T22:23:33+00:00",
                 "bulas": [
                   {
                     "setid": "e2967d3c-238c-40cf-b3d8-89482a502928",
@@ -36501,7 +36596,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:31:07+00:00",
+                "coletadaEm": "2026-12-08T22:23:33+00:00",
                 "bulas": [
                   {
                     "setid": "e2967d3c-238c-40cf-b3d8-89482a502928",
@@ -37251,7 +37346,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:35:14+00:00",
+                "coletadaEm": "2026-12-08T22:28:12+00:00",
                 "bulas": [
                   {
                     "setid": "7bb2078d-17c2-4e6a-9f61-26c7ecbce945",
@@ -37571,7 +37666,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:33:08+00:00",
+                "coletadaEm": "2026-12-08T22:25:48+00:00",
                 "bulas": [
                   {
                     "setid": "f0a2acff-e9d8-496f-87fa-bc7f13d50712",
@@ -38054,7 +38149,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:41:48+00:00",
+                "coletadaEm": "2026-12-08T22:35:35+00:00",
                 "bulas": [
                   {
                     "setid": "290ed754-758c-9cae-e063-6294a90ae68b",
@@ -38114,7 +38209,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:29:35+00:00",
+                "coletadaEm": "2026-12-08T22:21:51+00:00",
                 "bulas": [
                   {
                     "setid": "08f23f6e-150d-45ea-098e-f2edf64c21a1",
@@ -38172,7 +38267,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:19:20+00:00",
+                "coletadaEm": "2026-12-08T22:10:11+00:00",
                 "bulas": [
                   {
                     "setid": "62b01d29-90f0-45b2-a0c4-3a750ba36c8a",
@@ -38287,7 +38382,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:20:47+00:00",
+                "coletadaEm": "2026-12-08T22:11:51+00:00",
                 "bulas": [
                   {
                     "setid": "e5c21813-4714-4f23-be8b-765bd58f63b3",
@@ -38409,7 +38504,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:33:03+00:00",
+                "coletadaEm": "2026-12-08T22:25:46+00:00",
                 "bulas": [
                   {
                     "setid": "94f53286-11dd-7fbb-e053-2a95a90a7c48",
@@ -38468,7 +38563,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:29:35+00:00",
+                "coletadaEm": "2026-12-08T22:21:51+00:00",
                 "bulas": [
                   {
                     "setid": "08f23f6e-150d-45ea-098e-f2edf64c21a1",
@@ -38856,7 +38951,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:19:20+00:00",
+                "coletadaEm": "2026-12-08T22:10:11+00:00",
                 "bulas": [
                   {
                     "setid": "62b01d29-90f0-45b2-a0c4-3a750ba36c8a",
@@ -38973,7 +39068,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:26:18+00:00",
+                "coletadaEm": "2026-12-08T22:18:02+00:00",
                 "bulas": [
                   {
                     "setid": "a09a25fc-a5a3-0c82-e053-2995a90a5d74",
@@ -39042,7 +39137,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:26:18+00:00",
+                "coletadaEm": "2026-12-08T22:18:02+00:00",
                 "bulas": [
                   {
                     "setid": "a09a25fc-a5a3-0c82-e053-2995a90a5d74",
@@ -39110,7 +39205,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:26:18+00:00",
+                "coletadaEm": "2026-12-08T22:18:02+00:00",
                 "bulas": [
                   {
                     "setid": "a09a25fc-a5a3-0c82-e053-2995a90a5d74",
@@ -39698,7 +39793,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:19:20+00:00",
+                "coletadaEm": "2026-12-08T22:10:11+00:00",
                 "bulas": [
                   {
                     "setid": "62b01d29-90f0-45b2-a0c4-3a750ba36c8a",
@@ -39740,7 +39835,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:34:47+00:00",
+                "coletadaEm": "2026-12-08T22:27:41+00:00",
                 "bulas": [
                   {
                     "setid": "9229f871-bc61-4ddc-8122-d126d40e36ac",
@@ -39780,7 +39875,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:25:54+00:00",
+                "coletadaEm": "2026-12-08T22:17:44+00:00",
                 "bulas": [
                   {
                     "setid": "4bba538b-cf7c-4310-ae8f-cb711ed21bcc",
@@ -39889,7 +39984,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:31:04+00:00",
+                "coletadaEm": "2026-12-08T22:23:30+00:00",
                 "bulas": [
                   {
                     "setid": "9b8a4211-120f-4981-ad69-928accb97637",
@@ -39963,7 +40058,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:26:21+00:00",
+                "coletadaEm": "2026-12-08T22:18:15+00:00",
                 "bulas": [
                   {
                     "setid": "e240b3b9-7a07-46b5-bacc-04e915d4ebd4",
@@ -40023,7 +40118,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:26:21+00:00",
+                "coletadaEm": "2026-12-08T22:18:15+00:00",
                 "bulas": [
                   {
                     "setid": "e240b3b9-7a07-46b5-bacc-04e915d4ebd4",
@@ -40082,7 +40177,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:33:33+00:00",
+                "coletadaEm": "2026-12-08T22:26:17+00:00",
                 "bulas": [
                   {
                     "setid": "3cbb485b-6df1-49ce-8747-592b395b1988",
@@ -40141,7 +40236,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:20:03+00:00",
+                "coletadaEm": "2026-12-08T22:11:01+00:00",
                 "bulas": [
                   {
                     "setid": "ab322675-4769-45b0-b146-14fbaa3135d0",
@@ -40561,7 +40656,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:23:57+00:00",
+                "coletadaEm": "2026-12-08T22:15:20+00:00",
                 "bulas": [
                   {
                     "setid": "4c0e1356-d14f-cfb4-e063-6294a90acd27",
@@ -40629,7 +40724,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:33:08+00:00",
+                "coletadaEm": "2026-12-08T22:25:48+00:00",
                 "bulas": [
                   {
                     "setid": "f0a2acff-e9d8-496f-87fa-bc7f13d50712",
@@ -40785,7 +40880,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:25:54+00:00",
+                "coletadaEm": "2026-12-08T22:17:44+00:00",
                 "bulas": [
                   {
                     "setid": "4bba538b-cf7c-4310-ae8f-cb711ed21bcc",
@@ -40818,7 +40913,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:34:26+00:00",
+                "coletadaEm": "2026-12-08T22:27:19+00:00",
                 "bulas": [
                   {
                     "setid": "d5e07a0c-7e14-4756-9152-9fea485d654a",
@@ -40952,7 +41047,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:20:54+00:00",
+                "coletadaEm": "2026-12-08T22:11:59+00:00",
                 "bulas": [
                   {
                     "setid": "c23d89e9-b00b-4520-e053-2995a90a95af",
@@ -41067,7 +41162,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:19:49+00:00",
+                "coletadaEm": "2026-12-08T22:10:45+00:00",
                 "bulas": [
                   {
                     "setid": "4aea30ff-eb0d-45c1-b114-3127966328ff",
@@ -41125,7 +41220,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:19:49+00:00",
+                "coletadaEm": "2026-12-08T22:10:45+00:00",
                 "bulas": [
                   {
                     "setid": "4aea30ff-eb0d-45c1-b114-3127966328ff",
@@ -41184,7 +41279,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:33:14+00:00",
+                "coletadaEm": "2026-12-08T22:25:55+00:00",
                 "bulas": [
                   {
                     "setid": "d0aa57cb-d2f4-46d7-af43-7c8b06aa81a6",
@@ -41242,7 +41337,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:19:19+00:00",
+                "coletadaEm": "2026-12-08T22:10:10+00:00",
                 "bulas": [
                   {
                     "setid": "6e5a66fc-e507-497c-b5ce-44a8c95898ad",
@@ -41516,7 +41611,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:31:04+00:00",
+                "coletadaEm": "2026-12-08T22:23:30+00:00",
                 "bulas": [
                   {
                     "setid": "9b8a4211-120f-4981-ad69-928accb97637",
@@ -41779,7 +41874,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:20:03+00:00",
+                "coletadaEm": "2026-12-08T22:11:01+00:00",
                 "bulas": [
                   {
                     "setid": "ab322675-4769-45b0-b146-14fbaa3135d0",
@@ -41838,7 +41933,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:29:35+00:00",
+                "coletadaEm": "2026-12-08T22:21:51+00:00",
                 "bulas": [
                   {
                     "setid": "08f23f6e-150d-45ea-098e-f2edf64c21a1",
@@ -41897,7 +41992,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:26:12+00:00",
+                "coletadaEm": "2026-12-08T22:17:55+00:00",
                 "bulas": [
                   {
                     "setid": "06c529fc-272c-f889-f5e5-7f3e5ef2c59d",
@@ -41937,7 +42032,28 @@
                 "Anvisa (dados abertos)",
                 "DailyMed"
               ],
-              "snapshot_bulas": null
+              "snapshot_bulas": {
+                "fonte": "DailyMed (NIH/NLM)",
+                "coletadaEm": "2026-12-08T22:36:48+00:00",
+                "bulas": [
+                  {
+                    "setid": "06c529fc-272c-f889-f5e5-7f3e5ef2c59d",
+                    "titulo": "CITRANATAL ASSURE (ASCORBIC ACID, CALCIUM CITRATE, IRON, VITAMIN D, DL- ALPHA- TOCOPHEROL ACETATE, THIAMINE, RIBOFLAVIN, NIACINAMIDE, PYRIDOXINE HYDROCHLORIDE, FOLIC ACID, IODINE, ZINC, COPPER, DOCUSATE SODIUM, DOCONEXENT AND ICOSAPENT) KIT [MISSION PHARMACAL COMPANY]",
+                    "validacao": {
+                      "estado": "falha",
+                      "termo_referencia": "Thiamine"
+                    }
+                  },
+                  {
+                    "setid": "c4896996-cac8-44df-aa36-82e2b567c3b6",
+                    "titulo": "THIAMINE HYDROCHLORIDE (THIAMINE HYDROCHLORIDE) INJECTION, SOLUTION [NORTHSTAR RXLLC]",
+                    "validacao": {
+                      "estado": "nao_confirmada",
+                      "termo_referencia": "Thiamine"
+                    }
+                  }
+                ]
+              }
             }
           ]
         }
@@ -42034,7 +42150,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:29:36+00:00",
+                "coletadaEm": "2026-12-08T22:21:47+00:00",
                 "bulas": [
                   {
                     "setid": "b52dfa36-f90b-4e19-9b5e-26db9d04df2b",
@@ -42068,7 +42184,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:39:57+00:00",
+                "coletadaEm": "2026-12-08T22:33:30+00:00",
                 "bulas": [
                   {
                     "setid": "b52dfa36-f90b-4e19-9b5e-26db9d04df2b",
@@ -42128,7 +42244,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:29:04+00:00",
+                "coletadaEm": "2026-12-08T22:21:11+00:00",
                 "bulas": [
                   {
                     "setid": "33de419e-a89b-47e5-952b-87e837f5d531",
@@ -42308,7 +42424,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:20:02+00:00",
+                "coletadaEm": "2026-12-08T22:11:00+00:00",
                 "bulas": [
                   {
                     "setid": "d5e07a0c-7e14-4756-9152-9fea485d654a",
@@ -42349,7 +42465,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:34:26+00:00",
+                "coletadaEm": "2026-12-08T22:27:19+00:00",
                 "bulas": [
                   {
                     "setid": "d5e07a0c-7e14-4756-9152-9fea485d654a",
@@ -42485,7 +42601,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:26:53+00:00",
+                "coletadaEm": "2026-12-08T22:18:44+00:00",
                 "bulas": [
                   {
                     "setid": "b1b84d62-a369-a4b7-5c41-dd1f553a18f3",
@@ -42544,7 +42660,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:20:02+00:00",
+                "coletadaEm": "2026-12-08T22:11:00+00:00",
                 "bulas": [
                   {
                     "setid": "d5e07a0c-7e14-4756-9152-9fea485d654a",
@@ -42585,7 +42701,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:34:33+00:00",
+                "coletadaEm": "2026-12-08T22:27:26+00:00",
                 "bulas": [
                   {
                     "setid": "c1be283d-4b1d-4996-b2a7-4488dbff3037",
@@ -43931,7 +44047,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:20:46+00:00",
+                "coletadaEm": "2026-12-08T22:11:49+00:00",
                 "bulas": [
                   {
                     "setid": "5fc04a39-4024-4d95-a32c-b8ea6cd6f223",
@@ -44037,7 +44153,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:35:31+00:00",
+                "coletadaEm": "2026-12-08T22:28:32+00:00",
                 "bulas": [
                   {
                     "setid": "5359b759-db7c-4672-9e8a-59c93869bd91",
@@ -44406,6 +44522,54 @@
       "estado": "inconclusivo"
     },
     {
+      "chave": "visine",
+      "registros": [
+        {
+          "id": "tetrahydrozoline",
+          "nome": "Tetrahydrozoline",
+          "termos": [
+            {
+              "termo": "Visine",
+              "origem": "marca"
+            }
+          ],
+          "fontes_cadastradas": [
+            {
+              "nome": "Tetrahydrozoline",
+              "fontes": [
+                "ChEMBL CHEMBL1200413 (https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL1200413/)",
+                "Anvisa (dados abertos)",
+                "DailyMed"
+              ],
+              "snapshot_bulas": null
+            }
+          ]
+        },
+        {
+          "id": "visine",
+          "nome": "Visine",
+          "termos": [
+            {
+              "termo": "Visine",
+              "origem": "nome"
+            }
+          ],
+          "fontes_cadastradas": [
+            {
+              "nome": "Visine",
+              "fontes": [
+                "Anvisa (dados abertos)",
+                "openFDA (Drugs@FDA)",
+                "DailyMed"
+              ],
+              "snapshot_bulas": null
+            }
+          ]
+        }
+      ],
+      "estado": "inconclusivo"
+    },
+    {
       "chave": "vivencia-patch",
       "registros": [
         {
@@ -44761,7 +44925,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:20:56+00:00",
+                "coletadaEm": "2026-12-08T22:12:01+00:00",
                 "bulas": [
                   {
                     "setid": "f1d0c1b5-2f39-4bad-a6a4-0066e3ad5dcf",
@@ -44821,7 +44985,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:41:29+00:00",
+                "coletadaEm": "2026-12-08T22:35:13+00:00",
                 "bulas": [
                   {
                     "setid": "7104d9e5-9910-47f5-9a93-741ac50f43b6",
@@ -45080,7 +45244,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:20:01+00:00",
+                "coletadaEm": "2026-12-08T22:10:58+00:00",
                 "bulas": [
                   {
                     "setid": "0450d8a2-a88e-4849-9788-ed4f5246f223",
@@ -45113,7 +45277,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:34:33+00:00",
+                "coletadaEm": "2026-12-08T22:27:26+00:00",
                 "bulas": [
                   {
                     "setid": "c1be283d-4b1d-4996-b2a7-4488dbff3037",
@@ -45153,7 +45317,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:36:32+00:00",
+                "coletadaEm": "2026-12-08T22:29:40+00:00",
                 "bulas": [
                   {
                     "setid": "39c9013f-2c63-4369-9dc5-618d18f6ca1c",
@@ -45307,7 +45471,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:20:09+00:00",
+                "coletadaEm": "2026-12-08T22:11:08+00:00",
                 "bulas": [
                   {
                     "setid": "14704879-872c-4967-8779-04a3bbdfb4e6",
@@ -45339,7 +45503,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:23:12+00:00",
+                "coletadaEm": "2026-12-08T22:14:34+00:00",
                 "bulas": [
                   {
                     "setid": "92385737-dbad-98c5-e053-2995a90a2805",
@@ -45517,7 +45681,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:20:43+00:00",
+                "coletadaEm": "2026-12-08T22:11:47+00:00",
                 "bulas": [
                   {
                     "setid": "9f1d53d6-e495-4a3a-8bb9-680a15d25034",
@@ -45576,7 +45740,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:20:43+00:00",
+                "coletadaEm": "2026-12-08T22:11:47+00:00",
                 "bulas": [
                   {
                     "setid": "9f1d53d6-e495-4a3a-8bb9-680a15d25034",
@@ -45636,7 +45800,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:25:37+00:00",
+                "coletadaEm": "2026-12-08T22:17:14+00:00",
                 "bulas": [
                   {
                     "setid": "06c529fc-272c-f889-f5e5-7f3e5ef2c59d",
@@ -45668,7 +45832,20 @@
                 "Anvisa (dados abertos)",
                 "DailyMed"
               ],
-              "snapshot_bulas": null
+              "snapshot_bulas": {
+                "fonte": "DailyMed (NIH/NLM)",
+                "coletadaEm": "2026-12-08T22:40:14+00:00",
+                "bulas": [
+                  {
+                    "setid": "06c529fc-272c-f889-f5e5-7f3e5ef2c59d",
+                    "titulo": "CITRANATAL ASSURE (ASCORBIC ACID, CALCIUM CITRATE, IRON, VITAMIN D, DL- ALPHA- TOCOPHEROL ACETATE, THIAMINE, RIBOFLAVIN, NIACINAMIDE, PYRIDOXINE HYDROCHLORIDE, FOLIC ACID, IODINE, ZINC, COPPER, DOCUSATE SODIUM, DOCONEXENT AND ICOSAPENT) KIT [MISSION PHARMACAL COMPANY]",
+                    "validacao": {
+                      "estado": "falha",
+                      "termo_referencia": "Zinc"
+                    }
+                  }
+                ]
+              }
             }
           ]
         }
@@ -45697,7 +45874,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:26:50+00:00",
+                "coletadaEm": "2026-12-08T22:18:47+00:00",
                 "bulas": [
                   {
                     "setid": "294b168b-6e5f-4db9-bf70-d599271458b3",
@@ -45803,7 +45980,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T18:19:20+00:00",
+                "coletadaEm": "2026-12-08T22:10:11+00:00",
                 "bulas": [
                   {
                     "setid": "62b01d29-90f0-45b2-a0c4-3a750ba36c8a",
@@ -46299,7 +46476,7 @@
   "limitacao": "Correspondência textual ou de identificador é um indício, não confirma equivalência. Marcas podem identificar associações ou produtos diferentes. Não há classificação automática de evidências. As fontes cadastradas e os snapshots de bulas não são consultados ou verificados nesta etapa; identidades confirmadas são somente as já registradas no catálogo. Casos inconclusivos permanecem separados. Nenhuma ficha é fundida. A conferência DailyMed compara o nome de referência ao ingrediente ou fração ativa estruturada, não comprova a identidade da ficha, equivalência entre formas ou aprovação.",
   "resumo_revisao": {
     "identidade_previamente_confirmada": 50,
-    "inconclusivo": 773
+    "inconclusivo": 775
   },
   "fontes_dailymed": {
     "d5e07a0c-7e14-4756-9152-9fea485d654a": {
@@ -46896,6 +47073,28 @@
         ]
       ],
       "sha256_xml": "b74853efeda594d8f856cae1198b8bfe5653f33e79fdc4dcd7d726e06f00a3b6"
+    },
+    "8c380328-127b-4ca6-bf56-ef461e704471": {
+      "url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls/8c380328-127b-4ca6-bf56-ef461e704471.xml",
+      "consultado_em": "2026-12-08T22:44:34.919911+00:00",
+      "estado": "consultada",
+      "produtos": [
+        [
+          {
+            "nome": "TRIAMCINOLONE ACETONIDE",
+            "codigo": "F446C597KA",
+            "nome_base": "TRIAMCINOLONE ACETONIDE"
+          }
+        ],
+        [
+          {
+            "nome": "TRIAMCINOLONE ACETONIDE",
+            "codigo": "F446C597KA",
+            "nome_base": "TRIAMCINOLONE ACETONIDE"
+          }
+        ]
+      ],
+      "sha256_xml": "214de23ecf49e90b459756cb8b404733165715dded4c7eb39b4cdb10709cc5e7"
     },
     "c23d89e9-b00b-4520-e053-2995a90a95af": {
       "url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls/c23d89e9-b00b-4520-e053-2995a90a95af.xml",
@@ -48188,55 +48387,6 @@
       "estado": "falha",
       "erro": "Bula sem produtos estruturados."
     },
-    "5c5f2307-8679-4e34-9bcd-c22219b14a15": {
-      "url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls/5c5f2307-8679-4e34-9bcd-c22219b14a15.xml",
-      "consultado_em": "2026-12-08T21:11:01.727240+00:00",
-      "estado": "falha",
-      "erro": "Produto sem ingrediente ativo estruturado."
-    },
-    "d28bec8f-762e-4f05-a20d-96a42970d6a7": {
-      "url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls/d28bec8f-762e-4f05-a20d-96a42970d6a7.xml",
-      "consultado_em": "2026-12-08T21:11:01.727240+00:00",
-      "estado": "consultada",
-      "produtos": [
-        [
-          {
-            "nome": "ESTRADIOL",
-            "codigo": "4TI98Z838E",
-            "nome_base": "ESTRADIOL"
-          }
-        ],
-        [
-          {
-            "nome": "ESTRADIOL",
-            "codigo": "4TI98Z838E",
-            "nome_base": "ESTRADIOL"
-          }
-        ],
-        [
-          {
-            "nome": "ESTRADIOL",
-            "codigo": "4TI98Z838E",
-            "nome_base": "ESTRADIOL"
-          }
-        ],
-        [
-          {
-            "nome": "ESTRADIOL",
-            "codigo": "4TI98Z838E",
-            "nome_base": "ESTRADIOL"
-          }
-        ],
-        [
-          {
-            "nome": "ESTRADIOL",
-            "codigo": "4TI98Z838E",
-            "nome_base": "ESTRADIOL"
-          }
-        ]
-      ],
-      "sha256_xml": "8479c88d4bbb02e7c48d48df4101929722d759306bad4f698435dccd19f91668"
-    },
     "33de419e-a89b-47e5-952b-87e837f5d531": {
       "url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls/33de419e-a89b-47e5-952b-87e837f5d531.xml",
       "consultado_em": "2026-12-08T19:40:53.630637+00:00",
@@ -48525,6 +48675,55 @@
         ]
       ],
       "sha256_xml": "d1ce7b728b1a46f8bbabb19efeea3f5070a62fc4a74ace0ff0e02bfc60b76c0c"
+    },
+    "5c5f2307-8679-4e34-9bcd-c22219b14a15": {
+      "url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls/5c5f2307-8679-4e34-9bcd-c22219b14a15.xml",
+      "consultado_em": "2026-12-08T21:11:01.727240+00:00",
+      "estado": "falha",
+      "erro": "Produto sem ingrediente ativo estruturado."
+    },
+    "d28bec8f-762e-4f05-a20d-96a42970d6a7": {
+      "url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls/d28bec8f-762e-4f05-a20d-96a42970d6a7.xml",
+      "consultado_em": "2026-12-08T21:11:01.727240+00:00",
+      "estado": "consultada",
+      "produtos": [
+        [
+          {
+            "nome": "ESTRADIOL",
+            "codigo": "4TI98Z838E",
+            "nome_base": "ESTRADIOL"
+          }
+        ],
+        [
+          {
+            "nome": "ESTRADIOL",
+            "codigo": "4TI98Z838E",
+            "nome_base": "ESTRADIOL"
+          }
+        ],
+        [
+          {
+            "nome": "ESTRADIOL",
+            "codigo": "4TI98Z838E",
+            "nome_base": "ESTRADIOL"
+          }
+        ],
+        [
+          {
+            "nome": "ESTRADIOL",
+            "codigo": "4TI98Z838E",
+            "nome_base": "ESTRADIOL"
+          }
+        ],
+        [
+          {
+            "nome": "ESTRADIOL",
+            "codigo": "4TI98Z838E",
+            "nome_base": "ESTRADIOL"
+          }
+        ]
+      ],
+      "sha256_xml": "8479c88d4bbb02e7c48d48df4101929722d759306bad4f698435dccd19f91668"
     },
     "1861fcee-7673-4afe-a206-08fa05c0add2": {
       "url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls/1861fcee-7673-4afe-a206-08fa05c0add2.xml",
@@ -48935,6 +49134,70 @@
         ]
       ],
       "sha256_xml": "ddea1c5e75af8ab185d2524fb9d26adb4d57d034b9b8bd0b3d82aa3f8927d164"
+    },
+    "23f3c1f4-0fc8-4804-a9e3-04cf25dd302e": {
+      "url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls/23f3c1f4-0fc8-4804-a9e3-04cf25dd302e.xml",
+      "consultado_em": "2026-12-08T22:44:34.919911+00:00",
+      "estado": "consultada",
+      "produtos": [
+        [
+          {
+            "nome": "TRASTUZUMAB EMTANSINE",
+            "codigo": "SE2KH7T06F",
+            "nome_base": "TRASTUZUMAB EMTANSINE"
+          }
+        ],
+        [
+          {
+            "nome": "TRASTUZUMAB EMTANSINE",
+            "codigo": "SE2KH7T06F",
+            "nome_base": "TRASTUZUMAB EMTANSINE"
+          }
+        ]
+      ],
+      "sha256_xml": "abc87629b5814f86d3b76e9ffbad96b3fe24db3dc1dd50b67d5cff2c3711ca4e"
+    },
+    "27dd5e6b-72cd-458d-a015-cf4dab5800da": {
+      "url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls/27dd5e6b-72cd-458d-a015-cf4dab5800da.xml",
+      "consultado_em": "2026-12-08T22:44:34.919911+00:00",
+      "estado": "consultada",
+      "produtos": [
+        [
+          {
+            "nome": "PERTUZUMAB",
+            "codigo": "K16AIQ8CTM",
+            "nome_base": "PERTUZUMAB"
+          },
+          {
+            "nome": "TRASTUZUMAB",
+            "codigo": "P188ANX8CK",
+            "nome_base": "TRASTUZUMAB"
+          },
+          {
+            "nome": "HYALURONIDASE (HUMAN RECOMBINANT)",
+            "codigo": "743QUY4VD8",
+            "nome_base": "HYALURONIDASE (HUMAN RECOMBINANT)"
+          }
+        ],
+        [
+          {
+            "nome": "PERTUZUMAB",
+            "codigo": "K16AIQ8CTM",
+            "nome_base": "PERTUZUMAB"
+          },
+          {
+            "nome": "TRASTUZUMAB",
+            "codigo": "P188ANX8CK",
+            "nome_base": "TRASTUZUMAB"
+          },
+          {
+            "nome": "HYALURONIDASE (HUMAN RECOMBINANT)",
+            "codigo": "743QUY4VD8",
+            "nome_base": "HYALURONIDASE (HUMAN RECOMBINANT)"
+          }
+        ]
+      ],
+      "sha256_xml": "f1f10c2c53d627c0926e8652561a43f5e0e7e0ab7757a33b279ca234411a22c3"
     },
     "27f15fac-7d98-4114-a2ec-92494a91da98": {
       "url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls/27f15fac-7d98-4114-a2ec-92494a91da98.xml",

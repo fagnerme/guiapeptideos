@@ -25211,6 +25211,2581 @@
           ]
         }
       ]
+    },
+    "carotenoide": {
+      "nome": "Carotenoide",
+      "consultado_em": "2026-12-08T22:06:05.777494+00:00",
+      "sugestoes": []
+    },
+    "catridecacog": {
+      "nome": "Catridecacog",
+      "consultado_em": "2026-12-08T22:06:06.204776+00:00",
+      "sugestoes": [
+        {
+          "fonte": "https://clinicaltrials.gov/study/NCT00978380",
+          "nct": "NCT00978380",
+          "titulo_original": "Safety of Monthly Recombinant Factor XIII Replacement Therapy in Subjects With Congenital Factor XIII Deficiency: An Extension to Trial F13CD-1725",
+          "condicoes_originais": [
+            "Congenital Bleeding Disorder",
+            "Congenital FXIII Deficiency"
+          ],
+          "desenho": {
+            "studyType": "INTERVENTIONAL",
+            "phases": [
+              "PHASE3"
+            ],
+            "designInfo": {
+              "allocation": "NA",
+              "interventionModel": "SINGLE_GROUP",
+              "primaryPurpose": "PREVENTION",
+              "maskingInfo": {
+                "masking": "NONE"
+              }
+            },
+            "enrollmentInfo": {
+              "count": 63,
+              "type": "ACTUAL"
+            }
+          },
+          "elegibilidade": {
+            "eligibilityCriteria": "Inclusion Criteria:\n\n* For subjects who participated in F13CD-1725:\n* Previous participation (means up to and inclusive Visit 16, (End of Trial)) in F13CD-1725\n* For all other subjects:\n* Diagnosis of congenital FXIII A-subunit deficiency (confirmed by genotyping at screening visit or documented results from previously performed genotyping)\n* Body weight at least 20 kg\n\nExclusion Criteria:\n\n* Known neutralizing antibodies (inhibitors) towards FXIII\n* Any known congenital or acquired coagulation disorder other than congenital FXIII deficiency\n* Platelet count (thrombocytes) of less than 50 × 109/L. For subjects who participated in F13CD-1725 platelet count from visit 15 in F13CD-1725 must be used for evaluation.\n* Females of childbearing potential who are pregnant, breastfeeding or are not using adequate contraceptive methods",
+            "healthyVolunteers": false,
+            "sex": "ALL",
+            "minimumAge": "6 Years",
+            "stdAges": [
+              "CHILD",
+              "ADULT",
+              "OLDER_ADULT"
+            ]
+          },
+          "intervencoes_originais": [
+            {
+              "type": "DRUG",
+              "name": "catridecacog",
+              "description": "Monthly administration of recombinant factor XIII as preventative treatment of bleeding episodes. Dose: 35 IU/kg body weight intravenous (into the vein)",
+              "armGroupLabels": [
+                "A"
+              ],
+              "otherNames": [
+                "recombinant factor XIII"
+              ]
+            }
+          ],
+          "atualizado_em": "2018-01-24",
+          "texto_sugerido": "No estudo NCT00978380, os resultados registrados para os desfechos primários estão organizados abaixo por grupo e período. Confira população, intervenções, análises e limitações na fonte antes de redigir qualquer conclusão.",
+          "desfechos_originais": [
+            {
+              "title": "Adverse Events (AEs)(Serious and Non-serious)",
+              "description": "An AE was defined as any unfavourable and unintended sign (including an abnormal laboratory finding, for example), symptom, or disease temporally associated with the use of a medicinal product, whether or not considered related to the medicinal product. Trial AEs (serious) included any event such as death, life-threatening experience, in-subject hospitalisation, significant disability/ congential anomaly experienced from the trial product.",
+              "populationDescription": "The FAS included the 60 unique subjects exposed to trial product in this extension trial.",
+              "timeFrame": "All AEs were collected and reported from screening (week 0) for a minimum period of 52 weeks or until the end of trial visit.",
+              "unitOfMeasure": "Events",
+              "paramType": "NUMBER",
+              "groups": [
+                {
+                  "id": "OG000",
+                  "title": "Recombinant Factor XIII (rFXIII)",
+                  "description": "Subjects received 35 IU/kg bodyweight of rFXIII slow intravenous (i.v.) injection every 4 weeks (28 days±2 days) for a minimum period of 52 weeks until the end of trial visit. The dose was identical to the dose administered in the F13CD- 1725 trial. A total of 60 unique subjects were enrolled and exposed in the trial, but 3 of these subjects were later withdrawn and subsequently re-enrolled with new subject IDs, giving rise to a total of N=63 subjects. The unique subjects (N=60) were presented as full analysis set (FAS) while summarising adverse events to avoid double-counting."
+                }
+              ],
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "60"
+                    }
+                  ]
+                }
+              ],
+              "classes": [
+                {
+                  "title": "All adverse events",
+                  "categories": [
+                    {
+                      "measurements": [
+                        {
+                          "groupId": "OG000",
+                          "value": "920"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "title": "Serious adverse events",
+                  "categories": [
+                    {
+                      "measurements": [
+                        {
+                          "groupId": "OG000",
+                          "value": "19"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "title": "Non-serious adverse events",
+                  "categories": [
+                    {
+                      "measurements": [
+                        {
+                          "groupId": "OG000",
+                          "value": "901"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "texto_sugerido": "Desfecho primário: Adverse Events (AEs)(Serious and Non-serious); período: All AEs were collected and reported from screening (week 0) for a minimum period of 52 weeks or until the end of trial visit.; medida: NUMBER; unidade: Events. All adverse events: Recombinant Factor XIII (rFXIII): 920 | Serious adverse events: Recombinant Factor XIII (rFXIII): 19 | Non-serious adverse events: Recombinant Factor XIII (rFXIII): 901"
+            }
+          ]
+        },
+        {
+          "fonte": "https://clinicaltrials.gov/study/NCT00713648",
+          "nct": "NCT00713648",
+          "titulo_original": "Evaluation of Recombinant Factor XIII for Prevention of Bleeding in Patients With FXIII Inherited Deficiency",
+          "condicoes_originais": [
+            "Congenital Bleeding Disorder",
+            "Congenital FXIII Deficiency"
+          ],
+          "desenho": {
+            "studyType": "INTERVENTIONAL",
+            "phases": [
+              "PHASE3"
+            ],
+            "designInfo": {
+              "allocation": "NON_RANDOMIZED",
+              "interventionModel": "SINGLE_GROUP",
+              "primaryPurpose": "PREVENTION",
+              "maskingInfo": {
+                "masking": "NONE"
+              }
+            },
+            "enrollmentInfo": {
+              "count": 41,
+              "type": "ACTUAL"
+            }
+          },
+          "elegibilidade": {
+            "eligibilityCriteria": "Inclusion Criteria:\n\n* Diagnosis of congenital FXIII A-subunit deficiency (confirmed by genotyping at screening visit)\n* Treatment with regular FXIII replacement therapy initiated at least 6 months prior to screening and one of the following : a documented history of at least one 1 treatment-requiring bleeding episode prior to initiation of regular replacement therapy or a documented family history of FXIII congenital deficiency (only for subjects on regular replacement therapy prior to screening)\n* Documented history of at least two 2 bleeding episodes requiring treatment with FXIII containing blood products within the last 12 months prior to screening (only for subjects receiving on-demand treatment prior to screening)\n\nExclusion Criteria:\n\n* Known neutralizing antibodies (inhibitors) towards FXIII\n* Any known congenital or acquired coagulation disorder other than congenital FXIII deficiency\n* Documented history of at least 2 treatment-requiring bleeding episodes per year during previous regular replacement therapy with FXIII containing blood products (fresh frozen plasma (FFP), plasma-derived FXIII (pd FXIII) and cryoprecipitate)\n* Known or suspected allergy to trial product(s) or related products\n* Planned major surgery during the trial period. Catheter, ports and dental extractions do not count as surgeries and will not exclude the subject\n* Renal insufficiency defined as current dialysis therapy\n* Any history of confirmed venous or arterial thrombo-embolic events",
+            "healthyVolunteers": false,
+            "sex": "ALL",
+            "minimumAge": "6 Years",
+            "stdAges": [
+              "CHILD",
+              "ADULT",
+              "OLDER_ADULT"
+            ]
+          },
+          "intervencoes_originais": [
+            {
+              "type": "DRUG",
+              "name": "catridecacog",
+              "description": "35 IU/kg body weight, i.v. administration, once every 4 weeks",
+              "armGroupLabels": [
+                "rFXIII"
+              ]
+            }
+          ],
+          "atualizado_em": "2017-02-24",
+          "texto_sugerido": "No estudo NCT00713648, os resultados registrados para os desfechos primários estão organizados abaixo por grupo e período. Confira população, intervenções, análises e limitações na fonte antes de redigir qualquer conclusão.",
+          "desfechos_originais": [
+            {
+              "title": "Rate (Number Per Subject Year) of Bleeding Episodes Requiring Treatment With a FXIII Containing Product During the Treatment Period",
+              "description": "It represents the incidence of bleeding episodes requiring treatment with a FXIII-containing product.",
+              "populationDescription": "Full analysis set - consisting of a total of 41 subjects who received at least one dose of trial product.",
+              "timeFrame": "For a period of 322 days (approximately one year) comprised of a screening visit (Visit 1), treatment period (Visits 2-15), unscheduled visit and end-of-trial visit (Visit 16).",
+              "unitOfMeasure": "bleeding episodes per subject per year",
+              "paramType": "MEAN",
+              "dispersionType": "Full Range",
+              "groups": [
+                {
+                  "id": "OG000",
+                  "title": "rFXIII",
+                  "description": "Subjects received 35 IU/kg rFXIII every 4th week (28±2 days) during a treatment period of 52 weeks. In case of acute bleeding episodes, any additional treatment as per investigator judgment was to be according to local standard practice. Additional doses of rFXIII could therefore not be used to treat such breakthrough bleedings"
+                }
+              ],
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "41"
+                    }
+                  ]
+                }
+              ],
+              "classes": [
+                {
+                  "categories": [
+                    {
+                      "measurements": [
+                        {
+                          "groupId": "OG000",
+                          "value": "0.138",
+                          "lowerLimit": "0",
+                          "upperLimit": "2"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "analyses": [
+                {
+                  "groupIds": [
+                    "OG000"
+                  ],
+                  "testedNonInferiority": false,
+                  "nonInferiorityType": "SUPERIORITY_OR_OTHER",
+                  "statisticalMethod": "Poisson model (log-link)",
+                  "statisticalComment": "The estimated rate was adjusted for age and overdispersion which was estimated by Pearson's chi-square statistic divided by its degrees of freedom.",
+                  "paramType": "Mean (Lambda)",
+                  "paramValue": "0.048",
+                  "ciPctValue": "95",
+                  "ciLowerLimit": "0.0094",
+                  "ciUpperLimit": "0.2501",
+                  "estimateComment": "Mean (Lambda) refer to the estimate of the annualised bleeding rate"
+                }
+              ],
+              "texto_sugerido": "Desfecho primário: Rate (Number Per Subject Year) of Bleeding Episodes Requiring Treatment With a FXIII Containing Product During the Treatment Period; período: For a period of 322 days (approximately one year) comprised of a screening visit (Visit 1), treatment period (Visits 2-15), unscheduled visit and end-of-trial visit (Visit 16).; medida: MEAN; unidade: bleeding episodes per subject per year. rFXIII: 0.138"
+            }
+          ]
+        },
+        {
+          "fonte": "https://clinicaltrials.gov/study/NCT01253811",
+          "nct": "NCT01253811",
+          "titulo_original": "Safety and Efficacy of Monthly Replacement Therapy With Recombinant Factor XIII (rFXIII) in Paediatric Subjects With Congenital Factor XIII A-subunit Deficiency",
+          "condicoes_originais": [
+            "Congenital Bleeding Disorder",
+            "Congenital FXIII Deficiency"
+          ],
+          "desenho": {
+            "studyType": "INTERVENTIONAL",
+            "phases": [
+              "PHASE3"
+            ],
+            "designInfo": {
+              "allocation": "NA",
+              "interventionModel": "SINGLE_GROUP",
+              "primaryPurpose": "TREATMENT",
+              "maskingInfo": {
+                "masking": "NONE"
+              }
+            },
+            "enrollmentInfo": {
+              "count": 6,
+              "type": "ACTUAL"
+            }
+          },
+          "elegibilidade": {
+            "eligibilityCriteria": "Inclusion Criteria:\n\n* Completed participation in trial F13CD-3760 (NCT01230021)\n\nExclusion Criteria:\n\n* Known or suspected hypersensitivity to trial product or related products\n* Known history of development of inhibitors against FXIII (factor XIII)\n* Hereditary or acquired coagulation disorder other than FXIII congenital deficiency\n* Platelet count (thrombocytes) less than 50X10e9 / L\n* Previous history of autoimmune disorder involving autoantibodies e.g., systemic lupus erythematosus\n* Previous history of arterial or venous thromboembolic events e.g., cerebrovascular accident or deep vein thrombosis\n* Any disease or condition which, judged by the trial physician, could imply a potential hazard to the subject, interfere with the trial participation or trial outcome including renal and/or liver dysfunction",
+            "healthyVolunteers": false,
+            "sex": "ALL",
+            "minimumAge": "1 Year",
+            "maximumAge": "6 Years",
+            "stdAges": [
+              "CHILD"
+            ]
+          },
+          "intervencoes_originais": [
+            {
+              "type": "DRUG",
+              "name": "catridecacog",
+              "description": "Intravenous injection of a single dose of recombinant factor XIII, 35 IU/kg body weight every 4th week",
+              "armGroupLabels": [
+                "rFXIII 35 IU/kg"
+              ],
+              "otherNames": [
+                "recombinant factor XIII"
+              ]
+            }
+          ],
+          "atualizado_em": "2016-06-24",
+          "texto_sugerido": "No estudo NCT01253811, os resultados registrados para os desfechos primários estão organizados abaixo por grupo e período. Confira população, intervenções, análises e limitações na fonte antes de redigir qualquer conclusão.",
+          "desfechos_originais": [
+            {
+              "title": "Number of Treatment Emergent (Serious and Non-serious) Adverse Events",
+              "description": "An adverse event was described as any untoward medical occurrence in a subject or clinical investigation subject administered a pharmaceutical product, and which does not necessarily have a causal relationship with this treatment. Treatment emergent adverse events (serious and non-serious), defined as adverse events occurring from first trial product administration to the end of the subject's participation in the trial.",
+              "populationDescription": "The safety analysis set included all subjects who received at least one dose of the trial product.",
+              "timeFrame": "Week 0 to end of trial visit (week 173) for a minimum period of 52 weeks.",
+              "unitOfMeasure": "number of events",
+              "paramType": "NUMBER",
+              "groups": [
+                {
+                  "id": "OG000",
+                  "title": "rFXIII 35 IU/kg",
+                  "description": "Subjects received 35 IU/kg recombinant factor XIII (rFXIII) slow intravenous (i.v.) administered every 4 weeks (28 ± 2 days) as preventive treatment of bleeding episodes. Each dose was reconstituted, diluted with saline and injection was given at a rate not exceeding 1-2 mL min-1. This dose was identical to the dose administered in the trial F13CD-3760. The correct dosing was calculated based on subject's body weight. Subjects received rFXIII either at the clinic during the first year or as home treatment after one year, and only if allowed, according to local regulations."
+                }
+              ],
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "6"
+                    }
+                  ]
+                }
+              ],
+              "classes": [
+                {
+                  "title": "All adverse events",
+                  "categories": [
+                    {
+                      "measurements": [
+                        {
+                          "groupId": "OG000",
+                          "value": "100"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "title": "Serious adverse events",
+                  "categories": [
+                    {
+                      "measurements": [
+                        {
+                          "groupId": "OG000",
+                          "value": "2"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "title": "Non-serious adverse events",
+                  "categories": [
+                    {
+                      "measurements": [
+                        {
+                          "groupId": "OG000",
+                          "value": "98"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "texto_sugerido": "Desfecho primário: Number of Treatment Emergent (Serious and Non-serious) Adverse Events; período: Week 0 to end of trial visit (week 173) for a minimum period of 52 weeks.; medida: NUMBER; unidade: number of events. All adverse events: rFXIII 35 IU/kg: 100 | Serious adverse events: rFXIII 35 IU/kg: 2 | Non-serious adverse events: rFXIII 35 IU/kg: 98"
+            }
+          ]
+        }
+      ]
+    },
+    "cbp-501": {
+      "nome": "Cbp-501",
+      "consultado_em": "2026-12-08T22:06:06.319589+00:00",
+      "sugestoes": []
+    },
+    "cerebrolisina": {
+      "nome": "Cerebrolisina",
+      "consultado_em": "2026-12-08T22:06:06.449903+00:00",
+      "sugestoes": []
+    },
+    "certepetide": {
+      "nome": "Certepetide",
+      "consultado_em": "2026-12-08T22:06:06.698178+00:00",
+      "sugestoes": [
+        {
+          "fonte": "https://clinicaltrials.gov/study/NCT05712356",
+          "nct": "NCT05712356",
+          "titulo_original": "A Study of LSTA1 When Added to Standard of Care Versus Standard of Care Alone in Patients With Advanced Solid Tumors",
+          "condicoes_originais": [
+            "Cholangiocarcinoma",
+            "Gallbladder Cancer",
+            "Gallbladder Carcinoma",
+            "Intrahepatic Cholangiocarcinoma",
+            "Extrahepatic Cholangiocarcinoma",
+            "Bile Duct Cancer",
+            "Gall Bladder Cancer",
+            "Gall Bladder Carcinoma"
+          ],
+          "desenho": {
+            "studyType": "INTERVENTIONAL",
+            "phases": [
+              "PHASE2"
+            ],
+            "designInfo": {
+              "allocation": "RANDOMIZED",
+              "interventionModel": "PARALLEL",
+              "primaryPurpose": "TREATMENT",
+              "maskingInfo": {
+                "masking": "QUADRUPLE",
+                "whoMasked": [
+                  "PARTICIPANT",
+                  "CARE_PROVIDER",
+                  "INVESTIGATOR",
+                  "OUTCOMES_ASSESSOR"
+                ]
+              }
+            },
+            "enrollmentInfo": {
+              "count": 66,
+              "type": "ACTUAL"
+            }
+          },
+          "elegibilidade": {
+            "eligibilityCriteria": "Inclusion Criteria:\n\n* Eastern Cooperative Oncology Group (ECOG) Performance Status of 0 or 1\n* Life expectancy ≥ 3 months\n* At least one measurable lesion as assessed by RECIST 1.1\n* Adequate organ and marrow function\n* Adequate contraception\n* Patients with either of the following:\n\n  * Pathologically confirmed metastatic or unresectable cholangiocarcinoma or gallbladder carcinoma (GBC), with no prior systemic chemotherapy or targeted therapy or loco-regional therapy (including but not limited to transarterial chemoembolization, transarterial embolization, transarterial chemotherapy or transarterial radioembolization). Patients with recurrent disease more than 6 months after completion of adjuvant chemotherapy following curative resection are eligible.\n  * Pathologically confirmed metastatic or unresectable cholangiocarcinoma or GBC with progression of disease after first-line chemotherapy and immunotherapy.\n\nExclusion Criteria:\n\n* Any condition or comorbidity that, in the opinion of the investigator, would interfere with evaluation of study treatment or interpretation of patient safety or study results, including but not limited to:\n\n  * Any major surgery or irradiation less than 4 weeks prior to baseline disease assessment\n  * Active infection (viral, fungal, or bacterial) requiring systemic therapy\n  * Known active hepatitis B virus, hepatitis C virus, or HIV infection\n  * Active tuberculosis as defined per local guidance\n  * History of allogeneic tissue/solid organ transplant\n  * Prior malignancy requiring active treatment within the previous 3 years except for locally curable cancers that have been apparently cured, such as basal or squamous cell skin cancer, superficial bladder cancer, or carcinoma in situ of the prostate, cervix, or breast\n  * Pregnant or breastfeeding\n  * Clinically significant or symptomatic cardiovascular/cerebrovascular disease (incl. myocardial infarction, unstable angina, symptomatic congestive heart failure, serious uncontrolled cardiac arrhythmia) within 6 months before randomization\n* History or clinical evidence of symptomatic central nervous system (CNS) metastases",
+            "healthyVolunteers": false,
+            "sex": "ALL",
+            "minimumAge": "18 Years",
+            "stdAges": [
+              "ADULT",
+              "OLDER_ADULT"
+            ]
+          },
+          "intervencoes_originais": [
+            {
+              "type": "DRUG",
+              "name": "certepetide",
+              "description": "LSTA1 3.2 mg/kg given as a slow IV push over 1 minute when standard treatment(s) are given",
+              "armGroupLabels": [
+                "LSTA1 arm for Second-Line Cholangiocarcinoma",
+                "LSTA1 arm for Untreated Cholangiocarcinoma"
+              ],
+              "otherNames": [
+                "CEND-1",
+                "LSTA1"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Durvalumab",
+              "description": "1500 mg of durvalumab IV administered over 1 hour every 21 days for 8 cycles then every 28 days for additional cycles",
+              "armGroupLabels": [
+                "LSTA1 arm for Untreated Cholangiocarcinoma",
+                "Placebo arm for Untreated Cholangiocarcinoma"
+              ],
+              "otherNames": [
+                "Imfinzi"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Cisplatin",
+              "description": "cisplatin 25 mg/m² IV administered over 30 minutes on day 1 and day 8 every 21 days for up to 8 cycles",
+              "armGroupLabels": [
+                "LSTA1 arm for Untreated Cholangiocarcinoma",
+                "Placebo arm for Untreated Cholangiocarcinoma"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Gemcitabine",
+              "description": "gemcitabine 1000 mg/m² IV administered over 30 minutes on day 1 and day 8 every 21 days for up to 8 cycles",
+              "armGroupLabels": [
+                "LSTA1 arm for Untreated Cholangiocarcinoma",
+                "Placebo arm for Untreated Cholangiocarcinoma"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "FOLFOX regimen",
+              "description": "The following will be given every 14 days:\n\n* oxaliplatin 85 mg/m² and l-folinic acid 200 mg/m² or d,l-folinic acid 400 mg/m² concurrently, as a 2-hour IV infusion\n* fluorouracil (5-FU) 400 mg/m² will be given as an IV bolus over 5 minutes\n* fluorouracil (5-FU) 2400 mg/m² will be administered over 46 hours (via home-infusion pump)",
+              "armGroupLabels": [
+                "LSTA1 arm for Second-Line Cholangiocarcinoma",
+                "Placebo arm for Second-Line Cholangiocarcinoma"
+              ],
+              "otherNames": [
+                "Oxaliplatin",
+                "Folinic acid",
+                "Fluorouracil"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Placebo",
+              "description": "Placebo given as a slow IV push over 1 minute when standard treatment(s) are given",
+              "armGroupLabels": [
+                "Placebo arm for Second-Line Cholangiocarcinoma",
+                "Placebo arm for Untreated Cholangiocarcinoma"
+              ]
+            }
+          ],
+          "atualizado_em": "2026-09-28",
+          "texto_sugerido": "No estudo NCT05712356, os resultados registrados para os desfechos primários estão organizados abaixo por grupo e período. Confira população, intervenções, análises e limitações na fonte antes de redigir qualquer conclusão.",
+          "desfechos_originais": [
+            {
+              "title": "Number of Subjects Experiencing Any Adverse Event",
+              "description": "The National Cancer Institute Common Terminology Criteria for Adverse Events Version 5.0 (NCI CTCAE) will be used to grade the intensity of adverse events throughout the study",
+              "timeFrame": "From time of consent until 30 days after treatment discontinuation, up to 18 months",
+              "unitOfMeasure": "Participants",
+              "paramType": "COUNT_OF_PARTICIPANTS",
+              "groups": [
+                {
+                  "id": "OG000",
+                  "title": "LSTA1 Arm for Untreated Cholangiocarcinoma",
+                  "description": "certepetide: LSTA1 3.2 mg/kg given as a slow IV push over 1 minute when standard treatment(s) are given\n\nDurvalumab: 1500 mg of durvalumab IV administered over 1 hour every 21 days for 8 cycles then every 28 days for additional cycles\n\nCisplatin: cisplatin 25 mg/m² IV administered over 30 minutes on day 1 and day 8 every 21 days for up to 8 cycles\n\nGemcitabine: gemcitabine 1000 mg/m² IV administered over 30 minutes on day 1 and day 8 every 21 days for up to 8 cycles"
+                },
+                {
+                  "id": "OG001",
+                  "title": "LSTA1 Arm for Second-Line Cholangiocarcinoma",
+                  "description": "certepetide: LSTA1 3.2 mg/kg given as a slow IV push over 1 minute when standard treatment(s) are given\n\nFOLFOX regimen: The following will be given every 14 days:\n\n* oxaliplatin 85 mg/m² and l-folinic acid 200 mg/m² or d,l-folinic acid 400 mg/m² concurrently, as a 2-hour IV infusion\n* fluorouracil (5-FU) 400 mg/m² will be given as an IV bolus over 5 minutes\n* fluorouracil (5-FU) 2400 mg/m² will be administered over 46 hours (via home-infusion pump)"
+                },
+                {
+                  "id": "OG002",
+                  "title": "Placebo Arm for Untreated Cholangiocarcinoma",
+                  "description": "Durvalumab: 1500 mg of durvalumab IV administered over 1 hour every 21 days for 8 cycles then every 28 days for additional cycles\n\nCisplatin: cisplatin 25 mg/m² IV administered over 30 minutes on day 1 and day 8 every 21 days for up to 8 cycles\n\nGemcitabine: gemcitabine 1000 mg/m² IV administered over 30 minutes on day 1 and day 8 every 21 days for up to 8 cycles\n\nPlacebo: Placebo given as a slow IV push over 1 minute when standard treatment(s) are given"
+                },
+                {
+                  "id": "OG003",
+                  "title": "Placebo Arm for Second-Line Cholangiocarcinoma",
+                  "description": "FOLFOX regimen: The following will be given every 14 days:\n\n* oxaliplatin 85 mg/m² and l-folinic acid 200 mg/m² or d,l-folinic acid 400 mg/m² concurrently, as a 2-hour IV infusion\n* fluorouracil (5-FU) 400 mg/m² will be given as an IV bolus over 5 minutes\n* fluorouracil (5-FU) 2400 mg/m² will be administered over 46 hours (via home-infusion pump)\n\nPlacebo: Placebo given as a slow IV push over 1 minute when standard treatment(s) are given"
+                }
+              ],
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "23"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "11"
+                    },
+                    {
+                      "groupId": "OG002",
+                      "value": "21"
+                    },
+                    {
+                      "groupId": "OG003",
+                      "value": "11"
+                    }
+                  ]
+                }
+              ],
+              "classes": [
+                {
+                  "categories": [
+                    {
+                      "measurements": [
+                        {
+                          "groupId": "OG000",
+                          "value": "23"
+                        },
+                        {
+                          "groupId": "OG001",
+                          "value": "11"
+                        },
+                        {
+                          "groupId": "OG002",
+                          "value": "21"
+                        },
+                        {
+                          "groupId": "OG003",
+                          "value": "11"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "texto_sugerido": "Desfecho primário: Number of Subjects Experiencing Any Adverse Event; período: From time of consent until 30 days after treatment discontinuation, up to 18 months; medida: COUNT_OF_PARTICIPANTS; unidade: Participants. LSTA1 Arm for Untreated Cholangiocarcinoma: 23; LSTA1 Arm for Second-Line Cholangiocarcinoma: 11; Placebo Arm for Untreated Cholangiocarcinoma: 21; Placebo Arm for Second-Line Cholangiocarcinoma: 11"
+            }
+          ]
+        }
+      ]
+    },
+    "cetrorrelix": {
+      "nome": "Cetrorrelix",
+      "consultado_em": "2026-12-08T22:06:06.936337+00:00",
+      "sugestoes": []
+    },
+    "chf-6467": {
+      "nome": "Chf-6467",
+      "consultado_em": "2026-12-08T22:06:07.057480+00:00",
+      "sugestoes": []
+    },
+    "cibinetida-ara-290": {
+      "nome": "Cibinetida (ARA-290)",
+      "consultado_em": "2026-12-08T22:06:07.176803+00:00",
+      "sugestoes": []
+    },
+    "ciclosporina": {
+      "nome": "Ciclosporina",
+      "consultado_em": "2026-12-08T22:06:07.752447+00:00",
+      "sugestoes": []
+    },
+    "cilengitide": {
+      "nome": "Cilengitide",
+      "consultado_em": "2026-12-08T22:06:08.206101+00:00",
+      "sugestoes": [
+        {
+          "fonte": "https://clinicaltrials.gov/study/NCT00842712",
+          "nct": "NCT00842712",
+          "titulo_original": "Cilengitide and Cetuximab in Combination With Platinum-based Chemotherapy as First-line Treatment for Subjects With Advanced Non Small Cell Lung Cancer (NSCLC)",
+          "condicoes_originais": [
+            "Carcinoma, Non-Small-Cell Lung"
+          ],
+          "desenho": {
+            "studyType": "INTERVENTIONAL",
+            "phases": [
+              "PHASE2"
+            ],
+            "designInfo": {
+              "allocation": "RANDOMIZED",
+              "interventionModel": "PARALLEL",
+              "primaryPurpose": "TREATMENT",
+              "maskingInfo": {
+                "masking": "NONE"
+              }
+            },
+            "enrollmentInfo": {
+              "count": 232,
+              "type": "ACTUAL"
+            }
+          },
+          "elegibilidade": {
+            "eligibilityCriteria": "Inclusion criteria:\n\n1. Written informed consent obtained before undergoing any study-related activities.\n2. Male or female, at least 18 years of age\n3. Histologically confirmed NSCLC, Stage IIIb with documented malignant pleural effusion or Stage IV (according to staging system 6th edition)\n4. EGFR expression greater than or equal to (\\>=) 200 on tumor tissue determined by local testing using the kit and testing procedures described in the study Manual of Operations (MOP)\n5. Archived tumor material sample for central histology and further biomarker research including mutational analysis of genes such as EGFR, k-ras, b-raf (material details described in the study MOP)\n6. At least 1 radiographically documented measurable lesion in a previously non-irradiated area according to evaluation criteria in solid tumors (RECIST), i.e. this lesion must be adequately measurable in at least 1 dimension (longest diameter \\[LD\\] to be recorded) as \\>=2 centimeter (cm) by conventional techniques or ≥1 cm by spiral CT scan\n7. Eastern Cooperative Oncology Group (ECOG)-performance status 0-1\n8. Leukocyte count \\>=3.0 x 10\\^9 per liter (/L)\n9. Absolute neutrophil count (ANC) \\>=1.5 x 10\\^9/L\n10. Platelets \\>=100 x 10\\^9/L\n11. Hemoglobin \\>=9 gram per deciliter (g/dL) (without transfusions)\n12. Bilirubin less than or equal to (\\<=) 1.5 x upper limit of normality (ULN)\n13. Aspartate Aminotransferase (AST) \\<=5 x ULN and Alanine Aminotransferase (ALT) \\<=5 x ULN\n14. Serum creatinine \\<=1.25 x ULN and/or creatinine clearance \\>=60 milliliter per minute (mL/min)\n15. Prothrombin time (PT), international normalized ratio (INR) within normal limits and partial thromboplastin time (PTT) below upper limit of normal.\n16. Sodium and potassium within normal limits or \\<=10% above or below (supplementation permitted).\n17. Effective contraception for both male and female subjects (if the risk of conception exists). If female, she must: be neither pregnant nor breast-feeding, nor attempting to conceive, use a highly effective method of contraception for at least 7 days before entry into the trial, throughout the entire duration of the trial and for 6 months following completion of the last dose of trial medication. A highly effective method of contraception is defined as those which result in a low failure rate (that is, \\<1% per year) when used consistently and correctly such as implants, injectables, combined oral contraceptives, intrauterine devices (IUDs) (hormonal or copper-based), sexual abstinence or vasectomized partner, or be post-menopausal or surgically sterilized. If male, he must be willing to use contraception to avoid pregnancies for at least 7 days before entry into the trial, throughout the entire duration of the trial and for 6 months following the last dose of trial medication. Two negative semen analyses post-vasectomy have to be available in order to be considered infertile\n\nExclusion criteria:\n\n1. Prior treatment with an antibody or molecule targeting EGFR- and/or vascular endothelial growth factor receptor (VEGFR)-related signaling pathways\n2. Previous chemotherapy for NSCLC including prior adjuvant therapy\n3. History of or current brain metastasis and/or leptomeningeal disease (known or suspected)\n4. Radiotherapy (except localized radiotherapy for pain relief), major surgery or any intake of investigational drug in the 30 days before the start of study treatment entry\n5. Concurrent chronic immunosuppressive or hormone anti-cancer therapy (physiologic hormone replacement or corticosteroid treatment for chronic obstructive pulmonary disease \\[COPD\\] is allowed)\n6. Clinically relevant coronary artery disease (New York Heart Association \\[NYHA\\] functional angina classification III/IV), congestive heart failure (NYHA III/IV), clinically relevant cardiomyopathy, history of myocardial infarction in the last 12 months, or high risk of uncontrolled arrhythmia\n7. History of coagulation disorder associated with bleeding, recurrent or recent thrombotic events or history of hemoptysis related to bronchopulmonary cancer. Hemoptysis is defined as coughing more than a teaspoon of red blood per day\n8. Recent peptic ulcer disease (endoscopically proven gastric, duodenal or esophageal ulcer) within 6 months of study treatment start\n9. Presence of any contra-indication to treatment with cilengitide, cetuximab, cisplatin and vinorelbine or gemcitabine including:\n\n   * Known hypersensitivity to cilengitide, cetuximab, cisplatin, vinorelbine, or gemcitabine or to any of the excipients of these drugs\n   * Superior vena cava syndrome contra-indicating hydration\n   * Symptomatic peripheral neuropathy National Cancer Institute - Common Terminology Criteria for Adverse Events (NCI-CTCAE) Grade \\>=2 and/or ototoxicity NCI CTC AE Grade \\>=2, except if due to trauma or mechanical impairment due to tumor mass\n   * Phenytoin (introduced to prevent the anticonvulsant effect of certain anticancer drugs) (contra-indication for cisplatin)\n   * Yellow Fever Vaccine, Live Attenuated Vaccines (contra-indications for cisplatin)\n10. Pregnancy or lactation period\n11. Concurrent treatment with a non-permitted drug\n12. Treatment with any other investigational product within the past 30 days\n13. Previous malignancy other than NSCLC in the last 5 years except for basal cell cancer of the skin or pre-invasive cancer of the cervix\n14. Medical or psychological conditions that would not permit the subject to complete the study or sign informed consent\n15. Signs and symptoms suggestive of transmissible spongiform encephalopathy, or family members who suffer(ed) from such\n16. Patients with hepatitis, massive liver metastases (\\>75%), current alcoholism or liver cirrhosis (because of vinorelbine and gemcitabine)\n17. Patients who have been therapeutically anticoagulated\n18. Legal incapacity or limited legal capacity\n19. Significant disease (for example, interstitial lung disease) which, in the investigator's opinion, would exclude the subject from the study",
+            "healthyVolunteers": false,
+            "sex": "ALL",
+            "minimumAge": "18 Years",
+            "stdAges": [
+              "ADULT",
+              "OLDER_ADULT"
+            ]
+          },
+          "intervencoes_originais": [
+            {
+              "type": "DRUG",
+              "name": "Cilengitide",
+              "description": "Cilengitide (Cil) will be administered at a dose of 1000 milligram (mg) as intravenous infusion twice weekly over 1 hour on Days 1 and 4.",
+              "armGroupLabels": [
+                "Safety run-in part: Cil (1000 mg) + Cetuximab + Cis + Gem",
+                "Safety run-in part: Cil (1000 mg) + Cetuximab + Cis + Vin"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Cilengitide",
+              "description": "Cil will be administered at a dose of 2000 mg as intravenous infusion twice weekly over 1 hour on Days 1 and 4.",
+              "armGroupLabels": [
+                "Safety run-in part: Cil (2000 mg) + Cetuximab + Cis + Gem",
+                "Safety run-in part: Cil (2000 mg) + Cetuximab + Cis + Vin"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Cetuximab",
+              "description": "Cetuximab will be administered at a dose of 400 milligram per square meter (mg/m\\^2) as intravenous infusion over 2 hours on Day 1.",
+              "armGroupLabels": [
+                "Safety run-in part: Cil (1000 mg) + Cetuximab + Cis + Gem",
+                "Safety run-in part: Cil (1000 mg) + Cetuximab + Cis + Vin",
+                "Safety run-in part: Cil (2000 mg) + Cetuximab + Cis + Gem",
+                "Safety run-in part: Cil (2000 mg) + Cetuximab + Cis + Vin"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Cisplatin",
+              "description": "Cisplatin (Cis) will be administered at a dose of 75 mg/m\\^2 as intravenous infusion on Day 1.",
+              "armGroupLabels": [
+                "Safety run-in part: Cil (1000 mg) + Cetuximab + Cis + Gem",
+                "Safety run-in part: Cil (2000 mg) + Cetuximab + Cis + Gem"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Cisplatin",
+              "description": "Cis will be administered at a dose of 80 mg/m\\^2 as intravenous infusion on Day 1.",
+              "armGroupLabels": [
+                "Safety run-in part: Cil (1000 mg) + Cetuximab + Cis + Vin",
+                "Safety run-in part: Cil (2000 mg) + Cetuximab + Cis + Vin"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Gemcitabine",
+              "description": "Gemcitabine (Gem) will be administered at a dose of 1250 mg/m\\^2 as intravenous infusion on Days 1 and 8.",
+              "armGroupLabels": [
+                "Safety run-in part: Cil (1000 mg) + Cetuximab + Cis + Gem",
+                "Safety run-in part: Cil (2000 mg) + Cetuximab + Cis + Gem"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Vinorelbine",
+              "description": "Vinorelbine (Vin) will be administered at a dose of 25 mg/m\\^2 as intravenous infusion on Days 1 and 8.",
+              "armGroupLabels": [
+                "Safety run-in part: Cil (1000 mg) + Cetuximab + Cis + Vin",
+                "Safety run-in part: Cil (2000 mg) + Cetuximab + Cis + Vin"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Cilengitide",
+              "description": "Cil will be administered at a dose of 2000 mg as intravenous infusion once weekly over 1 hour on Days 1, 8 and 15 of each 3-week cycle until progressive disease, death, unacceptable toxicity, or consent withdrawal.",
+              "armGroupLabels": [
+                "Randomized part: Cil (Once Weekly) + Cetuximab + Chemotherapy"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Cilengitide",
+              "description": "Cil will be administered at a dose of 2000 mg as intravenous infusion twice weekly over 1 hour on Days 1, 4, 8, 11, 15, and 18 of each 3-week cycle followed by once weekly administration after end of chemotherapy until progressive disease, death, unacceptable toxicity, or consent withdrawal.",
+              "armGroupLabels": [
+                "Randomized part: Cil (Twice Weekly) + Cetuximab + Chemotherapy"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Cetuximab",
+              "description": "Cetuximab will be administered at a dose of 400 mg/m\\^2 as intravenous infusion over 2 hours on Day 1 of Cycle 1 followed by 250 mg/m\\^2 intravenous infusion over 1 hour once weekly on Days 8 and 15 of Cycle 1 and Days 1, 8, and 15 of all subsequent cycles until progressive disease, death, unacceptable toxicity, or consent withdrawal.",
+              "armGroupLabels": [
+                "Randomized part: Cetuximab + Chemotherapy",
+                "Randomized part: Cil (Once Weekly) + Cetuximab + Chemotherapy",
+                "Randomized part: Cil (Twice Weekly) + Cetuximab + Chemotherapy"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Chemotherapy",
+              "description": "Cis 80 mg/m\\^2 intravenous infusion on Day 1 + Vin 25 mg/m\\^2 or Cis 75 mg/m\\^2 intravenous infusion on Day 1 + Gem 1250 mg/m\\^2 intravenous infusion on Days 1 and 8 of each 3-week cycle will be administered along with Cil and cetuximab as per Investigator's discretion up to a maximum of 6 cycles.",
+              "armGroupLabels": [
+                "Randomized part: Cetuximab + Chemotherapy",
+                "Randomized part: Cil (Once Weekly) + Cetuximab + Chemotherapy",
+                "Randomized part: Cil (Twice Weekly) + Cetuximab + Chemotherapy"
+              ]
+            }
+          ],
+          "atualizado_em": "2017-01-13",
+          "texto_sugerido": "No estudo NCT00842712, os resultados registrados para os desfechos primários estão organizados abaixo por grupo e período. Confira população, intervenções, análises e limitações na fonte antes de redigir qualquer conclusão.",
+          "desfechos_originais": [
+            {
+              "title": "Safety run-in Part: Number of Participants With Dose Limiting Toxicities (DLTs)",
+              "populationDescription": "DLT population included all participants who completed first 3 weeks of treatment (first chemotherapy cycle) or who discontinued treatment due to any DLT during the first 3 weeks of treatment in the safety-run-in part.",
+              "timeFrame": "Up to Week 3",
+              "unitOfMeasure": "participants",
+              "paramType": "NUMBER",
+              "groups": [
+                {
+                  "id": "OG000",
+                  "title": "Safety run-in Part: Cil (1000 mg) + Cetuximab + Cis + Gem",
+                  "description": "Cil 1000 mg intravenous infusion twice weekly over 1 hour on Days 1 and 4 + Cetuximab 400 milligram per square meter (mg/m\\^2) intravenous infusion over 2 hours on Day 1 + Cis 75 mg/m\\^2 intravenous infusion on Day 1 + Gem 1250 mg/m\\^2 intravenous infusion on Days 1 and 8 for 3 weeks."
+                },
+                {
+                  "id": "OG001",
+                  "title": "Safety run-in Part: Cil (1000 mg) + Cetuximab + Cis + Vin",
+                  "description": "Cil 1000 mg intravenous infusion twice weekly over 1 hour on Days 1 and 4 + Cetuximab 400 mg/m\\^2 intravenous infusion over 2 hours on Day 1 + Cis 80 mg/m\\^2 intravenous infusion on Day 1 + Vin 25 mg/m\\^2 intravenous infusion on Days 1 and 8 for 3 weeks."
+                },
+                {
+                  "id": "OG002",
+                  "title": "Safety run-in Part: Cil (2000 mg) + Cetuximab + Cis + Gem",
+                  "description": "Cil 2000 mg intravenous infusion twice weekly over 1 hour on Days 1 and 4 + Cetuximab 400 mg/m\\^2 intravenous infusion over 2 hours on Day 1 + Cis 75 mg/m\\^2 intravenous infusion on Day 1 + Gem 1250 mg/m\\^2 intravenous infusion on Days 1 and 8 for 3 weeks."
+                },
+                {
+                  "id": "OG003",
+                  "title": "Safety run-in Part: Cil (2000 mg) + Cetuximab + Cis + Vin",
+                  "description": "Cil 2000 mg intravenous infusion twice weekly over 1 hour on Days 1 and 4 + Cetuximab 400 mg/m\\^2 intravenous infusion over 2 hours on Day 1 + Cis 80 mg/m\\^2 intravenous infusion on Day 1 + Vin 25 mg/m\\^2 intravenous infusion on Days 1 and 8 for 3 weeks."
+                }
+              ],
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "3"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "3"
+                    },
+                    {
+                      "groupId": "OG002",
+                      "value": "3"
+                    },
+                    {
+                      "groupId": "OG003",
+                      "value": "3"
+                    }
+                  ]
+                }
+              ],
+              "classes": [
+                {
+                  "categories": [
+                    {
+                      "measurements": [
+                        {
+                          "groupId": "OG000",
+                          "value": "0"
+                        },
+                        {
+                          "groupId": "OG001",
+                          "value": "0"
+                        },
+                        {
+                          "groupId": "OG002",
+                          "value": "0"
+                        },
+                        {
+                          "groupId": "OG003",
+                          "value": "0"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "texto_sugerido": "Desfecho primário: Safety run-in Part: Number of Participants With Dose Limiting Toxicities (DLTs); período: Up to Week 3; medida: NUMBER; unidade: participants. Safety run-in Part: Cil (1000 mg) + Cetuximab + Cis + Gem: 0; Safety run-in Part: Cil (1000 mg) + Cetuximab + Cis + Vin: 0; Safety run-in Part: Cil (2000 mg) + Cetuximab + Cis + Gem: 0; Safety run-in Part: Cil (2000 mg) + Cetuximab + Cis + Vin: 0"
+            },
+            {
+              "title": "Randomized Part: Progression Free Survival (PFS) Time - Independent Read",
+              "description": "The PFS time is defined as the duration from randomization to either first observation of progressive disease (PD) or occurrence of death due to any cause. Independent Read is the assessment of all imaging centrally by an Independent Review Committee (IRC).",
+              "populationDescription": "Intent-to-treat (ITT) population included all participants who were randomized to trial treatment.",
+              "timeFrame": "Time from randomization until disease progression, death or last tumor assessment, reported between day of first participant randomized, that is, Feb 2009 until cut-off date, (26 Jun 2013)",
+              "unitOfMeasure": "months",
+              "paramType": "MEDIAN",
+              "dispersionType": "95% Confidence Interval",
+              "groups": [
+                {
+                  "id": "OG000",
+                  "title": "Randomized Part: Cil (Once Weekly) + Cetuximab + Chemotherapy",
+                  "description": "Cil 2000 mg intravenous infusion once weekly over 1 hour on Days 1, 8 and 15 of each 3-week cycle + Cetuximab 400 mg/m\\^2 intravenous infusion over 2 hours on Day 1 of Cycle 1 followed by cetuximab 250 mg/m\\^2 intravenous infusion over 1 hour once weekly on Days 8 and 15 of Cycle 1 and Days 1, 8, and 15 of all subsequent cycles until progressive disease, death, unacceptable toxicity, or consent withdrawal. Chemotherapy (Cis 80 mg/m\\^2 intravenous infusion on Day 1 + Vin 25 mg/m\\^2 or Cis 75 mg/m\\^2 intravenous infusion on Day 1 + Gem 1250 mg/m\\^2 intravenous infusion on Days 1 and 8 of each 3-week cycle) was administered along with Cil and cetuximab as per Investigator's discretion up to a maximum of 6 cycles."
+                },
+                {
+                  "id": "OG001",
+                  "title": "Randomized Part: Cil (Twice Weekly) + Cetuximab + Chemotherapy",
+                  "description": "Cil 2000 mg intravenous infusion twice weekly over 1 hour on Days 1, 4, 8, 11, 15, and 18 of each 3-week cycle followed by once weekly administration after end of chemotherapy + Cetuximab 400 mg/m\\^2 intravenous infusion over 2 hours on Day 1 of Cycle 1 followed by cetuximab 250 mg/m\\^2 intravenous infusion over 1 hour once weekly on Days 8 and 15 of Cycle 1 and Days 1, 8, and 15 of all subsequent cycles until progressive disease, death, unacceptable toxicity, or consent withdrawal. Chemotherapy (Cis 80 mg/m\\^2 intravenous infusion on Day 1 + Vin 25 mg/m\\^2 or Cis 75 mg/m\\^2 intravenous infusion on Day 1 + Gem 1250 mg/m\\^2 intravenous infusion on Days 1 and 8 of each 3-week cycle) was administered along with Cil and cetuximab as per Investigator's discretion up to a maximum of 6 cycles."
+                },
+                {
+                  "id": "OG002",
+                  "title": "Randomized Part: Cetuximab + Chemotherapy",
+                  "description": "Cetuximab 400 mg/m\\^2 intravenous infusion over 2 hours on Day 1 of Cycle 1 followed by cetuximab 250 mg/m\\^2 intravenous infusion over 1 hour once weekly on Days 8 and 15 of Cycle 1 and Days 1, 8, and 15 of all subsequent cycles until progressive disease, death, unacceptable toxicity, or consent withdrawal. Chemotherapy (Cis 80 mg/m\\^2 intravenous infusion on Day 1 + Vin 25 mg/m\\^2 or Cis 75 mg/m\\^2 intravenous infusion on Day 1 + Gem 1250 mg/m\\^2 intravenous infusion on Days 1 and 8 of each 3-week cycle) was administered along with Cil and cetuximab as per Investigator's discretion up to a maximum of 6 cycles."
+                }
+              ],
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "85"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "51"
+                    },
+                    {
+                      "groupId": "OG002",
+                      "value": "84"
+                    }
+                  ]
+                }
+              ],
+              "classes": [
+                {
+                  "categories": [
+                    {
+                      "measurements": [
+                        {
+                          "groupId": "OG000",
+                          "value": "6.2",
+                          "lowerLimit": "5.6",
+                          "upperLimit": "7.4"
+                        },
+                        {
+                          "groupId": "OG001",
+                          "value": "5.6",
+                          "lowerLimit": "4.0",
+                          "upperLimit": "7.5"
+                        },
+                        {
+                          "groupId": "OG002",
+                          "value": "5.0",
+                          "lowerLimit": "4.2",
+                          "upperLimit": "5.6"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "analyses": [
+                {
+                  "groupIds": [
+                    "OG000",
+                    "OG002"
+                  ],
+                  "groupDescription": "PFS Time: Independent read",
+                  "testedNonInferiority": false,
+                  "nonInferiorityType": "SUPERIORITY_OR_OTHER",
+                  "pValue": "0.0845",
+                  "statisticalMethod": "Log Rank",
+                  "paramType": "Hazard Ratio (HR)",
+                  "paramValue": "0.718",
+                  "ciPctValue": "95",
+                  "ciNumSides": "TWO_SIDED",
+                  "ciLowerLimit": "0.492",
+                  "ciUpperLimit": "1.048"
+                }
+              ],
+              "texto_sugerido": "Desfecho primário: Randomized Part: Progression Free Survival (PFS) Time - Independent Read; período: Time from randomization until disease progression, death or last tumor assessment, reported between day of first participant randomized, that is, Feb 2009 until cut-off date, (26 Jun 2013); medida: MEDIAN; unidade: months. Randomized Part: Cil (Once Weekly) + Cetuximab + Chemotherapy: 6.2; Randomized Part: Cil (Twice Weekly) + Cetuximab + Chemotherapy: 5.6; Randomized Part: Cetuximab + Chemotherapy: 5.0"
+            }
+          ]
+        },
+        {
+          "fonte": "https://clinicaltrials.gov/study/NCT00085254",
+          "nct": "NCT00085254",
+          "titulo_original": "Cilengitide, Temozolomide, and Radiation Therapy in Treating Patients With Newly Diagnosed Glioblastoma Multiforme",
+          "condicoes_originais": [
+            "Adult Giant Cell Glioblastoma",
+            "Adult Glioblastoma",
+            "Adult Gliosarcoma"
+          ],
+          "desenho": {
+            "studyType": "INTERVENTIONAL",
+            "phases": [
+              "PHASE1",
+              "PHASE2"
+            ],
+            "designInfo": {
+              "allocation": "RANDOMIZED",
+              "interventionModel": "PARALLEL",
+              "primaryPurpose": "TREATMENT",
+              "maskingInfo": {
+                "masking": "NONE"
+              }
+            },
+            "enrollmentInfo": {
+              "count": 112,
+              "type": "ACTUAL"
+            }
+          },
+          "elegibilidade": {
+            "eligibilityCriteria": "Inclusion Criteria:\n\n* Patients must have histologically confirmed supratentorial grade IV astrocytoma (glioblastoma multiforme)\n* Patients must not have received prior radiation therapy, chemotherapy, immunotherapy or therapy with biologic agent (including immunotoxins, immunoconjugates, antisense, peptide receptor antagonists, interferons, interleukins, TIL, LAK or gene therapy), or hormonal therapy for their brain tumor; glucocorticoid therapy is allowed\n* Patients must have a Karnofsky performance status \\>= 60% (i.e. the patient must be able to care for himself/herself with occasional help from others)\n* Absolute neutrophil count \\>= 1500/mm\\^3\n* Platelets \\>= 100,000/mm\\^3\n* Creatinine =\\< 1.5 mg/dl or creatinine clearance \\>= 60 mL/min\n* Total bilirubin =\\< 1.5 mg/dl\n* Transaminases =\\< 4 times above the upper limits of the institutional normal\n* Patients must be able to provide written informed consent\n* Patients must have recovered from the immediate post-operative period and be maintained on a stable corticosteroid regimen (no increase for 5 days) prior to the start of treatment\n* Patients with the potential for pregnancy or impregnating their partner must agree to follow acceptable birth control methods to avoid conception; women of childbearing potential must have a negative pregnancy test\n* Patients must have a Mini Mental State Exam score of \\>= 15\n* Patients must have tumor tissue form completed and signed by a pathologist\n\nExclusion Criteria:\n\n* Patients with serious concurrent infection or medical illness, which would jeopardize the ability of the patient to receive the treatment outlined in this protocol with reasonable safety\n* Patients who are pregnant or breast-feeding\n* Patients receiving concurrent therapy for their tumor (i.e. chemotherapeutics or investigational agents)\n* Patients with a concurrent or prior malignancy are ineligible unless they are patients with curatively treated carcinoma-in-situ or basal cell carcinoma of the skin; patients who have been free of disease (any prior malignancy) for \\>= five years are eligible for this study\n* Patients who are unable to undergo an MRI evaluation\n* Patients with a history of wound-healing disorders, advanced coronary disease, or with a recent history (# 1 year) of peptic ulcer disease are ineligible",
+            "healthyVolunteers": false,
+            "sex": "ALL",
+            "minimumAge": "18 Years",
+            "stdAges": [
+              "ADULT",
+              "OLDER_ADULT"
+            ]
+          },
+          "intervencoes_originais": [
+            {
+              "type": "DRUG",
+              "name": "cilengitide",
+              "description": "Given IV",
+              "armGroupLabels": [
+                "Arm 1 (Safety Run In)",
+                "Phase II (Arm 2 -2000mg)",
+                "Phase II (Arm1-500mg)"
+              ],
+              "otherNames": [
+                "EMD 121974"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "temozolomide",
+              "description": "Given orally",
+              "armGroupLabels": [
+                "Arm 1 (Safety Run In)",
+                "Phase II (Arm 2 -2000mg)",
+                "Phase II (Arm1-500mg)"
+              ],
+              "otherNames": [
+                "SCH 52365",
+                "Temodal",
+                "Temodar",
+                "TMZ"
+              ]
+            },
+            {
+              "type": "RADIATION",
+              "name": "radiation therapy",
+              "description": "Undergo radiotherapy",
+              "armGroupLabels": [
+                "Arm 1 (Safety Run In)",
+                "Phase II (Arm 2 -2000mg)",
+                "Phase II (Arm1-500mg)"
+              ],
+              "otherNames": [
+                "irradiation",
+                "radiotherapy",
+                "therapy, radiation"
+              ]
+            },
+            {
+              "type": "OTHER",
+              "name": "laboratory biomarker analysis",
+              "description": "Correlative studies",
+              "armGroupLabels": [
+                "Arm 1 (Safety Run In)",
+                "Phase II (Arm 2 -2000mg)",
+                "Phase II (Arm1-500mg)"
+              ]
+            },
+            {
+              "type": "OTHER",
+              "name": "pharmacological study",
+              "description": "Correlative studies",
+              "armGroupLabels": [
+                "Arm 1 (Safety Run In)",
+                "Phase II (Arm 2 -2000mg)",
+                "Phase II (Arm1-500mg)"
+              ],
+              "otherNames": [
+                "pharmacological studies"
+              ]
+            }
+          ],
+          "atualizado_em": "2016-02-25",
+          "texto_sugerido": "No estudo NCT00085254, os resultados registrados para os desfechos primários estão organizados abaixo por grupo e período. Confira população, intervenções, análises e limitações na fonte antes de redigir qualquer conclusão.",
+          "desfechos_originais": [
+            {
+              "title": "Dose Limiting Toxicities of EMD + RT and TMZ",
+              "description": "pts will be evaluated from first dose through end of initiation cycle. (6 weeks of RT+TMZ +EMD and 4 weeks of EMD alone) to review dose limiting toxicity (DLT) using Common Terminology Criteria for Adverse Events (CTCAE) version 4.0 (Phase I)\n\nDLT defined as: Known TMZ hematological toxicities will not be considered dose limiting.\n\nNonhematological toxicities Grades 3-4 severity (except nausea and vomiting without sufficient antiemetic prophylaxis)",
+              "populationDescription": "at least 3 pts per cohort will be used to review DLT rate for dose escalation in stepwise fashion. we will enroll 6 pts to ensure that 3 pts are evaluable due to high drop out rate.",
+              "timeFrame": "10 weeks",
+              "unitOfMeasure": "participants",
+              "paramType": "NUMBER",
+              "groups": [
+                {
+                  "id": "OG000",
+                  "title": "Arm 1 500mg (Safety Run In)",
+                  "description": "INITIATION COURSE: Patients receive cilengitide 500 mg IV over 1 hour on days 1 and 4. Treatment repeats weekly for 10 weeks. Patients also receive oral temozolomide and undergo radiotherapy one hour later on days 1-5 of weeks 1-6.\n\nDoses of cilengitide: 500mg\n\nTemozolimide, Radiation Therapy, laboratory biomarker analysis, pharmacological study\n\ncilengitide: Given IV\n\ntemozolomide: Given orally\n\nradiation therapy: Undergo radiotherapy\n\nlaboratory biomarker analysis: Correlative studies\n\npharmacological study: Correlative studies\n\nDLT defined as: Known TMZ hematological toxicities will not be considered dose limiting.\n\nNonhematological toxicities Grades 3-4 severity (except nausea and vomiting without sufficient antiemetic prophylaxis)"
+                },
+                {
+                  "id": "OG001",
+                  "title": "ARM 2 1000mg (Safety run-in)",
+                  "description": "INITIATION COURSE: Patients receive cilengitide 1000 mg IV over 1 hour on days 1 and 4. Treatment repeats weekly for 10 weeks. Patients also receive oral temozolomide and undergo radiotherapy one hour later on days 1-5 of weeks 1-6.\n\nDoses of cilengitide: 1000mg\n\nTemozolimide, Radiation Therapy, laboratory biomarker analysis, pharmacological study\n\ncilengitide: Given IV\n\ntemozolomide: Given orally\n\nradiation therapy: Undergo radiotherapy\n\nlaboratory biomarker analysis: Correlative studies\n\npharmacological study: Correlative studies\n\nDLT defined as: Known TMZ hematological toxicities will not be considered dose limiting.\n\nNonhematological toxicities Grades 3-4 severity (except nausea and vomiting without sufficient antiemetic prophylaxis)"
+                },
+                {
+                  "id": "OG002",
+                  "title": "Arm 3 2000mg (Safety Run-In)",
+                  "description": "INITIATION COURSE: Patients receive cilengitide 2000 mg IV over 1 hour on days 1 and 4. Treatment repeats weekly for 10 weeks. Patients also receive oral temozolomide and undergo radiotherapy one hour later on days 1-5 of weeks 1-6.\n\nDoses of cilengitide: 2000mg\n\nTemozolimide, Radiation Therapy, laboratory biomarker analysis, pharmacological study\n\ncilengitide: Given IV\n\ntemozolomide: Given orally\n\nradiation therapy: Undergo radiotherapy\n\nlaboratory biomarker analysis: Correlative studies\n\npharmacological study: Correlative studies\n\nDLT defined as: Known TMZ hematological toxicities will not be considered dose limiting.\n\nNonhematological toxicities Grades 3-4 severity (except nausea and vomiting without sufficient antiemetic prophylaxis)"
+                }
+              ],
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "3"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "4"
+                    },
+                    {
+                      "groupId": "OG002",
+                      "value": "6"
+                    }
+                  ]
+                }
+              ],
+              "classes": [
+                {
+                  "categories": [
+                    {
+                      "measurements": [
+                        {
+                          "groupId": "OG000",
+                          "value": "0"
+                        },
+                        {
+                          "groupId": "OG001",
+                          "value": "0"
+                        },
+                        {
+                          "groupId": "OG002",
+                          "value": "0"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "texto_sugerido": "Desfecho primário: Dose Limiting Toxicities of EMD + RT and TMZ; período: 10 weeks; medida: NUMBER; unidade: participants. Arm 1 500mg (Safety Run In): 0; ARM 2 1000mg (Safety run-in): 0; Arm 3 2000mg (Safety Run-In): 0"
+            },
+            {
+              "title": "Maximum Tolerated or Tolerable Dose (MTD) - 3 Pre-defined Doses",
+              "description": "pts will be evaluated from first dose through end of initiation cycle. (6 weeks of RT+TMZ +EMD and 4 weeks of EMD alone) to review any dose limiting toxicity (DLT) using Common Terminology Criteria for Adverse Events (CTCAE) version 4.0 (safety run-in)\n\nDLT defined as: Known TMZ hematological toxicities will not be considered dose limiting.\n\ncohorts at these 3 defined doses: 500mg, 1000mg and 2000mg MTD defined as: dose producing DLT in 2 out of 6 patients or dose level below the dose which produced DLT in \\>/= 2 out of 3 patients, or in \\>/= 3 out of 6 patients If no MTD (maximum tolerable dose) was defined through 3 steps of dose escalation, phase 2 will proceed with a randomized treatment allocation of the two pre-specified dosage arms: low dose; 500mg and high dose; 2000mg",
+              "populationDescription": "at least 3 pts per cohort will be used to review MTD rate for dose escalation in stepwise fashion of 3 defined doses: 500, 1000 and 2000mg. We will enroll 6 pts to ensure that 3 pts are evaluable due to high drop out rate.",
+              "timeFrame": "10 weeks",
+              "unitOfMeasure": "mg",
+              "paramType": "NUMBER",
+              "groups": [
+                {
+                  "id": "OG000",
+                  "title": "Arm 1 - Safety Run In",
+                  "description": "INITIATION COURSE: Patients receive cilengitide IV over 1 hour on days 1 and 4. Treatment repeats weekly for 10 weeks. Patients also receive oral temozolomide and undergo radiotherapy one hour later on days 1-5 of weeks 1-6.\n\nMAINTENANCE COURSES: Patients receive oral temozolomide once daily on days 1-5 in courses 1-6. Patients also receive cilengitide IV on days 1, 4, 8, 11, 15, 18, 22, and 25. Courses repeat every 28 days in the absence of disease progression or unacceptable toxicity.\n\nDoses of cilengitide: 500mg, 1000mg and 2000mg\n\nTemozolimide, Radiation Therapy, laboratory biomarker analysis, pharmacological study\n\ncilengitide: Given IV\n\ntemozolomide: Given orally\n\nradiation therapy: Undergo radiotherapy\n\nlaboratory biomarker analysis: Correlative studies\n\npharmacological study: Correlative studies"
+                }
+              ],
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "13"
+                    }
+                  ]
+                }
+              ],
+              "classes": [
+                {
+                  "categories": [
+                    {
+                      "measurements": [
+                        {
+                          "groupId": "OG000",
+                          "value": "NA",
+                          "comment": "MTD not achieved. No DLTs at any dose level that were sufficient to define a maximum tolerated dose. Toxicities were equally distributed across all 3 dose levels."
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "texto_sugerido": "Desfecho primário: Maximum Tolerated or Tolerable Dose (MTD) - 3 Pre-defined Doses; período: 10 weeks; medida: NUMBER; unidade: mg. Arm 1 - Safety Run In: NA"
+            },
+            {
+              "title": "Overall Survival (Phase II)",
+              "description": "The overall survival is calculated from time of histological diagnosis to death occurance - median based on all 112 patients, all dose levels",
+              "timeFrame": "up to 36 months",
+              "unitOfMeasure": "months",
+              "paramType": "MEDIAN",
+              "dispersionType": "95% Confidence Interval",
+              "groups": [
+                {
+                  "id": "OG000",
+                  "title": "Arm 4 (Overall Study)",
+                  "description": "INITIATION COURSE: Patients receive cilengitide IV over 1 hour on days 1 and 4. Treatment repeats weekly for 10 weeks. Patients also receive oral temozolomide and undergo radiotherapy one hour later on days 1-5 of weeks 1-6.\n\nMAINTENANCE COURSES: Patients receive oral temozolomide once daily on days 1-5 in courses 1-6. Patients also receive cilengitide IV on days 1, 4, 8, 11, 15, 18, 22, and 25. Courses repeat every 28 days in the absence of disease progression or unacceptable toxicity.\n\nDoses of cilengitide: 500mg, 1000mg and 2000mg\n\nTemozolimide, Radiation Therapy, laboratory biomarker analysis, pharmacological study\n\ncilengitide: Given IV\n\ntemozolomide: Given orally\n\nradiation therapy: Undergo radiotherapy\n\nlaboratory biomarker analysis: Correlative studies\n\npharmacological study: Correlative studies"
+                }
+              ],
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "112"
+                    }
+                  ]
+                }
+              ],
+              "classes": [
+                {
+                  "categories": [
+                    {
+                      "measurements": [
+                        {
+                          "groupId": "OG000",
+                          "value": "19.7",
+                          "lowerLimit": "16.6",
+                          "upperLimit": "21.9"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "analyses": [
+                {
+                  "groupIds": [
+                    "OG000"
+                  ],
+                  "groupDescription": "Primary endpoint death - defined from histological diagnosis to death. we assume pt in the study will have overall failure rate of 0.56 per person-year of f/up, a 30% reduction compared to hazard rate of 0.8 per person-year in historical NABTT database. Expected hazard ratio is 0.7 and cohort will produce 63 events among total of 94 pt planned f/up. One-sided test, have 95% power to detect observed ratio of 0.7 at alpha level of 0.1, or we have 88% power at alpha of 0.5 statistical significant",
+                  "testedNonInferiority": false,
+                  "nonInferiorityType": "SUPERIORITY_OR_OTHER",
+                  "pValue": "0.0001",
+                  "pValueComment": "adjusted for age: p=.0003, kps: p=.004; and surgical procedure: p=.003",
+                  "statisticalMethod": "Log Rank",
+                  "paramType": "Hazard Ratio (HR)",
+                  "paramValue": "0.39",
+                  "ciPctValue": "95",
+                  "ciNumSides": "TWO_SIDED",
+                  "ciLowerLimit": "0.3",
+                  "ciUpperLimit": "0.5"
+                }
+              ],
+              "texto_sugerido": "Desfecho primário: Overall Survival (Phase II); período: up to 36 months; medida: MEDIAN; unidade: months. Arm 4 (Overall Study): 19.7"
+            }
+          ]
+        }
+      ]
+    },
+    "cisteina": {
+      "nome": "Cisteína",
+      "consultado_em": "2026-12-08T22:06:08.329782+00:00",
+      "sugestoes": []
+    },
+    "citicolina": {
+      "nome": "Citicolina",
+      "consultado_em": "2026-12-08T22:06:08.705876+00:00",
+      "sugestoes": [
+        {
+          "fonte": "https://clinicaltrials.gov/study/NCT00950352",
+          "nct": "NCT00950352",
+          "titulo_original": "Citicoline Treatment of Methamphetamine Dependence",
+          "condicoes_originais": [
+            "Methamphetamine Dependence"
+          ],
+          "desenho": {
+            "studyType": "INTERVENTIONAL",
+            "phases": [
+              "PHASE3"
+            ],
+            "designInfo": {
+              "allocation": "RANDOMIZED",
+              "interventionModel": "PARALLEL",
+              "primaryPurpose": "TREATMENT",
+              "maskingInfo": {
+                "masking": "TRIPLE",
+                "whoMasked": [
+                  "PARTICIPANT",
+                  "CARE_PROVIDER",
+                  "INVESTIGATOR"
+                ]
+              }
+            },
+            "enrollmentInfo": {
+              "count": 104,
+              "type": "ACTUAL"
+            }
+          },
+          "elegibilidade": {
+            "eligibilityCriteria": "Methamphetamine Dependent Subject Eligibility:\n\nInclusion Criteria:\n\n* Subjects who use methamphetamine as their preferred drug of abuse.\n* Subjects must be between the ages of 18 and 45 years.\n* Subjects must have recent methamphetamine use (within 6 months of screening).\n* Subjects must have an established residence and phone.\n* Subjects must be able to give informed consent.\n\nExclusion Criteria:\n\n* Significant current or past medical, neurological, or psychiatric co-morbidity including cardiovascular, renal, and endocrine disorder, as identified by medical history.\n* Pregnant subjects - due to the unknown effects of MRI on a fetus. In addition, women of childbearing potential who will not practice a medically accepted method of contraception will be excluded. Female subjects who are of child-bearing potential will have to pass a urine pregnancy test before each visit.\n* Subjects who, in the investigator's judgment, pose a current serious homicidal or suicidal risk.\n* Subjects who will not likely be able to comply with the study protocol.\n* Subjects who have any contraindication to an MR scan.\n* Hypersensitivity to any of the study drugs or excipients\n* Subjects with current DSM-IV diagnosis of a major mental illness. Major illness will be defined as Major Depression, Manic Depression, Schizophrenia, Dissociative Disorder, other psychotic illnesses, Attention-Deficit Hyperactivity Disorder, Post Traumatic Stress Disorder, Borderline Personality Disorder, Reactive Attachment Disorder, and Panic Disorder.\n* Predominant alcohol or other substance dependence as preferred drug of abuse.\n* Positive HIV test result.\n* An individual having any pending legal or criminal charge or action, or who has pending or a reasonable potential for court involvement, or a person who is incarcerated or is in detention, or who is pending or having completed a competency evaluation or commitment procedure.\n\nHealthy Control Subject Eligibility:\n\nInclusion Criteria:\n\n* Subjects must be between the ages of 18 and 45 years.\n* Subjects must be able to give informed consent.\n* To have an established residence and phone.\n\nExclusion Criteria:\n\n* Significant medical, neurological, or psychiatric disorders\n* Pregnant subjects - due to the unknown effects of MRI on a fetus. In addition, women of childbearing potential who will not practice a medically accepted method of contraception will be excluded. Female subjects who are of child-bearing potential will have to pass a urine pregnancy test before each visit.\n* Subjects who have any contraindication to an MR scan.\n* Subjects unable to comply with protocol.\n* Positive HIV test result.\n* Positive urine drug screen.",
+            "healthyVolunteers": true,
+            "sex": "ALL",
+            "minimumAge": "18 Years",
+            "maximumAge": "45 Years",
+            "stdAges": [
+              "ADULT"
+            ]
+          },
+          "intervencoes_originais": [
+            {
+              "type": "DRUG",
+              "name": "Citicoline",
+              "description": "Subjects will be given 1g citicoline twice daily for a total of 8-9 weeks.",
+              "armGroupLabels": [
+                "Citicoline"
+              ],
+              "otherNames": [
+                "CDP-Choline"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Placebo",
+              "description": "Subjects will be given 1 capsule of placebo twice daily for 8-9 weeks. They will be taking the same quantity as the citicoline group.",
+              "armGroupLabels": [
+                "Placebo"
+              ]
+            }
+          ],
+          "atualizado_em": "2015-02-11",
+          "texto_sugerido": "No estudo NCT00950352, os resultados registrados para os desfechos primários estão organizados abaixo por grupo e período. Confira população, intervenções, análises e limitações na fonte antes de redigir qualquer conclusão.",
+          "desfechos_originais": [
+            {
+              "title": "Methamphetamine Dependent Subjects Treated With Citicoline vs Placebo",
+              "description": "Total Amount of Methamphetamine consumed by the participants after 8-9 weeks of treatment. Methamphetamine was assessed twice weekly.",
+              "timeFrame": "8 weeks, assessed twice weekly starting week1",
+              "unitOfMeasure": "total amount consumed in grams",
+              "paramType": "MEAN",
+              "dispersionType": "Standard Deviation",
+              "groups": [
+                {
+                  "id": "OG000",
+                  "title": "Citicoline",
+                  "description": "Subjects will be given 1g citicoline twice daily for a total of 8-9 weeks."
+                },
+                {
+                  "id": "OG001",
+                  "title": "Placebo",
+                  "description": "Subjects will be given 1 g of placebo twice daily for 8-9 weeks. They will be taking the same quantity as the citicoline group."
+                }
+              ],
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "30"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "21"
+                    }
+                  ]
+                }
+              ],
+              "classes": [
+                {
+                  "categories": [
+                    {
+                      "measurements": [
+                        {
+                          "groupId": "OG000",
+                          "value": "0.3025",
+                          "spread": "0.16498"
+                        },
+                        {
+                          "groupId": "OG001",
+                          "value": "0.3850",
+                          "spread": "0.34547"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "texto_sugerido": "Desfecho primário: Methamphetamine Dependent Subjects Treated With Citicoline vs Placebo; período: 8 weeks, assessed twice weekly starting week1; medida: MEAN; unidade: total amount consumed in grams. Citicoline: 0.3025; Placebo: 0.3850"
+            }
+          ]
+        },
+        {
+          "fonte": "https://clinicaltrials.gov/study/NCT00223236",
+          "nct": "NCT00223236",
+          "titulo_original": "Trial of Citicoline Therapy in Patients With Mania or Hypomania and Cocaine Abuse/Dependence",
+          "condicoes_originais": [
+            "Mania",
+            "Hypomania",
+            "Cocaine Abuse",
+            "Cocaine Dependence"
+          ],
+          "desenho": {
+            "studyType": "INTERVENTIONAL",
+            "phases": [
+              "PHASE3"
+            ],
+            "designInfo": {
+              "allocation": "RANDOMIZED",
+              "interventionModel": "PARALLEL",
+              "primaryPurpose": "TREATMENT",
+              "maskingInfo": {
+                "masking": "QUADRUPLE",
+                "whoMasked": [
+                  "PARTICIPANT",
+                  "CARE_PROVIDER",
+                  "INVESTIGATOR",
+                  "OUTCOMES_ASSESSOR"
+                ]
+              }
+            },
+            "enrollmentInfo": {
+              "count": 44,
+              "type": "ACTUAL"
+            }
+          },
+          "elegibilidade": {
+            "eligibilityCriteria": "Inclusion Criteria:\n\n* Men and women ages 18-70 years\n* History of mania or hypomania (bipolar I,II, not otherwise specified (NOS) or cyclothymic disorder or schizoaffective disorder/bipolar type)\n* Early recovery for cocaine abuse/dependence (between 7 days and 12 weeks of enrollment).\n* Any current mood state as indicated by structured diagnostic interview\n* No psychotropic medication changes within 7 days prior to enrollment.\n* English or Spanish speaking\n\nExclusion Criteria:\n\n* Pregnant/nursing woman\n* Current or past citicoline therapy\n* Active suicidal or homicidal ideation with plan and intent\n* Dementia, mental retardation or other severe cognitive impairment\n* Severe or life threatening medical condition",
+            "healthyVolunteers": false,
+            "sex": "ALL",
+            "minimumAge": "18 Years",
+            "maximumAge": "70 Years",
+            "stdAges": [
+              "ADULT",
+              "OLDER_ADULT"
+            ]
+          },
+          "intervencoes_originais": [
+            {
+              "type": "DRUG",
+              "name": "Citicoline",
+              "description": "Citicoline or placebo will be given beginning at one table (500mg)/day with an increase to two tablets (1000mg)/day at week 2, three tablets (1500mg)/day at week 4 and four tablets (2000mg)/day at week 6. Patients will remain on 2000mg/day through week 12. Doses will be decreased if needed due to side effects.",
+              "armGroupLabels": [
+                "Citicoline"
+              ],
+              "otherNames": [
+                "Cytidine-5'-diphosphocholine",
+                "CDP-choline"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Placebo",
+              "description": "Placebo matching active medication in all other aspects.",
+              "armGroupLabels": [
+                "Placebo"
+              ],
+              "otherNames": [
+                "Identical placebo"
+              ]
+            }
+          ],
+          "atualizado_em": "2014-08-11",
+          "texto_sugerido": "No estudo NCT00223236, os resultados registrados para os desfechos primários estão organizados abaixo por grupo e período. Confira população, intervenções, análises e limitações na fonte antes de redigir qualquer conclusão.",
+          "desfechos_originais": [
+            {
+              "title": "Cocaine Use Determined by Urine Analysis",
+              "description": "Urine drug screens were administered at each visit to detect cocaine in urine. If negative according to urine analysis, it is determined as no cocaine use and if positive, cocaine use. Percentage of participants with no cocaine detected in urine at exit is an outcome measuring treatment effectiveness. Exit week is defined as the last week of treatment. It varied between 2 week an 12 weeks with an average exit week of 10 week and 7 week for the citicoline treatment and placebo groups, respectively. Allowing unequal week of treatment period in measuring outcome enables us to include most participants due to a low retention rate in the end of the study period, 12 weeks.",
+              "populationDescription": "Number of participants are those who completed baseline assessment and at least one treatment visit followed by baseline.",
+              "timeFrame": "Biweekly (visit) urine drug screens",
+              "unitOfMeasure": "percentage of participants no cocaine",
+              "paramType": "NUMBER",
+              "groups": [
+                {
+                  "id": "OG000",
+                  "title": "Citicoline",
+                  "description": "Citicoline is an over the counter supplement that may have neuroprotective properties and may have antidepressant effects."
+                },
+                {
+                  "id": "OG001",
+                  "title": "Placebo",
+                  "description": "Inactive ingredient matching the active medication in appearance"
+                }
+              ],
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "16"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "18"
+                    }
+                  ]
+                }
+              ],
+              "classes": [
+                {
+                  "categories": [
+                    {
+                      "measurements": [
+                        {
+                          "groupId": "OG000",
+                          "value": "62.50"
+                        },
+                        {
+                          "groupId": "OG001",
+                          "value": "50.00"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "analyses": [
+                {
+                  "groupIds": [
+                    "OG000",
+                    "OG001"
+                  ],
+                  "groupDescription": "Null hypothsis is no group association in cocaine use.",
+                  "testedNonInferiority": false,
+                  "nonInferiorityType": "SUPERIORITY_OR_OTHER",
+                  "pValue": ".4637",
+                  "statisticalMethod": "Chi-squared",
+                  "statisticalComment": "df=1 n=34"
+                }
+              ],
+              "texto_sugerido": "Desfecho primário: Cocaine Use Determined by Urine Analysis; período: Biweekly (visit) urine drug screens; medida: NUMBER; unidade: percentage of participants no cocaine. Citicoline: 62.50; Placebo: 50.00"
+            }
+          ]
+        }
+      ]
+    },
+    "clomifeno": {
+      "nome": "Clomifeno",
+      "consultado_em": "2026-12-08T22:06:08.998836+00:00",
+      "sugestoes": [
+        {
+          "fonte": "https://clinicaltrials.gov/study/NCT00719186",
+          "nct": "NCT00719186",
+          "titulo_original": "Pregnancy in Polycystic Ovary Syndrome II",
+          "condicoes_originais": [
+            "Pregnancy",
+            "Polycystic Ovary Syndrome"
+          ],
+          "desenho": {
+            "studyType": "INTERVENTIONAL",
+            "phases": [
+              "PHASE3"
+            ],
+            "designInfo": {
+              "allocation": "RANDOMIZED",
+              "interventionModel": "PARALLEL",
+              "primaryPurpose": "TREATMENT",
+              "maskingInfo": {
+                "masking": "QUADRUPLE",
+                "whoMasked": [
+                  "PARTICIPANT",
+                  "CARE_PROVIDER",
+                  "INVESTIGATOR",
+                  "OUTCOMES_ASSESSOR"
+                ]
+              }
+            },
+            "enrollmentInfo": {
+              "count": 750,
+              "type": "ACTUAL"
+            }
+          },
+          "elegibilidade": {
+            "eligibilityCriteria": "Inclusion Criteria:\n\nKey Inclusion Criteria (Must have ovulatory dysfunction and either hyperandrogenism or PCO)\n\n1. Chronic anovulation or oligomenorrhea: defined as spontaneous intermenstrual periods of ≥45 days or a total of ≤8 menses per year, or for women with suspected anovulatory bleeding, a midluteal serum progesterone level \\< 3 ng/mL is indicative of chronic anovulation. For women who have been on ovarian suppressive therapy or other confounding medication (i.e. insulin sensitizing agents) within the last year prior to the study, a history of ≤8 menses per year prior to the initiation of this prior therapy will qualify as evidence of oligomenorrhea. For women with more regular bleeding patterns, but who are suspected to be experiencing anovulatory bleeding, a midluteal progesterone level \\< 3ng/mL will be evidence of ovulatory dysfunction and qualify as anovulation. Undiagnosed persistent vaginal bleeding should be diagnosed and treated prior to enrollment.\n2. Hyperandrogenism (either Hirsutism or Hyperandrogenemia) or Polycystic Ovaries on Ultrasound:\n\n   1. Hirsutism is determined by a modified Ferriman-Gallwey Score \\>8 at screening exam (Hatch, Rosenfield et al. 1981 Aug 1). Subjects who have hirsutism do not need local or core labs documenting elevated androgen levels.\n   2. Hyperandrogenemia can be determined from local labs. Local cutoffs will be pre-determined by each site prior to study initiation. Hyperandrogenemia will be defined as an elevated total testosterone, or free androgen index (FAI)(in our lab at Penn State College of Medicine a total T \\> 50 ng/dL or a free androgen index \\>5) will allow entry into the study (Legro, Driscoll et al. 1998). The FAI is calculated from measurable values for total T and SHBG, as previously described (Miller, Rosner et al. 2004), using the following equation: (FAI = Total testosterone in nmol/L / SHBG in nmol/L) X 100. Outside lab values obtained within the last year documenting elevated T or FAI levels are sufficient to meet criteria of hyperandrogenemia.\n   3. Polycystic Ovaries on Ultrasound: We will use the revised Rotterdam criteria for diagnosing polycystic ovaries (Balen, Laven et al. 2003). PCO will be defined as either an ovary that contains 12 or more follicles measuring 2-9 mm in diameter, or an increased ovarian volume (\\> 10 cm3) on one ovary for entry into the study. If there is a follicle \\> 10 mm in diameter, the scan should be repeated at a time of ovarian quiescence in order to calculate volume and area if the subject does not otherwise qualify for the study. The presence of a single polycystic ovary (PCO), either by volume or morphology, is sufficient to provide the diagnosis.\n\nExclusion Criteria:\n\nWe will exclude subjects with medical conditions that represent contraindications to CC, aromatase inhibitors and/or pregnancy or who are unable to comply with the study procedures. We will exclude subjects with poorly controlled Type I or Type II diabetes; undiagnosed liver disease or dysfunction (based on serum liver enzyme testing); renal disease or abnormal serum renal function; significant anemia; history of deep venous thrombosis, pulmonary embolus, or cerebrovascular accident; uncontrolled hypertension, known symptomatic heart disease; history of or suspected cervical carcinoma, endometrial carcinoma, or breast carcinoma; undiagnosed vaginal bleeding, and use of other medications known to affect reproductive function or metabolism (e.g., OCP, GnRH agonists and antagonists, antiandrogens, gonadotropins, anti-obesity drugs, somatostatin, diazoxide, ACE inhibitors, and calcium channel blockers). As in PPCOS we will allow a 2 months washout period for subjects who desire to participate and discontinue exclusionary medications (most commonly OCP, but also possibly metformin), and a period of observation or treatment for correctable conditions.\n\nCouple Inclusion Criteria\n\n1. Sperm concentration of 14 million/mL in at least one ejaculate within the last year, with at least some motile sperm.\n2. Ability to have regular intercourse during the ovulation induction phase of the study.\n3. At least one patent tube and normal uterine cavity as determined by sonohysterogram, hysterosalpingogram, or hysteroscopy/laparoscopy within the last 3 years. An uncomplicated intrauterine non-IVF pregnancy and uncomplicated delivery and postpartum course resulting in live birth within the last three years will also serve as sufficient evidence of a patent tube and normal uterine cavity as long as the subject did not have, during the pregnancy or subsequently, risk factors for Asherman's syndrome or tubal disease or other disorder leading to an increased suspicion for intrauterine abnormality or tubal occlusion.\n4. No previous sterilization procedures (vasectomy, tubal ligation) that have been reversed. The prior procedure may affect study outcomes.\n\nSpecific Exclusion Criteria\n\n1. Current pregnancy.\n2. Patients on oral contraceptives, depo-progestins, or hormonal implants (including Implanon). A two month washout period will be required prior to screening for patients on these agents. Longer washouts may be necessary for certain depot contraceptive forms or implants, especially where the implants are still in place. A one-month washout will be required for patients on oral cyclic progestins.\n3. Patients with hyperprolactinemia (defined as two prolactin levels at least one week apart \\> 30 ng/mL or as determined by local normative values). The goal of eliminating patients with documented hyperprolactinemia is to decrease the heterogeneity of the PCOS population. These patients may be candidates for ovulation induction with alternate regimens (dopamine agonists). A normal level within the last year or on treatment is adequate for entry.\n4. Patients with known 21-hydroxylase deficiency or other enzyme deficiency leading to the phenotype of congenital adrenal hyperplasia. 21-hydroxylase deficiency will be excluded in all patients by a fasting 17-hydroxyprogesterone (17-OHP) level \\<2 ng/mL (Azziz, Hincapie et al. 1999 Nov). If relevant, this level should be determined in the follicular phase, because the 17-hydroxyprogesterone level is likely to be elevated beyond this range if the patient is in the luteal phase of an infrequent ovulatory cycle. In the case of elevated fasting 17-OHP levels in the follicular phase, an ACTH stimulation test will be performed. A 1-hour stimulated value \\> 10 ng/mL will be an exclusion (Moran, Knochenhauer et al. 1998). As 21-hydroxylase deficiency is a congenital condition, any normal level in the past of 17-hydroxyprogesterone allows entry into this study.\n5. Patients with menopausal levels of FSH (\\> 15 mIU/mL). A normal level within the last year is adequate for entry.\n6. Patients with uncorrected thyroid disease (defined as TSH \\< 0.2 mIU/mL or \\>5.5 mIU/mL). A normal level within the last year is adequate for entry.\n7. Patients diagnosed with Type I or Type II diabetes who are poorly controlled (defined as a glycohemoglobin level \\> 7.0%), or patients receiving antidiabetic medications such as insulin, thiazolidinediones, acarbose, or sulfonylureas likely to confound the effects of study medication; patients currently receiving metformin XR for a diagnosis of Type I or Type II diabetes or for PCOS are also specifically excluded.\n8. Patients with liver disease defined as AST or ALT \\> 2 times normal or total bilirubin \\>2.5 mg/dL.\n9. Patients with renal disease defined as BUN \\> 30 mg/dL or serum creatinine\\> 1.4 mg/dL.\n10. Patients with significant anemia (Hemoglobin \\< 10 g/dL).\n11. Patients with a history of deep venous thrombosis, pulmonary embolus, or cerebrovascular accident.\n12. Patients with known heart disease that is likely to be exacerbated by pregnancy.\n13. Patients with a history of, or suspected cervical carcinoma, endometrial carcinoma, or breast carcinoma. A normal Pap smear result within ACOG guidelines for Pap smear frequency will be required for women 21 and over.\n14. Patients with a current history of alcohol abuse. Alcohol abuse is defined as \\> 14 drinks/week or binge drinking.\n15. Patients enrolled simultaneously into other investigative studies that require medications, proscribe the study medications, limit intercourse, or otherwise prevent compliance with the protocol. Patients who anticipate taking longer than a one month break during the protocol should not be enrolled.\n16. Patients taking other medications known to affect reproductive function or metabolism. These medications include oral contraceptives, GnRH agonists and antagonists, antiandrogens, gonadotropins, anti-obesity drugs, anti-diabetic drugs such as metformin and thiazolidinediones, somatostatin, diazoxide, ACE inhibitors, and calcium channel blockers. The washout period on all these medications will be two months and a list is found in the appendix.\n17. Patients with a suspected adrenal or ovarian tumor secreting androgens.\n18. Patients with suspected Cushing's syndrome.\n19. Couples with previous sterilization procedures (vasectomy, tubal ligation) which have been reversed. The prior procedure may affect study outcomes, and patients with both a reversed sterilization procedure and PCOS are rare enough that exclusion should not adversely affect recruitment.\n20. Subjects who have undergone a bariatric surgery procedure in the recent past (\\<12 months) and are in a period of acute weight loss or have been advised against pregnancy by their bariatric surgeon.\n21. Patients with untreated poorly controlled hypertension defined as a systolic blood pressure ≥ 160 mm Hg or a diastolic ≥ 100 mm Hg obtained on two measures obtained at least 60 minutes apart.",
+            "healthyVolunteers": false,
+            "sex": "FEMALE",
+            "minimumAge": "18 Years",
+            "maximumAge": "40 Years",
+            "stdAges": [
+              "ADULT"
+            ]
+          },
+          "intervencoes_originais": [
+            {
+              "type": "DRUG",
+              "name": "Clomiphene citrate",
+              "description": "Clomiphene citrate 50 mg every day for 5 days (day 3-7 of cycle), for a total of 5 cycles or 20 weeks",
+              "armGroupLabels": [
+                "A"
+              ],
+              "otherNames": [
+                "Clomid",
+                "Serophene"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Letrozole",
+              "description": "Letrozole 2.5 mg every day for 5 days (day 3-7 of cycle), for a total of 5 cycles or 20 weeks",
+              "armGroupLabels": [
+                "B"
+              ],
+              "otherNames": [
+                "Femara"
+              ]
+            }
+          ],
+          "atualizado_em": "2018-06-14",
+          "texto_sugerido": "No estudo NCT00719186, os resultados registrados para os desfechos primários estão organizados abaixo por grupo e período. Confira população, intervenções, análises e limitações na fonte antes de redigir qualquer conclusão.",
+          "desfechos_originais": [
+            {
+              "title": "Live Birth",
+              "description": "The primary outcome measure is the occurrence of a live birth during the study period. Safety measures will be the number and type of reported adverse events in subjects and offspring.",
+              "timeFrame": "as few as 5 months, up to 16 months",
+              "unitOfMeasure": "Participants",
+              "paramType": "COUNT_OF_PARTICIPANTS",
+              "groups": [
+                {
+                  "id": "OG000",
+                  "title": "Arm A: Clomiphene Citrate",
+                  "description": "Clomiphene citrate 50 mg every day for 5 days (day 3-7 of cycle), for a total of 5 cycles or 20 weeks\n\nClomiphene citrate: Clomiphene citrate 50 mg every day for 5 days (day 3-7 of cycle), for a total of 5 cycles or 20 weeks"
+                },
+                {
+                  "id": "OG001",
+                  "title": "Arm B: Letrozole",
+                  "description": "Letrozole 2.5 mg every day for 5 days (day 3-7 of cycle), for a total of 5 cycles or 20 weeks\n\nLetrozole: Letrozole 2.5 mg every day for 5 days (day 3-7 of cycle), for a total of 5 cycles or 20 weeks"
+                }
+              ],
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "376"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "374"
+                    }
+                  ]
+                }
+              ],
+              "classes": [
+                {
+                  "categories": [
+                    {
+                      "measurements": [
+                        {
+                          "groupId": "OG000",
+                          "value": "72"
+                        },
+                        {
+                          "groupId": "OG001",
+                          "value": "103"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "analyses": [
+                {
+                  "groupIds": [
+                    "OG000",
+                    "OG001"
+                  ],
+                  "nonInferiorityType": "SUPERIORITY_OR_OTHER",
+                  "pValue": "0.007",
+                  "statisticalMethod": "Chi-squared"
+                }
+              ],
+              "texto_sugerido": "Desfecho primário: Live Birth; período: as few as 5 months, up to 16 months; medida: COUNT_OF_PARTICIPANTS; unidade: Participants. Arm A: Clomiphene Citrate: 72; Arm B: Letrozole: 103"
+            }
+          ]
+        },
+        {
+          "fonte": "https://clinicaltrials.gov/study/NCT01044862",
+          "nct": "NCT01044862",
+          "titulo_original": "Assessment of Multiple Intrauterine Gestations From Ovarian Stimulation",
+          "condicoes_originais": [
+            "Pregnancy",
+            "Unexplained Infertility"
+          ],
+          "desenho": {
+            "studyType": "INTERVENTIONAL",
+            "phases": [
+              "PHASE3"
+            ],
+            "designInfo": {
+              "allocation": "RANDOMIZED",
+              "interventionModel": "PARALLEL",
+              "primaryPurpose": "TREATMENT",
+              "maskingInfo": {
+                "masking": "TRIPLE",
+                "whoMasked": [
+                  "PARTICIPANT",
+                  "CARE_PROVIDER",
+                  "INVESTIGATOR"
+                ]
+              }
+            },
+            "enrollmentInfo": {
+              "count": 900,
+              "type": "ACTUAL"
+            }
+          },
+          "elegibilidade": {
+            "eligibilityCriteria": "Inclusion Criteria:\n\n1. Women ≥18 to ≤40 years of age, with one or more years infertility history, desirous of conceiving, regularly ovulating (defined as 9 or more menses per year), at initiation of participation.\n2. Normal uterine cavity and at least one open fallopian tube confirmed by hysterosalpingography (HSG), sonohysterography, or laparoscopy/hysteroscopy in the last three years preceding enrollment into the study. An uncomplicated intrauterine non-IVF pregnancy and uncomplicated delivery and postpartum course resulting in live birth within the last three years will also serve as sufficient evidence of a patent tube and normal uterine cavity as long as the subject did not have, during the pregnancy or subsequently, risk factors for Asherman's syndrome or tubal disease or other disorder leading to an increased suspicion for intrauterine abnormality or tubal occlusion.\n3. Evidence of ovarian function/reserve as assessed by day 3 (+/-2 days) FSH ≤12 IU/L within one year prior to study initiation.\n4. Normal or corrected thyroid function within one year of study initiation.\n5. Normal prolactin level within one year of study initiation.\n6. In general good health, not taking any medications which could interfere with the study (e.g., FSH, insulin sensitizers).\n7. Ability to have inseminations following hCG administration.\n8. Male partner with total motile sperm in the ejaculate of at least 5 million sperm, within one year of study initiation.\n\nExclusion Criteria:\n\n1. Currently pregnant or successful pregnancies within 12 months of initiating participation. Clinical intrauterine miscarriages prior to initiating participation, within ASRM guidelines: subjects over 35 must wait six months, while subjects under 35 must wait 12 months. No exclusion for biochemical pregnancies.\n2. Undiagnosed abnormal uterine bleeding.\n3. Suspicious ovarian mass.\n4. Patients on oral contraceptives, depo-progestins, or hormonal implants (including Implanon). A two month washout period will be required prior to screening for patients on these agents. Longer washouts may be necessary for certain depot contraceptive forms or implants, especially when the implants are still in place. A one-month washout will be required for patients on oral cyclic progestins.\n5. Known 21-hydroxylase deficiency or other enzyme defect causing congenital adrenal hyperplasia.\n6. Type I or Type II diabetes mellitus, or if receiving antidiabetic medications.\n7. Known significant anemia (Hemoglobin \\<10 g/dL).\n8. History of deep venous thrombosis, pulmonary embolus, or cerebrovascular event.\n9. Known heart disease (New York Heart Association Class II or higher).\n10. Known Liver disease (defined as AST or ALT\\>2 times normal, or total bilirubin \\>2.5 mg/dL).\n11. Known Renal disease (defined as BUN \\>30 mg/dL or serum creatinine \\> 1.4 mg/dL).\n12. History of, or suspected cervical carcinoma, endometrial carcinoma or breast carcinoma.\n13. History of alcohol abuse (defined as \\>14 drinks/week) or binge drinking of ≥ 6 drinks at one time).\n14. Known Cushing's disease.\n15. Known or suspected adrenal or ovarian androgen secreting tumors.\n16. Allergy or contraindication to the treatment medications: AI, gonadotropins, CC or hCG.\n17. Couples with previous sterilization procedures (e.g. vasectomy, tubal ligation) which have been reversed.\n18. Patients with untreated poorly controlled hypertension defined as a systolic blood pressure ≥ 160 mm Hg or a diastolic ≥ 100 mm Hg obtained on two measures obtained at least 60 minutes apart.\n19. Subjects who have undergone a bariatric surgery procedure in the recent past (\\< 12 months) and are in a period of acute weight loss or have been advised against pregnancy by their bariatric surgeon.\n20. Known moderate or severe endometriosis\n21. Known polycystic ovarian syndrome as evidenced by anovulation or oligoovulation, hirsutism and/or elevated testosterone levels, and ovarian morphology on ultrasound examination.\n22. Donated semen.\n23. Couples in which either partner is legally married to someone else.\n24. Medical conditions that are contraindications to pregnancy.",
+            "healthyVolunteers": false,
+            "sex": "FEMALE",
+            "minimumAge": "18 Years",
+            "maximumAge": "40 Years",
+            "stdAges": [
+              "ADULT"
+            ]
+          },
+          "intervencoes_originais": [
+            {
+              "type": "DRUG",
+              "name": "Letrozole (aromatase inhibitor)",
+              "description": "A daily dose of 5 mg of the AI, letrozole, will be administered orally for five days starting on day three of the menstrual cycle. Future cycles can be started at 2.5-7.5 mg/d. FDA approval (IND) will be obtained.",
+              "armGroupLabels": [
+                "Aromatase Inhibitors (AI)"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Clomiphene Citrate",
+              "description": "CC will be administered at a dose of 100 mg/d on cycle days 3-7. Future cycles can be started at 50-150 mg/d.",
+              "armGroupLabels": [
+                "Clomiphene Citrate (CC)"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Follicle Stimulating Hormone (gonadotropin)",
+              "description": "A daily injection of 150 IU of FSH will be administered subcutaneously starting on day three of the menstrual cycle and continuing until the day of hCG administration. Dosage will be able to be increased or decreased 37.5-75 IU/d beginning cycle day 7. Future cycles can be started at doses ranging from 75-225 IU/d. The same type of FSH injections will be used.",
+              "armGroupLabels": [
+                "Follicle Stimulating Hormone (FSH)"
+              ]
+            }
+          ],
+          "atualizado_em": "2015-02-02",
+          "texto_sugerido": "No estudo NCT01044862, os resultados registrados para os desfechos primários estão organizados abaixo por grupo e período. Confira população, intervenções, análises e limitações na fonte antes de redigir qualquer conclusão.",
+          "desfechos_originais": [
+            {
+              "title": "Multiple Gestation Rate Following Recruitment of Multiple Follicular Development With an AI, as Compared to CC and FSH.",
+              "timeFrame": "Participants were followed for the duration of their treatment and, if pregnant through 6 weeks post-delivery, up to 66 weeks",
+              "unitOfMeasure": "number of multiples",
+              "paramType": "NUMBER",
+              "groups": [
+                {
+                  "id": "OG000",
+                  "title": "Aromatase Inhibitors (AI)",
+                  "description": "A daily dose of 5 mg of the AI, letrozole, will be administered orally for five days starting on day three of the menstrual cycle. Future cycles can be started at 2.5-7.5 mg/d. FDA approval (IND) will be obtained.\n\nLetrozole (aromatase inhibitor): A daily dose of 5 mg of the AI, letrozole, will be administered orally for five days starting on day three of the menstrual cycle. Future cycles can be started at 2.5-7.5 mg/d. FDA approval (IND) will be obtained."
+                },
+                {
+                  "id": "OG001",
+                  "title": "Clomiphene Citrate (CC)",
+                  "description": "CC will be administered at a dose of 100 mg/d on cycle days 3-7. Future cycles can be started at 50-150 mg/d.\n\nClomiphene Citrate: CC will be administered at a dose of 100 mg/d on cycle days 3-7. Future cycles can be started at 50-150 mg/d."
+                },
+                {
+                  "id": "OG002",
+                  "title": "Follicle Stimulating Hormone (FSH)",
+                  "description": "A daily injection of 150 IU of FSH will be administered subcutaneously starting on day three of the menstrual cycle and continuing until the day of hCG administration. Dosage will be able to be increased or decreased 37.5-75 IU/d beginning cycle day 7. Future cycles can be started at doses ranging from 75-225 IU/d. The same type of FSH injections will be used.\n\nFollicle Stimulating Hormone (gonadotropin): A daily injection of 150 IU of FSH will be administered subcutaneously starting on day three of the menstrual cycle and continuing until the day of hCG administration. Dosage will be able to be increased or decreased 37.5-75 IU/d beginning cycle day 7. Future cycles can be started at doses ranging from 75-225 IU/d. The same type of FSH injections will be used."
+                }
+              ],
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "85"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "106"
+                    },
+                    {
+                      "groupId": "OG002",
+                      "value": "140"
+                    }
+                  ]
+                }
+              ],
+              "classes": [
+                {
+                  "categories": [
+                    {
+                      "measurements": [
+                        {
+                          "groupId": "OG000",
+                          "value": "9"
+                        },
+                        {
+                          "groupId": "OG001",
+                          "value": "8"
+                        },
+                        {
+                          "groupId": "OG002",
+                          "value": "34"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "texto_sugerido": "Desfecho primário: Multiple Gestation Rate Following Recruitment of Multiple Follicular Development With an AI, as Compared to CC and FSH.; período: Participants were followed for the duration of their treatment and, if pregnant through 6 weeks post-delivery, up to 66 weeks; medida: NUMBER; unidade: number of multiples. Aromatase Inhibitors (AI): 9; Clomiphene Citrate (CC): 8; Follicle Stimulating Hormone (FSH): 34"
+            }
+          ]
+        }
+      ]
+    },
+    "cn-105": {
+      "nome": "Cn-105",
+      "consultado_em": "2026-12-08T22:06:09.251603+00:00",
+      "sugestoes": [
+        {
+          "fonte": "https://clinicaltrials.gov/study/NCT03802396",
+          "nct": "NCT03802396",
+          "titulo_original": "Modulating ApoE Signalling to Reduce Brain Inflammation, deLirium and postopErative Cognitive Dysfunction",
+          "condicoes_originais": [
+            "Postoperative Delirium",
+            "Postoperative Cognitive Dysfunction"
+          ],
+          "desenho": {
+            "studyType": "INTERVENTIONAL",
+            "phases": [
+              "PHASE2"
+            ],
+            "designInfo": {
+              "allocation": "RANDOMIZED",
+              "interventionModel": "PARALLEL",
+              "interventionModelDescription": "Investigators will enroll 201 patients total in this phase 2 escalating dose study, with escalating CN-105 doses occurring in three successive groups of 67 patients each. In each group of 67 patients, 50 will receive a given dose of CN-105 and 17 will receive placebo.",
+              "primaryPurpose": "PREVENTION",
+              "maskingInfo": {
+                "masking": "QUADRUPLE",
+                "maskingDescription": "Participants will be randomized to receive either CN-105 or placebo after they consent to participate in the trial. Participants will be enrolled in 1 of 3 dose cohorts of 67 subjects each. An independent statistician will prepare dose stratified mixed block size randomization lists in a 3 to 1 ratio to achieve the desired distribution of drug and placebo. In each block of 67 trial participants, 50 will receive CN-105 and 17 will receive placebo, in a double-blind fashion.\n\nCN-105 and placebo will be prepared in identical bags labelled simply with the trial participant's number (1-201) to keep all trial staff and clinicians blinded to randomization. Only the investigational pharmacist will have the randomization list for each participant showing what dose of CN-105 or placebo will be administered. To minimize bias, investigators conducting the laboratory assays on the CSF and blood samples will be blinded to trial group assignment during the course of the trial.",
+                "whoMasked": [
+                  "PARTICIPANT",
+                  "CARE_PROVIDER",
+                  "INVESTIGATOR",
+                  "OUTCOMES_ASSESSOR"
+                ]
+              }
+            },
+            "enrollmentInfo": {
+              "count": 203,
+              "type": "ACTUAL"
+            }
+          },
+          "elegibilidade": {
+            "eligibilityCriteria": "Inclusion Criteria:\n\n* Age ≥ 60\n* Ability to speak English\n* Undergoing non-cardiac, non-neurologic surgical procedures; surgery scheduled to last \\> 2 hours; due to be admitted to the hospital following surgery\n\nExclusion Criteria:\n\n* Inmate of a correctional facility\n* Scheduled to receive systemic chemotherapy between the time of the two cognitive testing sessions\n* Known inability to undergo LPs due to anticoagulant use, severe anxiety, or other clinical contraindication known ahead of time.\n* Inappropriate for study inclusion based on the judgement of the principal investigator.\n* If a patient undergoes major head trauma that occurs between the times of the two cognitive testing sessions, then they will be withdrawn from the study.",
+            "healthyVolunteers": true,
+            "sex": "ALL",
+            "minimumAge": "60 Years",
+            "stdAges": [
+              "ADULT",
+              "OLDER_ADULT"
+            ]
+          },
+          "intervencoes_originais": [
+            {
+              "type": "DRUG",
+              "name": "CN-105",
+              "description": "Three doses of CN-105 will be used in three successive cohorts of 50 patients each.\n\n0.1 mg/kg (cohort 1), 0.5 mg/kg (cohort 2), 1 mg/kg (cohort 3)\n\nThe study drug will be administered by IV every 6 hours, beginning 1 hour prior to surgery, until postoperative day 3 or hospital discharge, whichever occurs first, up to a maximum of 13 doses.",
+              "armGroupLabels": [
+                "CN-105"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Placebo",
+              "description": "Patients will receive placebo intravenously every 6 hours, beginning 1 hour prior to surgery, until postoperative day 3 or hospital discharge, whichever occurs first, up to a maximum of 13 doses, identical to those receiving the study drug.",
+              "armGroupLabels": [
+                "Placebo"
+              ]
+            }
+          ],
+          "atualizado_em": "2024-10-16",
+          "texto_sugerido": "No estudo NCT03802396, os resultados registrados para os desfechos primários estão organizados abaixo por grupo e período. Confira população, intervenções, análises e limitações na fonte antes de redigir qualquer conclusão.",
+          "desfechos_originais": [
+            {
+              "title": "Number of Adverse Events (AEs) of Grade II or Higher Per Patient",
+              "description": "Safety of CN-105 administration, as measured by adverse event (AE) rates of Grade II and higher in CN-105 versus placebo-treated patients.",
+              "populationDescription": "Participants who completed the study.",
+              "timeFrame": "up to 6-week follow-up",
+              "unitOfMeasure": "events per participant",
+              "paramType": "MEDIAN",
+              "dispersionType": "Inter-Quartile Range",
+              "groups": [
+                {
+                  "id": "OG000",
+                  "title": "CN-105",
+                  "description": "The study drug will be administered by IV every 6 hours, beginning 1 hour prior to surgery, until postoperative day 3 or hospital discharge, whichever occurs first, up to a maximum of 13 doses."
+                },
+                {
+                  "id": "OG001",
+                  "title": "Placebo",
+                  "description": "Patients will receive placebo intravenously every 6 hours, beginning 1 hour prior to surgery, until postoperative day 3 or hospital discharge, whichever occurs first, up to a maximum of 13 doses, identical to those receiving the study drug."
+                }
+              ],
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "137"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "49"
+                    }
+                  ]
+                }
+              ],
+              "classes": [
+                {
+                  "categories": [
+                    {
+                      "measurements": [
+                        {
+                          "groupId": "OG000",
+                          "value": "1",
+                          "lowerLimit": "1",
+                          "upperLimit": "3"
+                        },
+                        {
+                          "groupId": "OG001",
+                          "value": "2",
+                          "lowerLimit": "1",
+                          "upperLimit": "5"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "analyses": [
+                {
+                  "groupIds": [
+                    "OG000",
+                    "OG001"
+                  ],
+                  "nonInferiorityType": "OTHER",
+                  "pValue": "0.025",
+                  "statisticalMethod": "Wilcoxon (Mann-Whitney)"
+                }
+              ],
+              "texto_sugerido": "Desfecho primário: Number of Adverse Events (AEs) of Grade II or Higher Per Patient; período: up to 6-week follow-up; medida: MEDIAN; unidade: events per participant. CN-105: 1; Placebo: 2"
+            }
+          ]
+        }
+      ]
+    },
+    "coagulation-factor-ix-recombinant": {
+      "nome": "Coagulation Factor Ix Recombinant",
+      "consultado_em": "2026-12-08T22:06:09.365282+00:00",
+      "sugestoes": []
+    },
+    "coagulation-factor-vii": {
+      "nome": "Coagulation Factor Vii",
+      "consultado_em": "2026-12-08T22:06:09.485046+00:00",
+      "sugestoes": []
+    },
+    "cobitolimod": {
+      "nome": "Cobitolimod",
+      "consultado_em": "2026-12-08T22:06:09.812236+00:00",
+      "sugestoes": [
+        {
+          "fonte": "https://clinicaltrials.gov/study/NCT01493960",
+          "nct": "NCT01493960",
+          "titulo_original": "The Efficacy and Safety of Cobitolimod (Kappaproct®) in Chronic Active Treatment Refractory Ulcerative Colitis Patients",
+          "condicoes_originais": [
+            "Colitis, Ulcerative"
+          ],
+          "desenho": {
+            "studyType": "INTERVENTIONAL",
+            "phases": [
+              "PHASE3"
+            ],
+            "designInfo": {
+              "allocation": "RANDOMIZED",
+              "interventionModel": "PARALLEL",
+              "primaryPurpose": "TREATMENT",
+              "maskingInfo": {
+                "masking": "QUADRUPLE",
+                "whoMasked": [
+                  "PARTICIPANT",
+                  "CARE_PROVIDER",
+                  "INVESTIGATOR",
+                  "OUTCOMES_ASSESSOR"
+                ]
+              }
+            },
+            "enrollmentInfo": {
+              "count": 131,
+              "type": "ACTUAL"
+            }
+          },
+          "elegibilidade": {
+            "eligibilityCriteria": "Inclusion Criteria:\n\n1. Male or female ≥ 18 years of age.\n2. Well established diagnosis of moderate to moderately severe chronic active UC with a CAI score ≥9, an endoscopic score ≥2, not responding adequately to currently available therapies and potential candidates for colectomy. Previously tried therapies should include:\n\n   * At least one treatment course with mesalazine; at least 2.4 g/day for at least 4 weeks, or at least one treatment course with similar drugs in this class.\n   * At least one full dose treatment course of corticosteroids (which can be the treatment of a recent relapse), with up to 0.75 mg/kg as a starting dose or highest dose according to local clinical practice.\n   * At least one treatment course of azathioprine or mercaptopurine of at least 3 months duration and/or at least one adequate treatment course of an anti-TNF alpha.\n   * Any unsuccessful combination treatment of the above.\n   * May have tried treatment with cyclosporine and/or tacrolimus or any other immunosuppressant/immunomodulating agent.\n   * Intolerance to any of the above medications is judged as inadequate response.\n3. Patients shall at study enrolment be on an accumulated stable tolerable GCS dose equivalent to at least 140 mg of prednisolone/prednisone (by any route of administration) for the last two weeks. Patients may also be on concomitant therapies such as, but not restricted to, 5-ASA, azathioprine and sulphasalazine.\n4. Ability to understand the treatment, willingness to comply with all study requirements, and ability to provide informed consent.\n\nExclusion Criteria:\n\n1. Patients with suspicion of Crohn's enterocolitis, ischaemic colitis, radiation colitis, diverticular disease associated colitis, as well as microscopic colitis should be excluded. Patients with disease limited to the rectum (ulcerative proctitis) should also be excluded.\n2. History or presence of a clinically significant cardiovascular, hepatic, renal, haematological, endocrine, neurological, psychiatric disease, or immune compromised state as judged relevant by the investigator.\n3. Patients with acute fulminant UC and/or signs of systemic toxicity to an extent that requires immediate surgical action.\n4. History or presence of any colonic malignancy and/or dysplasia.\n5. Concomitant treatment with cyclosporine, tacrolimus, anti-TNFs or similar immunosuppressants/immunomodulators is not allowed and should have been discontinued 4 weeks before enrolment. Patients who fail the wash-out criteria can undergo wash-out and be re-screened at a later time point. Ongoing treatment of anti-TNFs, tacrolimus or similar immunomodulators/immunosuppressant drugs should only be stopped in case of documented lack of efficacy or in case of intolerable side effects.\n6. Treatment with antibiotics or Non-Steroidal Anti-Inflammatory Drugs (NSAIDs) within two weeks before enrolment.\n7. An active ongoing infection.\n8. History of latent or active tuberculosis, evidence of prior or currently active tuberculosis by chest x-ray, patient with or having had frequent close contact with person with active tuberculosis, patients who previously have tested positive for a tuberculin skin test, or Mantoux (PPD) test, except in the case of previous vaccination or positive interferon gamma release test during screening or within 12 weeks prior to randomisation.\n9. Known history of HIV infection based on documented history with positive serology or HIV positive serology.\n10. Previously documented positive hepatitis B surface antigen determination, determination of total antibodies to the hepatitis B capsid antigen and/or hepatitis C antibody (HCVAb) with confirmation using the ribonucleic acid of hepatitis B virus.\n11. Positive Clostridium difficile stool assay.\n12. Currently receiving parenteral nutrition or blood transfusions.\n13. Pregnancy or breast-feeding.\n14. Women of childbearing potential not using reliable contraceptive methods (reliable methods are barrier protection, hormonal contraception, intra-uterine device or abstinence) throughout the duration of the study (52 weeks).\n15. Concurrent participation in another clinical study with investigational therapy or previous use of investigational therapy within 30 days before enrolment. Patients who fail the wash-out criteria can undergo wash-out and be re-screened at a later time point.",
+            "healthyVolunteers": false,
+            "sex": "ALL",
+            "minimumAge": "18 Years",
+            "stdAges": [
+              "ADULT",
+              "OLDER_ADULT"
+            ]
+          },
+          "intervencoes_originais": [
+            {
+              "type": "DRUG",
+              "name": "Cobitolimod",
+              "description": "30 mg rectal dose at week 0 and 4",
+              "armGroupLabels": [
+                "Cobitolimod"
+              ],
+              "otherNames": [
+                "DIMS0150, Kappaproct"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Placebo",
+              "description": "Rectal dose at week 0 and 4",
+              "armGroupLabels": [
+                "Placebo"
+              ]
+            }
+          ],
+          "atualizado_em": "2023-01-10",
+          "texto_sugerido": "No estudo NCT01493960, os resultados registrados para os desfechos primários estão organizados abaixo por grupo e período. Confira população, intervenções, análises e limitações na fonte antes de redigir qualquer conclusão.",
+          "desfechos_originais": [
+            {
+              "title": "Induction of Clinical Remission",
+              "description": "The induction of clinical remission at week 12, defined as a CAI score of ≤4.(Full Analysis Set)",
+              "populationDescription": "The FAS consited of all randomized patients who met the inclusion criteria (as assessed by the investigator on the inclusion/exclusion criteria form), and received at least 1 dose of study drug (active or placebo), and who had at least 1 post randomization eligible value of the primary efficacy endpoint",
+              "timeFrame": "Week 12",
+              "unitOfMeasure": "Percentage of participants",
+              "paramType": "NUMBER",
+              "dispersionType": "95% Confidence Interval",
+              "groups": [
+                {
+                  "id": "OG000",
+                  "title": "Cobitolimod",
+                  "description": "2 doses 4 weeks apart\n\nCobitolimod: 30 mg rectal dose at week 0 and 4"
+                },
+                {
+                  "id": "OG001",
+                  "title": "Placebo",
+                  "description": "2 doses 4 weeks apart\n\nPlacebo: Rectal dose at week 0 and 4"
+                }
+              ],
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "81"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "43"
+                    }
+                  ]
+                }
+              ],
+              "classes": [
+                {
+                  "categories": [
+                    {
+                      "measurements": [
+                        {
+                          "groupId": "OG000",
+                          "value": "44.4",
+                          "lowerLimit": "34.1",
+                          "upperLimit": "55.3"
+                        },
+                        {
+                          "groupId": "OG001",
+                          "value": "46.5",
+                          "lowerLimit": "32.5",
+                          "upperLimit": "61.1"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "texto_sugerido": "Desfecho primário: Induction of Clinical Remission; período: Week 12; medida: NUMBER; unidade: Percentage of participants. Cobitolimod: 44.4; Placebo: 46.5"
+            }
+          ]
+        },
+        {
+          "fonte": "https://clinicaltrials.gov/study/NCT03178669",
+          "nct": "NCT03178669",
+          "titulo_original": "The Efficacy of Cobitolimod in Patients With Moderate to Severe Active Ulcerative Colitis",
+          "condicoes_originais": [
+            "Ulcerative Colitis"
+          ],
+          "desenho": {
+            "studyType": "INTERVENTIONAL",
+            "phases": [
+              "PHASE2"
+            ],
+            "designInfo": {
+              "allocation": "RANDOMIZED",
+              "interventionModel": "PARALLEL",
+              "primaryPurpose": "TREATMENT",
+              "maskingInfo": {
+                "masking": "QUADRUPLE",
+                "whoMasked": [
+                  "PARTICIPANT",
+                  "CARE_PROVIDER",
+                  "INVESTIGATOR",
+                  "OUTCOMES_ASSESSOR"
+                ]
+              }
+            },
+            "enrollmentInfo": {
+              "count": 213,
+              "type": "ACTUAL"
+            }
+          },
+          "elegibilidade": {
+            "eligibilityCriteria": "Inclusion Criteria:\n\n* Age ≥ 18 years old\n* Established diagnosis of Ulcerative Colitis (UC)\n* Moderately to severely active left sided UC assessed by central reading\n* Current oral 5-Aminosalicylic Acid (5-ASA)/ Sulphasalazine (SP) use or a history of oral 5-ASA/SP use\n* Current Glucocorticosteroids (GCS) use or history of GCS dependency, refractory, or intolerance\n* Demonstrated an inadequate response, loss of response, or intolerance to at least one of the following agents:\n\n  * Immunomodulators\n  * Tumor Necrosis Factor alpha (TNF-α) inhibitors and/or anti-integrins\n\nExclusion Criteria:\n\n* Suspicion of differential diagnosis\n* Acute fulminant UC and/or signs of systemic toxicity\n* UC limited to the rectum (disease which extend \\<15 cm above the anal verge)\n* History of malignancy\n* History or presence of any clinically significant disorder\n* Concomitant treatment with cyclosporine, methotrexate, tacrolimus, TNF-α inhibitors, anti-integrins or similar immunosuppressants and immunomodulators\n* Treatment with rectal GCS, 5-ASA/SP or tacrolimus\n* Long term treatment with antibiotics or non-steroidal anti-inflammatory drugs (NSAIDs)\n* Serious active infection\n* Gastrointestinal infections\n* Currently receiving parenteral nutrition or blood transfusions\n* Females who are lactating or have a positive serum pregnancy test\n* Women of childbearing potential not using reliable contraceptive methods\n* Concurrent participation in another clinical study\n* Previous exposure to cobitolimod",
+            "healthyVolunteers": false,
+            "sex": "ALL",
+            "minimumAge": "18 Years",
+            "stdAges": [
+              "ADULT",
+              "OLDER_ADULT"
+            ]
+          },
+          "intervencoes_originais": [
+            {
+              "type": "DRUG",
+              "name": "cobitolimod",
+              "description": "Rectal administration",
+              "armGroupLabels": [
+                "Cobitolimod Dose 2x125 mg",
+                "Cobitolimod Dose 2x250 mg",
+                "Cobitolimod Dose 2x31 mg",
+                "Cobitolimod Dose 4x125 mg"
+              ],
+              "otherNames": [
+                "Kappaproct"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Placebo",
+              "description": "Solution manufactured to mimic cobitolimod",
+              "armGroupLabels": [
+                "Placebo"
+              ],
+              "otherNames": [
+                "Placebo (for cobitolimod)"
+              ]
+            }
+          ],
+          "atualizado_em": "2021-02-01",
+          "texto_sugerido": "No estudo NCT03178669, os resultados registrados para os desfechos primários estão organizados abaixo por grupo e período. Confira população, intervenções, análises e limitações na fonte antes de redigir qualquer conclusão.",
+          "desfechos_originais": [
+            {
+              "title": "Clinical Remission",
+              "description": "Patients with clinical remission at Week 6 (yes=1, no=0), defined by Modified Mayo sub scores, i) rectal bleeding of 0, ii) stool frequency of 0 or 1 (with at least one point decrease from Baseline, Week 0), and iii) endoscopy score of 0 or 1 (excluding friability).",
+              "populationDescription": "The full analysis set (FAS), was based on the intention-to-treat (ITT) principles, which consists of all randomised patients who meet the inclusion criteria (as assessed by the investigator on the inclusion/exclusion criteria form), and receive at least one dose of the study drug (active or placebo). Missing data was replaced using Non Responder Imputation (NRI). Number of observed data is presented.",
+              "timeFrame": "6 weeks after first treatment",
+              "unitOfMeasure": "Participants",
+              "paramType": "COUNT_OF_PARTICIPANTS",
+              "groups": [
+                {
+                  "id": "OG000",
+                  "title": "Cobitolimod Dose 2x31 mg",
+                  "description": "Dose 31 mg of cobitolimod at 2 occasions, placebo at 2 occasions\n\ncobitolimod: Rectal administration"
+                },
+                {
+                  "id": "OG001",
+                  "title": "Cobitolimod Dose 2x125 mg",
+                  "description": "Dose 125 mg of cobitolimod at 2 occasions, placebo at 2 occasions\n\ncobitolimod: Rectal administration"
+                },
+                {
+                  "id": "OG002",
+                  "title": "Cobitolimod Dose 2x250 mg",
+                  "description": "Dose 250 mg of cobitolimod at 2 occasions, placebo at 2 occasions\n\ncobitolimod: Rectal administration"
+                },
+                {
+                  "id": "OG003",
+                  "title": "Cobitolimod Dose 4x125 mg",
+                  "description": "Dose 125 mg of cobitolimod, at 4 occasions\n\ncobitolimod: Rectal administration"
+                },
+                {
+                  "id": "OG004",
+                  "title": "Placebo",
+                  "description": "Placebo at four occasions\n\nPlacebo: Solution manufactured to mimic cobitolimod"
+                }
+              ],
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "40"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "43"
+                    },
+                    {
+                      "groupId": "OG002",
+                      "value": "42"
+                    },
+                    {
+                      "groupId": "OG003",
+                      "value": "42"
+                    },
+                    {
+                      "groupId": "OG004",
+                      "value": "44"
+                    }
+                  ]
+                }
+              ],
+              "classes": [
+                {
+                  "categories": [
+                    {
+                      "measurements": [
+                        {
+                          "groupId": "OG000",
+                          "value": "5"
+                        },
+                        {
+                          "groupId": "OG001",
+                          "value": "2"
+                        },
+                        {
+                          "groupId": "OG002",
+                          "value": "9"
+                        },
+                        {
+                          "groupId": "OG003",
+                          "value": "4"
+                        },
+                        {
+                          "groupId": "OG004",
+                          "value": "3"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "analyses": [
+                {
+                  "groupIds": [
+                    "OG000",
+                    "OG004"
+                  ],
+                  "nonInferiorityType": "SUPERIORITY",
+                  "pValue": "0.1806",
+                  "pValueComment": "one-sided and adjusted for stratification factors, p values of less than 0.10 were regarded as statistically significant.",
+                  "statisticalMethod": "Cochran-Mantel-Haenszel",
+                  "paramType": "Odds Ratio (OR)",
+                  "paramValue": "2.0",
+                  "ciPctValue": "80",
+                  "ciNumSides": "TWO_SIDED",
+                  "ciLowerLimit": "0.75",
+                  "ciUpperLimit": "5.47"
+                },
+                {
+                  "groupIds": [
+                    "OG001",
+                    "OG004"
+                  ],
+                  "nonInferiorityType": "SUPERIORITY",
+                  "pValue": "0.6649",
+                  "pValueComment": "one-sided and adjusted for stratification factors, p values of less than 0.10 were regarded as statistically significant.",
+                  "statisticalMethod": "Cochran-Mantel-Haenszel",
+                  "paramType": "Odds Ratio (OR)",
+                  "paramValue": "0.7",
+                  "ciPctValue": "80",
+                  "ciNumSides": "TWO_SIDED",
+                  "ciLowerLimit": "0.20",
+                  "ciUpperLimit": "2.24"
+                },
+                {
+                  "groupIds": [
+                    "OG002",
+                    "OG004"
+                  ],
+                  "nonInferiorityType": "SUPERIORITY",
+                  "pValue": "0.0247",
+                  "pValueComment": "one-sided and adjusted for stratification factors, p values of less than 0.10 were regarded as statistically significant.",
+                  "statisticalMethod": "Cochran-Mantel-Haenszel",
+                  "paramType": "Odds Ratio (OR)",
+                  "paramValue": "3.8",
+                  "ciPctValue": "80",
+                  "ciNumSides": "TWO_SIDED",
+                  "ciLowerLimit": "1.53",
+                  "ciUpperLimit": "9.47"
+                },
+                {
+                  "groupIds": [
+                    "OG003",
+                    "OG004"
+                  ],
+                  "nonInferiorityType": "SUPERIORITY",
+                  "pValue": "0.3279",
+                  "pValueComment": "one-sided and adjusted for stratification factors, p values of less than 0.10 were regarded as statistically significant.",
+                  "statisticalMethod": "Cochran-Mantel-Haenszel",
+                  "paramType": "Odds Ratio (OR)",
+                  "paramValue": "1.4",
+                  "ciPctValue": "80",
+                  "ciNumSides": "TWO_SIDED",
+                  "ciLowerLimit": "0.52",
+                  "ciUpperLimit": "3.88"
+                }
+              ],
+              "texto_sugerido": "Desfecho primário: Clinical Remission; período: 6 weeks after first treatment; medida: COUNT_OF_PARTICIPANTS; unidade: Participants. Cobitolimod Dose 2x31 mg: 5; Cobitolimod Dose 2x125 mg: 2; Cobitolimod Dose 2x250 mg: 9; Cobitolimod Dose 4x125 mg: 4; Placebo: 3"
+            }
+          ]
+        }
+      ]
+    },
+    "cobre": {
+      "nome": "Cobre",
+      "consultado_em": "2026-12-08T22:06:09.932522+00:00",
+      "sugestoes": []
+    },
+    "coenzima-q10": {
+      "nome": "Coenzima Q10",
+      "consultado_em": "2026-12-08T22:06:10.283378+00:00",
+      "sugestoes": [
+        {
+          "fonte": "https://clinicaltrials.gov/study/NCT00243932",
+          "nct": "NCT00243932",
+          "titulo_original": "Clinical Trial of High Dose CoQ10 in ALS",
+          "condicoes_originais": [
+            "Amyotrophic Lateral Sclerosis",
+            "Lou Gehrig's Disease"
+          ],
+          "desenho": {
+            "studyType": "INTERVENTIONAL",
+            "phases": [
+              "PHASE2"
+            ],
+            "designInfo": {
+              "allocation": "RANDOMIZED",
+              "interventionModel": "PARALLEL",
+              "primaryPurpose": "TREATMENT",
+              "maskingInfo": {
+                "masking": "DOUBLE",
+                "whoMasked": [
+                  "PARTICIPANT",
+                  "INVESTIGATOR"
+                ]
+              }
+            },
+            "enrollmentInfo": {
+              "count": 185,
+              "type": "ACTUAL"
+            }
+          },
+          "elegibilidade": {
+            "eligibilityCriteria": "Inclusion Criteria:\n\n* Clinical diagnosis of definite, probable, or laboratory-supported probable ALS\n* Negative pregnancy test for women of childbearing age and adequate birth control measures\n* Subjects must be able and willing to give informed consent and must be capable of complying with the trial procedures\n* Forced Vital Capacity (FVC) \\>/= 60% of predicted\n* Age 21 to 85 years, inclusive\n* Disease duration of less than 5 years\n* Subjects may take riluzole (without change in dose for more than 30 days before enrollment)\n* Patients who have taken CoQ10 in the past will be eligible if they stop at least 30 days before enrollment\n* Patients who have taken vitamin E in the past will be eligible if they stop at least 14 days before enrollment\n\nExclusion Criteria:\n\n* Dependency on mechanical ventilation (non-invasive ventilation \\> 23 hours)\n* Severe and unstable concomitant medical or psychiatric illness\n* Insufficiently controlled diabetes mellitus\n* Concomitant warfarin therapy\n* Women who are breast feeding or have a high likelihood of pregnancy\n* Significant hepatic dysfunction\n* Forced Vital Capacity (FVC) less than 60%\n* Exposure to CoQ10 within 30 days of enrollment\n* Exposure to other experimental medications within 30 days of enrollment\n* Exposure to vitamin E within 14 days of enrollment\n* Sensitivity to color additive FD\\&C Yellow No. 5\n* Sensitivity to aspirin",
+            "healthyVolunteers": false,
+            "sex": "ALL",
+            "minimumAge": "21 Years",
+            "maximumAge": "85 Years",
+            "stdAges": [
+              "ADULT",
+              "OLDER_ADULT"
+            ]
+          },
+          "intervencoes_originais": [
+            {
+              "type": "DRUG",
+              "name": "coenzyme Q10",
+              "description": "antioxidant and mitochondrial cofactor, given in capsules three times daily",
+              "armGroupLabels": [
+                "1,800 mg CoQ10",
+                "2,700 mg CoQ10"
+              ],
+              "otherNames": [
+                "Coenzyme Q 10",
+                "CoQ10"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Placebo",
+              "description": "Placebo capsules, indistinguishable from CoQ10 capsules, given three times daily",
+              "armGroupLabels": [
+                "placebo"
+              ]
+            }
+          ],
+          "atualizado_em": "2024-05-07",
+          "texto_sugerido": "No estudo NCT00243932, os resultados registrados para os desfechos primários estão organizados abaixo por grupo e período. Confira população, intervenções, análises e limitações na fonte antes de redigir qualquer conclusão.",
+          "desfechos_originais": [
+            {
+              "title": "Change in the ALS Functional Rating Scale-revised (ALSFRSr) Score.",
+              "description": "The ALSFRSr, a questionnaire-based scale assessing daily living function ranging from 48 (best score) to 0 (worst), was administered to the patient, or to a proxy if the patient could not communicate effectively. Decline was defined as ALSFRSr at baseline minus ALSFRSr at month 9. Thus a positive value indicates worsening.",
+              "timeFrame": "9 months",
+              "unitOfMeasure": "units on a scale",
+              "paramType": "MEAN",
+              "dispersionType": "Standard Deviation",
+              "groups": [
+                {
+                  "id": "OG000",
+                  "title": "2700mg CoQ10",
+                  "description": "40 new subjects and 35 subjects from stage 1 all taking 2,700mg CoQ10 - total 75.\n\nStage 1 - 35 participants per group compared CoQ10 doses of 1,800mg and 2,700 mg/day and placebo."
+                },
+                {
+                  "id": "OG001",
+                  "title": "Placebo",
+                  "description": "40 new subjects plus 35 subjects from stage 1 receiving placebo - total 75."
+                },
+                {
+                  "id": "OG002",
+                  "title": "1,800 mg CoQ10",
+                  "description": "35 patients. Mean and SD are presented but this group was not included in the efficacy analysis because the 1,800 mg dose was discontinued after stage 1."
+                }
+              ],
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "73"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "75"
+                    },
+                    {
+                      "groupId": "OG002",
+                      "value": "35"
+                    }
+                  ]
+                }
+              ],
+              "classes": [
+                {
+                  "categories": [
+                    {
+                      "measurements": [
+                        {
+                          "groupId": "OG000",
+                          "value": "8.80",
+                          "spread": "7.34"
+                        },
+                        {
+                          "groupId": "OG001",
+                          "value": "9.44",
+                          "spread": "8.82"
+                        },
+                        {
+                          "groupId": "OG002",
+                          "value": "10.9",
+                          "spread": "9.3"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "analyses": [
+                {
+                  "groupIds": [
+                    "OG000",
+                    "OG001"
+                  ],
+                  "groupDescription": "Null hypothesis: 2,700mg CoQ10 is at least 20% superior to placebo.",
+                  "nonInferiorityType": "SUPERIORITY_OR_OTHER_LEGACY",
+                  "pValue": "0.14",
+                  "statisticalMethod": "futility (non-superiority)",
+                  "ciPctValue": "95"
+                }
+              ],
+              "texto_sugerido": "Desfecho primário: Change in the ALS Functional Rating Scale-revised (ALSFRSr) Score.; período: 9 months; medida: MEAN; unidade: units on a scale. 2700mg CoQ10: 8.80; Placebo: 9.44; 1,800 mg CoQ10: 10.9"
+            }
+          ]
+        },
+        {
+          "fonte": "https://clinicaltrials.gov/study/NCT00920699",
+          "nct": "NCT00920699",
+          "titulo_original": "Study in PRE-manifest Huntington's Disease of Coenzyme Q10 (UbiquinonE) Leading to Preventive Trials (PREQUEL)",
+          "condicoes_originais": [
+            "Huntington's Disease"
+          ],
+          "desenho": {
+            "studyType": "INTERVENTIONAL",
+            "phases": [
+              "PHASE2"
+            ],
+            "designInfo": {
+              "allocation": "RANDOMIZED",
+              "interventionModel": "PARALLEL",
+              "primaryPurpose": "TREATMENT",
+              "maskingInfo": {
+                "masking": "DOUBLE",
+                "whoMasked": [
+                  "PARTICIPANT",
+                  "INVESTIGATOR"
+                ]
+              }
+            },
+            "enrollmentInfo": {
+              "count": 90,
+              "type": "ACTUAL"
+            }
+          },
+          "elegibilidade": {
+            "eligibilityCriteria": "Inclusion Criteria:\n\n* Participants will be positive for the CAGn expansion in the Huntingtin gene (\\>36 repeats) and be pre-manifest by virtue of scoring 3 or less on diagnostic confidence level (Question 17 of the UHDRS)\n* Participants will have received genetic testing prior to enrollment through a standard pre-manifest testing protocol.\n* 18 years of age or older.\n* Concomitant medications are permitted with the exception of CoQ10, creatine \\> 5g/day and warfarin.\n\nExclusion Criteria:\n\n* History of intolerability to CoQ10.\n* CoQ10 use within 60 days prior to randomization.\n* Unstable medical or psychiatric illness;\n* Substance abuse within one year of the baseline visit.\n* Pregnancy, breastfeeding or lack of reliable contraception in women of childbearing age.\n* Subjects with known allergy to FD\\&C #6 yellow food coloring.",
+            "healthyVolunteers": false,
+            "sex": "ALL",
+            "minimumAge": "18 Years",
+            "stdAges": [
+              "ADULT",
+              "OLDER_ADULT"
+            ]
+          },
+          "intervencoes_originais": [
+            {
+              "type": "DRUG",
+              "name": "CoQ10",
+              "description": "Capsules containing 300 mg of CoQ10 or matching placebo taken orally twice a day. All participant will start on a dosage of 600 mg/day in divided doses, increasing weekly by 600 mg/day to a maximum dosage of 2400 mg/day at week 4. Dosage should be stable from week 4 until week 20.",
+              "armGroupLabels": [
+                "1200 mg per day of CoQ10",
+                "2400 mg per day of CoQ10",
+                "600 mg per day of CoQ10"
+              ],
+              "otherNames": [
+                "-Ubiquinone",
+                "-coenzyme Q10"
+              ]
+            }
+          ],
+          "atualizado_em": "2017-09-25",
+          "texto_sugerido": "No estudo NCT00920699, os resultados registrados para os desfechos primários estão organizados abaixo por grupo e período. Confira população, intervenções, análises e limitações na fonte antes de redigir qualquer conclusão.",
+          "desfechos_originais": [
+            {
+              "title": "Tolerability as Assessed by Ability to Complete the Study on the Originally Randomized Treatment Assignment.",
+              "description": "No dosage modifications, reported as a %",
+              "timeFrame": "20 weeks",
+              "unitOfMeasure": "percentage of participants",
+              "paramType": "NUMBER",
+              "groups": [
+                {
+                  "id": "OG000",
+                  "title": "600 mg Per Day of CoQ10",
+                  "description": "All participants will start on a dosage of 600 mg/day of CoQ10 in divided doses, increasing weekly by 600 mg/day to a maximum dosage of 2400 mg/day at week 4. Dosage should be stable from week 4 until week 20.\n\nCoQ10: Capsules containing 300 mg of CoQ10 or matching placebo taken orally twice a day. All participant will start on a dosage of 600 mg/day in divided doses, increasing weekly by 600 mg/day to a maximum dosage of 2400 mg/day at week 4. Dosage should be stable from week 4 until week 20."
+                },
+                {
+                  "id": "OG001",
+                  "title": "1200 mg Per Day of CoQ10",
+                  "description": "All participants will start on a dosage of 600 mg/day in divided doses, increasing weekly by 600 mg/day to a maximum dosage of 2400 mg/day at week 4. Dosage should be stable from week 4 until week 20.\n\nCoQ10: Capsules containing 300 mg of CoQ10 or matching placebo taken orally twice a day. All participant will start on a dosage of 600 mg/day in divided doses, increasing weekly by 600 mg/day to a maximum dosage of 2400 mg/day at week 4. Dosage should be stable from week 4 until week 20."
+                },
+                {
+                  "id": "OG002",
+                  "title": "2400 mg Per Day of CoQ10",
+                  "description": "All participants will start on a dosage of 600 mg/day in divided doses, increasing weekly by 600 mg/day to a maximum dosage of 2400 mg/day at week 4. Dosage should be stable from week 4 until week 20.\n\nCoQ10: Capsules containing 300 mg of CoQ10 or matching placebo taken orally twice a day. All participant will start on a dosage of 600 mg/day in divided doses, increasing weekly by 600 mg/day to a maximum dosage of 2400 mg/day at week 4. Dosage should be stable from week 4 until week 20."
+                }
+              ],
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "29"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "29"
+                    },
+                    {
+                      "groupId": "OG002",
+                      "value": "32"
+                    }
+                  ]
+                }
+              ],
+              "classes": [
+                {
+                  "categories": [
+                    {
+                      "measurements": [
+                        {
+                          "groupId": "OG000",
+                          "value": "90.0"
+                        },
+                        {
+                          "groupId": "OG001",
+                          "value": "93.1"
+                        },
+                        {
+                          "groupId": "OG002",
+                          "value": "81.3"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "texto_sugerido": "Desfecho primário: Tolerability as Assessed by Ability to Complete the Study on the Originally Randomized Treatment Assignment.; período: 20 weeks; medida: NUMBER; unidade: percentage of participants. 600 mg Per Day of CoQ10: 90.0; 1200 mg Per Day of CoQ10: 93.1; 2400 mg Per Day of CoQ10: 81.3"
+            }
+          ]
+        }
+      ]
+    },
+    "colageno-hidrolisado": {
+      "nome": "Colágeno hidrolisado",
+      "consultado_em": "2026-12-08T22:06:10.407405+00:00",
+      "sugestoes": []
     }
   }
 }

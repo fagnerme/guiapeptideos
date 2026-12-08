@@ -673,6 +673,17 @@ const REVISAO_PENDENTE = {
  ],
  "riboflavina-vitamina-b2": [
   {
+   "data": "2026-12-08",
+   "tipo": "conteudo",
+   "texto": "Bula da FDA atualizada (2026-08-11 → 2026-12-03). Reveja riscos e status.",
+   "fato": "2026-12-03"
+  },
+  {
+   "data": "2026-12-08",
+   "tipo": "seguranca",
+   "texto": "A bula da FDA passou a ter alerta em caixa preta (boxed warning)."
+  },
+  {
    "data": "2026-12-07",
    "tipo": "estudos",
    "texto": "Dados do ClinicalTrials.gov mudaram: estudos 354 → 354; fase 1/2/3 24/75/76 → 24/75/76; recrutando 28 → 28; registro mais recente 2026-12-07.",
@@ -1631,6 +1642,12 @@ const REVISAO_PENDENTE = {
  "insulina": [
   {
    "data": "2026-12-08",
+   "tipo": "conteudo",
+   "texto": "Bula da FDA atualizada (2026-11-24 → 2026-12-04). Reveja riscos e status.",
+   "fato": "2026-12-04"
+  },
+  {
+   "data": "2026-12-08",
    "tipo": "estudos",
    "texto": "Dados do ClinicalTrials.gov mudaram: estudos 8278 → 8278; fase 1/2/3 787/991/935 → 787/991/935; recrutando 511 → 508; registro mais recente 2026-12-08.",
    "fato": "2026-12-08"
@@ -2294,6 +2311,12 @@ const REVISAO_PENDENTE = {
  "estradiol": [
   {
    "data": "2026-12-08",
+   "tipo": "conteudo",
+   "texto": "Bula da FDA atualizada (2026-12-01 → 2026-12-03). Reveja riscos e status.",
+   "fato": "2026-12-03"
+  },
+  {
+   "data": "2026-12-08",
    "tipo": "estudos",
    "texto": "Dados do ClinicalTrials.gov mudaram: estudos 2037 → 2038; fase 1/2/3 441/572/360 → 441/572/360; recrutando 218 → 219; registro mais recente 2026-12-08.",
    "fato": "2026-12-08"
@@ -2420,6 +2443,12 @@ const REVISAO_PENDENTE = {
  "progesterona": [
   {
    "data": "2026-12-08",
+   "tipo": "conteudo",
+   "texto": "Bula da FDA atualizada (2026-12-01 → 2026-12-04). Reveja riscos e status.",
+   "fato": "2026-12-04"
+  },
+  {
+   "data": "2026-12-08",
    "tipo": "estudos",
    "texto": "Dados do ClinicalTrials.gov mudaram: estudos 1267 → 1267; fase 1/2/3 104/274/215 → 104/274/215; recrutando 129 → 129; registro mais recente 2026-12-08.",
    "fato": "2026-12-08"
@@ -2525,6 +2554,12 @@ const REVISAO_PENDENTE = {
   }
  ],
  "hidrocortisona-cortisol": [
+  {
+   "data": "2026-12-08",
+   "tipo": "conteudo",
+   "texto": "Bula da FDA atualizada (2026-12-02 → 2026-12-05). Reveja riscos e status.",
+   "fato": "2026-12-05"
+  },
   {
    "data": "2026-12-08",
    "tipo": "estudos",
@@ -2700,6 +2735,12 @@ const REVISAO_PENDENTE = {
  ],
  "levotiroxina-t4": [
   {
+   "data": "2026-12-08",
+   "tipo": "conteudo",
+   "texto": "Bula da FDA atualizada (2026-11-30 → 2026-12-03). Reveja riscos e status.",
+   "fato": "2026-12-03"
+  },
+  {
    "data": "2026-12-07",
    "tipo": "estudos",
    "texto": "Dados do ClinicalTrials.gov mudaram: estudos 344 → 345; fase 1/2/3 41/44/37 → 41/44/37; recrutando 31 → 31; registro mais recente 2026-12-04.",
@@ -2781,6 +2822,12 @@ const REVISAO_PENDENTE = {
   }
  ],
  "liotironina-t3": [
+  {
+   "data": "2026-12-08",
+   "tipo": "conteudo",
+   "texto": "Bula da FDA atualizada (2026-11-12 → 2026-12-03). Reveja riscos e status.",
+   "fato": "2026-12-03"
+  },
   {
    "data": "2026-12-07",
    "tipo": "estudos",
@@ -3270,6 +3317,17 @@ const REVISAO_PENDENTE = {
  "vitamina-b12-cobalamina": [
   {
    "data": "2026-12-08",
+   "tipo": "conteudo",
+   "texto": "Bula da FDA atualizada (2026-11-09 → 2026-12-02). Reveja riscos e status.",
+   "fato": "2026-12-02"
+  },
+  {
+   "data": "2026-12-08",
+   "tipo": "seguranca",
+   "texto": "A bula da FDA passou a ter alerta em caixa preta (boxed warning)."
+  },
+  {
+   "data": "2026-12-08",
    "tipo": "estudos",
    "texto": "Dados do ClinicalTrials.gov mudaram: estudos 780 → 781; fase 1/2/3 42/129/100 → 42/129/100; recrutando 63 → 63; registro mais recente 2026-12-08.",
    "fato": "2026-12-08"
@@ -3345,6 +3403,12 @@ const REVISAO_PENDENTE = {
   }
  ],
  "vitamina-c-acido-ascorbico": [
+  {
+   "data": "2026-12-08",
+   "tipo": "conteudo",
+   "texto": "Bula da FDA atualizada (2026-10-23 → 2026-12-03). Reveja riscos e status.",
+   "fato": "2026-12-03"
+  },
   {
    "data": "2026-12-08",
    "tipo": "estudos",
@@ -3453,6 +3517,12 @@ const REVISAO_PENDENTE = {
  ],
  "vitamina-b6-piridoxina": [
   {
+   "data": "2026-12-08",
+   "tipo": "conteudo",
+   "texto": "Bula da FDA atualizada (2026-10-23 → 2026-12-03). Reveja riscos e status.",
+   "fato": "2026-12-03"
+  },
+  {
    "data": "2026-12-07",
    "tipo": "estudos",
    "texto": "Dados do ClinicalTrials.gov mudaram: estudos 394 → 394; fase 1/2/3 23/64/75 → 23/64/75; recrutando 28 → 27; registro mais recente 2026-12-07.",
@@ -3516,6 +3586,17 @@ const REVISAO_PENDENTE = {
   }
  ],
  "folato-vitamina-b9": [
+  {
+   "data": "2026-12-08",
+   "tipo": "conteudo",
+   "texto": "Bula da FDA atualizada (2026-11-24 → 2026-12-03). Reveja riscos e status.",
+   "fato": "2026-12-03"
+  },
+  {
+   "data": "2026-12-08",
+   "tipo": "seguranca",
+   "texto": "A bula da FDA passou a ter alerta em caixa preta (boxed warning)."
+  },
   {
    "data": "2026-12-08",
    "tipo": "estudos",
@@ -3685,6 +3766,12 @@ const REVISAO_PENDENTE = {
   }
  ],
  "vitamina-e-tocoferol": [
+  {
+   "data": "2026-12-08",
+   "tipo": "conteudo",
+   "texto": "Bula da FDA atualizada (2026-10-23 → 2026-12-03). Reveja riscos e status.",
+   "fato": "2026-12-03"
+  },
   {
    "data": "2026-12-08",
    "tipo": "estudos",
@@ -4374,6 +4461,12 @@ const REVISAO_PENDENTE = {
  "zinco": [
   {
    "data": "2026-12-08",
+   "tipo": "conteudo",
+   "texto": "Bula da FDA atualizada (2026-12-02 → 2026-12-04). Reveja riscos e status.",
+   "fato": "2026-12-04"
+  },
+  {
+   "data": "2026-12-08",
    "tipo": "estudos",
    "texto": "Dados do ClinicalTrials.gov mudaram: estudos 1157 → 1158; fase 1/2/3 70/153/150 → 70/153/150; recrutando 79 → 79; registro mais recente 2026-12-08.",
    "fato": "2026-12-08"
@@ -4641,6 +4734,17 @@ const REVISAO_PENDENTE = {
  "ferro": [
   {
    "data": "2026-12-08",
+   "tipo": "conteudo",
+   "texto": "Bula da FDA atualizada (2026-09-17 → 2026-12-03). Reveja riscos e status.",
+   "fato": "2026-12-03"
+  },
+  {
+   "data": "2026-12-08",
+   "tipo": "seguranca",
+   "texto": "A bula da FDA passou a ter alerta em caixa preta (boxed warning)."
+  },
+  {
+   "data": "2026-12-08",
    "tipo": "estudos",
    "texto": "Dados do ClinicalTrials.gov mudaram: estudos 2480 → 2481; fase 1/2/3 166/322/306 → 166/322/306; recrutando 206 → 206; registro mais recente 2026-12-08.",
    "fato": "2026-12-08"
@@ -4771,6 +4875,17 @@ const REVISAO_PENDENTE = {
   }
  ],
  "tiamina-vitamina-b1": [
+  {
+   "data": "2026-12-08",
+   "tipo": "conteudo",
+   "texto": "Bula da FDA atualizada (2026-11-24 → 2026-12-03). Reveja riscos e status.",
+   "fato": "2026-12-03"
+  },
+  {
+   "data": "2026-12-08",
+   "tipo": "seguranca",
+   "texto": "A bula da FDA passou a ter alerta em caixa preta (boxed warning)."
+  },
   {
    "data": "2026-12-07",
    "tipo": "estudos",
@@ -5403,6 +5518,17 @@ const REVISAO_PENDENTE = {
   }
  ],
  "cobre": [
+  {
+   "data": "2026-12-08",
+   "tipo": "conteudo",
+   "texto": "Bula da FDA atualizada (2026-10-19 → 2026-12-03). Reveja riscos e status.",
+   "fato": "2026-12-03"
+  },
+  {
+   "data": "2026-12-08",
+   "tipo": "seguranca",
+   "texto": "A bula da FDA passou a ter alerta em caixa preta (boxed warning)."
+  },
   {
    "data": "2026-12-08",
    "tipo": "seguranca",
@@ -7742,6 +7868,12 @@ const REVISAO_PENDENTE = {
  "cortisona": [
   {
    "data": "2026-12-08",
+   "tipo": "conteudo",
+   "texto": "Bula da FDA atualizada (2026-08-11 → 2026-12-02). Reveja riscos e status.",
+   "fato": "2026-12-02"
+  },
+  {
+   "data": "2026-12-08",
    "tipo": "seguranca",
    "texto": "Registro de aprovação no Drugs@FDA mudou."
   },
@@ -7842,6 +7974,12 @@ const REVISAO_PENDENTE = {
   }
  ],
  "prednisona": [
+  {
+   "data": "2026-12-08",
+   "tipo": "conteudo",
+   "texto": "Bula da FDA atualizada (2026-12-02 → 2026-12-03). Reveja riscos e status.",
+   "fato": "2026-12-03"
+  },
   {
    "data": "2026-12-08",
    "tipo": "estudos",
@@ -9490,6 +9628,12 @@ const REVISAO_PENDENTE = {
  ],
  "medroxiprogesterona": [
   {
+   "data": "2026-12-08",
+   "tipo": "conteudo",
+   "texto": "Bula da FDA atualizada (2026-12-01 → 2026-12-03). Reveja riscos e status.",
+   "fato": "2026-12-03"
+  },
+  {
    "data": "2026-12-07",
    "tipo": "conteudo",
    "texto": "Bula da FDA atualizada (2026-11-13 → 2026-12-01). Reveja riscos e status.",
@@ -9658,6 +9802,12 @@ const REVISAO_PENDENTE = {
   }
  ],
  "metformina": [
+  {
+   "data": "2026-12-08",
+   "tipo": "conteudo",
+   "texto": "Bula da FDA atualizada (2026-12-02 → 2026-12-03). Reveja riscos e status.",
+   "fato": "2026-12-03"
+  },
   {
    "data": "2026-12-08",
    "tipo": "estudos",
@@ -10159,6 +10309,12 @@ const REVISAO_PENDENTE = {
  "calcio": [
   {
    "data": "2026-12-08",
+   "tipo": "conteudo",
+   "texto": "Bula da FDA atualizada (2026-12-02 → 2026-12-04). Reveja riscos e status.",
+   "fato": "2026-12-04"
+  },
+  {
+   "data": "2026-12-08",
    "tipo": "estudos",
    "texto": "Dados do ClinicalTrials.gov mudaram: estudos 5841 → 5843; fase 1/2/3 894/1300/875 → 894/1301/875; recrutando 478 → 478; registro mais recente 2026-12-08.",
    "fato": "2026-12-08"
@@ -10374,6 +10530,12 @@ const REVISAO_PENDENTE = {
  "potassio": [
   {
    "data": "2026-12-08",
+   "tipo": "conteudo",
+   "texto": "Bula da FDA atualizada (2026-12-01 → 2026-12-03). Reveja riscos e status.",
+   "fato": "2026-12-03"
+  },
+  {
+   "data": "2026-12-08",
    "tipo": "estudos",
    "texto": "Dados do ClinicalTrials.gov mudaram: estudos 2078 → 2078; fase 1/2/3 184/341/315 → 184/341/315; recrutando 188 → 188; registro mais recente 2026-12-08.",
    "fato": "2026-12-08"
@@ -10545,6 +10707,17 @@ const REVISAO_PENDENTE = {
   }
  ],
  "iodo": [
+  {
+   "data": "2026-12-08",
+   "tipo": "conteudo",
+   "texto": "Bula da FDA atualizada (2026-11-29 → 2026-12-03). Reveja riscos e status.",
+   "fato": "2026-12-03"
+  },
+  {
+   "data": "2026-12-08",
+   "tipo": "seguranca",
+   "texto": "A bula da FDA passou a ter alerta em caixa preta (boxed warning)."
+  },
   {
    "data": "2026-12-08",
    "tipo": "estudos",
@@ -11310,6 +11483,12 @@ const REVISAO_PENDENTE = {
  "cafeina": [
   {
    "data": "2026-12-08",
+   "tipo": "conteudo",
+   "texto": "Bula da FDA atualizada (2026-12-01 → 2026-12-03). Reveja riscos e status.",
+   "fato": "2026-12-03"
+  },
+  {
+   "data": "2026-12-08",
    "tipo": "estudos",
    "texto": "Dados do ClinicalTrials.gov mudaram: estudos 1256 → 1256; fase 1/2/3 161/72/70 → 161/72/70; recrutando 118 → 118; registro mais recente 2026-12-08.",
    "fato": "2026-12-08"
@@ -11987,6 +12166,12 @@ const REVISAO_PENDENTE = {
  ],
  "ganirrelix": [
   {
+   "data": "2026-12-08",
+   "tipo": "conteudo",
+   "texto": "Bula da FDA atualizada (2026-10-27 → 2026-12-04). Reveja riscos e status.",
+   "fato": "2026-12-04"
+  },
+  {
    "data": "2026-12-07",
    "tipo": "estudos",
    "texto": "Dados do ClinicalTrials.gov mudaram: estudos 105 → 105; fase 1/2/3 4/11/18 → 4/11/18; recrutando 7 → 7; registro mais recente 2026-12-04.",
@@ -12629,6 +12814,12 @@ const REVISAO_PENDENTE = {
   }
  ],
  "insulina-asparte": [
+  {
+   "data": "2026-12-08",
+   "tipo": "conteudo",
+   "texto": "Bula da FDA atualizada (2026-11-24 → 2026-12-04). Reveja riscos e status.",
+   "fato": "2026-12-04"
+  },
   {
    "data": "2026-12-07",
    "tipo": "estudos",
@@ -13574,6 +13765,12 @@ const REVISAO_PENDENTE = {
   }
  ],
  "sodio": [
+  {
+   "data": "2026-12-08",
+   "tipo": "conteudo",
+   "texto": "Bula da FDA atualizada (2026-12-02 → 2026-12-04). Reveja riscos e status.",
+   "fato": "2026-12-04"
+  },
   {
    "data": "2026-12-08",
    "tipo": "estudos",
@@ -14672,6 +14869,12 @@ const REVISAO_PENDENTE = {
  ],
  "polymyxin-b": [
   {
+   "data": "2026-12-08",
+   "tipo": "conteudo",
+   "texto": "Bula da FDA atualizada (2026-11-16 → 2026-12-02). Reveja riscos e status.",
+   "fato": "2026-12-02"
+  },
+  {
    "data": "2026-11-30",
    "tipo": "estudos",
    "texto": "Dados do ClinicalTrials.gov mudaram: estudos 87 → 87; fase 1/2/3 10/11/18 → 10/11/18; recrutando 10 → 9; registro mais recente 2026-11-24.",
@@ -14710,6 +14913,12 @@ const REVISAO_PENDENTE = {
   }
  ],
  "bacitracin": [
+  {
+   "data": "2026-12-08",
+   "tipo": "conteudo",
+   "texto": "Bula da FDA atualizada (2026-11-28 → 2026-12-02). Reveja riscos e status.",
+   "fato": "2026-12-02"
+  },
   {
    "data": "2026-12-01",
    "tipo": "conteudo",
@@ -14876,6 +15085,12 @@ const REVISAO_PENDENTE = {
   }
  ],
  "ganirelix": [
+  {
+   "data": "2026-12-08",
+   "tipo": "conteudo",
+   "texto": "Bula da FDA atualizada (2026-10-27 → 2026-12-04). Reveja riscos e status.",
+   "fato": "2026-12-04"
+  },
   {
    "data": "2026-12-07",
    "tipo": "estudos",
@@ -15904,6 +16119,12 @@ const REVISAO_PENDENTE = {
  ],
  "calcitriol-1-25-di-hidroxivitamina-d": [
   {
+   "data": "2026-12-08",
+   "tipo": "conteudo",
+   "texto": "Bula da FDA atualizada (2026-11-25 → 2026-12-03). Reveja riscos e status.",
+   "fato": "2026-12-03"
+  },
+  {
    "data": "2026-12-07",
    "tipo": "conteudo",
    "texto": "Bula da FDA atualizada (2026-11-05 → 2026-11-25). Reveja riscos e status.",
@@ -15931,6 +16152,11 @@ const REVISAO_PENDENTE = {
   }
  ],
  "palopegteriparatide": [
+  {
+   "data": "2026-12-08",
+   "tipo": "aprovacao",
+   "texto": "Registro de aprovação no Drugs@FDA mudou."
+  },
   {
    "data": "2026-12-08",
    "tipo": "seguranca",
@@ -17704,6 +17930,18 @@ const REVISAO_PENDENTE = {
   }
  ],
  "benfotiamina": [
+  {
+   "data": "2026-12-08",
+   "tipo": "fase",
+   "texto": "aprovação oficial detectada; o site já mostra 'Aprovado' automaticamente. Revise o texto do catálogo."
+  }
+ ],
+ "isoleucina": [
+  {
+   "data": "2026-12-08",
+   "tipo": "fase",
+   "texto": "há registro na FDA, mas o catálogo marca 'Não classificado'."
+  },
   {
    "data": "2026-12-08",
    "tipo": "fase",

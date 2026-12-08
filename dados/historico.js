@@ -2,6 +2,345 @@
 const HISTORICO_AUTO = [
  {
   "data": "2026-12-08",
+  "slug": "insulina",
+  "nome": "Insulina",
+  "tipo": "conteudo",
+  "texto": "Bula da FDA atualizada (2026-11-24 → 2026-12-04). Reveja riscos e status.",
+  "fato": "2026-12-04"
+ },
+ {
+  "data": "2026-12-08",
+  "slug": "estradiol",
+  "nome": "Estradiol",
+  "tipo": "aprovacao",
+  "texto": "Registro de aprovação no Drugs@FDA mudou."
+ },
+ {
+  "data": "2026-12-08",
+  "slug": "estradiol",
+  "nome": "Estradiol",
+  "tipo": "conteudo",
+  "texto": "Bula da FDA atualizada (2026-12-01 → 2026-12-03). Reveja riscos e status.",
+  "fato": "2026-12-03"
+ },
+ {
+  "data": "2026-12-08",
+  "slug": "progesterona",
+  "nome": "Progesterona",
+  "tipo": "conteudo",
+  "texto": "Bula da FDA atualizada (2026-12-01 → 2026-12-04). Reveja riscos e status.",
+  "fato": "2026-12-04"
+ },
+ {
+  "data": "2026-12-08",
+  "slug": "hidrocortisona-cortisol",
+  "nome": "Hidrocortisona (cortisol)",
+  "tipo": "conteudo",
+  "texto": "Bula da FDA atualizada (2026-12-02 → 2026-12-05). Reveja riscos e status.",
+  "fato": "2026-12-05"
+ },
+ {
+  "data": "2026-12-08",
+  "slug": "levotiroxina-t4",
+  "nome": "Levotiroxina (T4)",
+  "tipo": "conteudo",
+  "texto": "Bula da FDA atualizada (2026-11-30 → 2026-12-03). Reveja riscos e status.",
+  "fato": "2026-12-03"
+ },
+ {
+  "data": "2026-12-08",
+  "slug": "liotironina-t3",
+  "nome": "Liotironina (T3)",
+  "tipo": "conteudo",
+  "texto": "Bula da FDA atualizada (2026-11-12 → 2026-12-03). Reveja riscos e status.",
+  "fato": "2026-12-03"
+ },
+ {
+  "data": "2026-12-08",
+  "slug": "vitamina-b12-cobalamina",
+  "nome": "Vitamina B12 (cobalamina)",
+  "tipo": "conteudo",
+  "texto": "Bula da FDA atualizada (2026-11-09 → 2026-12-02). Reveja riscos e status.",
+  "fato": "2026-12-02"
+ },
+ {
+  "data": "2026-12-08",
+  "slug": "vitamina-b12-cobalamina",
+  "nome": "Vitamina B12 (cobalamina)",
+  "tipo": "seguranca",
+  "texto": "A bula da FDA passou a ter alerta em caixa preta (boxed warning)."
+ },
+ {
+  "data": "2026-12-08",
+  "slug": "vitamina-c-acido-ascorbico",
+  "nome": "Vitamina C (ácido ascórbico)",
+  "tipo": "conteudo",
+  "texto": "Bula da FDA atualizada (2026-10-23 → 2026-12-03). Reveja riscos e status.",
+  "fato": "2026-12-03"
+ },
+ {
+  "data": "2026-12-08",
+  "slug": "vitamina-b6-piridoxina",
+  "nome": "Vitamina B6 (piridoxina)",
+  "tipo": "conteudo",
+  "texto": "Bula da FDA atualizada (2026-10-23 → 2026-12-03). Reveja riscos e status.",
+  "fato": "2026-12-03"
+ },
+ {
+  "data": "2026-12-08",
+  "slug": "folato-vitamina-b9",
+  "nome": "Folato (vitamina B9)",
+  "tipo": "conteudo",
+  "texto": "Bula da FDA atualizada (2026-11-24 → 2026-12-03). Reveja riscos e status.",
+  "fato": "2026-12-03"
+ },
+ {
+  "data": "2026-12-08",
+  "slug": "folato-vitamina-b9",
+  "nome": "Folato (vitamina B9)",
+  "tipo": "seguranca",
+  "texto": "A bula da FDA passou a ter alerta em caixa preta (boxed warning)."
+ },
+ {
+  "data": "2026-12-08",
+  "slug": "vitamina-e-tocoferol",
+  "nome": "Vitamina E (tocoferol)",
+  "tipo": "conteudo",
+  "texto": "Bula da FDA atualizada (2026-10-23 → 2026-12-03). Reveja riscos e status.",
+  "fato": "2026-12-03"
+ },
+ {
+  "data": "2026-12-08",
+  "slug": "zinco",
+  "nome": "Zinco",
+  "tipo": "conteudo",
+  "texto": "Bula da FDA atualizada (2026-12-02 → 2026-12-04). Reveja riscos e status.",
+  "fato": "2026-12-04"
+ },
+ {
+  "data": "2026-12-08",
+  "slug": "ferro",
+  "nome": "Ferro",
+  "tipo": "conteudo",
+  "texto": "Bula da FDA atualizada (2026-09-17 → 2026-12-03). Reveja riscos e status.",
+  "fato": "2026-12-03"
+ },
+ {
+  "data": "2026-12-08",
+  "slug": "ferro",
+  "nome": "Ferro",
+  "tipo": "seguranca",
+  "texto": "A bula da FDA passou a ter alerta em caixa preta (boxed warning)."
+ },
+ {
+  "data": "2026-12-08",
+  "slug": "tiamina-vitamina-b1",
+  "nome": "Tiamina (vitamina B1)",
+  "tipo": "conteudo",
+  "texto": "Bula da FDA atualizada (2026-11-24 → 2026-12-03). Reveja riscos e status.",
+  "fato": "2026-12-03"
+ },
+ {
+  "data": "2026-12-08",
+  "slug": "tiamina-vitamina-b1",
+  "nome": "Tiamina (vitamina B1)",
+  "tipo": "seguranca",
+  "texto": "A bula da FDA passou a ter alerta em caixa preta (boxed warning)."
+ },
+ {
+  "data": "2026-12-08",
+  "slug": "riboflavina-vitamina-b2",
+  "nome": "Riboflavina (vitamina B2)",
+  "tipo": "conteudo",
+  "texto": "Bula da FDA atualizada (2026-08-11 → 2026-12-03). Reveja riscos e status.",
+  "fato": "2026-12-03"
+ },
+ {
+  "data": "2026-12-08",
+  "slug": "riboflavina-vitamina-b2",
+  "nome": "Riboflavina (vitamina B2)",
+  "tipo": "seguranca",
+  "texto": "A bula da FDA passou a ter alerta em caixa preta (boxed warning)."
+ },
+ {
+  "data": "2026-12-08",
+  "slug": "cortisona",
+  "nome": "Cortisona",
+  "tipo": "aprovacao",
+  "texto": "Registro de aprovação no Drugs@FDA mudou."
+ },
+ {
+  "data": "2026-12-08",
+  "slug": "cortisona",
+  "nome": "Cortisona",
+  "tipo": "conteudo",
+  "texto": "Bula da FDA atualizada (2026-08-11 → 2026-12-02). Reveja riscos e status.",
+  "fato": "2026-12-02"
+ },
+ {
+  "data": "2026-12-08",
+  "slug": "prednisona",
+  "nome": "Prednisona",
+  "tipo": "conteudo",
+  "texto": "Bula da FDA atualizada (2026-12-02 → 2026-12-03). Reveja riscos e status.",
+  "fato": "2026-12-03"
+ },
+ {
+  "data": "2026-12-08",
+  "slug": "calcitriol-1-25-di-hidroxivitamina-d",
+  "nome": "Calcitriol (1,25-di-hidroxivitamina D)",
+  "tipo": "conteudo",
+  "texto": "Bula da FDA atualizada (2026-11-25 → 2026-12-03). Reveja riscos e status.",
+  "fato": "2026-12-03"
+ },
+ {
+  "data": "2026-12-08",
+  "slug": "medroxiprogesterona",
+  "nome": "Medroxiprogesterona",
+  "tipo": "conteudo",
+  "texto": "Bula da FDA atualizada (2026-12-01 → 2026-12-03). Reveja riscos e status.",
+  "fato": "2026-12-03"
+ },
+ {
+  "data": "2026-12-08",
+  "slug": "metformina",
+  "nome": "Metformina",
+  "tipo": "conteudo",
+  "texto": "Bula da FDA atualizada (2026-12-02 → 2026-12-03). Reveja riscos e status.",
+  "fato": "2026-12-03"
+ },
+ {
+  "data": "2026-12-08",
+  "slug": "calcio",
+  "nome": "Cálcio",
+  "tipo": "conteudo",
+  "texto": "Bula da FDA atualizada (2026-12-02 → 2026-12-04). Reveja riscos e status.",
+  "fato": "2026-12-04"
+ },
+ {
+  "data": "2026-12-08",
+  "slug": "potassio",
+  "nome": "Potássio",
+  "tipo": "aprovacao",
+  "texto": "Registro de aprovação no Drugs@FDA mudou."
+ },
+ {
+  "data": "2026-12-08",
+  "slug": "potassio",
+  "nome": "Potássio",
+  "tipo": "conteudo",
+  "texto": "Bula da FDA atualizada (2026-12-01 → 2026-12-03). Reveja riscos e status.",
+  "fato": "2026-12-03"
+ },
+ {
+  "data": "2026-12-08",
+  "slug": "iodo",
+  "nome": "Iodo",
+  "tipo": "conteudo",
+  "texto": "Bula da FDA atualizada (2026-11-29 → 2026-12-03). Reveja riscos e status.",
+  "fato": "2026-12-03"
+ },
+ {
+  "data": "2026-12-08",
+  "slug": "iodo",
+  "nome": "Iodo",
+  "tipo": "seguranca",
+  "texto": "A bula da FDA passou a ter alerta em caixa preta (boxed warning)."
+ },
+ {
+  "data": "2026-12-08",
+  "slug": "cobre",
+  "nome": "Cobre",
+  "tipo": "conteudo",
+  "texto": "Bula da FDA atualizada (2026-10-19 → 2026-12-03). Reveja riscos e status.",
+  "fato": "2026-12-03"
+ },
+ {
+  "data": "2026-12-08",
+  "slug": "cobre",
+  "nome": "Cobre",
+  "tipo": "seguranca",
+  "texto": "A bula da FDA passou a ter alerta em caixa preta (boxed warning)."
+ },
+ {
+  "data": "2026-12-08",
+  "slug": "cafeina",
+  "nome": "Cafeína",
+  "tipo": "conteudo",
+  "texto": "Bula da FDA atualizada (2026-12-01 → 2026-12-03). Reveja riscos e status.",
+  "fato": "2026-12-03"
+ },
+ {
+  "data": "2026-12-08",
+  "slug": "cafeina",
+  "nome": "Cafeína",
+  "tipo": "seguranca",
+  "texto": "A bula da FDA passou a ter alerta em caixa preta (boxed warning)."
+ },
+ {
+  "data": "2026-12-08",
+  "slug": "ganirrelix",
+  "nome": "Ganirrelix",
+  "tipo": "conteudo",
+  "texto": "Bula da FDA atualizada (2026-10-27 → 2026-12-04). Reveja riscos e status.",
+  "fato": "2026-12-04"
+ },
+ {
+  "data": "2026-12-08",
+  "slug": "insulina-asparte",
+  "nome": "Insulina asparte",
+  "tipo": "conteudo",
+  "texto": "Bula da FDA atualizada (2026-11-24 → 2026-12-04). Reveja riscos e status.",
+  "fato": "2026-12-04"
+ },
+ {
+  "data": "2026-12-08",
+  "slug": "palopegteriparatide",
+  "nome": "Palopegteriparatide",
+  "tipo": "aprovacao",
+  "texto": "Registro de aprovação no Drugs@FDA mudou."
+ },
+ {
+  "data": "2026-12-08",
+  "slug": "polymyxin-b",
+  "nome": "Polymyxin B",
+  "tipo": "conteudo",
+  "texto": "Bula da FDA atualizada (2026-11-16 → 2026-12-02). Reveja riscos e status.",
+  "fato": "2026-12-02"
+ },
+ {
+  "data": "2026-12-08",
+  "slug": "bacitracin",
+  "nome": "Bacitracin",
+  "tipo": "conteudo",
+  "texto": "Bula da FDA atualizada (2026-11-28 → 2026-12-02). Reveja riscos e status.",
+  "fato": "2026-12-02"
+ },
+ {
+  "data": "2026-12-08",
+  "slug": "sodio",
+  "nome": "Sódio",
+  "tipo": "aprovacao",
+  "texto": "Registro de aprovação no Drugs@FDA mudou."
+ },
+ {
+  "data": "2026-12-08",
+  "slug": "sodio",
+  "nome": "Sódio",
+  "tipo": "conteudo",
+  "texto": "Bula da FDA atualizada (2026-12-02 → 2026-12-04). Reveja riscos e status.",
+  "fato": "2026-12-04"
+ },
+ {
+  "data": "2026-12-08",
+  "slug": "ganirelix",
+  "nome": "Ganirelix",
+  "tipo": "conteudo",
+  "texto": "Bula da FDA atualizada (2026-10-27 → 2026-12-04). Reveja riscos e status.",
+  "fato": "2026-12-04"
+ },
+ {
+  "data": "2026-12-08",
   "slug": "semaglutida",
   "nome": "Semaglutida",
   "tipo": "estudos",
@@ -1975,346 +2314,5 @@ const HISTORICO_AUTO = [
   "nome": "Zinco",
   "tipo": "conteudo",
   "texto": "2 nova(s) revisão(ões) sistemática(s)/meta-análise(s) no PubMed. Reveja evidência e benefícios."
- },
- {
-  "data": "2026-12-07",
-  "slug": "zinco",
-  "nome": "Zinco",
-  "tipo": "seguranca",
-  "texto": "Aumento de publicações sobre segurança/efeitos adversos no PubMed (2481 → 2490 no último ano). Reveja riscos."
- },
- {
-  "data": "2026-12-07",
-  "slug": "selenio",
-  "nome": "Selênio",
-  "tipo": "estudos",
-  "texto": "Dados do ClinicalTrials.gov mudaram: estudos 352 → 352; fase 1/2/3 23/54/58 → 23/54/58; recrutando 17 → 17; registro mais recente 2026-12-07.",
-  "fato": "2026-12-07"
- },
- {
-  "data": "2026-12-07",
-  "slug": "selenio",
-  "nome": "Selênio",
-  "tipo": "seguranca",
-  "texto": "Aumento de publicações sobre segurança/efeitos adversos no PubMed (946 → 951 no último ano). Reveja riscos."
- },
- {
-  "data": "2026-12-07",
-  "slug": "ferro",
-  "nome": "Ferro",
-  "tipo": "estudos",
-  "texto": "Dados do ClinicalTrials.gov mudaram: estudos 2478 → 2480; fase 1/2/3 166/322/306 → 166/322/306; recrutando 206 → 206; registro mais recente 2026-12-07.",
-  "fato": "2026-12-07"
- },
- {
-  "data": "2026-12-07",
-  "slug": "tiamina-vitamina-b1",
-  "nome": "Tiamina (vitamina B1)",
-  "tipo": "estudos",
-  "texto": "Dados do ClinicalTrials.gov mudaram: estudos 269 → 269; fase 1/2/3 20/55/46 → 20/55/46; recrutando 22 → 22; registro mais recente 2026-12-07.",
-  "fato": "2026-12-07"
- },
- {
-  "data": "2026-12-07",
-  "slug": "riboflavina-vitamina-b2",
-  "nome": "Riboflavina (vitamina B2)",
-  "tipo": "estudos",
-  "texto": "Dados do ClinicalTrials.gov mudaram: estudos 354 → 354; fase 1/2/3 24/75/76 → 24/75/76; recrutando 28 → 28; registro mais recente 2026-12-07.",
-  "fato": "2026-12-07"
- },
- {
-  "data": "2026-12-07",
-  "slug": "biotina-vitamina-b7",
-  "nome": "Biotina (vitamina B7)",
-  "tipo": "estudos",
-  "texto": "Dados do ClinicalTrials.gov mudaram: estudos 125 → 125; fase 1/2/3 22/19/10 → 22/19/10; recrutando 13 → 13; registro mais recente 2026-12-07.",
-  "fato": "2026-12-07"
- },
- {
-  "data": "2026-12-07",
-  "slug": "biotina-vitamina-b7",
-  "nome": "Biotina (vitamina B7)",
-  "tipo": "seguranca",
-  "texto": "Aumento de publicações sobre segurança/efeitos adversos no PubMed (116 → 121 no último ano). Reveja riscos."
- },
- {
-  "data": "2026-12-07",
-  "slug": "petrelintida",
-  "nome": "Petrelintida",
-  "tipo": "estudos",
-  "texto": "Dados do ClinicalTrials.gov mudaram: estudos 9 → 9; fase 1/2/3 3/3/3 → 3/3/3; recrutando 4 → 5; registro mais recente 2026-12-07.",
-  "fato": "2026-12-07"
- },
- {
-  "data": "2026-12-07",
-  "slug": "eloralintida",
-  "nome": "Eloralintida",
-  "tipo": "estudos",
-  "texto": "Dados do ClinicalTrials.gov mudaram: estudos 22 → 22; fase 1/2/3 10/4/8 → 10/4/8; recrutando 11 → 11; registro mais recente 2026-12-04.",
-  "fato": "2026-12-04"
- },
- {
-  "data": "2026-12-07",
-  "slug": "orforglipron",
-  "nome": "Orforglipron",
-  "tipo": "estudos",
-  "texto": "Dados do ClinicalTrials.gov mudaram: estudos 53 → 53; fase 1/2/3 21/3/27 → 21/3/27; recrutando 11 → 11; registro mais recente 2026-12-04.",
-  "fato": "2026-12-04"
- },
- {
-  "data": "2026-12-07",
-  "slug": "vasopressina",
-  "nome": "Vasopressina",
-  "tipo": "estudos",
-  "texto": "Dados do ClinicalTrials.gov mudaram: estudos 434 → 434; fase 1/2/3 19/80/85 → 19/80/85; recrutando 42 → 42; registro mais recente 2026-12-07.",
-  "fato": "2026-12-07"
- },
- {
-  "data": "2026-12-07",
-  "slug": "terlipressina",
-  "nome": "Terlipressina",
-  "tipo": "estudos",
-  "texto": "Dados do ClinicalTrials.gov mudaram: estudos 116 → 116; fase 1/2/3 3/26/28 → 3/26/28; recrutando 4 → 4; registro mais recente 2026-12-07.",
-  "fato": "2026-12-07"
- },
- {
-  "data": "2026-12-07",
-  "slug": "degarelix",
-  "nome": "Degarelix",
-  "tipo": "estudos",
-  "texto": "Dados do ClinicalTrials.gov mudaram: estudos 170 → 170; fase 1/2/3 16/79/40 → 16/79/40; recrutando 22 → 22; registro mais recente 2026-12-07.",
-  "fato": "2026-12-07"
- },
- {
-  "data": "2026-12-07",
-  "slug": "triptorrelina",
-  "nome": "Triptorrelina",
-  "tipo": "estudos",
-  "texto": "Dados do ClinicalTrials.gov mudaram: estudos 299 → 299; fase 1/2/3 6/80/86 → 6/80/86; recrutando 38 → 38; registro mais recente 2026-12-07.",
-  "fato": "2026-12-07"
- },
- {
-  "data": "2026-12-07",
-  "slug": "goserelina",
-  "nome": "Goserelina",
-  "tipo": "estudos",
-  "texto": "Dados do ClinicalTrials.gov mudaram: estudos 418 → 418; fase 1/2/3 38/185/126 → 38/185/126; recrutando 49 → 49; registro mais recente 2026-12-07.",
-  "fato": "2026-12-07"
- },
- {
-  "data": "2026-12-07",
-  "slug": "substancia-p",
-  "nome": "Substância P",
-  "tipo": "estudos",
-  "texto": "Dados do ClinicalTrials.gov mudaram: estudos 152 → 152; fase 1/2/3 20/17/13 → 20/17/13; recrutando 15 → 15; registro mais recente 2026-12-07.",
-  "fato": "2026-12-07"
- },
- {
-  "data": "2026-12-07",
-  "slug": "anamorelina",
-  "nome": "Anamorelina",
-  "tipo": "estudos",
-  "texto": "Dados do ClinicalTrials.gov mudaram: estudos 11 → 11; fase 1/2/3 1/5/6 → 1/5/6; recrutando 0 → 0; registro mais recente 2026-12-07.",
-  "fato": "2026-12-07"
- },
- {
-  "data": "2026-12-07",
-  "slug": "estrona-e1",
-  "nome": "Estrona (E1)",
-  "tipo": "estudos",
-  "texto": "Dados do ClinicalTrials.gov mudaram: estudos 257 → 257; fase 1/2/3 89/30/46 → 89/30/46; recrutando 10 → 10; registro mais recente 2026-12-07.",
-  "fato": "2026-12-07"
- },
- {
-  "data": "2026-12-07",
-  "slug": "pregnenolona",
-  "nome": "Pregnenolona",
-  "tipo": "estudos",
-  "texto": "Dados do ClinicalTrials.gov mudaram: estudos 48 → 48; fase 1/2/3 9/24/2 → 9/24/2; recrutando 7 → 7; registro mais recente 2026-12-04.",
-  "fato": "2026-12-04"
- },
- {
-  "data": "2026-12-07",
-  "slug": "cortisona",
-  "nome": "Cortisona",
-  "tipo": "estudos",
-  "texto": "Dados do ClinicalTrials.gov mudaram: estudos 205 → 205; fase 1/2/3 41/91/40 → 41/91/40; recrutando 38 → 38; registro mais recente 2026-12-07.",
-  "fato": "2026-12-07"
- },
- {
-  "data": "2026-12-07",
-  "slug": "prednisona",
-  "nome": "Prednisona",
-  "tipo": "estudos",
-  "texto": "Dados do ClinicalTrials.gov mudaram: estudos 2522 → 2523; fase 1/2/3 398/1163/633 → 398/1164/633; recrutando 312 → 311; registro mais recente 2026-12-07.",
-  "fato": "2026-12-07"
- },
- {
-  "data": "2026-12-07",
-  "slug": "dexametasona",
-  "nome": "Dexametasona",
-  "tipo": "estudos",
-  "texto": "Dados do ClinicalTrials.gov mudaram: estudos 4867 → 4873; fase 1/2/3 741/1708/952 → 742/1708/953; recrutando 564 → 567; registro mais recente 2026-12-07.",
-  "fato": "2026-12-07"
- },
- {
-  "data": "2026-12-07",
-  "slug": "dexametasona",
-  "nome": "Dexametasona",
-  "tipo": "seguranca",
-  "texto": "Aumento de publicações sobre segurança/efeitos adversos no PubMed (1241 → 1252 no último ano). Reveja riscos."
- },
- {
-  "data": "2026-12-07",
-  "slug": "aldosterona",
-  "nome": "Aldosterona",
-  "tipo": "estudos",
-  "texto": "Dados do ClinicalTrials.gov mudaram: estudos 393 → 394; fase 1/2/3 19/47/50 → 19/47/51; recrutando 45 → 45; registro mais recente 2026-12-07.",
-  "fato": "2026-12-07"
- },
- {
-  "data": "2026-12-07",
-  "slug": "aldosterona",
-  "nome": "Aldosterona",
-  "tipo": "conteudo",
-  "texto": "1 nova(s) revisão(ões) sistemática(s)/meta-análise(s) no PubMed. Reveja evidência e benefícios."
- },
- {
-  "data": "2026-12-07",
-  "slug": "adrenalina-epinefrina",
-  "nome": "Adrenalina (epinefrina)",
-  "tipo": "estudos",
-  "texto": "Dados do ClinicalTrials.gov mudaram: estudos 3662 → 3666; fase 1/2/3 243/650/492 → 243/650/493; recrutando 392 → 392; registro mais recente 2026-12-07.",
-  "fato": "2026-12-07"
- },
- {
-  "data": "2026-12-07",
-  "slug": "adrenalina-epinefrina",
-  "nome": "Adrenalina (epinefrina)",
-  "tipo": "conteudo",
-  "texto": "1 nova(s) revisão(ões) sistemática(s)/meta-análise(s) no PubMed. Reveja evidência e benefícios."
- },
- {
-  "data": "2026-12-07",
-  "slug": "noradrenalina-norepinefrina",
-  "nome": "Noradrenalina (norepinefrina)",
-  "tipo": "estudos",
-  "texto": "Dados do ClinicalTrials.gov mudaram: estudos 882 → 882; fase 1/2/3 55/107/123 → 55/107/123; recrutando 125 → 125; registro mais recente 2026-12-07.",
-  "fato": "2026-12-07"
- },
- {
-  "data": "2026-12-07",
-  "slug": "noradrenalina-norepinefrina",
-  "nome": "Noradrenalina (norepinefrina)",
-  "tipo": "conteudo",
-  "texto": "1 nova(s) revisão(ões) sistemática(s)/meta-análise(s) no PubMed. Reveja evidência e benefícios."
- },
- {
-  "data": "2026-12-07",
-  "slug": "noradrenalina-norepinefrina",
-  "nome": "Noradrenalina (norepinefrina)",
-  "tipo": "seguranca",
-  "texto": "Aumento de publicações sobre segurança/efeitos adversos no PubMed (499 → 504 no último ano). Reveja riscos."
- },
- {
-  "data": "2026-12-07",
-  "slug": "dopamina",
-  "nome": "Dopamina",
-  "tipo": "estudos",
-  "texto": "Dados do ClinicalTrials.gov mudaram: estudos 929 → 929; fase 1/2/3 145/178/110 → 145/178/110; recrutando 109 → 110; registro mais recente 2026-12-07.",
-  "fato": "2026-12-07"
- },
- {
-  "data": "2026-12-07",
-  "slug": "serotonina-5-ht",
-  "nome": "Serotonina (5-HT)",
-  "tipo": "estudos",
-  "texto": "Dados do ClinicalTrials.gov mudaram: estudos 846 → 846; fase 1/2/3 90/157/88 → 90/157/88; recrutando 92 → 92; registro mais recente 2026-12-04.",
-  "fato": "2026-12-04"
- },
- {
-  "data": "2026-12-07",
-  "slug": "serotonina-5-ht",
-  "nome": "Serotonina (5-HT)",
-  "tipo": "conteudo",
-  "texto": "1 nova(s) revisão(ões) sistemática(s)/meta-análise(s) no PubMed. Reveja evidência e benefícios."
- },
- {
-  "data": "2026-12-07",
-  "slug": "prolactina",
-  "nome": "Prolactina",
-  "tipo": "estudos",
-  "texto": "Dados do ClinicalTrials.gov mudaram: estudos 189 → 190; fase 1/2/3 12/23/8 → 12/23/8; recrutando 21 → 21; registro mais recente 2026-12-07.",
-  "fato": "2026-12-07"
- },
- {
-  "data": "2026-12-07",
-  "slug": "fsh-hormonio-foliculo-estimulante",
-  "nome": "FSH (hormônio folículo-estimulante)",
-  "tipo": "estudos",
-  "texto": "Dados do ClinicalTrials.gov mudaram: estudos 492 → 492; fase 1/2/3 35/53/87 → 35/53/87; recrutando 32 → 32; registro mais recente 2026-12-07.",
-  "fato": "2026-12-07"
- },
- {
-  "data": "2026-12-07",
-  "slug": "lh-hormonio-luteinizante",
-  "nome": "LH (hormônio luteinizante)",
-  "tipo": "estudos",
-  "texto": "Dados do ClinicalTrials.gov mudaram: estudos 353 → 353; fase 1/2/3 30/91/69 → 30/91/69; recrutando 36 → 37; registro mais recente 2026-12-07.",
-  "fato": "2026-12-07"
- },
- {
-  "data": "2026-12-07",
-  "slug": "tsh-tireotropina",
-  "nome": "TSH (tireotropina)",
-  "tipo": "estudos",
-  "texto": "Dados do ClinicalTrials.gov mudaram: estudos 108 → 108; fase 1/2/3 9/31/18 → 9/31/18; recrutando 8 → 8; registro mais recente 2026-12-07.",
-  "fato": "2026-12-07"
- },
- {
-  "data": "2026-12-07",
-  "slug": "bromocriptina",
-  "nome": "Bromocriptina",
-  "tipo": "conteudo",
-  "texto": "1 nova(s) revisão(ões) sistemática(s)/meta-análise(s) no PubMed. Reveja evidência e benefícios."
- },
- {
-  "data": "2026-12-07",
-  "slug": "anastrozol",
-  "nome": "Anastrozol",
-  "tipo": "estudos",
-  "texto": "Dados do ClinicalTrials.gov mudaram: estudos 495 → 495; fase 1/2/3 50/214/121 → 50/214/121; recrutando 64 → 64; registro mais recente 2026-12-07.",
-  "fato": "2026-12-07"
- },
- {
-  "data": "2026-12-07",
-  "slug": "letrozol",
-  "nome": "Letrozol",
-  "tipo": "estudos",
-  "texto": "Dados do ClinicalTrials.gov mudaram: estudos 910 → 910; fase 1/2/3 109/409/203 → 109/409/203; recrutando 139 → 139; registro mais recente 2026-12-07.",
-  "fato": "2026-12-07"
- },
- {
-  "data": "2026-12-07",
-  "slug": "tamoxifeno",
-  "nome": "Tamoxifeno",
-  "tipo": "estudos",
-  "texto": "Dados do ClinicalTrials.gov mudaram: estudos 687 → 687; fase 1/2/3 52/254/202 → 52/254/202; recrutando 67 → 67; registro mais recente 2026-12-07.",
-  "fato": "2026-12-07"
- },
- {
-  "data": "2026-12-07",
-  "slug": "raloxifeno",
-  "nome": "Raloxifeno",
-  "tipo": "conteudo",
-  "texto": "1 nova(s) revisão(ões) sistemática(s)/meta-análise(s) no PubMed. Reveja evidência e benefícios."
- },
- {
-  "data": "2026-12-07",
-  "slug": "finasterida",
-  "nome": "Finasterida",
-  "tipo": "estudos",
-  "texto": "Dados do ClinicalTrials.gov mudaram: estudos 95 → 96; fase 1/2/3 22/25/20 → 22/26/21; recrutando 6 → 6; registro mais recente 2026-12-07.",
-  "fato": "2026-12-07"
  }
 ];

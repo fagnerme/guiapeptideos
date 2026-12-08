@@ -1,0 +1,406 @@
+{
+  "consultado_em": "2026-12-08T22:06:06.204776+00:00",
+  "estudos": [
+    {
+      "nct": "NCT00978380",
+      "titulo": "Safety of Monthly Recombinant Factor XIII Replacement Therapy in Subjects With Congenital Factor XIII Deficiency: An Extension to Trial F13CD-1725",
+      "atualizado_em": "2018-01-24",
+      "nivel_evidencia": "humanos",
+      "linhas": [
+        "Condições registradas: Congenital Bleeding Disorder; Congenital FXIII Deficiency",
+        "Participantes inscritos: 63. Sexo: ALL; idade mínima: 6 Years; idade máxima: não informada.",
+        "Desfecho primário: Adverse Events (AEs)(Serious and Non-serious). Período: All AEs were collected and reported from screening (week 0) for a minimum period of 52 weeks or until the end of trial visit.. Medida: NUMBER; unidade: Events.",
+        "Descrição do desfecho: An AE was defined as any unfavourable and unintended sign (including an abnormal laboratory finding, for example), symptom, or disease temporally associated with the use of a medicinal product, whether or not considered related to the medicinal product. Trial AEs (serious) included any event such as death, life-threatening experience, in-subject hospitalisation, significant disability/ congential anomaly experienced from the trial product.",
+        "População analisada: The FAS included the 60 unique subjects exposed to trial product in this extension trial.",
+        "Grupo Recombinant Factor XIII (rFXIII): Subjects received 35 IU/kg bodyweight of rFXIII slow intravenous (i.v.) injection every 4 weeks (28 days±2 days) for a minimum period of 52 weeks until the end of trial visit. The dose was identical to the dose administered in the F13CD- 1725 trial. A total of 60 unique subjects were enrolled and exposed in the trial, but 3 of these subjects were later withdrawn and subsequently re-enrolled with new subject IDs, giving rise to a total of N=63 subjects. The unique subjects (N=60) were presented as full analysis set (FAS) while summarising adverse events to avoid double-counting.",
+        "Desfecho primário: Adverse Events (AEs)(Serious and Non-serious); período: All AEs were collected and reported from screening (week 0) for a minimum period of 52 weeks or until the end of trial visit.; medida: NUMBER; unidade: Events. All adverse events: Recombinant Factor XIII (rFXIII): 920 | Serious adverse events: Recombinant Factor XIII (rFXIII): 19 | Non-serious adverse events: Recombinant Factor XIII (rFXIII): 901",
+        "Denominadores registrados (All adverse events, Participants): Recombinant Factor XIII (rFXIII): 60",
+        "Denominadores registrados (Serious adverse events, Participants): Recombinant Factor XIII (rFXIII): 60",
+        "Denominadores registrados (Non-serious adverse events, Participants): Recombinant Factor XIII (rFXIII): 60"
+      ],
+      "preservado": false,
+      "consultado_em_registro": "2026-12-08T22:06:06.204776+00:00",
+      "contexto_original": {
+        "fonte": "https://clinicaltrials.gov/study/NCT00978380",
+        "condicoes": [
+          "Congenital Bleeding Disorder",
+          "Congenital FXIII Deficiency"
+        ],
+        "intervencoes": [
+          {
+            "type": "DRUG",
+            "name": "catridecacog",
+            "description": "Monthly administration of recombinant factor XIII as preventative treatment of bleeding episodes. Dose: 35 IU/kg body weight intravenous (into the vein)",
+            "armGroupLabels": [
+              "A"
+            ],
+            "otherNames": [
+              "recombinant factor XIII"
+            ]
+          }
+        ],
+        "desenho": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE3"
+          ],
+          "designInfo": {
+            "allocation": "NA",
+            "interventionModel": "SINGLE_GROUP",
+            "primaryPurpose": "PREVENTION",
+            "maskingInfo": {
+              "masking": "NONE"
+            }
+          },
+          "enrollmentInfo": {
+            "count": 63,
+            "type": "ACTUAL"
+          }
+        },
+        "elegibilidade": {
+          "eligibilityCriteria": "Inclusion Criteria:\n\n* For subjects who participated in F13CD-1725:\n* Previous participation (means up to and inclusive Visit 16, (End of Trial)) in F13CD-1725\n* For all other subjects:\n* Diagnosis of congenital FXIII A-subunit deficiency (confirmed by genotyping at screening visit or documented results from previously performed genotyping)\n* Body weight at least 20 kg\n\nExclusion Criteria:\n\n* Known neutralizing antibodies (inhibitors) towards FXIII\n* Any known congenital or acquired coagulation disorder other than congenital FXIII deficiency\n* Platelet count (thrombocytes) of less than 50 × 109/L. For subjects who participated in F13CD-1725 platelet count from visit 15 in F13CD-1725 must be used for evaluation.\n* Females of childbearing potential who are pregnant, breastfeeding or are not using adequate contraceptive methods",
+          "healthyVolunteers": false,
+          "sex": "ALL",
+          "minimumAge": "6 Years",
+          "stdAges": [
+            "CHILD",
+            "ADULT",
+            "OLDER_ADULT"
+          ]
+        },
+        "desfechos_primarios": [
+          {
+            "title": "Adverse Events (AEs)(Serious and Non-serious)",
+            "description": "An AE was defined as any unfavourable and unintended sign (including an abnormal laboratory finding, for example), symptom, or disease temporally associated with the use of a medicinal product, whether or not considered related to the medicinal product. Trial AEs (serious) included any event such as death, life-threatening experience, in-subject hospitalisation, significant disability/ congential anomaly experienced from the trial product.",
+            "populationDescription": "The FAS included the 60 unique subjects exposed to trial product in this extension trial.",
+            "timeFrame": "All AEs were collected and reported from screening (week 0) for a minimum period of 52 weeks or until the end of trial visit.",
+            "unitOfMeasure": "Events",
+            "paramType": "NUMBER",
+            "groups": [
+              {
+                "id": "OG000",
+                "title": "Recombinant Factor XIII (rFXIII)",
+                "description": "Subjects received 35 IU/kg bodyweight of rFXIII slow intravenous (i.v.) injection every 4 weeks (28 days±2 days) for a minimum period of 52 weeks until the end of trial visit. The dose was identical to the dose administered in the F13CD- 1725 trial. A total of 60 unique subjects were enrolled and exposed in the trial, but 3 of these subjects were later withdrawn and subsequently re-enrolled with new subject IDs, giving rise to a total of N=63 subjects. The unique subjects (N=60) were presented as full analysis set (FAS) while summarising adverse events to avoid double-counting."
+              }
+            ],
+            "denoms": [
+              {
+                "units": "Participants",
+                "counts": [
+                  {
+                    "groupId": "OG000",
+                    "value": "60"
+                  }
+                ]
+              }
+            ],
+            "classes": [
+              {
+                "title": "All adverse events",
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "920"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "Serious adverse events",
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "19"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "Non-serious adverse events",
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "901"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "nct": "NCT00713648",
+      "titulo": "Evaluation of Recombinant Factor XIII for Prevention of Bleeding in Patients With FXIII Inherited Deficiency",
+      "atualizado_em": "2017-02-24",
+      "nivel_evidencia": "humanos",
+      "linhas": [
+        "Condições registradas: Congenital Bleeding Disorder; Congenital FXIII Deficiency",
+        "Participantes inscritos: 41. Sexo: ALL; idade mínima: 6 Years; idade máxima: não informada.",
+        "Desfecho primário: Rate (Number Per Subject Year) of Bleeding Episodes Requiring Treatment With a FXIII Containing Product During the Treatment Period. Período: For a period of 322 days (approximately one year) comprised of a screening visit (Visit 1), treatment period (Visits 2-15), unscheduled visit and end-of-trial visit (Visit 16).. Medida: MEAN; unidade: bleeding episodes per subject per year.",
+        "Descrição do desfecho: It represents the incidence of bleeding episodes requiring treatment with a FXIII-containing product.",
+        "População analisada: Full analysis set - consisting of a total of 41 subjects who received at least one dose of trial product.",
+        "Grupo rFXIII: Subjects received 35 IU/kg rFXIII every 4th week (28±2 days) during a treatment period of 52 weeks. In case of acute bleeding episodes, any additional treatment as per investigator judgment was to be according to local standard practice. Additional doses of rFXIII could therefore not be used to treat such breakthrough bleedings",
+        "Desfecho primário: Rate (Number Per Subject Year) of Bleeding Episodes Requiring Treatment With a FXIII Containing Product During the Treatment Period; período: For a period of 322 days (approximately one year) comprised of a screening visit (Visit 1), treatment period (Visits 2-15), unscheduled visit and end-of-trial visit (Visit 16).; medida: MEAN; unidade: bleeding episodes per subject per year. rFXIII: 0.138",
+        "Denominadores registrados (grupo, Participants): rFXIII: 41"
+      ],
+      "preservado": false,
+      "consultado_em_registro": "2026-12-08T22:06:06.204776+00:00",
+      "contexto_original": {
+        "fonte": "https://clinicaltrials.gov/study/NCT00713648",
+        "condicoes": [
+          "Congenital Bleeding Disorder",
+          "Congenital FXIII Deficiency"
+        ],
+        "intervencoes": [
+          {
+            "type": "DRUG",
+            "name": "catridecacog",
+            "description": "35 IU/kg body weight, i.v. administration, once every 4 weeks",
+            "armGroupLabels": [
+              "rFXIII"
+            ]
+          }
+        ],
+        "desenho": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE3"
+          ],
+          "designInfo": {
+            "allocation": "NON_RANDOMIZED",
+            "interventionModel": "SINGLE_GROUP",
+            "primaryPurpose": "PREVENTION",
+            "maskingInfo": {
+              "masking": "NONE"
+            }
+          },
+          "enrollmentInfo": {
+            "count": 41,
+            "type": "ACTUAL"
+          }
+        },
+        "elegibilidade": {
+          "eligibilityCriteria": "Inclusion Criteria:\n\n* Diagnosis of congenital FXIII A-subunit deficiency (confirmed by genotyping at screening visit)\n* Treatment with regular FXIII replacement therapy initiated at least 6 months prior to screening and one of the following : a documented history of at least one 1 treatment-requiring bleeding episode prior to initiation of regular replacement therapy or a documented family history of FXIII congenital deficiency (only for subjects on regular replacement therapy prior to screening)\n* Documented history of at least two 2 bleeding episodes requiring treatment with FXIII containing blood products within the last 12 months prior to screening (only for subjects receiving on-demand treatment prior to screening)\n\nExclusion Criteria:\n\n* Known neutralizing antibodies (inhibitors) towards FXIII\n* Any known congenital or acquired coagulation disorder other than congenital FXIII deficiency\n* Documented history of at least 2 treatment-requiring bleeding episodes per year during previous regular replacement therapy with FXIII containing blood products (fresh frozen plasma (FFP), plasma-derived FXIII (pd FXIII) and cryoprecipitate)\n* Known or suspected allergy to trial product(s) or related products\n* Planned major surgery during the trial period. Catheter, ports and dental extractions do not count as surgeries and will not exclude the subject\n* Renal insufficiency defined as current dialysis therapy\n* Any history of confirmed venous or arterial thrombo-embolic events",
+          "healthyVolunteers": false,
+          "sex": "ALL",
+          "minimumAge": "6 Years",
+          "stdAges": [
+            "CHILD",
+            "ADULT",
+            "OLDER_ADULT"
+          ]
+        },
+        "desfechos_primarios": [
+          {
+            "title": "Rate (Number Per Subject Year) of Bleeding Episodes Requiring Treatment With a FXIII Containing Product During the Treatment Period",
+            "description": "It represents the incidence of bleeding episodes requiring treatment with a FXIII-containing product.",
+            "populationDescription": "Full analysis set - consisting of a total of 41 subjects who received at least one dose of trial product.",
+            "timeFrame": "For a period of 322 days (approximately one year) comprised of a screening visit (Visit 1), treatment period (Visits 2-15), unscheduled visit and end-of-trial visit (Visit 16).",
+            "unitOfMeasure": "bleeding episodes per subject per year",
+            "paramType": "MEAN",
+            "dispersionType": "Full Range",
+            "groups": [
+              {
+                "id": "OG000",
+                "title": "rFXIII",
+                "description": "Subjects received 35 IU/kg rFXIII every 4th week (28±2 days) during a treatment period of 52 weeks. In case of acute bleeding episodes, any additional treatment as per investigator judgment was to be according to local standard practice. Additional doses of rFXIII could therefore not be used to treat such breakthrough bleedings"
+              }
+            ],
+            "denoms": [
+              {
+                "units": "Participants",
+                "counts": [
+                  {
+                    "groupId": "OG000",
+                    "value": "41"
+                  }
+                ]
+              }
+            ],
+            "classes": [
+              {
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "0.138",
+                        "lowerLimit": "0",
+                        "upperLimit": "2"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "analyses": [
+              {
+                "groupIds": [
+                  "OG000"
+                ],
+                "testedNonInferiority": false,
+                "nonInferiorityType": "SUPERIORITY_OR_OTHER",
+                "statisticalMethod": "Poisson model (log-link)",
+                "statisticalComment": "The estimated rate was adjusted for age and overdispersion which was estimated by Pearson's chi-square statistic divided by its degrees of freedom.",
+                "paramType": "Mean (Lambda)",
+                "paramValue": "0.048",
+                "ciPctValue": "95",
+                "ciLowerLimit": "0.0094",
+                "ciUpperLimit": "0.2501",
+                "estimateComment": "Mean (Lambda) refer to the estimate of the annualised bleeding rate"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "nct": "NCT01253811",
+      "titulo": "Safety and Efficacy of Monthly Replacement Therapy With Recombinant Factor XIII (rFXIII) in Paediatric Subjects With Congenital Factor XIII A-subunit Deficiency",
+      "atualizado_em": "2016-06-24",
+      "nivel_evidencia": "humanos",
+      "linhas": [
+        "Condições registradas: Congenital Bleeding Disorder; Congenital FXIII Deficiency",
+        "Participantes inscritos: 6. Sexo: ALL; idade mínima: 1 Year; idade máxima: 6 Years.",
+        "Desfecho primário: Number of Treatment Emergent (Serious and Non-serious) Adverse Events. Período: Week 0 to end of trial visit (week 173) for a minimum period of 52 weeks.. Medida: NUMBER; unidade: number of events.",
+        "Descrição do desfecho: An adverse event was described as any untoward medical occurrence in a subject or clinical investigation subject administered a pharmaceutical product, and which does not necessarily have a causal relationship with this treatment. Treatment emergent adverse events (serious and non-serious), defined as adverse events occurring from first trial product administration to the end of the subject's participation in the trial.",
+        "População analisada: The safety analysis set included all subjects who received at least one dose of the trial product.",
+        "Grupo rFXIII 35 IU/kg: Subjects received 35 IU/kg recombinant factor XIII (rFXIII) slow intravenous (i.v.) administered every 4 weeks (28 ± 2 days) as preventive treatment of bleeding episodes. Each dose was reconstituted, diluted with saline and injection was given at a rate not exceeding 1-2 mL min-1. This dose was identical to the dose administered in the trial F13CD-3760. The correct dosing was calculated based on subject's body weight. Subjects received rFXIII either at the clinic during the first year or as home treatment after one year, and only if allowed, according to local regulations.",
+        "Desfecho primário: Number of Treatment Emergent (Serious and Non-serious) Adverse Events; período: Week 0 to end of trial visit (week 173) for a minimum period of 52 weeks.; medida: NUMBER; unidade: number of events. All adverse events: rFXIII 35 IU/kg: 100 | Serious adverse events: rFXIII 35 IU/kg: 2 | Non-serious adverse events: rFXIII 35 IU/kg: 98",
+        "Denominadores registrados (All adverse events, Participants): rFXIII 35 IU/kg: 6",
+        "Denominadores registrados (Serious adverse events, Participants): rFXIII 35 IU/kg: 6",
+        "Denominadores registrados (Non-serious adverse events, Participants): rFXIII 35 IU/kg: 6"
+      ],
+      "preservado": false,
+      "consultado_em_registro": "2026-12-08T22:06:06.204776+00:00",
+      "contexto_original": {
+        "fonte": "https://clinicaltrials.gov/study/NCT01253811",
+        "condicoes": [
+          "Congenital Bleeding Disorder",
+          "Congenital FXIII Deficiency"
+        ],
+        "intervencoes": [
+          {
+            "type": "DRUG",
+            "name": "catridecacog",
+            "description": "Intravenous injection of a single dose of recombinant factor XIII, 35 IU/kg body weight every 4th week",
+            "armGroupLabels": [
+              "rFXIII 35 IU/kg"
+            ],
+            "otherNames": [
+              "recombinant factor XIII"
+            ]
+          }
+        ],
+        "desenho": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE3"
+          ],
+          "designInfo": {
+            "allocation": "NA",
+            "interventionModel": "SINGLE_GROUP",
+            "primaryPurpose": "TREATMENT",
+            "maskingInfo": {
+              "masking": "NONE"
+            }
+          },
+          "enrollmentInfo": {
+            "count": 6,
+            "type": "ACTUAL"
+          }
+        },
+        "elegibilidade": {
+          "eligibilityCriteria": "Inclusion Criteria:\n\n* Completed participation in trial F13CD-3760 (NCT01230021)\n\nExclusion Criteria:\n\n* Known or suspected hypersensitivity to trial product or related products\n* Known history of development of inhibitors against FXIII (factor XIII)\n* Hereditary or acquired coagulation disorder other than FXIII congenital deficiency\n* Platelet count (thrombocytes) less than 50X10e9 / L\n* Previous history of autoimmune disorder involving autoantibodies e.g., systemic lupus erythematosus\n* Previous history of arterial or venous thromboembolic events e.g., cerebrovascular accident or deep vein thrombosis\n* Any disease or condition which, judged by the trial physician, could imply a potential hazard to the subject, interfere with the trial participation or trial outcome including renal and/or liver dysfunction",
+          "healthyVolunteers": false,
+          "sex": "ALL",
+          "minimumAge": "1 Year",
+          "maximumAge": "6 Years",
+          "stdAges": [
+            "CHILD"
+          ]
+        },
+        "desfechos_primarios": [
+          {
+            "title": "Number of Treatment Emergent (Serious and Non-serious) Adverse Events",
+            "description": "An adverse event was described as any untoward medical occurrence in a subject or clinical investigation subject administered a pharmaceutical product, and which does not necessarily have a causal relationship with this treatment. Treatment emergent adverse events (serious and non-serious), defined as adverse events occurring from first trial product administration to the end of the subject's participation in the trial.",
+            "populationDescription": "The safety analysis set included all subjects who received at least one dose of the trial product.",
+            "timeFrame": "Week 0 to end of trial visit (week 173) for a minimum period of 52 weeks.",
+            "unitOfMeasure": "number of events",
+            "paramType": "NUMBER",
+            "groups": [
+              {
+                "id": "OG000",
+                "title": "rFXIII 35 IU/kg",
+                "description": "Subjects received 35 IU/kg recombinant factor XIII (rFXIII) slow intravenous (i.v.) administered every 4 weeks (28 ± 2 days) as preventive treatment of bleeding episodes. Each dose was reconstituted, diluted with saline and injection was given at a rate not exceeding 1-2 mL min-1. This dose was identical to the dose administered in the trial F13CD-3760. The correct dosing was calculated based on subject's body weight. Subjects received rFXIII either at the clinic during the first year or as home treatment after one year, and only if allowed, according to local regulations."
+              }
+            ],
+            "denoms": [
+              {
+                "units": "Participants",
+                "counts": [
+                  {
+                    "groupId": "OG000",
+                    "value": "6"
+                  }
+                ]
+              }
+            ],
+            "classes": [
+              {
+                "title": "All adverse events",
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "100"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "Serious adverse events",
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "2"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "Non-serious adverse events",
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "98"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,156 @@
+{
+  "consultado_em": "2026-12-08T22:06:09.251603+00:00",
+  "estudos": [
+    {
+      "nct": "NCT03802396",
+      "titulo": "Modulating ApoE Signalling to Reduce Brain Inflammation, deLirium and postopErative Cognitive Dysfunction",
+      "atualizado_em": "2024-10-16",
+      "nivel_evidencia": "humanos",
+      "linhas": [
+        "Condições registradas: Postoperative Delirium; Postoperative Cognitive Dysfunction",
+        "Participantes inscritos: 203. Sexo: ALL; idade mínima: 60 Years; idade máxima: não informada.",
+        "Desfecho primário: Number of Adverse Events (AEs) of Grade II or Higher Per Patient. Período: up to 6-week follow-up. Medida: MEDIAN; unidade: events per participant.",
+        "Descrição do desfecho: Safety of CN-105 administration, as measured by adverse event (AE) rates of Grade II and higher in CN-105 versus placebo-treated patients.",
+        "População analisada: Participants who completed the study.",
+        "Grupo CN-105: The study drug will be administered by IV every 6 hours, beginning 1 hour prior to surgery, until postoperative day 3 or hospital discharge, whichever occurs first, up to a maximum of 13 doses.",
+        "Grupo Placebo: Patients will receive placebo intravenously every 6 hours, beginning 1 hour prior to surgery, until postoperative day 3 or hospital discharge, whichever occurs first, up to a maximum of 13 doses, identical to those receiving the study drug.",
+        "Desfecho primário: Number of Adverse Events (AEs) of Grade II or Higher Per Patient; período: up to 6-week follow-up; medida: MEDIAN; unidade: events per participant. CN-105: 1; Placebo: 2",
+        "Denominadores registrados (grupo, Participants): CN-105: 137; Placebo: 49"
+      ],
+      "preservado": false,
+      "consultado_em_registro": "2026-12-08T22:06:09.251603+00:00",
+      "contexto_original": {
+        "fonte": "https://clinicaltrials.gov/study/NCT03802396",
+        "condicoes": [
+          "Postoperative Delirium",
+          "Postoperative Cognitive Dysfunction"
+        ],
+        "intervencoes": [
+          {
+            "type": "DRUG",
+            "name": "CN-105",
+            "description": "Three doses of CN-105 will be used in three successive cohorts of 50 patients each.\n\n0.1 mg/kg (cohort 1), 0.5 mg/kg (cohort 2), 1 mg/kg (cohort 3)\n\nThe study drug will be administered by IV every 6 hours, beginning 1 hour prior to surgery, until postoperative day 3 or hospital discharge, whichever occurs first, up to a maximum of 13 doses.",
+            "armGroupLabels": [
+              "CN-105"
+            ]
+          },
+          {
+            "type": "DRUG",
+            "name": "Placebo",
+            "description": "Patients will receive placebo intravenously every 6 hours, beginning 1 hour prior to surgery, until postoperative day 3 or hospital discharge, whichever occurs first, up to a maximum of 13 doses, identical to those receiving the study drug.",
+            "armGroupLabels": [
+              "Placebo"
+            ]
+          }
+        ],
+        "desenho": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE2"
+          ],
+          "designInfo": {
+            "allocation": "RANDOMIZED",
+            "interventionModel": "PARALLEL",
+            "interventionModelDescription": "Investigators will enroll 201 patients total in this phase 2 escalating dose study, with escalating CN-105 doses occurring in three successive groups of 67 patients each. In each group of 67 patients, 50 will receive a given dose of CN-105 and 17 will receive placebo.",
+            "primaryPurpose": "PREVENTION",
+            "maskingInfo": {
+              "masking": "QUADRUPLE",
+              "maskingDescription": "Participants will be randomized to receive either CN-105 or placebo after they consent to participate in the trial. Participants will be enrolled in 1 of 3 dose cohorts of 67 subjects each. An independent statistician will prepare dose stratified mixed block size randomization lists in a 3 to 1 ratio to achieve the desired distribution of drug and placebo. In each block of 67 trial participants, 50 will receive CN-105 and 17 will receive placebo, in a double-blind fashion.\n\nCN-105 and placebo will be prepared in identical bags labelled simply with the trial participant's number (1-201) to keep all trial staff and clinicians blinded to randomization. Only the investigational pharmacist will have the randomization list for each participant showing what dose of CN-105 or placebo will be administered. To minimize bias, investigators conducting the laboratory assays on the CSF and blood samples will be blinded to trial group assignment during the course of the trial.",
+              "whoMasked": [
+                "PARTICIPANT",
+                "CARE_PROVIDER",
+                "INVESTIGATOR",
+                "OUTCOMES_ASSESSOR"
+              ]
+            }
+          },
+          "enrollmentInfo": {
+            "count": 203,
+            "type": "ACTUAL"
+          }
+        },
+        "elegibilidade": {
+          "eligibilityCriteria": "Inclusion Criteria:\n\n* Age ≥ 60\n* Ability to speak English\n* Undergoing non-cardiac, non-neurologic surgical procedures; surgery scheduled to last \\> 2 hours; due to be admitted to the hospital following surgery\n\nExclusion Criteria:\n\n* Inmate of a correctional facility\n* Scheduled to receive systemic chemotherapy between the time of the two cognitive testing sessions\n* Known inability to undergo LPs due to anticoagulant use, severe anxiety, or other clinical contraindication known ahead of time.\n* Inappropriate for study inclusion based on the judgement of the principal investigator.\n* If a patient undergoes major head trauma that occurs between the times of the two cognitive testing sessions, then they will be withdrawn from the study.",
+          "healthyVolunteers": true,
+          "sex": "ALL",
+          "minimumAge": "60 Years",
+          "stdAges": [
+            "ADULT",
+            "OLDER_ADULT"
+          ]
+        },
+        "desfechos_primarios": [
+          {
+            "title": "Number of Adverse Events (AEs) of Grade II or Higher Per Patient",
+            "description": "Safety of CN-105 administration, as measured by adverse event (AE) rates of Grade II and higher in CN-105 versus placebo-treated patients.",
+            "populationDescription": "Participants who completed the study.",
+            "timeFrame": "up to 6-week follow-up",
+            "unitOfMeasure": "events per participant",
+            "paramType": "MEDIAN",
+            "dispersionType": "Inter-Quartile Range",
+            "groups": [
+              {
+                "id": "OG000",
+                "title": "CN-105",
+                "description": "The study drug will be administered by IV every 6 hours, beginning 1 hour prior to surgery, until postoperative day 3 or hospital discharge, whichever occurs first, up to a maximum of 13 doses."
+              },
+              {
+                "id": "OG001",
+                "title": "Placebo",
+                "description": "Patients will receive placebo intravenously every 6 hours, beginning 1 hour prior to surgery, until postoperative day 3 or hospital discharge, whichever occurs first, up to a maximum of 13 doses, identical to those receiving the study drug."
+              }
+            ],
+            "denoms": [
+              {
+                "units": "Participants",
+                "counts": [
+                  {
+                    "groupId": "OG000",
+                    "value": "137"
+                  },
+                  {
+                    "groupId": "OG001",
+                    "value": "49"
+                  }
+                ]
+              }
+            ],
+            "classes": [
+              {
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "1",
+                        "lowerLimit": "1",
+                        "upperLimit": "3"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "2",
+                        "lowerLimit": "1",
+                        "upperLimit": "5"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "analyses": [
+              {
+                "groupIds": [
+                  "OG000",
+                  "OG001"
+                ],
+                "nonInferiorityType": "OTHER",
+                "pValue": "0.025",
+                "statisticalMethod": "Wilcoxon (Mann-Whitney)"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

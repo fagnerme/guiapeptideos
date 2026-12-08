@@ -24,15 +24,12 @@ Gerado em 2026-12-08. Grupos de rótulos de suplementos no mercado dos EUA sem c
 | Sulbutiamine | Suplemento e metabólito | 8525 |
 | Macaenes | Suplemento e metabólito | 8204 |
 | Chromium Nicotinate | Suplemento e metabólito | 8022 |
-| Carotenoid | Suplemento e metabólito | 7256 |
 | Neoxanthin | Suplemento e metabólito | 7256 |
 | Phytofluene | Suplemento e metabólito | 7256 |
 | Cupric ascorbate | Suplemento e metabólito | 6803 |
 | Linolenic acid | Suplemento e metabólito | 6218 |
 | Alpha-Linolenic Acid | Suplemento e metabólito | 5877 |
-| Omega-3 fatty acids | Suplemento e metabólito | 5610 |
 | L-Leucine | Suplemento e metabólito | 5473 |
-| Isoleucine | Suplemento e metabólito | 5324 |
 | Valine | Suplemento e metabólito | 5324 |
 | IP-6 | Suplemento e metabólito | 4543 |
 | Glutamic Acid | Suplemento e metabólito | 4315 |

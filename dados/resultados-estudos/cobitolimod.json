@@ -1,0 +1,394 @@
+{
+  "consultado_em": "2026-12-08T22:06:09.812236+00:00",
+  "estudos": [
+    {
+      "nct": "NCT01493960",
+      "titulo": "The Efficacy and Safety of Cobitolimod (Kappaproct®) in Chronic Active Treatment Refractory Ulcerative Colitis Patients",
+      "atualizado_em": "2023-01-10",
+      "nivel_evidencia": "humanos",
+      "linhas": [
+        "Condições registradas: Colitis, Ulcerative",
+        "Participantes inscritos: 131. Sexo: ALL; idade mínima: 18 Years; idade máxima: não informada.",
+        "Desfecho primário: Induction of Clinical Remission. Período: Week 12. Medida: NUMBER; unidade: Percentage of participants.",
+        "Descrição do desfecho: The induction of clinical remission at week 12, defined as a CAI score of ≤4.(Full Analysis Set)",
+        "População analisada: The FAS consited of all randomized patients who met the inclusion criteria (as assessed by the investigator on the inclusion/exclusion criteria form), and received at least 1 dose of study drug (active or placebo), and who had at least 1 post randomization eligible value of the primary efficacy endpoint",
+        "Grupo Cobitolimod: 2 doses 4 weeks apart\n\nCobitolimod: 30 mg rectal dose at week 0 and 4",
+        "Grupo Placebo: 2 doses 4 weeks apart\n\nPlacebo: Rectal dose at week 0 and 4",
+        "Desfecho primário: Induction of Clinical Remission; período: Week 12; medida: NUMBER; unidade: Percentage of participants. Cobitolimod: 44.4; Placebo: 46.5",
+        "Denominadores registrados (grupo, Participants): Cobitolimod: 81; Placebo: 43"
+      ],
+      "preservado": false,
+      "consultado_em_registro": "2026-12-08T22:06:09.812236+00:00",
+      "contexto_original": {
+        "fonte": "https://clinicaltrials.gov/study/NCT01493960",
+        "condicoes": [
+          "Colitis, Ulcerative"
+        ],
+        "intervencoes": [
+          {
+            "type": "DRUG",
+            "name": "Cobitolimod",
+            "description": "30 mg rectal dose at week 0 and 4",
+            "armGroupLabels": [
+              "Cobitolimod"
+            ],
+            "otherNames": [
+              "DIMS0150, Kappaproct"
+            ]
+          },
+          {
+            "type": "DRUG",
+            "name": "Placebo",
+            "description": "Rectal dose at week 0 and 4",
+            "armGroupLabels": [
+              "Placebo"
+            ]
+          }
+        ],
+        "desenho": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE3"
+          ],
+          "designInfo": {
+            "allocation": "RANDOMIZED",
+            "interventionModel": "PARALLEL",
+            "primaryPurpose": "TREATMENT",
+            "maskingInfo": {
+              "masking": "QUADRUPLE",
+              "whoMasked": [
+                "PARTICIPANT",
+                "CARE_PROVIDER",
+                "INVESTIGATOR",
+                "OUTCOMES_ASSESSOR"
+              ]
+            }
+          },
+          "enrollmentInfo": {
+            "count": 131,
+            "type": "ACTUAL"
+          }
+        },
+        "elegibilidade": {
+          "eligibilityCriteria": "Inclusion Criteria:\n\n1. Male or female ≥ 18 years of age.\n2. Well established diagnosis of moderate to moderately severe chronic active UC with a CAI score ≥9, an endoscopic score ≥2, not responding adequately to currently available therapies and potential candidates for colectomy. Previously tried therapies should include:\n\n   * At least one treatment course with mesalazine; at least 2.4 g/day for at least 4 weeks, or at least one treatment course with similar drugs in this class.\n   * At least one full dose treatment course of corticosteroids (which can be the treatment of a recent relapse), with up to 0.75 mg/kg as a starting dose or highest dose according to local clinical practice.\n   * At least one treatment course of azathioprine or mercaptopurine of at least 3 months duration and/or at least one adequate treatment course of an anti-TNF alpha.\n   * Any unsuccessful combination treatment of the above.\n   * May have tried treatment with cyclosporine and/or tacrolimus or any other immunosuppressant/immunomodulating agent.\n   * Intolerance to any of the above medications is judged as inadequate response.\n3. Patients shall at study enrolment be on an accumulated stable tolerable GCS dose equivalent to at least 140 mg of prednisolone/prednisone (by any route of administration) for the last two weeks. Patients may also be on concomitant therapies such as, but not restricted to, 5-ASA, azathioprine and sulphasalazine.\n4. Ability to understand the treatment, willingness to comply with all study requirements, and ability to provide informed consent.\n\nExclusion Criteria:\n\n1. Patients with suspicion of Crohn's enterocolitis, ischaemic colitis, radiation colitis, diverticular disease associated colitis, as well as microscopic colitis should be excluded. Patients with disease limited to the rectum (ulcerative proctitis) should also be excluded.\n2. History or presence of a clinically significant cardiovascular, hepatic, renal, haematological, endocrine, neurological, psychiatric disease, or immune compromised state as judged relevant by the investigator.\n3. Patients with acute fulminant UC and/or signs of systemic toxicity to an extent that requires immediate surgical action.\n4. History or presence of any colonic malignancy and/or dysplasia.\n5. Concomitant treatment with cyclosporine, tacrolimus, anti-TNFs or similar immunosuppressants/immunomodulators is not allowed and should have been discontinued 4 weeks before enrolment. Patients who fail the wash-out criteria can undergo wash-out and be re-screened at a later time point. Ongoing treatment of anti-TNFs, tacrolimus or similar immunomodulators/immunosuppressant drugs should only be stopped in case of documented lack of efficacy or in case of intolerable side effects.\n6. Treatment with antibiotics or Non-Steroidal Anti-Inflammatory Drugs (NSAIDs) within two weeks before enrolment.\n7. An active ongoing infection.\n8. History of latent or active tuberculosis, evidence of prior or currently active tuberculosis by chest x-ray, patient with or having had frequent close contact with person with active tuberculosis, patients who previously have tested positive for a tuberculin skin test, or Mantoux (PPD) test, except in the case of previous vaccination or positive interferon gamma release test during screening or within 12 weeks prior to randomisation.\n9. Known history of HIV infection based on documented history with positive serology or HIV positive serology.\n10. Previously documented positive hepatitis B surface antigen determination, determination of total antibodies to the hepatitis B capsid antigen and/or hepatitis C antibody (HCVAb) with confirmation using the ribonucleic acid of hepatitis B virus.\n11. Positive Clostridium difficile stool assay.\n12. Currently receiving parenteral nutrition or blood transfusions.\n13. Pregnancy or breast-feeding.\n14. Women of childbearing potential not using reliable contraceptive methods (reliable methods are barrier protection, hormonal contraception, intra-uterine device or abstinence) throughout the duration of the study (52 weeks).\n15. Concurrent participation in another clinical study with investigational therapy or previous use of investigational therapy within 30 days before enrolment. Patients who fail the wash-out criteria can undergo wash-out and be re-screened at a later time point.",
+          "healthyVolunteers": false,
+          "sex": "ALL",
+          "minimumAge": "18 Years",
+          "stdAges": [
+            "ADULT",
+            "OLDER_ADULT"
+          ]
+        },
+        "desfechos_primarios": [
+          {
+            "title": "Induction of Clinical Remission",
+            "description": "The induction of clinical remission at week 12, defined as a CAI score of ≤4.(Full Analysis Set)",
+            "populationDescription": "The FAS consited of all randomized patients who met the inclusion criteria (as assessed by the investigator on the inclusion/exclusion criteria form), and received at least 1 dose of study drug (active or placebo), and who had at least 1 post randomization eligible value of the primary efficacy endpoint",
+            "timeFrame": "Week 12",
+            "unitOfMeasure": "Percentage of participants",
+            "paramType": "NUMBER",
+            "dispersionType": "95% Confidence Interval",
+            "groups": [
+              {
+                "id": "OG000",
+                "title": "Cobitolimod",
+                "description": "2 doses 4 weeks apart\n\nCobitolimod: 30 mg rectal dose at week 0 and 4"
+              },
+              {
+                "id": "OG001",
+                "title": "Placebo",
+                "description": "2 doses 4 weeks apart\n\nPlacebo: Rectal dose at week 0 and 4"
+              }
+            ],
+            "denoms": [
+              {
+                "units": "Participants",
+                "counts": [
+                  {
+                    "groupId": "OG000",
+                    "value": "81"
+                  },
+                  {
+                    "groupId": "OG001",
+                    "value": "43"
+                  }
+                ]
+              }
+            ],
+            "classes": [
+              {
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "44.4",
+                        "lowerLimit": "34.1",
+                        "upperLimit": "55.3"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "46.5",
+                        "lowerLimit": "32.5",
+                        "upperLimit": "61.1"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "nct": "NCT03178669",
+      "titulo": "The Efficacy of Cobitolimod in Patients With Moderate to Severe Active Ulcerative Colitis",
+      "atualizado_em": "2021-02-01",
+      "nivel_evidencia": "humanos",
+      "linhas": [
+        "Condições registradas: Ulcerative Colitis",
+        "Participantes inscritos: 213. Sexo: ALL; idade mínima: 18 Years; idade máxima: não informada.",
+        "Desfecho primário: Clinical Remission. Período: 6 weeks after first treatment. Medida: COUNT_OF_PARTICIPANTS; unidade: Participants.",
+        "Descrição do desfecho: Patients with clinical remission at Week 6 (yes=1, no=0), defined by Modified Mayo sub scores, i) rectal bleeding of 0, ii) stool frequency of 0 or 1 (with at least one point decrease from Baseline, Week 0), and iii) endoscopy score of 0 or 1 (excluding friability).",
+        "População analisada: The full analysis set (FAS), was based on the intention-to-treat (ITT) principles, which consists of all randomised patients who meet the inclusion criteria (as assessed by the investigator on the inclusion/exclusion criteria form), and receive at least one dose of the study drug (active or placebo). Missing data was replaced using Non Responder Imputation (NRI). Number of observed data is presented.",
+        "Grupo Cobitolimod Dose 2x31 mg: Dose 31 mg of cobitolimod at 2 occasions, placebo at 2 occasions\n\ncobitolimod: Rectal administration",
+        "Grupo Cobitolimod Dose 2x125 mg: Dose 125 mg of cobitolimod at 2 occasions, placebo at 2 occasions\n\ncobitolimod: Rectal administration",
+        "Grupo Cobitolimod Dose 2x250 mg: Dose 250 mg of cobitolimod at 2 occasions, placebo at 2 occasions\n\ncobitolimod: Rectal administration",
+        "Grupo Cobitolimod Dose 4x125 mg: Dose 125 mg of cobitolimod, at 4 occasions\n\ncobitolimod: Rectal administration",
+        "Grupo Placebo: Placebo at four occasions\n\nPlacebo: Solution manufactured to mimic cobitolimod",
+        "Desfecho primário: Clinical Remission; período: 6 weeks after first treatment; medida: COUNT_OF_PARTICIPANTS; unidade: Participants. Cobitolimod Dose 2x31 mg: 5; Cobitolimod Dose 2x125 mg: 2; Cobitolimod Dose 2x250 mg: 9; Cobitolimod Dose 4x125 mg: 4; Placebo: 3",
+        "Denominadores registrados (grupo, Participants): Cobitolimod Dose 2x31 mg: 40; Cobitolimod Dose 2x125 mg: 43; Cobitolimod Dose 2x250 mg: 42; Cobitolimod Dose 4x125 mg: 42; Placebo: 44"
+      ],
+      "preservado": false,
+      "consultado_em_registro": "2026-12-08T22:06:09.812236+00:00",
+      "contexto_original": {
+        "fonte": "https://clinicaltrials.gov/study/NCT03178669",
+        "condicoes": [
+          "Ulcerative Colitis"
+        ],
+        "intervencoes": [
+          {
+            "type": "DRUG",
+            "name": "cobitolimod",
+            "description": "Rectal administration",
+            "armGroupLabels": [
+              "Cobitolimod Dose 2x125 mg",
+              "Cobitolimod Dose 2x250 mg",
+              "Cobitolimod Dose 2x31 mg",
+              "Cobitolimod Dose 4x125 mg"
+            ],
+            "otherNames": [
+              "Kappaproct"
+            ]
+          },
+          {
+            "type": "DRUG",
+            "name": "Placebo",
+            "description": "Solution manufactured to mimic cobitolimod",
+            "armGroupLabels": [
+              "Placebo"
+            ],
+            "otherNames": [
+              "Placebo (for cobitolimod)"
+            ]
+          }
+        ],
+        "desenho": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE2"
+          ],
+          "designInfo": {
+            "allocation": "RANDOMIZED",
+            "interventionModel": "PARALLEL",
+            "primaryPurpose": "TREATMENT",
+            "maskingInfo": {
+              "masking": "QUADRUPLE",
+              "whoMasked": [
+                "PARTICIPANT",
+                "CARE_PROVIDER",
+                "INVESTIGATOR",
+                "OUTCOMES_ASSESSOR"
+              ]
+            }
+          },
+          "enrollmentInfo": {
+            "count": 213,
+            "type": "ACTUAL"
+          }
+        },
+        "elegibilidade": {
+          "eligibilityCriteria": "Inclusion Criteria:\n\n* Age ≥ 18 years old\n* Established diagnosis of Ulcerative Colitis (UC)\n* Moderately to severely active left sided UC assessed by central reading\n* Current oral 5-Aminosalicylic Acid (5-ASA)/ Sulphasalazine (SP) use or a history of oral 5-ASA/SP use\n* Current Glucocorticosteroids (GCS) use or history of GCS dependency, refractory, or intolerance\n* Demonstrated an inadequate response, loss of response, or intolerance to at least one of the following agents:\n\n  * Immunomodulators\n  * Tumor Necrosis Factor alpha (TNF-α) inhibitors and/or anti-integrins\n\nExclusion Criteria:\n\n* Suspicion of differential diagnosis\n* Acute fulminant UC and/or signs of systemic toxicity\n* UC limited to the rectum (disease which extend \\<15 cm above the anal verge)\n* History of malignancy\n* History or presence of any clinically significant disorder\n* Concomitant treatment with cyclosporine, methotrexate, tacrolimus, TNF-α inhibitors, anti-integrins or similar immunosuppressants and immunomodulators\n* Treatment with rectal GCS, 5-ASA/SP or tacrolimus\n* Long term treatment with antibiotics or non-steroidal anti-inflammatory drugs (NSAIDs)\n* Serious active infection\n* Gastrointestinal infections\n* Currently receiving parenteral nutrition or blood transfusions\n* Females who are lactating or have a positive serum pregnancy test\n* Women of childbearing potential not using reliable contraceptive methods\n* Concurrent participation in another clinical study\n* Previous exposure to cobitolimod",
+          "healthyVolunteers": false,
+          "sex": "ALL",
+          "minimumAge": "18 Years",
+          "stdAges": [
+            "ADULT",
+            "OLDER_ADULT"
+          ]
+        },
+        "desfechos_primarios": [
+          {
+            "title": "Clinical Remission",
+            "description": "Patients with clinical remission at Week 6 (yes=1, no=0), defined by Modified Mayo sub scores, i) rectal bleeding of 0, ii) stool frequency of 0 or 1 (with at least one point decrease from Baseline, Week 0), and iii) endoscopy score of 0 or 1 (excluding friability).",
+            "populationDescription": "The full analysis set (FAS), was based on the intention-to-treat (ITT) principles, which consists of all randomised patients who meet the inclusion criteria (as assessed by the investigator on the inclusion/exclusion criteria form), and receive at least one dose of the study drug (active or placebo). Missing data was replaced using Non Responder Imputation (NRI). Number of observed data is presented.",
+            "timeFrame": "6 weeks after first treatment",
+            "unitOfMeasure": "Participants",
+            "paramType": "COUNT_OF_PARTICIPANTS",
+            "groups": [
+              {
+                "id": "OG000",
+                "title": "Cobitolimod Dose 2x31 mg",
+                "description": "Dose 31 mg of cobitolimod at 2 occasions, placebo at 2 occasions\n\ncobitolimod: Rectal administration"
+              },
+              {
+                "id": "OG001",
+                "title": "Cobitolimod Dose 2x125 mg",
+                "description": "Dose 125 mg of cobitolimod at 2 occasions, placebo at 2 occasions\n\ncobitolimod: Rectal administration"
+              },
+              {
+                "id": "OG002",
+                "title": "Cobitolimod Dose 2x250 mg",
+                "description": "Dose 250 mg of cobitolimod at 2 occasions, placebo at 2 occasions\n\ncobitolimod: Rectal administration"
+              },
+              {
+                "id": "OG003",
+                "title": "Cobitolimod Dose 4x125 mg",
+                "description": "Dose 125 mg of cobitolimod, at 4 occasions\n\ncobitolimod: Rectal administration"
+              },
+              {
+                "id": "OG004",
+                "title": "Placebo",
+                "description": "Placebo at four occasions\n\nPlacebo: Solution manufactured to mimic cobitolimod"
+              }
+            ],
+            "denoms": [
+              {
+                "units": "Participants",
+                "counts": [
+                  {
+                    "groupId": "OG000",
+                    "value": "40"
+                  },
+                  {
+                    "groupId": "OG001",
+                    "value": "43"
+                  },
+                  {
+                    "groupId": "OG002",
+                    "value": "42"
+                  },
+                  {
+                    "groupId": "OG003",
+                    "value": "42"
+                  },
+                  {
+                    "groupId": "OG004",
+                    "value": "44"
+                  }
+                ]
+              }
+            ],
+            "classes": [
+              {
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "5"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "2"
+                      },
+                      {
+                        "groupId": "OG002",
+                        "value": "9"
+                      },
+                      {
+                        "groupId": "OG003",
+                        "value": "4"
+                      },
+                      {
+                        "groupId": "OG004",
+                        "value": "3"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "analyses": [
+              {
+                "groupIds": [
+                  "OG000",
+                  "OG004"
+                ],
+                "nonInferiorityType": "SUPERIORITY",
+                "pValue": "0.1806",
+                "pValueComment": "one-sided and adjusted for stratification factors, p values of less than 0.10 were regarded as statistically significant.",
+                "statisticalMethod": "Cochran-Mantel-Haenszel",
+                "paramType": "Odds Ratio (OR)",
+                "paramValue": "2.0",
+                "ciPctValue": "80",
+                "ciNumSides": "TWO_SIDED",
+                "ciLowerLimit": "0.75",
+                "ciUpperLimit": "5.47"
+              },
+              {
+                "groupIds": [
+                  "OG001",
+                  "OG004"
+                ],
+                "nonInferiorityType": "SUPERIORITY",
+                "pValue": "0.6649",
+                "pValueComment": "one-sided and adjusted for stratification factors, p values of less than 0.10 were regarded as statistically significant.",
+                "statisticalMethod": "Cochran-Mantel-Haenszel",
+                "paramType": "Odds Ratio (OR)",
+                "paramValue": "0.7",
+                "ciPctValue": "80",
+                "ciNumSides": "TWO_SIDED",
+                "ciLowerLimit": "0.20",
+                "ciUpperLimit": "2.24"
+              },
+              {
+                "groupIds": [
+                  "OG002",
+                  "OG004"
+                ],
+                "nonInferiorityType": "SUPERIORITY",
+                "pValue": "0.0247",
+                "pValueComment": "one-sided and adjusted for stratification factors, p values of less than 0.10 were regarded as statistically significant.",
+                "statisticalMethod": "Cochran-Mantel-Haenszel",
+                "paramType": "Odds Ratio (OR)",
+                "paramValue": "3.8",
+                "ciPctValue": "80",
+                "ciNumSides": "TWO_SIDED",
+                "ciLowerLimit": "1.53",
+                "ciUpperLimit": "9.47"
+              },
+              {
+                "groupIds": [
+                  "OG003",
+                  "OG004"
+                ],
+                "nonInferiorityType": "SUPERIORITY",
+                "pValue": "0.3279",
+                "pValueComment": "one-sided and adjusted for stratification factors, p values of less than 0.10 were regarded as statistically significant.",
+                "statisticalMethod": "Cochran-Mantel-Haenszel",
+                "paramType": "Odds Ratio (OR)",
+                "paramValue": "1.4",
+                "ciPctValue": "80",
+                "ciNumSides": "TWO_SIDED",
+                "ciLowerLimit": "0.52",
+                "ciUpperLimit": "3.88"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

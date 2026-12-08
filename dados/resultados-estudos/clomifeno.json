@@ -1,0 +1,290 @@
+{
+  "consultado_em": "2026-12-08T22:06:08.998836+00:00",
+  "estudos": [
+    {
+      "nct": "NCT00719186",
+      "titulo": "Pregnancy in Polycystic Ovary Syndrome II",
+      "atualizado_em": "2018-06-14",
+      "nivel_evidencia": "humanos",
+      "linhas": [
+        "O registro foi encontrado, mas faltam dados estruturados suficientes para apresentar resultados com contexto. Consulte a fonte."
+      ],
+      "preservado": false,
+      "consultado_em_registro": "2026-12-08T22:06:08.998836+00:00",
+      "contexto_original": {
+        "fonte": "https://clinicaltrials.gov/study/NCT00719186",
+        "condicoes": [
+          "Pregnancy",
+          "Polycystic Ovary Syndrome"
+        ],
+        "intervencoes": [
+          {
+            "type": "DRUG",
+            "name": "Clomiphene citrate",
+            "description": "Clomiphene citrate 50 mg every day for 5 days (day 3-7 of cycle), for a total of 5 cycles or 20 weeks",
+            "armGroupLabels": [
+              "A"
+            ],
+            "otherNames": [
+              "Clomid",
+              "Serophene"
+            ]
+          },
+          {
+            "type": "DRUG",
+            "name": "Letrozole",
+            "description": "Letrozole 2.5 mg every day for 5 days (day 3-7 of cycle), for a total of 5 cycles or 20 weeks",
+            "armGroupLabels": [
+              "B"
+            ],
+            "otherNames": [
+              "Femara"
+            ]
+          }
+        ],
+        "desenho": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE3"
+          ],
+          "designInfo": {
+            "allocation": "RANDOMIZED",
+            "interventionModel": "PARALLEL",
+            "primaryPurpose": "TREATMENT",
+            "maskingInfo": {
+              "masking": "QUADRUPLE",
+              "whoMasked": [
+                "PARTICIPANT",
+                "CARE_PROVIDER",
+                "INVESTIGATOR",
+                "OUTCOMES_ASSESSOR"
+              ]
+            }
+          },
+          "enrollmentInfo": {
+            "count": 750,
+            "type": "ACTUAL"
+          }
+        },
+        "elegibilidade": {
+          "eligibilityCriteria": "Inclusion Criteria:\n\nKey Inclusion Criteria (Must have ovulatory dysfunction and either hyperandrogenism or PCO)\n\n1. Chronic anovulation or oligomenorrhea: defined as spontaneous intermenstrual periods of ≥45 days or a total of ≤8 menses per year, or for women with suspected anovulatory bleeding, a midluteal serum progesterone level \\< 3 ng/mL is indicative of chronic anovulation. For women who have been on ovarian suppressive therapy or other confounding medication (i.e. insulin sensitizing agents) within the last year prior to the study, a history of ≤8 menses per year prior to the initiation of this prior therapy will qualify as evidence of oligomenorrhea. For women with more regular bleeding patterns, but who are suspected to be experiencing anovulatory bleeding, a midluteal progesterone level \\< 3ng/mL will be evidence of ovulatory dysfunction and qualify as anovulation. Undiagnosed persistent vaginal bleeding should be diagnosed and treated prior to enrollment.\n2. Hyperandrogenism (either Hirsutism or Hyperandrogenemia) or Polycystic Ovaries on Ultrasound:\n\n   1. Hirsutism is determined by a modified Ferriman-Gallwey Score \\>8 at screening exam (Hatch, Rosenfield et al. 1981 Aug 1). Subjects who have hirsutism do not need local or core labs documenting elevated androgen levels.\n   2. Hyperandrogenemia can be determined from local labs. Local cutoffs will be pre-determined by each site prior to study initiation. Hyperandrogenemia will be defined as an elevated total testosterone, or free androgen index (FAI)(in our lab at Penn State College of Medicine a total T \\> 50 ng/dL or a free androgen index \\>5) will allow entry into the study (Legro, Driscoll et al. 1998). The FAI is calculated from measurable values for total T and SHBG, as previously described (Miller, Rosner et al. 2004), using the following equation: (FAI = Total testosterone in nmol/L / SHBG in nmol/L) X 100. Outside lab values obtained within the last year documenting elevated T or FAI levels are sufficient to meet criteria of hyperandrogenemia.\n   3. Polycystic Ovaries on Ultrasound: We will use the revised Rotterdam criteria for diagnosing polycystic ovaries (Balen, Laven et al. 2003). PCO will be defined as either an ovary that contains 12 or more follicles measuring 2-9 mm in diameter, or an increased ovarian volume (\\> 10 cm3) on one ovary for entry into the study. If there is a follicle \\> 10 mm in diameter, the scan should be repeated at a time of ovarian quiescence in order to calculate volume and area if the subject does not otherwise qualify for the study. The presence of a single polycystic ovary (PCO), either by volume or morphology, is sufficient to provide the diagnosis.\n\nExclusion Criteria:\n\nWe will exclude subjects with medical conditions that represent contraindications to CC, aromatase inhibitors and/or pregnancy or who are unable to comply with the study procedures. We will exclude subjects with poorly controlled Type I or Type II diabetes; undiagnosed liver disease or dysfunction (based on serum liver enzyme testing); renal disease or abnormal serum renal function; significant anemia; history of deep venous thrombosis, pulmonary embolus, or cerebrovascular accident; uncontrolled hypertension, known symptomatic heart disease; history of or suspected cervical carcinoma, endometrial carcinoma, or breast carcinoma; undiagnosed vaginal bleeding, and use of other medications known to affect reproductive function or metabolism (e.g., OCP, GnRH agonists and antagonists, antiandrogens, gonadotropins, anti-obesity drugs, somatostatin, diazoxide, ACE inhibitors, and calcium channel blockers). As in PPCOS we will allow a 2 months washout period for subjects who desire to participate and discontinue exclusionary medications (most commonly OCP, but also possibly metformin), and a period of observation or treatment for correctable conditions.\n\nCouple Inclusion Criteria\n\n1. Sperm concentration of 14 million/mL in at least one ejaculate within the last year, with at least some motile sperm.\n2. Ability to have regular intercourse during the ovulation induction phase of the study.\n3. At least one patent tube and normal uterine cavity as determined by sonohysterogram, hysterosalpingogram, or hysteroscopy/laparoscopy within the last 3 years. An uncomplicated intrauterine non-IVF pregnancy and uncomplicated delivery and postpartum course resulting in live birth within the last three years will also serve as sufficient evidence of a patent tube and normal uterine cavity as long as the subject did not have, during the pregnancy or subsequently, risk factors for Asherman's syndrome or tubal disease or other disorder leading to an increased suspicion for intrauterine abnormality or tubal occlusion.\n4. No previous sterilization procedures (vasectomy, tubal ligation) that have been reversed. The prior procedure may affect study outcomes.\n\nSpecific Exclusion Criteria\n\n1. Current pregnancy.\n2. Patients on oral contraceptives, depo-progestins, or hormonal implants (including Implanon). A two month washout period will be required prior to screening for patients on these agents. Longer washouts may be necessary for certain depot contraceptive forms or implants, especially where the implants are still in place. A one-month washout will be required for patients on oral cyclic progestins.\n3. Patients with hyperprolactinemia (defined as two prolactin levels at least one week apart \\> 30 ng/mL or as determined by local normative values). The goal of eliminating patients with documented hyperprolactinemia is to decrease the heterogeneity of the PCOS population. These patients may be candidates for ovulation induction with alternate regimens (dopamine agonists). A normal level within the last year or on treatment is adequate for entry.\n4. Patients with known 21-hydroxylase deficiency or other enzyme deficiency leading to the phenotype of congenital adrenal hyperplasia. 21-hydroxylase deficiency will be excluded in all patients by a fasting 17-hydroxyprogesterone (17-OHP) level \\<2 ng/mL (Azziz, Hincapie et al. 1999 Nov). If relevant, this level should be determined in the follicular phase, because the 17-hydroxyprogesterone level is likely to be elevated beyond this range if the patient is in the luteal phase of an infrequent ovulatory cycle. In the case of elevated fasting 17-OHP levels in the follicular phase, an ACTH stimulation test will be performed. A 1-hour stimulated value \\> 10 ng/mL will be an exclusion (Moran, Knochenhauer et al. 1998). As 21-hydroxylase deficiency is a congenital condition, any normal level in the past of 17-hydroxyprogesterone allows entry into this study.\n5. Patients with menopausal levels of FSH (\\> 15 mIU/mL). A normal level within the last year is adequate for entry.\n6. Patients with uncorrected thyroid disease (defined as TSH \\< 0.2 mIU/mL or \\>5.5 mIU/mL). A normal level within the last year is adequate for entry.\n7. Patients diagnosed with Type I or Type II diabetes who are poorly controlled (defined as a glycohemoglobin level \\> 7.0%), or patients receiving antidiabetic medications such as insulin, thiazolidinediones, acarbose, or sulfonylureas likely to confound the effects of study medication; patients currently receiving metformin XR for a diagnosis of Type I or Type II diabetes or for PCOS are also specifically excluded.\n8. Patients with liver disease defined as AST or ALT \\> 2 times normal or total bilirubin \\>2.5 mg/dL.\n9. Patients with renal disease defined as BUN \\> 30 mg/dL or serum creatinine\\> 1.4 mg/dL.\n10. Patients with significant anemia (Hemoglobin \\< 10 g/dL).\n11. Patients with a history of deep venous thrombosis, pulmonary embolus, or cerebrovascular accident.\n12. Patients with known heart disease that is likely to be exacerbated by pregnancy.\n13. Patients with a history of, or suspected cervical carcinoma, endometrial carcinoma, or breast carcinoma. A normal Pap smear result within ACOG guidelines for Pap smear frequency will be required for women 21 and over.\n14. Patients with a current history of alcohol abuse. Alcohol abuse is defined as \\> 14 drinks/week or binge drinking.\n15. Patients enrolled simultaneously into other investigative studies that require medications, proscribe the study medications, limit intercourse, or otherwise prevent compliance with the protocol. Patients who anticipate taking longer than a one month break during the protocol should not be enrolled.\n16. Patients taking other medications known to affect reproductive function or metabolism. These medications include oral contraceptives, GnRH agonists and antagonists, antiandrogens, gonadotropins, anti-obesity drugs, anti-diabetic drugs such as metformin and thiazolidinediones, somatostatin, diazoxide, ACE inhibitors, and calcium channel blockers. The washout period on all these medications will be two months and a list is found in the appendix.\n17. Patients with a suspected adrenal or ovarian tumor secreting androgens.\n18. Patients with suspected Cushing's syndrome.\n19. Couples with previous sterilization procedures (vasectomy, tubal ligation) which have been reversed. The prior procedure may affect study outcomes, and patients with both a reversed sterilization procedure and PCOS are rare enough that exclusion should not adversely affect recruitment.\n20. Subjects who have undergone a bariatric surgery procedure in the recent past (\\<12 months) and are in a period of acute weight loss or have been advised against pregnancy by their bariatric surgeon.\n21. Patients with untreated poorly controlled hypertension defined as a systolic blood pressure ≥ 160 mm Hg or a diastolic ≥ 100 mm Hg obtained on two measures obtained at least 60 minutes apart.",
+          "healthyVolunteers": false,
+          "sex": "FEMALE",
+          "minimumAge": "18 Years",
+          "maximumAge": "40 Years",
+          "stdAges": [
+            "ADULT"
+          ]
+        },
+        "desfechos_primarios": [
+          {
+            "title": "Live Birth",
+            "description": "The primary outcome measure is the occurrence of a live birth during the study period. Safety measures will be the number and type of reported adverse events in subjects and offspring.",
+            "timeFrame": "as few as 5 months, up to 16 months",
+            "unitOfMeasure": "Participants",
+            "paramType": "COUNT_OF_PARTICIPANTS",
+            "groups": [
+              {
+                "id": "OG000",
+                "title": "Arm A: Clomiphene Citrate",
+                "description": "Clomiphene citrate 50 mg every day for 5 days (day 3-7 of cycle), for a total of 5 cycles or 20 weeks\n\nClomiphene citrate: Clomiphene citrate 50 mg every day for 5 days (day 3-7 of cycle), for a total of 5 cycles or 20 weeks"
+              },
+              {
+                "id": "OG001",
+                "title": "Arm B: Letrozole",
+                "description": "Letrozole 2.5 mg every day for 5 days (day 3-7 of cycle), for a total of 5 cycles or 20 weeks\n\nLetrozole: Letrozole 2.5 mg every day for 5 days (day 3-7 of cycle), for a total of 5 cycles or 20 weeks"
+              }
+            ],
+            "denoms": [
+              {
+                "units": "Participants",
+                "counts": [
+                  {
+                    "groupId": "OG000",
+                    "value": "376"
+                  },
+                  {
+                    "groupId": "OG001",
+                    "value": "374"
+                  }
+                ]
+              }
+            ],
+            "classes": [
+              {
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "72"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "103"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "analyses": [
+              {
+                "groupIds": [
+                  "OG000",
+                  "OG001"
+                ],
+                "nonInferiorityType": "SUPERIORITY_OR_OTHER",
+                "pValue": "0.007",
+                "statisticalMethod": "Chi-squared"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "nct": "NCT01044862",
+      "titulo": "Assessment of Multiple Intrauterine Gestations From Ovarian Stimulation",
+      "atualizado_em": "2015-02-02",
+      "nivel_evidencia": "humanos",
+      "linhas": [
+        "O registro foi encontrado, mas faltam dados estruturados suficientes para apresentar resultados com contexto. Consulte a fonte."
+      ],
+      "preservado": false,
+      "consultado_em_registro": "2026-12-08T22:06:08.998836+00:00",
+      "contexto_original": {
+        "fonte": "https://clinicaltrials.gov/study/NCT01044862",
+        "condicoes": [
+          "Pregnancy",
+          "Unexplained Infertility"
+        ],
+        "intervencoes": [
+          {
+            "type": "DRUG",
+            "name": "Letrozole (aromatase inhibitor)",
+            "description": "A daily dose of 5 mg of the AI, letrozole, will be administered orally for five days starting on day three of the menstrual cycle. Future cycles can be started at 2.5-7.5 mg/d. FDA approval (IND) will be obtained.",
+            "armGroupLabels": [
+              "Aromatase Inhibitors (AI)"
+            ]
+          },
+          {
+            "type": "DRUG",
+            "name": "Clomiphene Citrate",
+            "description": "CC will be administered at a dose of 100 mg/d on cycle days 3-7. Future cycles can be started at 50-150 mg/d.",
+            "armGroupLabels": [
+              "Clomiphene Citrate (CC)"
+            ]
+          },
+          {
+            "type": "DRUG",
+            "name": "Follicle Stimulating Hormone (gonadotropin)",
+            "description": "A daily injection of 150 IU of FSH will be administered subcutaneously starting on day three of the menstrual cycle and continuing until the day of hCG administration. Dosage will be able to be increased or decreased 37.5-75 IU/d beginning cycle day 7. Future cycles can be started at doses ranging from 75-225 IU/d. The same type of FSH injections will be used.",
+            "armGroupLabels": [
+              "Follicle Stimulating Hormone (FSH)"
+            ]
+          }
+        ],
+        "desenho": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE3"
+          ],
+          "designInfo": {
+            "allocation": "RANDOMIZED",
+            "interventionModel": "PARALLEL",
+            "primaryPurpose": "TREATMENT",
+            "maskingInfo": {
+              "masking": "TRIPLE",
+              "whoMasked": [
+                "PARTICIPANT",
+                "CARE_PROVIDER",
+                "INVESTIGATOR"
+              ]
+            }
+          },
+          "enrollmentInfo": {
+            "count": 900,
+            "type": "ACTUAL"
+          }
+        },
+        "elegibilidade": {
+          "eligibilityCriteria": "Inclusion Criteria:\n\n1. Women ≥18 to ≤40 years of age, with one or more years infertility history, desirous of conceiving, regularly ovulating (defined as 9 or more menses per year), at initiation of participation.\n2. Normal uterine cavity and at least one open fallopian tube confirmed by hysterosalpingography (HSG), sonohysterography, or laparoscopy/hysteroscopy in the last three years preceding enrollment into the study. An uncomplicated intrauterine non-IVF pregnancy and uncomplicated delivery and postpartum course resulting in live birth within the last three years will also serve as sufficient evidence of a patent tube and normal uterine cavity as long as the subject did not have, during the pregnancy or subsequently, risk factors for Asherman's syndrome or tubal disease or other disorder leading to an increased suspicion for intrauterine abnormality or tubal occlusion.\n3. Evidence of ovarian function/reserve as assessed by day 3 (+/-2 days) FSH ≤12 IU/L within one year prior to study initiation.\n4. Normal or corrected thyroid function within one year of study initiation.\n5. Normal prolactin level within one year of study initiation.\n6. In general good health, not taking any medications which could interfere with the study (e.g., FSH, insulin sensitizers).\n7. Ability to have inseminations following hCG administration.\n8. Male partner with total motile sperm in the ejaculate of at least 5 million sperm, within one year of study initiation.\n\nExclusion Criteria:\n\n1. Currently pregnant or successful pregnancies within 12 months of initiating participation. Clinical intrauterine miscarriages prior to initiating participation, within ASRM guidelines: subjects over 35 must wait six months, while subjects under 35 must wait 12 months. No exclusion for biochemical pregnancies.\n2. Undiagnosed abnormal uterine bleeding.\n3. Suspicious ovarian mass.\n4. Patients on oral contraceptives, depo-progestins, or hormonal implants (including Implanon). A two month washout period will be required prior to screening for patients on these agents. Longer washouts may be necessary for certain depot contraceptive forms or implants, especially when the implants are still in place. A one-month washout will be required for patients on oral cyclic progestins.\n5. Known 21-hydroxylase deficiency or other enzyme defect causing congenital adrenal hyperplasia.\n6. Type I or Type II diabetes mellitus, or if receiving antidiabetic medications.\n7. Known significant anemia (Hemoglobin \\<10 g/dL).\n8. History of deep venous thrombosis, pulmonary embolus, or cerebrovascular event.\n9. Known heart disease (New York Heart Association Class II or higher).\n10. Known Liver disease (defined as AST or ALT\\>2 times normal, or total bilirubin \\>2.5 mg/dL).\n11. Known Renal disease (defined as BUN \\>30 mg/dL or serum creatinine \\> 1.4 mg/dL).\n12. History of, or suspected cervical carcinoma, endometrial carcinoma or breast carcinoma.\n13. History of alcohol abuse (defined as \\>14 drinks/week) or binge drinking of ≥ 6 drinks at one time).\n14. Known Cushing's disease.\n15. Known or suspected adrenal or ovarian androgen secreting tumors.\n16. Allergy or contraindication to the treatment medications: AI, gonadotropins, CC or hCG.\n17. Couples with previous sterilization procedures (e.g. vasectomy, tubal ligation) which have been reversed.\n18. Patients with untreated poorly controlled hypertension defined as a systolic blood pressure ≥ 160 mm Hg or a diastolic ≥ 100 mm Hg obtained on two measures obtained at least 60 minutes apart.\n19. Subjects who have undergone a bariatric surgery procedure in the recent past (\\< 12 months) and are in a period of acute weight loss or have been advised against pregnancy by their bariatric surgeon.\n20. Known moderate or severe endometriosis\n21. Known polycystic ovarian syndrome as evidenced by anovulation or oligoovulation, hirsutism and/or elevated testosterone levels, and ovarian morphology on ultrasound examination.\n22. Donated semen.\n23. Couples in which either partner is legally married to someone else.\n24. Medical conditions that are contraindications to pregnancy.",
+          "healthyVolunteers": false,
+          "sex": "FEMALE",
+          "minimumAge": "18 Years",
+          "maximumAge": "40 Years",
+          "stdAges": [
+            "ADULT"
+          ]
+        },
+        "desfechos_primarios": [
+          {
+            "title": "Multiple Gestation Rate Following Recruitment of Multiple Follicular Development With an AI, as Compared to CC and FSH.",
+            "timeFrame": "Participants were followed for the duration of their treatment and, if pregnant through 6 weeks post-delivery, up to 66 weeks",
+            "unitOfMeasure": "number of multiples",
+            "paramType": "NUMBER",
+            "groups": [
+              {
+                "id": "OG000",
+                "title": "Aromatase Inhibitors (AI)",
+                "description": "A daily dose of 5 mg of the AI, letrozole, will be administered orally for five days starting on day three of the menstrual cycle. Future cycles can be started at 2.5-7.5 mg/d. FDA approval (IND) will be obtained.\n\nLetrozole (aromatase inhibitor): A daily dose of 5 mg of the AI, letrozole, will be administered orally for five days starting on day three of the menstrual cycle. Future cycles can be started at 2.5-7.5 mg/d. FDA approval (IND) will be obtained."
+              },
+              {
+                "id": "OG001",
+                "title": "Clomiphene Citrate (CC)",
+                "description": "CC will be administered at a dose of 100 mg/d on cycle days 3-7. Future cycles can be started at 50-150 mg/d.\n\nClomiphene Citrate: CC will be administered at a dose of 100 mg/d on cycle days 3-7. Future cycles can be started at 50-150 mg/d."
+              },
+              {
+                "id": "OG002",
+                "title": "Follicle Stimulating Hormone (FSH)",
+                "description": "A daily injection of 150 IU of FSH will be administered subcutaneously starting on day three of the menstrual cycle and continuing until the day of hCG administration. Dosage will be able to be increased or decreased 37.5-75 IU/d beginning cycle day 7. Future cycles can be started at doses ranging from 75-225 IU/d. The same type of FSH injections will be used.\n\nFollicle Stimulating Hormone (gonadotropin): A daily injection of 150 IU of FSH will be administered subcutaneously starting on day three of the menstrual cycle and continuing until the day of hCG administration. Dosage will be able to be increased or decreased 37.5-75 IU/d beginning cycle day 7. Future cycles can be started at doses ranging from 75-225 IU/d. The same type of FSH injections will be used."
+              }
+            ],
+            "denoms": [
+              {
+                "units": "Participants",
+                "counts": [
+                  {
+                    "groupId": "OG000",
+                    "value": "85"
+                  },
+                  {
+                    "groupId": "OG001",
+                    "value": "106"
+                  },
+                  {
+                    "groupId": "OG002",
+                    "value": "140"
+                  }
+                ]
+              }
+            ],
+            "classes": [
+              {
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "9"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "8"
+                      },
+                      {
+                        "groupId": "OG002",
+                        "value": "34"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

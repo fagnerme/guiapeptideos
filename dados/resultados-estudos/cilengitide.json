@@ -1,0 +1,636 @@
+{
+  "consultado_em": "2026-12-08T22:06:08.206101+00:00",
+  "estudos": [
+    {
+      "nct": "NCT00842712",
+      "titulo": "Cilengitide and Cetuximab in Combination With Platinum-based Chemotherapy as First-line Treatment for Subjects With Advanced Non Small Cell Lung Cancer (NSCLC)",
+      "atualizado_em": "2017-01-13",
+      "nivel_evidencia": "humanos",
+      "linhas": [
+        "Condições registradas: Carcinoma, Non-Small-Cell Lung",
+        "Participantes inscritos: 232. Sexo: ALL; idade mínima: 18 Years; idade máxima: não informada.",
+        "Desfecho primário: Randomized Part: Progression Free Survival (PFS) Time - Independent Read. Período: Time from randomization until disease progression, death or last tumor assessment, reported between day of first participant randomized, that is, Feb 2009 until cut-off date, (26 Jun 2013). Medida: MEDIAN; unidade: months.",
+        "Descrição do desfecho: The PFS time is defined as the duration from randomization to either first observation of progressive disease (PD) or occurrence of death due to any cause. Independent Read is the assessment of all imaging centrally by an Independent Review Committee (IRC).",
+        "População analisada: Intent-to-treat (ITT) population included all participants who were randomized to trial treatment.",
+        "Grupo Randomized Part: Cil (Once Weekly) + Cetuximab + Chemotherapy: Cil 2000 mg intravenous infusion once weekly over 1 hour on Days 1, 8 and 15 of each 3-week cycle + Cetuximab 400 mg/m\\^2 intravenous infusion over 2 hours on Day 1 of Cycle 1 followed by cetuximab 250 mg/m\\^2 intravenous infusion over 1 hour once weekly on Days 8 and 15 of Cycle 1 and Days 1, 8, and 15 of all subsequent cycles until progressive disease, death, unacceptable toxicity, or consent withdrawal. Chemotherapy (Cis 80 mg/m\\^2 intravenous infusion on Day 1 + Vin 25 mg/m\\^2 or Cis 75 mg/m\\^2 intravenous infusion on Day 1 + Gem 1250 mg/m\\^2 intravenous infusion on Days 1 and 8 of each 3-week cycle) was administered along with Cil and cetuximab as per Investigator's discretion up to a maximum of 6 cycles.",
+        "Grupo Randomized Part: Cil (Twice Weekly) + Cetuximab + Chemotherapy: Cil 2000 mg intravenous infusion twice weekly over 1 hour on Days 1, 4, 8, 11, 15, and 18 of each 3-week cycle followed by once weekly administration after end of chemotherapy + Cetuximab 400 mg/m\\^2 intravenous infusion over 2 hours on Day 1 of Cycle 1 followed by cetuximab 250 mg/m\\^2 intravenous infusion over 1 hour once weekly on Days 8 and 15 of Cycle 1 and Days 1, 8, and 15 of all subsequent cycles until progressive disease, death, unacceptable toxicity, or consent withdrawal. Chemotherapy (Cis 80 mg/m\\^2 intravenous infusion on Day 1 + Vin 25 mg/m\\^2 or Cis 75 mg/m\\^2 intravenous infusion on Day 1 + Gem 1250 mg/m\\^2 intravenous infusion on Days 1 and 8 of each 3-week cycle) was administered along with Cil and cetuximab as per Investigator's discretion up to a maximum of 6 cycles.",
+        "Grupo Randomized Part: Cetuximab + Chemotherapy: Cetuximab 400 mg/m\\^2 intravenous infusion over 2 hours on Day 1 of Cycle 1 followed by cetuximab 250 mg/m\\^2 intravenous infusion over 1 hour once weekly on Days 8 and 15 of Cycle 1 and Days 1, 8, and 15 of all subsequent cycles until progressive disease, death, unacceptable toxicity, or consent withdrawal. Chemotherapy (Cis 80 mg/m\\^2 intravenous infusion on Day 1 + Vin 25 mg/m\\^2 or Cis 75 mg/m\\^2 intravenous infusion on Day 1 + Gem 1250 mg/m\\^2 intravenous infusion on Days 1 and 8 of each 3-week cycle) was administered along with Cil and cetuximab as per Investigator's discretion up to a maximum of 6 cycles.",
+        "Desfecho primário: Randomized Part: Progression Free Survival (PFS) Time - Independent Read; período: Time from randomization until disease progression, death or last tumor assessment, reported between day of first participant randomized, that is, Feb 2009 until cut-off date, (26 Jun 2013); medida: MEDIAN; unidade: months. Randomized Part: Cil (Once Weekly) + Cetuximab + Chemotherapy: 6.2; Randomized Part: Cil (Twice Weekly) + Cetuximab + Chemotherapy: 5.6; Randomized Part: Cetuximab + Chemotherapy: 5.0",
+        "Denominadores registrados (grupo, Participants): Randomized Part: Cil (Once Weekly) + Cetuximab + Chemotherapy: 85; Randomized Part: Cil (Twice Weekly) + Cetuximab + Chemotherapy: 51; Randomized Part: Cetuximab + Chemotherapy: 84"
+      ],
+      "preservado": false,
+      "consultado_em_registro": "2026-12-08T22:06:08.206101+00:00",
+      "contexto_original": {
+        "fonte": "https://clinicaltrials.gov/study/NCT00842712",
+        "condicoes": [
+          "Carcinoma, Non-Small-Cell Lung"
+        ],
+        "intervencoes": [
+          {
+            "type": "DRUG",
+            "name": "Cilengitide",
+            "description": "Cilengitide (Cil) will be administered at a dose of 1000 milligram (mg) as intravenous infusion twice weekly over 1 hour on Days 1 and 4.",
+            "armGroupLabels": [
+              "Safety run-in part: Cil (1000 mg) + Cetuximab + Cis + Gem",
+              "Safety run-in part: Cil (1000 mg) + Cetuximab + Cis + Vin"
+            ]
+          },
+          {
+            "type": "DRUG",
+            "name": "Cilengitide",
+            "description": "Cil will be administered at a dose of 2000 mg as intravenous infusion twice weekly over 1 hour on Days 1 and 4.",
+            "armGroupLabels": [
+              "Safety run-in part: Cil (2000 mg) + Cetuximab + Cis + Gem",
+              "Safety run-in part: Cil (2000 mg) + Cetuximab + Cis + Vin"
+            ]
+          },
+          {
+            "type": "DRUG",
+            "name": "Cetuximab",
+            "description": "Cetuximab will be administered at a dose of 400 milligram per square meter (mg/m\\^2) as intravenous infusion over 2 hours on Day 1.",
+            "armGroupLabels": [
+              "Safety run-in part: Cil (1000 mg) + Cetuximab + Cis + Gem",
+              "Safety run-in part: Cil (1000 mg) + Cetuximab + Cis + Vin",
+              "Safety run-in part: Cil (2000 mg) + Cetuximab + Cis + Gem",
+              "Safety run-in part: Cil (2000 mg) + Cetuximab + Cis + Vin"
+            ]
+          },
+          {
+            "type": "DRUG",
+            "name": "Cisplatin",
+            "description": "Cisplatin (Cis) will be administered at a dose of 75 mg/m\\^2 as intravenous infusion on Day 1.",
+            "armGroupLabels": [
+              "Safety run-in part: Cil (1000 mg) + Cetuximab + Cis + Gem",
+              "Safety run-in part: Cil (2000 mg) + Cetuximab + Cis + Gem"
+            ]
+          },
+          {
+            "type": "DRUG",
+            "name": "Cisplatin",
+            "description": "Cis will be administered at a dose of 80 mg/m\\^2 as intravenous infusion on Day 1.",
+            "armGroupLabels": [
+              "Safety run-in part: Cil (1000 mg) + Cetuximab + Cis + Vin",
+              "Safety run-in part: Cil (2000 mg) + Cetuximab + Cis + Vin"
+            ]
+          },
+          {
+            "type": "DRUG",
+            "name": "Gemcitabine",
+            "description": "Gemcitabine (Gem) will be administered at a dose of 1250 mg/m\\^2 as intravenous infusion on Days 1 and 8.",
+            "armGroupLabels": [
+              "Safety run-in part: Cil (1000 mg) + Cetuximab + Cis + Gem",
+              "Safety run-in part: Cil (2000 mg) + Cetuximab + Cis + Gem"
+            ]
+          },
+          {
+            "type": "DRUG",
+            "name": "Vinorelbine",
+            "description": "Vinorelbine (Vin) will be administered at a dose of 25 mg/m\\^2 as intravenous infusion on Days 1 and 8.",
+            "armGroupLabels": [
+              "Safety run-in part: Cil (1000 mg) + Cetuximab + Cis + Vin",
+              "Safety run-in part: Cil (2000 mg) + Cetuximab + Cis + Vin"
+            ]
+          },
+          {
+            "type": "DRUG",
+            "name": "Cilengitide",
+            "description": "Cil will be administered at a dose of 2000 mg as intravenous infusion once weekly over 1 hour on Days 1, 8 and 15 of each 3-week cycle until progressive disease, death, unacceptable toxicity, or consent withdrawal.",
+            "armGroupLabels": [
+              "Randomized part: Cil (Once Weekly) + Cetuximab + Chemotherapy"
+            ]
+          },
+          {
+            "type": "DRUG",
+            "name": "Cilengitide",
+            "description": "Cil will be administered at a dose of 2000 mg as intravenous infusion twice weekly over 1 hour on Days 1, 4, 8, 11, 15, and 18 of each 3-week cycle followed by once weekly administration after end of chemotherapy until progressive disease, death, unacceptable toxicity, or consent withdrawal.",
+            "armGroupLabels": [
+              "Randomized part: Cil (Twice Weekly) + Cetuximab + Chemotherapy"
+            ]
+          },
+          {
+            "type": "DRUG",
+            "name": "Cetuximab",
+            "description": "Cetuximab will be administered at a dose of 400 mg/m\\^2 as intravenous infusion over 2 hours on Day 1 of Cycle 1 followed by 250 mg/m\\^2 intravenous infusion over 1 hour once weekly on Days 8 and 15 of Cycle 1 and Days 1, 8, and 15 of all subsequent cycles until progressive disease, death, unacceptable toxicity, or consent withdrawal.",
+            "armGroupLabels": [
+              "Randomized part: Cetuximab + Chemotherapy",
+              "Randomized part: Cil (Once Weekly) + Cetuximab + Chemotherapy",
+              "Randomized part: Cil (Twice Weekly) + Cetuximab + Chemotherapy"
+            ]
+          },
+          {
+            "type": "DRUG",
+            "name": "Chemotherapy",
+            "description": "Cis 80 mg/m\\^2 intravenous infusion on Day 1 + Vin 25 mg/m\\^2 or Cis 75 mg/m\\^2 intravenous infusion on Day 1 + Gem 1250 mg/m\\^2 intravenous infusion on Days 1 and 8 of each 3-week cycle will be administered along with Cil and cetuximab as per Investigator's discretion up to a maximum of 6 cycles.",
+            "armGroupLabels": [
+              "Randomized part: Cetuximab + Chemotherapy",
+              "Randomized part: Cil (Once Weekly) + Cetuximab + Chemotherapy",
+              "Randomized part: Cil (Twice Weekly) + Cetuximab + Chemotherapy"
+            ]
+          }
+        ],
+        "desenho": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE2"
+          ],
+          "designInfo": {
+            "allocation": "RANDOMIZED",
+            "interventionModel": "PARALLEL",
+            "primaryPurpose": "TREATMENT",
+            "maskingInfo": {
+              "masking": "NONE"
+            }
+          },
+          "enrollmentInfo": {
+            "count": 232,
+            "type": "ACTUAL"
+          }
+        },
+        "elegibilidade": {
+          "eligibilityCriteria": "Inclusion criteria:\n\n1. Written informed consent obtained before undergoing any study-related activities.\n2. Male or female, at least 18 years of age\n3. Histologically confirmed NSCLC, Stage IIIb with documented malignant pleural effusion or Stage IV (according to staging system 6th edition)\n4. EGFR expression greater than or equal to (\\>=) 200 on tumor tissue determined by local testing using the kit and testing procedures described in the study Manual of Operations (MOP)\n5. Archived tumor material sample for central histology and further biomarker research including mutational analysis of genes such as EGFR, k-ras, b-raf (material details described in the study MOP)\n6. At least 1 radiographically documented measurable lesion in a previously non-irradiated area according to evaluation criteria in solid tumors (RECIST), i.e. this lesion must be adequately measurable in at least 1 dimension (longest diameter \\[LD\\] to be recorded) as \\>=2 centimeter (cm) by conventional techniques or ≥1 cm by spiral CT scan\n7. Eastern Cooperative Oncology Group (ECOG)-performance status 0-1\n8. Leukocyte count \\>=3.0 x 10\\^9 per liter (/L)\n9. Absolute neutrophil count (ANC) \\>=1.5 x 10\\^9/L\n10. Platelets \\>=100 x 10\\^9/L\n11. Hemoglobin \\>=9 gram per deciliter (g/dL) (without transfusions)\n12. Bilirubin less than or equal to (\\<=) 1.5 x upper limit of normality (ULN)\n13. Aspartate Aminotransferase (AST) \\<=5 x ULN and Alanine Aminotransferase (ALT) \\<=5 x ULN\n14. Serum creatinine \\<=1.25 x ULN and/or creatinine clearance \\>=60 milliliter per minute (mL/min)\n15. Prothrombin time (PT), international normalized ratio (INR) within normal limits and partial thromboplastin time (PTT) below upper limit of normal.\n16. Sodium and potassium within normal limits or \\<=10% above or below (supplementation permitted).\n17. Effective contraception for both male and female subjects (if the risk of conception exists). If female, she must: be neither pregnant nor breast-feeding, nor attempting to conceive, use a highly effective method of contraception for at least 7 days before entry into the trial, throughout the entire duration of the trial and for 6 months following completion of the last dose of trial medication. A highly effective method of contraception is defined as those which result in a low failure rate (that is, \\<1% per year) when used consistently and correctly such as implants, injectables, combined oral contraceptives, intrauterine devices (IUDs) (hormonal or copper-based), sexual abstinence or vasectomized partner, or be post-menopausal or surgically sterilized. If male, he must be willing to use contraception to avoid pregnancies for at least 7 days before entry into the trial, throughout the entire duration of the trial and for 6 months following the last dose of trial medication. Two negative semen analyses post-vasectomy have to be available in order to be considered infertile\n\nExclusion criteria:\n\n1. Prior treatment with an antibody or molecule targeting EGFR- and/or vascular endothelial growth factor receptor (VEGFR)-related signaling pathways\n2. Previous chemotherapy for NSCLC including prior adjuvant therapy\n3. History of or current brain metastasis and/or leptomeningeal disease (known or suspected)\n4. Radiotherapy (except localized radiotherapy for pain relief), major surgery or any intake of investigational drug in the 30 days before the start of study treatment entry\n5. Concurrent chronic immunosuppressive or hormone anti-cancer therapy (physiologic hormone replacement or corticosteroid treatment for chronic obstructive pulmonary disease \\[COPD\\] is allowed)\n6. Clinically relevant coronary artery disease (New York Heart Association \\[NYHA\\] functional angina classification III/IV), congestive heart failure (NYHA III/IV), clinically relevant cardiomyopathy, history of myocardial infarction in the last 12 months, or high risk of uncontrolled arrhythmia\n7. History of coagulation disorder associated with bleeding, recurrent or recent thrombotic events or history of hemoptysis related to bronchopulmonary cancer. Hemoptysis is defined as coughing more than a teaspoon of red blood per day\n8. Recent peptic ulcer disease (endoscopically proven gastric, duodenal or esophageal ulcer) within 6 months of study treatment start\n9. Presence of any contra-indication to treatment with cilengitide, cetuximab, cisplatin and vinorelbine or gemcitabine including:\n\n   * Known hypersensitivity to cilengitide, cetuximab, cisplatin, vinorelbine, or gemcitabine or to any of the excipients of these drugs\n   * Superior vena cava syndrome contra-indicating hydration\n   * Symptomatic peripheral neuropathy National Cancer Institute - Common Terminology Criteria for Adverse Events (NCI-CTCAE) Grade \\>=2 and/or ototoxicity NCI CTC AE Grade \\>=2, except if due to trauma or mechanical impairment due to tumor mass\n   * Phenytoin (introduced to prevent the anticonvulsant effect of certain anticancer drugs) (contra-indication for cisplatin)\n   * Yellow Fever Vaccine, Live Attenuated Vaccines (contra-indications for cisplatin)\n10. Pregnancy or lactation period\n11. Concurrent treatment with a non-permitted drug\n12. Treatment with any other investigational product within the past 30 days\n13. Previous malignancy other than NSCLC in the last 5 years except for basal cell cancer of the skin or pre-invasive cancer of the cervix\n14. Medical or psychological conditions that would not permit the subject to complete the study or sign informed consent\n15. Signs and symptoms suggestive of transmissible spongiform encephalopathy, or family members who suffer(ed) from such\n16. Patients with hepatitis, massive liver metastases (\\>75%), current alcoholism or liver cirrhosis (because of vinorelbine and gemcitabine)\n17. Patients who have been therapeutically anticoagulated\n18. Legal incapacity or limited legal capacity\n19. Significant disease (for example, interstitial lung disease) which, in the investigator's opinion, would exclude the subject from the study",
+          "healthyVolunteers": false,
+          "sex": "ALL",
+          "minimumAge": "18 Years",
+          "stdAges": [
+            "ADULT",
+            "OLDER_ADULT"
+          ]
+        },
+        "desfechos_primarios": [
+          {
+            "title": "Safety run-in Part: Number of Participants With Dose Limiting Toxicities (DLTs)",
+            "populationDescription": "DLT population included all participants who completed first 3 weeks of treatment (first chemotherapy cycle) or who discontinued treatment due to any DLT during the first 3 weeks of treatment in the safety-run-in part.",
+            "timeFrame": "Up to Week 3",
+            "unitOfMeasure": "participants",
+            "paramType": "NUMBER",
+            "groups": [
+              {
+                "id": "OG000",
+                "title": "Safety run-in Part: Cil (1000 mg) + Cetuximab + Cis + Gem",
+                "description": "Cil 1000 mg intravenous infusion twice weekly over 1 hour on Days 1 and 4 + Cetuximab 400 milligram per square meter (mg/m\\^2) intravenous infusion over 2 hours on Day 1 + Cis 75 mg/m\\^2 intravenous infusion on Day 1 + Gem 1250 mg/m\\^2 intravenous infusion on Days 1 and 8 for 3 weeks."
+              },
+              {
+                "id": "OG001",
+                "title": "Safety run-in Part: Cil (1000 mg) + Cetuximab + Cis + Vin",
+                "description": "Cil 1000 mg intravenous infusion twice weekly over 1 hour on Days 1 and 4 + Cetuximab 400 mg/m\\^2 intravenous infusion over 2 hours on Day 1 + Cis 80 mg/m\\^2 intravenous infusion on Day 1 + Vin 25 mg/m\\^2 intravenous infusion on Days 1 and 8 for 3 weeks."
+              },
+              {
+                "id": "OG002",
+                "title": "Safety run-in Part: Cil (2000 mg) + Cetuximab + Cis + Gem",
+                "description": "Cil 2000 mg intravenous infusion twice weekly over 1 hour on Days 1 and 4 + Cetuximab 400 mg/m\\^2 intravenous infusion over 2 hours on Day 1 + Cis 75 mg/m\\^2 intravenous infusion on Day 1 + Gem 1250 mg/m\\^2 intravenous infusion on Days 1 and 8 for 3 weeks."
+              },
+              {
+                "id": "OG003",
+                "title": "Safety run-in Part: Cil (2000 mg) + Cetuximab + Cis + Vin",
+                "description": "Cil 2000 mg intravenous infusion twice weekly over 1 hour on Days 1 and 4 + Cetuximab 400 mg/m\\^2 intravenous infusion over 2 hours on Day 1 + Cis 80 mg/m\\^2 intravenous infusion on Day 1 + Vin 25 mg/m\\^2 intravenous infusion on Days 1 and 8 for 3 weeks."
+              }
+            ],
+            "denoms": [
+              {
+                "units": "Participants",
+                "counts": [
+                  {
+                    "groupId": "OG000",
+                    "value": "3"
+                  },
+                  {
+                    "groupId": "OG001",
+                    "value": "3"
+                  },
+                  {
+                    "groupId": "OG002",
+                    "value": "3"
+                  },
+                  {
+                    "groupId": "OG003",
+                    "value": "3"
+                  }
+                ]
+              }
+            ],
+            "classes": [
+              {
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "0"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "0"
+                      },
+                      {
+                        "groupId": "OG002",
+                        "value": "0"
+                      },
+                      {
+                        "groupId": "OG003",
+                        "value": "0"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "title": "Randomized Part: Progression Free Survival (PFS) Time - Independent Read",
+            "description": "The PFS time is defined as the duration from randomization to either first observation of progressive disease (PD) or occurrence of death due to any cause. Independent Read is the assessment of all imaging centrally by an Independent Review Committee (IRC).",
+            "populationDescription": "Intent-to-treat (ITT) population included all participants who were randomized to trial treatment.",
+            "timeFrame": "Time from randomization until disease progression, death or last tumor assessment, reported between day of first participant randomized, that is, Feb 2009 until cut-off date, (26 Jun 2013)",
+            "unitOfMeasure": "months",
+            "paramType": "MEDIAN",
+            "dispersionType": "95% Confidence Interval",
+            "groups": [
+              {
+                "id": "OG000",
+                "title": "Randomized Part: Cil (Once Weekly) + Cetuximab + Chemotherapy",
+                "description": "Cil 2000 mg intravenous infusion once weekly over 1 hour on Days 1, 8 and 15 of each 3-week cycle + Cetuximab 400 mg/m\\^2 intravenous infusion over 2 hours on Day 1 of Cycle 1 followed by cetuximab 250 mg/m\\^2 intravenous infusion over 1 hour once weekly on Days 8 and 15 of Cycle 1 and Days 1, 8, and 15 of all subsequent cycles until progressive disease, death, unacceptable toxicity, or consent withdrawal. Chemotherapy (Cis 80 mg/m\\^2 intravenous infusion on Day 1 + Vin 25 mg/m\\^2 or Cis 75 mg/m\\^2 intravenous infusion on Day 1 + Gem 1250 mg/m\\^2 intravenous infusion on Days 1 and 8 of each 3-week cycle) was administered along with Cil and cetuximab as per Investigator's discretion up to a maximum of 6 cycles."
+              },
+              {
+                "id": "OG001",
+                "title": "Randomized Part: Cil (Twice Weekly) + Cetuximab + Chemotherapy",
+                "description": "Cil 2000 mg intravenous infusion twice weekly over 1 hour on Days 1, 4, 8, 11, 15, and 18 of each 3-week cycle followed by once weekly administration after end of chemotherapy + Cetuximab 400 mg/m\\^2 intravenous infusion over 2 hours on Day 1 of Cycle 1 followed by cetuximab 250 mg/m\\^2 intravenous infusion over 1 hour once weekly on Days 8 and 15 of Cycle 1 and Days 1, 8, and 15 of all subsequent cycles until progressive disease, death, unacceptable toxicity, or consent withdrawal. Chemotherapy (Cis 80 mg/m\\^2 intravenous infusion on Day 1 + Vin 25 mg/m\\^2 or Cis 75 mg/m\\^2 intravenous infusion on Day 1 + Gem 1250 mg/m\\^2 intravenous infusion on Days 1 and 8 of each 3-week cycle) was administered along with Cil and cetuximab as per Investigator's discretion up to a maximum of 6 cycles."
+              },
+              {
+                "id": "OG002",
+                "title": "Randomized Part: Cetuximab + Chemotherapy",
+                "description": "Cetuximab 400 mg/m\\^2 intravenous infusion over 2 hours on Day 1 of Cycle 1 followed by cetuximab 250 mg/m\\^2 intravenous infusion over 1 hour once weekly on Days 8 and 15 of Cycle 1 and Days 1, 8, and 15 of all subsequent cycles until progressive disease, death, unacceptable toxicity, or consent withdrawal. Chemotherapy (Cis 80 mg/m\\^2 intravenous infusion on Day 1 + Vin 25 mg/m\\^2 or Cis 75 mg/m\\^2 intravenous infusion on Day 1 + Gem 1250 mg/m\\^2 intravenous infusion on Days 1 and 8 of each 3-week cycle) was administered along with Cil and cetuximab as per Investigator's discretion up to a maximum of 6 cycles."
+              }
+            ],
+            "denoms": [
+              {
+                "units": "Participants",
+                "counts": [
+                  {
+                    "groupId": "OG000",
+                    "value": "85"
+                  },
+                  {
+                    "groupId": "OG001",
+                    "value": "51"
+                  },
+                  {
+                    "groupId": "OG002",
+                    "value": "84"
+                  }
+                ]
+              }
+            ],
+            "classes": [
+              {
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "6.2",
+                        "lowerLimit": "5.6",
+                        "upperLimit": "7.4"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "5.6",
+                        "lowerLimit": "4.0",
+                        "upperLimit": "7.5"
+                      },
+                      {
+                        "groupId": "OG002",
+                        "value": "5.0",
+                        "lowerLimit": "4.2",
+                        "upperLimit": "5.6"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "analyses": [
+              {
+                "groupIds": [
+                  "OG000",
+                  "OG002"
+                ],
+                "groupDescription": "PFS Time: Independent read",
+                "testedNonInferiority": false,
+                "nonInferiorityType": "SUPERIORITY_OR_OTHER",
+                "pValue": "0.0845",
+                "statisticalMethod": "Log Rank",
+                "paramType": "Hazard Ratio (HR)",
+                "paramValue": "0.718",
+                "ciPctValue": "95",
+                "ciNumSides": "TWO_SIDED",
+                "ciLowerLimit": "0.492",
+                "ciUpperLimit": "1.048"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "nct": "NCT00085254",
+      "titulo": "Cilengitide, Temozolomide, and Radiation Therapy in Treating Patients With Newly Diagnosed Glioblastoma Multiforme",
+      "atualizado_em": "2016-02-25",
+      "nivel_evidencia": "humanos",
+      "linhas": [
+        "Condições registradas: Adult Giant Cell Glioblastoma; Adult Glioblastoma; Adult Gliosarcoma",
+        "Participantes inscritos: 112. Sexo: ALL; idade mínima: 18 Years; idade máxima: não informada.",
+        "Desfecho primário: Dose Limiting Toxicities of EMD + RT and TMZ. Período: 10 weeks. Medida: NUMBER; unidade: participants.",
+        "Descrição do desfecho: pts will be evaluated from first dose through end of initiation cycle. (6 weeks of RT+TMZ +EMD and 4 weeks of EMD alone) to review dose limiting toxicity (DLT) using Common Terminology Criteria for Adverse Events (CTCAE) version 4.0 (Phase I)\n\nDLT defined as: Known TMZ hematological toxicities will not be considered dose limiting.\n\nNonhematological toxicities Grades 3-4 severity (except nausea and vomiting without sufficient antiemetic prophylaxis)",
+        "População analisada: at least 3 pts per cohort will be used to review DLT rate for dose escalation in stepwise fashion. we will enroll 6 pts to ensure that 3 pts are evaluable due to high drop out rate.",
+        "Grupo Arm 1 500mg (Safety Run In): INITIATION COURSE: Patients receive cilengitide 500 mg IV over 1 hour on days 1 and 4. Treatment repeats weekly for 10 weeks. Patients also receive oral temozolomide and undergo radiotherapy one hour later on days 1-5 of weeks 1-6.\n\nDoses of cilengitide: 500mg\n\nTemozolimide, Radiation Therapy, laboratory biomarker analysis, pharmacological study\n\ncilengitide: Given IV\n\ntemozolomide: Given orally\n\nradiation therapy: Undergo radiotherapy\n\nlaboratory biomarker analysis: Correlative studies\n\npharmacological study: Correlative studies\n\nDLT defined as: Known TMZ hematological toxicities will not be considered dose limiting.\n\nNonhematological toxicities Grades 3-4 severity (except nausea and vomiting without sufficient antiemetic prophylaxis)",
+        "Grupo ARM 2 1000mg (Safety run-in): INITIATION COURSE: Patients receive cilengitide 1000 mg IV over 1 hour on days 1 and 4. Treatment repeats weekly for 10 weeks. Patients also receive oral temozolomide and undergo radiotherapy one hour later on days 1-5 of weeks 1-6.\n\nDoses of cilengitide: 1000mg\n\nTemozolimide, Radiation Therapy, laboratory biomarker analysis, pharmacological study\n\ncilengitide: Given IV\n\ntemozolomide: Given orally\n\nradiation therapy: Undergo radiotherapy\n\nlaboratory biomarker analysis: Correlative studies\n\npharmacological study: Correlative studies\n\nDLT defined as: Known TMZ hematological toxicities will not be considered dose limiting.\n\nNonhematological toxicities Grades 3-4 severity (except nausea and vomiting without sufficient antiemetic prophylaxis)",
+        "Grupo Arm 3 2000mg (Safety Run-In): INITIATION COURSE: Patients receive cilengitide 2000 mg IV over 1 hour on days 1 and 4. Treatment repeats weekly for 10 weeks. Patients also receive oral temozolomide and undergo radiotherapy one hour later on days 1-5 of weeks 1-6.\n\nDoses of cilengitide: 2000mg\n\nTemozolimide, Radiation Therapy, laboratory biomarker analysis, pharmacological study\n\ncilengitide: Given IV\n\ntemozolomide: Given orally\n\nradiation therapy: Undergo radiotherapy\n\nlaboratory biomarker analysis: Correlative studies\n\npharmacological study: Correlative studies\n\nDLT defined as: Known TMZ hematological toxicities will not be considered dose limiting.\n\nNonhematological toxicities Grades 3-4 severity (except nausea and vomiting without sufficient antiemetic prophylaxis)",
+        "Desfecho primário: Dose Limiting Toxicities of EMD + RT and TMZ; período: 10 weeks; medida: NUMBER; unidade: participants. Arm 1 500mg (Safety Run In): 0; ARM 2 1000mg (Safety run-in): 0; Arm 3 2000mg (Safety Run-In): 0",
+        "Denominadores registrados (grupo, Participants): Arm 1 500mg (Safety Run In): 3; ARM 2 1000mg (Safety run-in): 4; Arm 3 2000mg (Safety Run-In): 6",
+        "Desfecho primário: Maximum Tolerated or Tolerable Dose (MTD) - 3 Pre-defined Doses. Período: 10 weeks. Medida: NUMBER; unidade: mg.",
+        "Descrição do desfecho: pts will be evaluated from first dose through end of initiation cycle. (6 weeks of RT+TMZ +EMD and 4 weeks of EMD alone) to review any dose limiting toxicity (DLT) using Common Terminology Criteria for Adverse Events (CTCAE) version 4.0 (safety run-in)\n\nDLT defined as: Known TMZ hematological toxicities will not be considered dose limiting.\n\ncohorts at these 3 defined doses: 500mg, 1000mg and 2000mg MTD defined as: dose producing DLT in 2 out of 6 patients or dose level below the dose which produced DLT in \\>/= 2 out of 3 patients, or in \\>/= 3 out of 6 patients If no MTD (maximum tolerable dose) was defined through 3 steps of dose escalation, phase 2 will proceed with a randomized treatment allocation of the two pre-specified dosage arms: low dose; 500mg and high dose; 2000mg",
+        "População analisada: at least 3 pts per cohort will be used to review MTD rate for dose escalation in stepwise fashion of 3 defined doses: 500, 1000 and 2000mg. We will enroll 6 pts to ensure that 3 pts are evaluable due to high drop out rate.",
+        "Grupo Arm 1 - Safety Run In: INITIATION COURSE: Patients receive cilengitide IV over 1 hour on days 1 and 4. Treatment repeats weekly for 10 weeks. Patients also receive oral temozolomide and undergo radiotherapy one hour later on days 1-5 of weeks 1-6.\n\nMAINTENANCE COURSES: Patients receive oral temozolomide once daily on days 1-5 in courses 1-6. Patients also receive cilengitide IV on days 1, 4, 8, 11, 15, 18, 22, and 25. Courses repeat every 28 days in the absence of disease progression or unacceptable toxicity.\n\nDoses of cilengitide: 500mg, 1000mg and 2000mg\n\nTemozolimide, Radiation Therapy, laboratory biomarker analysis, pharmacological study\n\ncilengitide: Given IV\n\ntemozolomide: Given orally\n\nradiation therapy: Undergo radiotherapy\n\nlaboratory biomarker analysis: Correlative studies\n\npharmacological study: Correlative studies",
+        "Desfecho primário: Maximum Tolerated or Tolerable Dose (MTD) - 3 Pre-defined Doses; período: 10 weeks; medida: NUMBER; unidade: mg. Arm 1 - Safety Run In: NA",
+        "Denominadores registrados (grupo, Participants): Arm 1 - Safety Run In: 13"
+      ],
+      "preservado": false,
+      "consultado_em_registro": "2026-12-08T22:06:08.206101+00:00",
+      "contexto_original": {
+        "fonte": "https://clinicaltrials.gov/study/NCT00085254",
+        "condicoes": [
+          "Adult Giant Cell Glioblastoma",
+          "Adult Glioblastoma",
+          "Adult Gliosarcoma"
+        ],
+        "intervencoes": [
+          {
+            "type": "DRUG",
+            "name": "cilengitide",
+            "description": "Given IV",
+            "armGroupLabels": [
+              "Arm 1 (Safety Run In)",
+              "Phase II (Arm 2 -2000mg)",
+              "Phase II (Arm1-500mg)"
+            ],
+            "otherNames": [
+              "EMD 121974"
+            ]
+          },
+          {
+            "type": "DRUG",
+            "name": "temozolomide",
+            "description": "Given orally",
+            "armGroupLabels": [
+              "Arm 1 (Safety Run In)",
+              "Phase II (Arm 2 -2000mg)",
+              "Phase II (Arm1-500mg)"
+            ],
+            "otherNames": [
+              "SCH 52365",
+              "Temodal",
+              "Temodar",
+              "TMZ"
+            ]
+          },
+          {
+            "type": "RADIATION",
+            "name": "radiation therapy",
+            "description": "Undergo radiotherapy",
+            "armGroupLabels": [
+              "Arm 1 (Safety Run In)",
+              "Phase II (Arm 2 -2000mg)",
+              "Phase II (Arm1-500mg)"
+            ],
+            "otherNames": [
+              "irradiation",
+              "radiotherapy",
+              "therapy, radiation"
+            ]
+          },
+          {
+            "type": "OTHER",
+            "name": "laboratory biomarker analysis",
+            "description": "Correlative studies",
+            "armGroupLabels": [
+              "Arm 1 (Safety Run In)",
+              "Phase II (Arm 2 -2000mg)",
+              "Phase II (Arm1-500mg)"
+            ]
+          },
+          {
+            "type": "OTHER",
+            "name": "pharmacological study",
+            "description": "Correlative studies",
+            "armGroupLabels": [
+              "Arm 1 (Safety Run In)",
+              "Phase II (Arm 2 -2000mg)",
+              "Phase II (Arm1-500mg)"
+            ],
+            "otherNames": [
+              "pharmacological studies"
+            ]
+          }
+        ],
+        "desenho": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE1",
+            "PHASE2"
+          ],
+          "designInfo": {
+            "allocation": "RANDOMIZED",
+            "interventionModel": "PARALLEL",
+            "primaryPurpose": "TREATMENT",
+            "maskingInfo": {
+              "masking": "NONE"
+            }
+          },
+          "enrollmentInfo": {
+            "count": 112,
+            "type": "ACTUAL"
+          }
+        },
+        "elegibilidade": {
+          "eligibilityCriteria": "Inclusion Criteria:\n\n* Patients must have histologically confirmed supratentorial grade IV astrocytoma (glioblastoma multiforme)\n* Patients must not have received prior radiation therapy, chemotherapy, immunotherapy or therapy with biologic agent (including immunotoxins, immunoconjugates, antisense, peptide receptor antagonists, interferons, interleukins, TIL, LAK or gene therapy), or hormonal therapy for their brain tumor; glucocorticoid therapy is allowed\n* Patients must have a Karnofsky performance status \\>= 60% (i.e. the patient must be able to care for himself/herself with occasional help from others)\n* Absolute neutrophil count \\>= 1500/mm\\^3\n* Platelets \\>= 100,000/mm\\^3\n* Creatinine =\\< 1.5 mg/dl or creatinine clearance \\>= 60 mL/min\n* Total bilirubin =\\< 1.5 mg/dl\n* Transaminases =\\< 4 times above the upper limits of the institutional normal\n* Patients must be able to provide written informed consent\n* Patients must have recovered from the immediate post-operative period and be maintained on a stable corticosteroid regimen (no increase for 5 days) prior to the start of treatment\n* Patients with the potential for pregnancy or impregnating their partner must agree to follow acceptable birth control methods to avoid conception; women of childbearing potential must have a negative pregnancy test\n* Patients must have a Mini Mental State Exam score of \\>= 15\n* Patients must have tumor tissue form completed and signed by a pathologist\n\nExclusion Criteria:\n\n* Patients with serious concurrent infection or medical illness, which would jeopardize the ability of the patient to receive the treatment outlined in this protocol with reasonable safety\n* Patients who are pregnant or breast-feeding\n* Patients receiving concurrent therapy for their tumor (i.e. chemotherapeutics or investigational agents)\n* Patients with a concurrent or prior malignancy are ineligible unless they are patients with curatively treated carcinoma-in-situ or basal cell carcinoma of the skin; patients who have been free of disease (any prior malignancy) for \\>= five years are eligible for this study\n* Patients who are unable to undergo an MRI evaluation\n* Patients with a history of wound-healing disorders, advanced coronary disease, or with a recent history (# 1 year) of peptic ulcer disease are ineligible",
+          "healthyVolunteers": false,
+          "sex": "ALL",
+          "minimumAge": "18 Years",
+          "stdAges": [
+            "ADULT",
+            "OLDER_ADULT"
+          ]
+        },
+        "desfechos_primarios": [
+          {
+            "title": "Dose Limiting Toxicities of EMD + RT and TMZ",
+            "description": "pts will be evaluated from first dose through end of initiation cycle. (6 weeks of RT+TMZ +EMD and 4 weeks of EMD alone) to review dose limiting toxicity (DLT) using Common Terminology Criteria for Adverse Events (CTCAE) version 4.0 (Phase I)\n\nDLT defined as: Known TMZ hematological toxicities will not be considered dose limiting.\n\nNonhematological toxicities Grades 3-4 severity (except nausea and vomiting without sufficient antiemetic prophylaxis)",
+            "populationDescription": "at least 3 pts per cohort will be used to review DLT rate for dose escalation in stepwise fashion. we will enroll 6 pts to ensure that 3 pts are evaluable due to high drop out rate.",
+            "timeFrame": "10 weeks",
+            "unitOfMeasure": "participants",
+            "paramType": "NUMBER",
+            "groups": [
+              {
+                "id": "OG000",
+                "title": "Arm 1 500mg (Safety Run In)",
+                "description": "INITIATION COURSE: Patients receive cilengitide 500 mg IV over 1 hour on days 1 and 4. Treatment repeats weekly for 10 weeks. Patients also receive oral temozolomide and undergo radiotherapy one hour later on days 1-5 of weeks 1-6.\n\nDoses of cilengitide: 500mg\n\nTemozolimide, Radiation Therapy, laboratory biomarker analysis, pharmacological study\n\ncilengitide: Given IV\n\ntemozolomide: Given orally\n\nradiation therapy: Undergo radiotherapy\n\nlaboratory biomarker analysis: Correlative studies\n\npharmacological study: Correlative studies\n\nDLT defined as: Known TMZ hematological toxicities will not be considered dose limiting.\n\nNonhematological toxicities Grades 3-4 severity (except nausea and vomiting without sufficient antiemetic prophylaxis)"
+              },
+              {
+                "id": "OG001",
+                "title": "ARM 2 1000mg (Safety run-in)",
+                "description": "INITIATION COURSE: Patients receive cilengitide 1000 mg IV over 1 hour on days 1 and 4. Treatment repeats weekly for 10 weeks. Patients also receive oral temozolomide and undergo radiotherapy one hour later on days 1-5 of weeks 1-6.\n\nDoses of cilengitide: 1000mg\n\nTemozolimide, Radiation Therapy, laboratory biomarker analysis, pharmacological study\n\ncilengitide: Given IV\n\ntemozolomide: Given orally\n\nradiation therapy: Undergo radiotherapy\n\nlaboratory biomarker analysis: Correlative studies\n\npharmacological study: Correlative studies\n\nDLT defined as: Known TMZ hematological toxicities will not be considered dose limiting.\n\nNonhematological toxicities Grades 3-4 severity (except nausea and vomiting without sufficient antiemetic prophylaxis)"
+              },
+              {
+                "id": "OG002",
+                "title": "Arm 3 2000mg (Safety Run-In)",
+                "description": "INITIATION COURSE: Patients receive cilengitide 2000 mg IV over 1 hour on days 1 and 4. Treatment repeats weekly for 10 weeks. Patients also receive oral temozolomide and undergo radiotherapy one hour later on days 1-5 of weeks 1-6.\n\nDoses of cilengitide: 2000mg\n\nTemozolimide, Radiation Therapy, laboratory biomarker analysis, pharmacological study\n\ncilengitide: Given IV\n\ntemozolomide: Given orally\n\nradiation therapy: Undergo radiotherapy\n\nlaboratory biomarker analysis: Correlative studies\n\npharmacological study: Correlative studies\n\nDLT defined as: Known TMZ hematological toxicities will not be considered dose limiting.\n\nNonhematological toxicities Grades 3-4 severity (except nausea and vomiting without sufficient antiemetic prophylaxis)"
+              }
+            ],
+            "denoms": [
+              {
+                "units": "Participants",
+                "counts": [
+                  {
+                    "groupId": "OG000",
+                    "value": "3"
+                  },
+                  {
+                    "groupId": "OG001",
+                    "value": "4"
+                  },
+                  {
+                    "groupId": "OG002",
+                    "value": "6"
+                  }
+                ]
+              }
+            ],
+            "classes": [
+              {
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "0"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "0"
+                      },
+                      {
+                        "groupId": "OG002",
+                        "value": "0"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "title": "Maximum Tolerated or Tolerable Dose (MTD) - 3 Pre-defined Doses",
+            "description": "pts will be evaluated from first dose through end of initiation cycle. (6 weeks of RT+TMZ +EMD and 4 weeks of EMD alone) to review any dose limiting toxicity (DLT) using Common Terminology Criteria for Adverse Events (CTCAE) version 4.0 (safety run-in)\n\nDLT defined as: Known TMZ hematological toxicities will not be considered dose limiting.\n\ncohorts at these 3 defined doses: 500mg, 1000mg and 2000mg MTD defined as: dose producing DLT in 2 out of 6 patients or dose level below the dose which produced DLT in \\>/= 2 out of 3 patients, or in \\>/= 3 out of 6 patients If no MTD (maximum tolerable dose) was defined through 3 steps of dose escalation, phase 2 will proceed with a randomized treatment allocation of the two pre-specified dosage arms: low dose; 500mg and high dose; 2000mg",
+            "populationDescription": "at least 3 pts per cohort will be used to review MTD rate for dose escalation in stepwise fashion of 3 defined doses: 500, 1000 and 2000mg. We will enroll 6 pts to ensure that 3 pts are evaluable due to high drop out rate.",
+            "timeFrame": "10 weeks",
+            "unitOfMeasure": "mg",
+            "paramType": "NUMBER",
+            "groups": [
+              {
+                "id": "OG000",
+                "title": "Arm 1 - Safety Run In",
+                "description": "INITIATION COURSE: Patients receive cilengitide IV over 1 hour on days 1 and 4. Treatment repeats weekly for 10 weeks. Patients also receive oral temozolomide and undergo radiotherapy one hour later on days 1-5 of weeks 1-6.\n\nMAINTENANCE COURSES: Patients receive oral temozolomide once daily on days 1-5 in courses 1-6. Patients also receive cilengitide IV on days 1, 4, 8, 11, 15, 18, 22, and 25. Courses repeat every 28 days in the absence of disease progression or unacceptable toxicity.\n\nDoses of cilengitide: 500mg, 1000mg and 2000mg\n\nTemozolimide, Radiation Therapy, laboratory biomarker analysis, pharmacological study\n\ncilengitide: Given IV\n\ntemozolomide: Given orally\n\nradiation therapy: Undergo radiotherapy\n\nlaboratory biomarker analysis: Correlative studies\n\npharmacological study: Correlative studies"
+              }
+            ],
+            "denoms": [
+              {
+                "units": "Participants",
+                "counts": [
+                  {
+                    "groupId": "OG000",
+                    "value": "13"
+                  }
+                ]
+              }
+            ],
+            "classes": [
+              {
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "NA",
+                        "comment": "MTD not achieved. No DLTs at any dose level that were sufficient to define a maximum tolerated dose. Toxicities were equally distributed across all 3 dose levels."
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "title": "Overall Survival (Phase II)",
+            "description": "The overall survival is calculated from time of histological diagnosis to death occurance - median based on all 112 patients, all dose levels",
+            "timeFrame": "up to 36 months",
+            "unitOfMeasure": "months",
+            "paramType": "MEDIAN",
+            "dispersionType": "95% Confidence Interval",
+            "groups": [
+              {
+                "id": "OG000",
+                "title": "Arm 4 (Overall Study)",
+                "description": "INITIATION COURSE: Patients receive cilengitide IV over 1 hour on days 1 and 4. Treatment repeats weekly for 10 weeks. Patients also receive oral temozolomide and undergo radiotherapy one hour later on days 1-5 of weeks 1-6.\n\nMAINTENANCE COURSES: Patients receive oral temozolomide once daily on days 1-5 in courses 1-6. Patients also receive cilengitide IV on days 1, 4, 8, 11, 15, 18, 22, and 25. Courses repeat every 28 days in the absence of disease progression or unacceptable toxicity.\n\nDoses of cilengitide: 500mg, 1000mg and 2000mg\n\nTemozolimide, Radiation Therapy, laboratory biomarker analysis, pharmacological study\n\ncilengitide: Given IV\n\ntemozolomide: Given orally\n\nradiation therapy: Undergo radiotherapy\n\nlaboratory biomarker analysis: Correlative studies\n\npharmacological study: Correlative studies"
+              }
+            ],
+            "denoms": [
+              {
+                "units": "Participants",
+                "counts": [
+                  {
+                    "groupId": "OG000",
+                    "value": "112"
+                  }
+                ]
+              }
+            ],
+            "classes": [
+              {
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "19.7",
+                        "lowerLimit": "16.6",
+                        "upperLimit": "21.9"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "analyses": [
+              {
+                "groupIds": [
+                  "OG000"
+                ],
+                "groupDescription": "Primary endpoint death - defined from histological diagnosis to death. we assume pt in the study will have overall failure rate of 0.56 per person-year of f/up, a 30% reduction compared to hazard rate of 0.8 per person-year in historical NABTT database. Expected hazard ratio is 0.7 and cohort will produce 63 events among total of 94 pt planned f/up. One-sided test, have 95% power to detect observed ratio of 0.7 at alpha level of 0.1, or we have 88% power at alpha of 0.5 statistical significant",
+                "testedNonInferiority": false,
+                "nonInferiorityType": "SUPERIORITY_OR_OTHER",
+                "pValue": "0.0001",
+                "pValueComment": "adjusted for age: p=.0003, kps: p=.004; and surgical procedure: p=.003",
+                "statisticalMethod": "Log Rank",
+                "paramType": "Hazard Ratio (HR)",
+                "paramValue": "0.39",
+                "ciPctValue": "95",
+                "ciNumSides": "TWO_SIDED",
+                "ciLowerLimit": "0.3",
+                "ciUpperLimit": "0.5"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,295 @@
+{
+  "consultado_em": "2026-12-08T22:06:10.283378+00:00",
+  "estudos": [
+    {
+      "nct": "NCT00243932",
+      "titulo": "Clinical Trial of High Dose CoQ10 in ALS",
+      "atualizado_em": "2024-05-07",
+      "nivel_evidencia": "humanos",
+      "linhas": [
+        "O registro foi encontrado, mas faltam dados estruturados suficientes para apresentar resultados com contexto. Consulte a fonte."
+      ],
+      "preservado": false,
+      "consultado_em_registro": "2026-12-08T22:06:10.283378+00:00",
+      "contexto_original": {
+        "fonte": "https://clinicaltrials.gov/study/NCT00243932",
+        "condicoes": [
+          "Amyotrophic Lateral Sclerosis",
+          "Lou Gehrig's Disease"
+        ],
+        "intervencoes": [
+          {
+            "type": "DRUG",
+            "name": "coenzyme Q10",
+            "description": "antioxidant and mitochondrial cofactor, given in capsules three times daily",
+            "armGroupLabels": [
+              "1,800 mg CoQ10",
+              "2,700 mg CoQ10"
+            ],
+            "otherNames": [
+              "Coenzyme Q 10",
+              "CoQ10"
+            ]
+          },
+          {
+            "type": "DRUG",
+            "name": "Placebo",
+            "description": "Placebo capsules, indistinguishable from CoQ10 capsules, given three times daily",
+            "armGroupLabels": [
+              "placebo"
+            ]
+          }
+        ],
+        "desenho": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE2"
+          ],
+          "designInfo": {
+            "allocation": "RANDOMIZED",
+            "interventionModel": "PARALLEL",
+            "primaryPurpose": "TREATMENT",
+            "maskingInfo": {
+              "masking": "DOUBLE",
+              "whoMasked": [
+                "PARTICIPANT",
+                "INVESTIGATOR"
+              ]
+            }
+          },
+          "enrollmentInfo": {
+            "count": 185,
+            "type": "ACTUAL"
+          }
+        },
+        "elegibilidade": {
+          "eligibilityCriteria": "Inclusion Criteria:\n\n* Clinical diagnosis of definite, probable, or laboratory-supported probable ALS\n* Negative pregnancy test for women of childbearing age and adequate birth control measures\n* Subjects must be able and willing to give informed consent and must be capable of complying with the trial procedures\n* Forced Vital Capacity (FVC) \\>/= 60% of predicted\n* Age 21 to 85 years, inclusive\n* Disease duration of less than 5 years\n* Subjects may take riluzole (without change in dose for more than 30 days before enrollment)\n* Patients who have taken CoQ10 in the past will be eligible if they stop at least 30 days before enrollment\n* Patients who have taken vitamin E in the past will be eligible if they stop at least 14 days before enrollment\n\nExclusion Criteria:\n\n* Dependency on mechanical ventilation (non-invasive ventilation \\> 23 hours)\n* Severe and unstable concomitant medical or psychiatric illness\n* Insufficiently controlled diabetes mellitus\n* Concomitant warfarin therapy\n* Women who are breast feeding or have a high likelihood of pregnancy\n* Significant hepatic dysfunction\n* Forced Vital Capacity (FVC) less than 60%\n* Exposure to CoQ10 within 30 days of enrollment\n* Exposure to other experimental medications within 30 days of enrollment\n* Exposure to vitamin E within 14 days of enrollment\n* Sensitivity to color additive FD\\&C Yellow No. 5\n* Sensitivity to aspirin",
+          "healthyVolunteers": false,
+          "sex": "ALL",
+          "minimumAge": "21 Years",
+          "maximumAge": "85 Years",
+          "stdAges": [
+            "ADULT",
+            "OLDER_ADULT"
+          ]
+        },
+        "desfechos_primarios": [
+          {
+            "title": "Change in the ALS Functional Rating Scale-revised (ALSFRSr) Score.",
+            "description": "The ALSFRSr, a questionnaire-based scale assessing daily living function ranging from 48 (best score) to 0 (worst), was administered to the patient, or to a proxy if the patient could not communicate effectively. Decline was defined as ALSFRSr at baseline minus ALSFRSr at month 9. Thus a positive value indicates worsening.",
+            "timeFrame": "9 months",
+            "unitOfMeasure": "units on a scale",
+            "paramType": "MEAN",
+            "dispersionType": "Standard Deviation",
+            "groups": [
+              {
+                "id": "OG000",
+                "title": "2700mg CoQ10",
+                "description": "40 new subjects and 35 subjects from stage 1 all taking 2,700mg CoQ10 - total 75.\n\nStage 1 - 35 participants per group compared CoQ10 doses of 1,800mg and 2,700 mg/day and placebo."
+              },
+              {
+                "id": "OG001",
+                "title": "Placebo",
+                "description": "40 new subjects plus 35 subjects from stage 1 receiving placebo - total 75."
+              },
+              {
+                "id": "OG002",
+                "title": "1,800 mg CoQ10",
+                "description": "35 patients. Mean and SD are presented but this group was not included in the efficacy analysis because the 1,800 mg dose was discontinued after stage 1."
+              }
+            ],
+            "denoms": [
+              {
+                "units": "Participants",
+                "counts": [
+                  {
+                    "groupId": "OG000",
+                    "value": "73"
+                  },
+                  {
+                    "groupId": "OG001",
+                    "value": "75"
+                  },
+                  {
+                    "groupId": "OG002",
+                    "value": "35"
+                  }
+                ]
+              }
+            ],
+            "classes": [
+              {
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "8.80",
+                        "spread": "7.34"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "9.44",
+                        "spread": "8.82"
+                      },
+                      {
+                        "groupId": "OG002",
+                        "value": "10.9",
+                        "spread": "9.3"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "analyses": [
+              {
+                "groupIds": [
+                  "OG000",
+                  "OG001"
+                ],
+                "groupDescription": "Null hypothesis: 2,700mg CoQ10 is at least 20% superior to placebo.",
+                "nonInferiorityType": "SUPERIORITY_OR_OTHER_LEGACY",
+                "pValue": "0.14",
+                "statisticalMethod": "futility (non-superiority)",
+                "ciPctValue": "95"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "nct": "NCT00920699",
+      "titulo": "Study in PRE-manifest Huntington's Disease of Coenzyme Q10 (UbiquinonE) Leading to Preventive Trials (PREQUEL)",
+      "atualizado_em": "2017-09-25",
+      "nivel_evidencia": "humanos",
+      "linhas": [
+        "O registro foi encontrado, mas faltam dados estruturados suficientes para apresentar resultados com contexto. Consulte a fonte."
+      ],
+      "preservado": false,
+      "consultado_em_registro": "2026-12-08T22:06:10.283378+00:00",
+      "contexto_original": {
+        "fonte": "https://clinicaltrials.gov/study/NCT00920699",
+        "condicoes": [
+          "Huntington's Disease"
+        ],
+        "intervencoes": [
+          {
+            "type": "DRUG",
+            "name": "CoQ10",
+            "description": "Capsules containing 300 mg of CoQ10 or matching placebo taken orally twice a day. All participant will start on a dosage of 600 mg/day in divided doses, increasing weekly by 600 mg/day to a maximum dosage of 2400 mg/day at week 4. Dosage should be stable from week 4 until week 20.",
+            "armGroupLabels": [
+              "1200 mg per day of CoQ10",
+              "2400 mg per day of CoQ10",
+              "600 mg per day of CoQ10"
+            ],
+            "otherNames": [
+              "-Ubiquinone",
+              "-coenzyme Q10"
+            ]
+          }
+        ],
+        "desenho": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE2"
+          ],
+          "designInfo": {
+            "allocation": "RANDOMIZED",
+            "interventionModel": "PARALLEL",
+            "primaryPurpose": "TREATMENT",
+            "maskingInfo": {
+              "masking": "DOUBLE",
+              "whoMasked": [
+                "PARTICIPANT",
+                "INVESTIGATOR"
+              ]
+            }
+          },
+          "enrollmentInfo": {
+            "count": 90,
+            "type": "ACTUAL"
+          }
+        },
+        "elegibilidade": {
+          "eligibilityCriteria": "Inclusion Criteria:\n\n* Participants will be positive for the CAGn expansion in the Huntingtin gene (\\>36 repeats) and be pre-manifest by virtue of scoring 3 or less on diagnostic confidence level (Question 17 of the UHDRS)\n* Participants will have received genetic testing prior to enrollment through a standard pre-manifest testing protocol.\n* 18 years of age or older.\n* Concomitant medications are permitted with the exception of CoQ10, creatine \\> 5g/day and warfarin.\n\nExclusion Criteria:\n\n* History of intolerability to CoQ10.\n* CoQ10 use within 60 days prior to randomization.\n* Unstable medical or psychiatric illness;\n* Substance abuse within one year of the baseline visit.\n* Pregnancy, breastfeeding or lack of reliable contraception in women of childbearing age.\n* Subjects with known allergy to FD\\&C #6 yellow food coloring.",
+          "healthyVolunteers": false,
+          "sex": "ALL",
+          "minimumAge": "18 Years",
+          "stdAges": [
+            "ADULT",
+            "OLDER_ADULT"
+          ]
+        },
+        "desfechos_primarios": [
+          {
+            "title": "Tolerability as Assessed by Ability to Complete the Study on the Originally Randomized Treatment Assignment.",
+            "description": "No dosage modifications, reported as a %",
+            "timeFrame": "20 weeks",
+            "unitOfMeasure": "percentage of participants",
+            "paramType": "NUMBER",
+            "groups": [
+              {
+                "id": "OG000",
+                "title": "600 mg Per Day of CoQ10",
+                "description": "All participants will start on a dosage of 600 mg/day of CoQ10 in divided doses, increasing weekly by 600 mg/day to a maximum dosage of 2400 mg/day at week 4. Dosage should be stable from week 4 until week 20.\n\nCoQ10: Capsules containing 300 mg of CoQ10 or matching placebo taken orally twice a day. All participant will start on a dosage of 600 mg/day in divided doses, increasing weekly by 600 mg/day to a maximum dosage of 2400 mg/day at week 4. Dosage should be stable from week 4 until week 20."
+              },
+              {
+                "id": "OG001",
+                "title": "1200 mg Per Day of CoQ10",
+                "description": "All participants will start on a dosage of 600 mg/day in divided doses, increasing weekly by 600 mg/day to a maximum dosage of 2400 mg/day at week 4. Dosage should be stable from week 4 until week 20.\n\nCoQ10: Capsules containing 300 mg of CoQ10 or matching placebo taken orally twice a day. All participant will start on a dosage of 600 mg/day in divided doses, increasing weekly by 600 mg/day to a maximum dosage of 2400 mg/day at week 4. Dosage should be stable from week 4 until week 20."
+              },
+              {
+                "id": "OG002",
+                "title": "2400 mg Per Day of CoQ10",
+                "description": "All participants will start on a dosage of 600 mg/day in divided doses, increasing weekly by 600 mg/day to a maximum dosage of 2400 mg/day at week 4. Dosage should be stable from week 4 until week 20.\n\nCoQ10: Capsules containing 300 mg of CoQ10 or matching placebo taken orally twice a day. All participant will start on a dosage of 600 mg/day in divided doses, increasing weekly by 600 mg/day to a maximum dosage of 2400 mg/day at week 4. Dosage should be stable from week 4 until week 20."
+              }
+            ],
+            "denoms": [
+              {
+                "units": "Participants",
+                "counts": [
+                  {
+                    "groupId": "OG000",
+                    "value": "29"
+                  },
+                  {
+                    "groupId": "OG001",
+                    "value": "29"
+                  },
+                  {
+                    "groupId": "OG002",
+                    "value": "32"
+                  }
+                ]
+              }
+            ],
+            "classes": [
+              {
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "90.0"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "93.1"
+                      },
+                      {
+                        "groupId": "OG002",
+                        "value": "81.3"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}
