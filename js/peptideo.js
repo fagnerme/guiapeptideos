@@ -30,6 +30,18 @@ function htmlRelacionados(p) {
     ${comparativo}${aviso}${fonte}</section>`;
 }
 
+function htmlIdentidadeConsolidada(p) {
+  const membros = membrosIdentidade(p);
+  if (membros.length < 2) return "";
+  const registros = membros.map(item => `<details><summary>${esc(item.nome)}</summary>
+    ${[["Situação registrada", item.status], ["O que faz", item.oQueFaz], ["Mecanismo", item.mecanismo], ["Benefícios", item.beneficios], ["Evidência", item.evidencia], ["Riscos", item.riscos], ["Contexto de uso", item.protocolo]].filter(([, valor]) => valor).map(([nome, valor]) => `<p><b>${esc(nome)}:</b> ${esc(valor)}</p>`).join("")}
+    <p><b>Fontes:</b> ${(item.fontes || []).map(linkFonte).join("; ")}</p>
+    <p><a href="${esc(urlPeptideo(item.nome))}">Abrir registro original de ${esc(item.nome)}</a></p></details>`).join("");
+  const fonte = p._identidadeFonte ? `<p><a href="${esc(p._identidadeFonte)}" target="_blank" rel="noopener">Identidade verificada no ChEMBL</a></p>` : "";
+  return `<section class="boas"><h2>Registros de identidade consolidada</h2>
+    <p>Os registros identificam o mesmo ativo. Cada registro mantém suas fontes, estudos, histórico e dados próprios; produtos e apresentações não são automaticamente equivalentes.</p>${fonte}${registros}</section>`;
+}
+
 function htmlAssociacao(p) {
   const ativos = p.combo.map(s => porSlug(s)).filter(Boolean);
   const cx = a => /caixa preta|boxed warning/i.test(a.riscos || "");
@@ -266,6 +278,7 @@ const semNotasAuto = t => String(t).replace(/\s*\[Atualização automática[^\]]
 /* Doses, via e duração usadas nos ensaios (ClinicalTrials.gov), carregadas só na ficha: dados/estudos/<slug>.json. */
 function htmlEstudoDose(e) {
   const linha = (rot, v) => v && v.length ? `<div><dt>${rot}</dt><dd>${Array.isArray(v) ? v.map(esc).join(" · ") : esc(v)}</dd></div>` : "";
+  const verificada = e.intervencaoVerificada === true;
   const anos = e.inicio && e.fim && e.inicio !== e.fim ? `${e.inicio}–${e.fim}` : (e.inicio || "");
   const durRot = e.duracaoOrigem === "desfecho" ? "Acompanhamento até a avaliação principal" : "Duração segundo o braço do estudo";
   const b = e.braco || {};
@@ -276,12 +289,12 @@ function htmlEstudoDose(e) {
   const tit = e.tituloPt || e.titulo;
   return `<article class="estudo-dose">
     <header><b>${esc(e.fase)}</b>${e.n ? ` · ${e.n.toLocaleString(LOCALE)} participantes` : ""}${anos ? ` · ${esc(anos)}` : ""} · <a href="https://clinicaltrials.gov/study/${esc(e.nct)}" target="_blank" rel="noopener">${esc(e.nct)}</a></header>
-    ${e.intervencaoVerificada === true ? "" : '<p><b>Registro anterior:</b> a correspondência da intervenção não foi verificada. Os dados podem se referir a outra intervenção; confira o registro original.</p>'}
+    ${verificada ? "" : '<p><b>Registro anterior:</b> a correspondência da intervenção não foi verificada. Os dados podem se referir a outra intervenção; doses e detalhes do braço foram omitidos. Confira o registro original.</p>'}
     ${tit ? `<p class="estudo-cond"><b>Estudo:</b> ${esc(tit)}</p>` : ""}
     ${e.condicoes?.length ? `<p class="estudo-cond">Condição estudada: ${e.condicoes.map(esc).join(", ")}</p>` : ""}
-    <dl class="estudo-dl">${linha("Dose testada", e.doses)}${linha("Frequência", e.frequencia)}${linha("Via", e.via)}${linha(durRot, e.duracao)}</dl>
-    ${e.esquema ? `<div class="estudo-esquema"><b>Esquema (ciclos, pausas e fases)</b><p>${e.esquema.tags.map(t => `<span class="tag">${esc(t)}</span>`).join(" ")}</p>${trechos.map(t => `<blockquote>${esc(t)}</blockquote>`).join("")}</div>` : ""}
-    ${nome ? `<details class="estudo-orig"><summary>Ver descrição do estudo e texto original</summary><p>${nome}</p><p><small>${esc(e.tituloPt ? e.titulo : "")}</small></p>${orig}</details>` : ""}
+    ${verificada ? `<dl class="estudo-dl">${linha("Dose testada", e.doses)}${linha("Frequência", e.frequencia)}${linha("Via", e.via)}${linha(durRot, e.duracao)}</dl>
+    ${e.esquema ? `<div class="estudo-esquema"><b>Esquema (ciclos, pausas e fases)</b><p>${e.esquema.tags.map(t => `<span class="tag">${esc(t)}</span>`).join("")}</p>${trechos.map(t => `<blockquote>${esc(t)}</blockquote>`).join("")}</div>` : ""}
+    ${nome ? `<details class="estudo-orig"><summary>Ver descrição do estudo e texto original</summary><p>${nome}</p><p><small>${esc(e.tituloPt ? e.titulo : "")}</small></p>${orig}</details>` : ""}` : ""}
   </article>`;
 }
 function statusFonteFicha(id, titulo, falha = false, erro = null) {
@@ -546,6 +559,7 @@ if (!p) {
       ${htmlMarcas(p)}
       ${htmlFormasRelacionadas(p)}
       ${htmlContextoAtivo(p)}
+      ${htmlIdentidadeConsolidada(p)}
       ${htmlRelacionados(p)}
       ${htmlDetalhes(p)}
       ${capitulo(2, "Detalhes técnicos", "Como age e como o corpo lida com esta substância?")}

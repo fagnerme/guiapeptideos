@@ -127,7 +127,13 @@ def carregar_resultados(pasta):
                     "primaryOutcomes": contexto["desfechos_primarios"],
                 },
             })
-        resultados[s] = {"queriedAt": dados["consultado_em"], "studies": estudos}
+        niveis = sorted({estudo["level"] for estudo in estudos if estudo["level"] is not None})
+        resultados[s] = {
+            "queriedAt": dados["consultado_em"],
+            "highestLevelInSelection": "humanos" if "humanos" in niveis else None,
+            "levelsInSelection": niveis,
+            "studies": estudos,
+        }
     return resultados
 
 
@@ -135,6 +141,28 @@ def construir(live, peptideos, catalogo_itens, resultados=None):
     resultados = resultados if resultados is not None else {}
     dados_live = live.get("itens", {})
     peps = {p["nome"]: p for p in peptideos}
+    catalogo_itens = list(catalogo_itens)
+    nomes_catalogo = {nome for nome, _, _ in catalogo_itens}
+    for pep in peptideos:
+        if pep.get("_identidadeConfirmada") and pep["nome"] not in nomes_catalogo:
+            catalogo_itens.append((pep["nome"], pep["fase"], pep["nome"]))
+            nomes_catalogo.add(pep["nome"])
+    por_id = {slug(nome): peps.get(nome, {}) for nome, _, _ in catalogo_itens}
+    contagem_ids = {}
+    for nome, _, _ in catalogo_itens:
+        identificador = slug(nome)
+        contagem_ids[identificador] = contagem_ids.get(identificador, 0) + 1
+    for nome, _, _ in catalogo_itens:
+        identificador = slug(nome)
+        pep = peps.get(nome, {})
+        grupo = pep.get("_identidadeConfirmada")
+        if grupo is not None and (
+            not isinstance(grupo, str) or not re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*", grupo)
+            or grupo not in por_id or por_id[grupo].get("_identidadeConfirmada") != grupo
+            or contagem_ids[identificador] != 1 or contagem_ids[grupo] != 1
+            or any(pep.get(k) or por_id[grupo].get(k) for k in ("_forma", "_coletaAmbigua", "_desambiguacao", "combo"))
+        ):
+            raise ValueError(f"{identificador}: identidade confirmada inválida")
     itens = []
     for nome, fase, termo in catalogo_itens:
         pep = peps.get(nome, {})
@@ -151,6 +179,7 @@ def construir(live, peptideos, catalogo_itens, resultados=None):
         itens.append({
             "id": slug(nome),
             "name": nome,
+            "identityGroup": pep.get("_identidadeConfirmada"),
             "category": pep.get("categoria"),
             "phase": fase,
             "regulatory": {
@@ -212,6 +241,10 @@ def construir(live, peptideos, catalogo_itens, resultados=None):
                 "O catálogo não é aconselhamento médico, jurídico ou regulatório.",
             ],
         })
+    grupos = {}
+    for item in itens:
+        if item["identityGroup"] is not None:
+            grupos.setdefault(item["identityGroup"], []).append(item)
     return {
         "apiVersion": "1.0.0",
         "generatedAt": live.get("geradoEm"),
@@ -222,6 +255,8 @@ def construir(live, peptideos, catalogo_itens, resultados=None):
         },
         "sources": FONTES,
         "items": sorted(itens, key=lambda x: x["name"].casefold()),
+        "identityGroups": [{"id": identificador, "members": sorted(membros, key=lambda x: x["id"])}
+                           for identificador, membros in sorted(grupos.items()) if len(membros) > 1],
     }
 
 
@@ -235,8 +270,8 @@ def gerar():
     peptideos = bruto.get("P", []) if isinstance(bruto, dict) else bruto
     resultado = construir(live, peptideos, catalogo(), carregar_resultados(RESULTADOS))
     ids = [item["id"] for item in resultado["items"]]
-    if len(ids) != len(set(ids)) or len(ids) != len(catalogo()):
-        raise ValueError("A API contém IDs duplicados ou o total não corresponde ao catálogo.")
+    if len(ids) != len(set(ids)) or not {slug(nome) for nome, _, _ in catalogo()}.issubset(ids):
+        raise ValueError("A API contém IDs duplicados ou omite registros do catálogo.")
     SAIDA.parent.mkdir(parents=True, exist_ok=True)
     SAIDA.write_text(json.dumps(resultado, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8")
     print(f"API v{resultado['apiVersion']}: {len(ids)} itens em {SAIDA.relative_to(RAIZ)}")

@@ -129,14 +129,17 @@ def gerar():
         not isinstance(s, str) or not re.fullmatch(r"[a-z0-9-]+", s) for s in anterior
     ) or len(anterior) != len(set(anterior)):
         raise ValueError("Índice de resultados estruturados inválido")
-    novos = []
+    novos = {}
     for slug in sorted(set(anterior) | set(fila["itens"])):
         if not re.fullmatch(r"[a-z0-9-]+", slug):
             raise ValueError(f"Identificador de ficha inválido: {slug!r}")
         item = fila["itens"].get(slug)
         anterior_dados = None
+        caminho_ficha = PASTA / f"{slug}.json"
+        if slug not in anterior and caminho_ficha.exists():
+            raise ValueError(f"{slug}: arquivo de resultados existente fora do índice; confira antes de publicar")
         if slug in anterior:
-            anterior_dados = json.loads((PASTA / f"{slug}.json").read_text(encoding="utf-8"))
+            anterior_dados = json.loads(caminho_ficha.read_text(encoding="utf-8"))
             if (not isinstance(anterior_dados, dict) or not isinstance(anterior_dados.get("consultado_em"), str)
                     or not isinstance(anterior_dados.get("estudos"), list)):
                 raise ValueError(f"{slug}: resultados anteriores inválidos")
@@ -173,9 +176,10 @@ def gerar():
                 dados["estudos"].append(preservar_versoes(estudo, preservado))
         if not dados["estudos"]:
             continue
+        novos[slug] = dados
+    for slug, dados in novos.items():
         sugerir_estudos.salvar(PASTA / f"{slug}.json", dados)
-        novos.append(slug)
-    sugerir_estudos.salvar(caminho_indice, novos)
+    sugerir_estudos.salvar(caminho_indice, list(novos))
     print(f"{len(novos)} fichas com registros de resultados estruturados")
 
 

@@ -92,6 +92,12 @@ jobs:
           elif [ "$codigo" -ne 0 ]; then
             exit "$codigo"
           fi
+      - name: Consolidar identidades verificadas no ChEMBL
+        if: steps.guarda.outputs.pular != 'true'
+        run: python tools/consolidar_identidades.py
+      - name: Atualizar relatório conservador de identidade
+        if: steps.guarda.outputs.pular != 'true'
+        run: python tools/mesclar_novos.py --revisar-identidade tools/novos/revisao-identidade.json --validar-fontes
       - name: Gerar cartões, sitemap e service worker
         if: steps.guarda.outputs.pular != 'true'
         env:

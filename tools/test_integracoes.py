@@ -183,7 +183,7 @@ class Integracoes(unittest.TestCase):
                 self.assertEqual(200, resposta.status)
                 self.assertIn("Não classificado", self.pg.locator(".pagina-pep").text_content())
 
-    def test_colisao_de_ganirelix_e_visivel_sem_fundir_as_fichas(self):
+    def test_ganirelix_e_ganirrelix_tem_identidade_esclarecida_sem_perder_enderecos(self):
         sem_js = self.navegador.new_context(java_script_enabled=False)
         try:
             pagina = sem_js.new_page()
@@ -194,7 +194,101 @@ class Integracoes(unittest.TestCase):
                     has=pagina.get_by_role("heading", name="Fichas relacionadas")
                 )
                 self.assertGreaterEqual(secao.locator(f'a[href="fichas/{destino}.html"]').count(), 1)
-                self.assertIn("possível duplicidade", secao.text_content().lower())
+                self.assertIn("mesmo ativo", secao.text_content().lower())
+                self.assertIn("organon.com/brazil", pagina.locator(".pagina-pep").text_content())
+                self.assertIn("ema.europa.eu", pagina.locator(".pagina-pep").text_content())
+        finally:
+            sem_js.close()
+
+    def test_busca_agrupa_grafias_confirmadas_sem_apagar_enderecos(self):
+        for termo in ("ganirrelix", "ganirelix"):
+            with self.subTest(termo=termo):
+                self.pg.goto(self.base + f"buscar.html?q={termo}")
+                secao = self.pg.locator("#resultados > section").filter(
+                    has=self.pg.get_by_role("heading", name="Substâncias", exact=False)
+                )
+                self.assertEqual(1, secao.locator('a[href="fichas/ganirrelix.html"]').count())
+                self.assertEqual(0, secao.locator('a[href="fichas/ganirelix.html"]').count())
+
+    def test_consolidacao_preserva_registros_favoritos_e_protocolos(self):
+        self.pg.evaluate("""() => {
+            localStorage.setItem('favoritos', JSON.stringify(['ganirelix']));
+            localStorage.setItem('meus_protocolos_v1', JSON.stringify([{slug: 'ganirelix'}]));
+        }""")
+        for origem in ("ganirrelix", "ganirelix"):
+            self.pg.goto(self.base + f"fichas/{origem}.html")
+            secao = self.pg.locator("section").filter(
+                has=self.pg.get_by_role("heading", name="Registros de identidade consolidada")
+            )
+            self.assertEqual(2, secao.locator("details").count())
+            for nome in ("Ganirrelix", "Ganirelix"):
+                resumo = secao.locator("summary").filter(has_text=nome)
+                self.assertEqual(1, resumo.count())
+                resumo.click()
+                self.assertGreaterEqual(secao.get_by_role("link", name=f"Abrir registro original de {nome}").count(), 1)
+                self.assertIn("Riscos:", resumo.locator("..").inner_text())
+        self.pg.goto(self.base + "index.html")
+        self.pg.locator("#busca").fill("ganir")
+        self.assertEqual(1, self.pg.locator("#lista #ganirrelix, #lista #ganirelix").count())
+        self.pg.evaluate("""() => {
+            const filtro = document.getElementById('so-fav');
+            filtro.checked = true;
+            filtro.dispatchEvent(new Event('change'));
+        }""")
+        self.assertEqual(1, self.pg.locator("#lista #ganirelix").count())
+        self.assertEqual(["ganirelix"], self.pg.evaluate("() => JSON.parse(localStorage.getItem('favoritos'))"))
+        self.assertEqual([{"slug": "ganirelix"}],
+                         self.pg.evaluate("() => JSON.parse(localStorage.getItem('meus_protocolos_v1'))"))
+        identidade = self.pg.evaluate("""() => {
+            const original = porSlug('ganirrelix');
+            const antes = identidadeConfirmada(original);
+            PEPTIDES.push({...original});
+            const ambiguo = identidadeConfirmada(original);
+            PEPTIDES.pop();
+            return {antes, ambiguo};
+        }""")
+        self.assertEqual({"antes": "ganirrelix", "ambiguo": None}, identidade)
+
+    def test_consolidacao_estatica_funciona_sem_javascript(self):
+        sem_js = self.navegador.new_context(java_script_enabled=False)
+        try:
+            pagina = sem_js.new_page()
+            pagina.goto(self.base + "fichas/ganirrelix.html")
+            secao = pagina.locator("section").filter(
+                has=pagina.get_by_role("heading", name="Registros de identidade consolidada")
+            )
+            self.assertEqual(2, secao.locator("details").count())
+            self.assertEqual(1, secao.locator('a[href="fichas/ganirelix.html"]').count())
+        finally:
+            sem_js.close()
+
+    def test_identidade_automatica_tem_fontes_e_registros_separados(self):
+        for origem in ("interferon-2b", "interferon-alfa-2b"):
+            self.pg.goto(self.base + f"fichas/{origem}.html")
+            secao = self.pg.locator("section").filter(
+                has=self.pg.get_by_role("heading", name="Registros de identidade consolidada")
+            )
+            self.assertEqual(2, secao.locator("details").count())
+            fonte = secao.get_by_role("link", name="Identidade verificada no ChEMBL")
+            self.assertEqual(1, fonte.count())
+            self.assertIn("CHEMBL1201558", fonte.get_attribute("href"))
+            self.assertEqual("interferon-2b", self.pg.evaluate(
+                "() => identidadeConfirmada(porSlug('interferon-alfa-2b'))"))
+
+    def test_interferons_de_nome_truncado_identificam_subtipos_na_fonte(self):
+        sem_js = self.navegador.new_context(java_script_enabled=False)
+        try:
+            pagina = sem_js.new_page()
+            for slug, nome, chembl in (
+                ("interferon-2b", "interferon alfa-2b", "CHEMBL1201558"),
+                ("peginterferon-2a", "peginterferon alfa-2a", "CHEMBL1201560"),
+            ):
+                with self.subTest(slug=slug):
+                    self.assertEqual(200, pagina.goto(self.base + f"fichas/{slug}.html").status)
+                    texto = pagina.locator(".pagina-pep").text_content()
+                    self.assertIn("Nome incompleto", texto)
+                    self.assertIn(nome, texto)
+                    self.assertIn(chembl, texto)
         finally:
             sem_js.close()
 
@@ -389,7 +483,9 @@ class Integracoes(unittest.TestCase):
 
     def test_estudos_antigos_alertam_identidade_nao_verificada(self):
         estudos = [
-            {"nct": "NCT12345678", "titulo": "Anterior", "fase": "", "doses": ["10 mg"]},
+            {"nct": "NCT12345678", "titulo": "Anterior", "fase": "", "doses": ["10 mg"],
+             "braco": {"nome": "Outro medicamento", "texto": "Dose de outro medicamento"},
+             "esquema": {"tags": ["Ciclo antigo"], "trechos": ["Detalhe antigo"]}},
             {"nct": "NCT87654321", "titulo": "Atual", "fase": "", "doses": ["5 mg"],
              "intervencaoVerificada": True},
         ]
@@ -400,6 +496,11 @@ class Integracoes(unittest.TestCase):
         registros.first.wait_for()
         self.assertIn("correspondência da intervenção não foi verificada", registros.nth(0).text_content())
         self.assertIn("podem se referir a outra intervenção", registros.nth(0).text_content())
+        self.assertNotIn("10 mg", registros.nth(0).text_content())
+        self.assertNotIn("Outro medicamento", registros.nth(0).text_content())
+        self.assertNotIn("Ciclo antigo", registros.nth(0).text_content())
+        self.assertIn("NCT12345678", registros.nth(0).text_content())
+        self.assertIn("5 mg", registros.nth(1).text_content())
         self.assertNotIn("Registro anterior", registros.nth(1).text_content())
         self.assertIn("tratamentos concomitantes", self.pg.locator("#estudos-dose").text_content())
 

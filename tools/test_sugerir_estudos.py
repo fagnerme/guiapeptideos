@@ -185,6 +185,42 @@ class SugestoesEstudosTests(unittest.TestCase):
                     publicacao.gerar()
             self.assertEqual(primeiro, json.loads(caminho.read_text(encoding="utf-8")))
 
+    def test_validacao_de_todas_as_fichas_antecede_gravacao(self):
+        anterior = robot.resultado(registro(), "NCT12345678", "example")
+        primeiro = publicacao.preparar({"consultado_em": "2025-01-01", "sugestoes": [anterior]}, "example")
+        with tempfile.TemporaryDirectory() as pasta:
+            raiz = pathlib.Path(pasta)
+            indice = raiz / "index.json"
+            indice.write_text('["a", "z"]', encoding="utf-8")
+            caminho = raiz / "a.json"
+            caminho.write_text(json.dumps(primeiro), encoding="utf-8")
+            (raiz / "z.json").write_text('{"consultado_em": "2025-01-01", "estudos": "invalido"}', encoding="utf-8")
+            antes = caminho.read_bytes()
+            indice_antes = indice.read_bytes()
+            fila = {"itens": {"a": {"consultado_em": "2026-01-01", "sugestoes": [anterior]}}}
+            with patch.object(publicacao, "PASTA", raiz), \
+                 patch.object(publicacao.sugerir_estudos, "carregar_fila", return_value=fila), \
+                 patch.object(publicacao.sugerir_estudos.A, "catalogo_coletavel", return_value=[("A", "Fase 2", "example")]):
+                with self.assertRaisesRegex(ValueError, "resultados anteriores inválidos"):
+                    publicacao.gerar()
+            self.assertEqual(antes, caminho.read_bytes())
+            self.assertEqual(indice_antes, indice.read_bytes())
+
+    def test_arquivo_fora_do_indice_nao_e_sobrescrito(self):
+        resultado = robot.resultado(registro(), "NCT12345678", "example")
+        with tempfile.TemporaryDirectory() as pasta:
+            raiz = pathlib.Path(pasta)
+            (raiz / "index.json").write_text("[]", encoding="utf-8")
+            caminho = raiz / "example.json"
+            caminho.write_text('{"dados": "preservar"}', encoding="utf-8")
+            fila = {"itens": {"example": {"consultado_em": "2026-01-01", "sugestoes": [resultado]}}}
+            with patch.object(publicacao, "PASTA", raiz), \
+                 patch.object(publicacao.sugerir_estudos, "carregar_fila", return_value=fila), \
+                 patch.object(publicacao.sugerir_estudos.A, "catalogo_coletavel", return_value=[("Example", "Fase 2", "example")]):
+                with self.assertRaisesRegex(ValueError, "existente fora do índice"):
+                    publicacao.gerar()
+            self.assertEqual('{"dados": "preservar"}', caminho.read_text(encoding="utf-8"))
+
     def test_estudo_incompleto_ou_de_identidade_ambigua_nao_e_classificado(self):
         original = robot.resultado(registro(), "NCT12345678", "example")
         casos = [

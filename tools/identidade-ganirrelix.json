@@ -1,0 +1,16 @@
+{
+  "formato": "consolidacao-patch-v1",
+  "patch_base64": "LS0tIGEvZGFkb3MvZGF0YS5qcworKysgYi9kYWRvcy9kYXRhLmpzCkBAIC0xMDM2LDYgKzEwMzYsMTEgQEAKICAgICBpdGVtLl9yZWxhY2lvbmFkb3MgPSBbLi4ubmV3IFNldChbLi4uKGl0ZW0uX3JlbGFjaW9uYWRvcyB8fCBbXSksIC4uLmdydXBvLm1hcCgoWywgc10pID0+IHMpLmZpbHRlcihzID0+IHMgIT09IGlkKV0pXTsNCiAgIH0pOw0KIH0pOw0KK1siR2FuaXJyZWxpeCIsICJHYW5pcmVsaXgiXS5mb3JFYWNoKG5vbWUgPT4gew0KKyAgY29uc3QgaXRlbSA9IFBFUFRJREVTLmZpbmQocCA9PiBwLm5vbWUgPT09IG5vbWUpOw0KKyAgaWYgKCFpdGVtKSB0aHJvdyBuZXcgRXJyb3IoYEZpY2hhIGRlIGlkZW50aWRhZGUgY29uZmlybWFkYSBuw6NvIGVuY29udHJhZGE6ICR7bm9tZX1gKTsNCisgIGl0ZW0uX2lkZW50aWRhZGVDb25maXJtYWRhID0gImdhbmlycmVsaXgiOw0KK30pOw0KIFsNCiAgIFsiSXBhbW9yZWxpbmEiLCAiQWdvbmlzdGEgZG8gcmVjZXB0b3IgZGUgZ3JlbGluYTsgbsOjbyDDqSB1bSBhbsOhbG9nbyBkZSBHSFJILiJdLA0KICAgWyJDSkMtMTI5NSBjb20gREFDIiwgIkFuw6Fsb2dvIGRlIEdIUkggY29tIERBQywgcXVlIHByb21vdmUgbGlnYcOnw6NvIMOgIGFsYnVtaW5hIGUgcHJvbG9uZ2Egc3VhIHBlcm1hbsOqbmNpYS4iXSwNCg==",
+  "antes": {
+    "dados/data.js": {
+      "sha256": "1428bb709d87ea9b8ac39799af90ab9c81bc7856f13dfddb6218908e8cecf086",
+      "modo": 438
+    }
+  },
+  "depois": {
+    "dados/data.js": {
+      "sha256": "d4dc9180be121fb0cee68cef98644dadb3a4332d81c4b7af4bfea15db82de079",
+      "modo": 438
+    }
+  }
+}

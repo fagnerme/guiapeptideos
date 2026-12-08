@@ -10,6 +10,69 @@ from tools.atualizar import _status_fontes
 
 
 class ApiTests(unittest.TestCase):
+    def test_identidade_compartilhada_preserva_registros_e_consultas_individuais(self):
+        catalogo = [("Ativo A", "Aprovado", "ativo"), ("Ativo B", "Aprovado", "ativo"),
+                    ("Outro", "Fase 1", "outro")]
+        peptideos = [
+            {"nome": "Ativo A", "_identidadeConfirmada": "ativo-a"},
+            {"nome": "Ativo B", "_identidadeConfirmada": "ativo-a"},
+            {"nome": "Outro"},
+        ]
+        live = {"itens": {"ativo-a": {"ensaios": 3}, "ativo-b": {"ensaios": 7}}}
+        resultado = construir(live, peptideos, catalogo)
+        itens = {item["id"]: item for item in resultado["items"]}
+        self.assertEqual("ativo-a", itens["ativo-a"]["identityGroup"])
+        self.assertEqual("ativo-a", itens["ativo-b"]["identityGroup"])
+        self.assertIsNone(itens["outro"]["identityGroup"])
+        self.assertEqual(3, itens["ativo-a"]["research"]["clinicalTrials"]["counts"]["studies"])
+        self.assertEqual(7, itens["ativo-b"]["research"]["clinicalTrials"]["counts"]["studies"])
+        self.assertEqual([{"id": "ativo-a", "members": [itens["ativo-a"], itens["ativo-b"]]}],
+                         resultado["identityGroups"])
+        peptideos[1]["_forma"] = {"original": "Outro sal"}
+        with self.assertRaisesRegex(ValueError, "identidade confirmada inválida"):
+            construir(live, peptideos, catalogo)
+        del peptideos[1]["_forma"]
+        with self.assertRaisesRegex(ValueError, "identidade confirmada inválida"):
+            construir(live, peptideos + [{"nome": "Ativo-A"}],
+                      catalogo + [("Ativo-A", "Aprovado", "outro")])
+        peptideos[1]["_identidadeConfirmada"] = "inexistente"
+        with self.assertRaisesRegex(ValueError, "identidade confirmada inválida"):
+            construir(live, peptideos, catalogo)
+
+    def test_nivel_da_selecao_nao_inclui_versoes_antigas_ou_estudos_nao_classificados(self):
+        estudos = [
+            {"nct": "NCT12345678", "titulo": "Estudo A", "linhas": [], "nivel_evidencia": "humanos"},
+            {"nct": "NCT87654321", "titulo": "Estudo B", "linhas": [], "nivel_evidencia": None,
+             "historico": [{"nct": "NCT87654321", "nivel_evidencia": "humanos"}]},
+        ]
+        with tempfile.TemporaryDirectory() as pasta:
+            raiz = pathlib.Path(pasta)
+            (raiz / "index.json").write_text('["exemplo"]', encoding="utf-8")
+            arquivo = raiz / "exemplo.json"
+            arquivo.write_text(json.dumps({"consultado_em": "2026-01-01", "estudos": estudos}), encoding="utf-8")
+            selecao = carregar_resultados(raiz)["exemplo"]
+            self.assertEqual("humanos", selecao["highestLevelInSelection"])
+            self.assertEqual(["humanos"], selecao["levelsInSelection"])
+            self.assertEqual(2, len(selecao["studies"]))
+            estudos[0]["nivel_evidencia"] = None
+            arquivo.write_text(json.dumps({"consultado_em": "2026-01-01", "estudos": estudos}), encoding="utf-8")
+            selecao = carregar_resultados(raiz)["exemplo"]
+            self.assertIsNone(selecao["highestLevelInSelection"])
+            self.assertEqual([], selecao["levelsInSelection"])
+
+    def test_grupo_inclui_medicamento_ausente_do_catalogo_editorial(self):
+        peptideos = [
+            {"nome": "Ativo A", "fase": "Aprovado", "_identidadeConfirmada": "ativo-a"},
+            {"nome": "Ativo B", "fase": "Aprovado", "_med": "biologico",
+             "_identidadeConfirmada": "ativo-a"},
+        ]
+        resultado = construir({"itens": {"ativo-a": {"ensaios": 3}, "ativo-b": {"ensaios": 7}}},
+                              peptideos, [("Ativo A", "Aprovado", "ativo")])
+        itens = {item["id"]: item for item in resultado["items"]}
+        self.assertEqual({"ativo-a", "ativo-b"}, set(itens))
+        self.assertEqual([itens["ativo-a"], itens["ativo-b"]], resultado["identityGroups"][0]["members"])
+        self.assertEqual(7, itens["ativo-b"]["research"]["clinicalTrials"]["counts"]["studies"])
+
     def test_api_preserva_resultados_e_nao_atribui_estudo_a_ficha_ambigua(self):
         nomes = [("Exemplo", "Fase 2", "example"), ("CJC-1295 sem DAC", "Em investigação", "cjc")]
         peptideos = [{"nome": "Exemplo"}, {"nome": "CJC-1295 sem DAC", "_coletaAmbigua": True}]

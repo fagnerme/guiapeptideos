@@ -31,14 +31,33 @@
                     "access": {"const": "public_free_read_only"},
                     "lastCollection": {"type": "object"},
                     "sources": {"type": "object"},
+                    "identityGroups": {
+                      "type": "array",
+                      "description": "Consolida apenas identidades confirmadas, preservando integralmente os registros individuais da API; não combina nem soma seus dados.",
+                      "items": {
+                        "type": "object",
+                        "required": ["id", "members"],
+                        "properties": {
+                          "id": {"type": "string"},
+                          "members": {
+                            "type": "array",
+                            "items": {"$ref": "#/paths/~1api~1v1~1catalog.json/get/responses/200/content/application~1json/schema/properties/items/items"}
+                          }
+                        }
+                      }
+                    },
                     "items": {
                       "type": "array",
                       "items": {
                         "type": "object",
-                        "required": ["id", "name", "category", "phase", "regulatory", "research", "limitations"],
+                        "required": ["id", "name", "identityGroup", "category", "phase", "regulatory", "research", "limitations"],
                         "properties": {
                           "id": {"type": "string"},
                           "name": {"type": "string"},
+                          "identityGroup": {
+                            "type": ["string", "null"],
+                            "description": "Identificador editorial de um mesmo ativo confirmado; null indica que nenhum grupo foi confirmado. Não equipara produtos, apresentações, aprovações ou os dados individuais de cada registro."
+                          },
                           "category": {"type": ["string", "null"]},
                           "phase": {"type": "string"},
                           "regulatory": {"type": "object"},
@@ -53,6 +72,16 @@
                                     "description": "Resultados selecionados; null não demonstra ausência de estudos.",
                                     "properties": {
                                       "queriedAt": {"type": "string"},
+                                      "highestLevelInSelection": {
+                                        "enum": ["humanos", null],
+                                        "description": "Maior nível entre os resultados estruturados selecionados; não abrange outras evidências ou aprovações."
+                                      },
+                                      "levelsInSelection": {
+                                        "type": "array",
+                                        "description": "Níveis atuais dos resultados estruturados selecionados; versões históricas não são incluídas.",
+                                        "items": {"enum": ["humanos"]},
+                                        "uniqueItems": true
+                                      },
                                       "studies": {
                                         "type": "array",
                                         "items": {

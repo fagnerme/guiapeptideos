@@ -313,6 +313,29 @@ def html_relacionados(p, itens_por_slug):
             '<p>Confira a identidade de cada substância ou forma; estudos, duração e situação regulatória não são automaticamente intercambiáveis.</p>'
             f'{links}{aviso}{fonte}</section>')
 
+
+def html_identidade_consolidada(p, grupos, slugs_estaticos):
+    membros = grupos.get(p.get("_identidadeConfirmada"), [])
+    if len(membros) < 2:
+        return ""
+    registros = []
+    for item in membros:
+        campos = "".join(f'<p><b>{titulo}:</b> {e(item[chave])}</p>' for titulo, chave in (
+            ("Situação registrada", "status"), ("O que faz", "oQueFaz"),
+            ("Mecanismo", "mecanismo"), ("Benefícios", "beneficios"),
+            ("Evidência", "evidencia"), ("Riscos", "riscos"), ("Contexto de uso", "protocolo")
+        ) if item.get(chave))
+        fontes = "; ".join(e(fonte) for fonte in item.get("fontes") or [])
+        identificador = slug(item["nome"])
+        url = f"fichas/{identificador}.html" if identificador in slugs_estaticos else f"peptideo.html?p={identificador}"
+        registros.append(f'<details><summary>{e(item["nome"])}</summary>{campos}<p><b>Fontes:</b> {fontes}</p>'
+                         f'<p><a href="{e(url)}">Abrir registro original de {e(item["nome"])}</a></p></details>')
+    fonte = (f'<p><a href="{e(p["_identidadeFonte"])}" target="_blank" rel="noopener">'
+             'Identidade verificada no ChEMBL</a></p>') if p.get("_identidadeFonte") else ""
+    return ('<section class="boas"><h2>Registros de identidade consolidada</h2>'
+            '<p>Os registros identificam o mesmo ativo. Cada registro mantém suas fontes, estudos, histórico e dados próprios; '
+            'produtos e apresentações não são automaticamente equivalentes.</p>' + fonte + "".join(registros) + '</section>')
+
 def html_visao_geral(p):
     forma = p.get("_forma")
     situacao = html_regulatorio_forma(forma) if forma else e(p.get("status") or "Situação não informada nesta ficha; consulte as fontes.")
@@ -494,6 +517,22 @@ def gerar(site):
     modelo = (raiz / "peptideo.html").read_text(encoding="utf-8")
     resto = modelo[modelo.index('<header id="topo">'):]
     resto = re.sub(r'\n?<!--seo-->.*?<!--/seo-->', "", resto, flags=re.S)
+    por_id = {slug(item["nome"]): item for item in itens}
+    contagem_ids = {}
+    for item in itens:
+        identificador = slug(item["nome"])
+        contagem_ids[identificador] = contagem_ids.get(identificador, 0) + 1
+    grupos = {}
+    for item in itens:
+        grupo = item.get("_identidadeConfirmada")
+        if grupo is None:
+            continue
+        principal = por_id.get(grupo) if isinstance(grupo, str) else None
+        if (not principal or principal.get("_identidadeConfirmada") != grupo
+                or contagem_ids.get(slug(item["nome"])) != 1 or contagem_ids.get(grupo) != 1
+                or any(item.get(k) or principal.get(k) for k in ("_forma", "_coletaAmbigua", "_desambiguacao", "combo"))):
+            raise ValueError(f'Identidade confirmada inválida: {item["nome"]}')
+        grupos.setdefault(grupo, []).append(item)
     (raiz / "fichas").mkdir(exist_ok=True)
     for f in (raiz / "fichas").glob("*.html"):
         f.unlink()
@@ -552,7 +591,7 @@ def gerar(site):
                     f'<p><b>{"Registro histórico (ChEMBL)" if p.get("_forma") else "Status do catálogo"}:</b> {e(registro_historico_forma(p) if p.get("_forma") else p.get("status"))}</p>'
                     + (f'<p><b>Nomes comerciais:</b> {e(", ".join(marcas))}</p>' if marcas else "")
                     + html_visao_geral(p)
-                    + f'{html_status_auto(atualizado, termo_busca) if not p.get("_forma") else ""}{formas}{html_contexto_ativo(p, itens_por_slug.get(p.get("_grupoAtivo")))}{html_relacionados(p, itens_por_slug)}{corpo}'
+                    + f'{html_status_auto(atualizado, termo_busca) if not p.get("_forma") else ""}{formas}{html_contexto_ativo(p, itens_por_slug.get(p.get("_grupoAtivo")))}{html_identidade_consolidada(p, grupos, slugs_estaticos)}{html_relacionados(p, itens_por_slug)}{corpo}'
                     f'<section class="boas"><h2>Fontes</h2><ul>{fontes}</ul></section>'
                     f'<p><small>Conteúdo educativo, não é orientação médica. Veja a <a href="sobre.html">metodologia e a política editorial</a>.</small></p>'
                     f'</article><p class="prox-ant">{nav}</p></div>')

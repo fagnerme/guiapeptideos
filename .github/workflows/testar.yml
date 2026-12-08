@@ -26,7 +26,7 @@ jobs:
       - name: Validar contrato da API
         run: python -m unittest tools.test_api
       - name: Validar coletas e tratamento de falhas
-        run: python -m unittest tools.test_coletor_medicamentos tools.test_coletor_bulas tools.test_coletor_formas_regulatorias tools.test_coletar_alvos tools.test_coletar_estudos tools.test_atualizar_dsld tools.test_auto_fichas tools.test_mesclar_novos
+        run: python -m unittest tools.test_coletor_medicamentos tools.test_coletor_bulas tools.test_coletor_formas_regulatorias tools.test_coletar_alvos tools.test_coletar_estudos tools.test_atualizar_dsld tools.test_auto_fichas tools.test_mesclar_novos tools.test_consolidar_identidades
       - name: Validar integração dos medicamentos e calculadora
         run: python -m unittest tools.test_integracoes
       - name: Validar uso offline e atualização do cache

@@ -16,7 +16,9 @@ function buscar(texto) {
   const hits = PEPTIDES.filter(p => bate([p.nome, nomeExibicao(p), p.categoria, p.fase, p.status, p.mecanismo, p.oQueFaz, p.beneficios, p.riscos]) || casaBusca(p, texto, false));
   const grupos = new Map();
   hits.forEach(p => {
-    const principal = p._grupoAtivo ? porSlug(p._grupoAtivo) || p : p;
+    const id = identidadeConfirmada(p);
+    const identidade = id ? porSlug(id) : null;
+    const principal = identidade || (p._grupoAtivo ? porSlug(p._grupoAtivo) || p : p);
     grupos.set(slug(principal.nome), principal);
   });
   return {

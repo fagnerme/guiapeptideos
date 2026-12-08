@@ -67,7 +67,7 @@ preencher(catSel, categorias);
 function render(alvoSlug = "") {
   const q = busca.value.trim().toLowerCase();
   const cmpNome = (a, b) => (/^\p{L}/u.test(a.nome) ? 0 : 1) - (/^\p{L}/u.test(b.nome) ? 0 : 1) || a.nome.localeCompare(b.nome, "pt");
-  const itens = PEPTIDES.filter(p =>
+  const correspondentes = PEPTIDES.filter(p =>
     (!tipoSel.value || chaveTipo(p) === tipoSel.value) &&
     (!catSel.value || p.categoria === catSel.value) &&
     (!faseSel.value || p.fase === faseSel.value) &&
@@ -76,16 +76,25 @@ function render(alvoSlug = "") {
     (!origemSel.value || chaveOrigem(p) === origemSel.value) &&
     (!q || casaBusca(p, q))
   );
+  const grupos = new Map();
+  correspondentes.forEach(p => {
+    const chave = favSel.checked ? p : identidadeConfirmada(p) || p;
+    if (!grupos.has(chave) || slug(p.nome) === chave) grupos.set(chave, p);
+  });
+  const itens = [...grupos.values()];
   if (ordemSel.value === "fase") itens.sort((a, b) => FASES.indexOf(a.fase) - FASES.indexOf(b.fase) || cmpNome(a, b));
   else if (ordemSel.value === "confianca") itens.sort((a, b) => ORDEM_SELO.indexOf(chaveSelo(a)) - ORDEM_SELO.indexOf(chaveSelo(b)) || cmpNome(a, b));
   else itens.sort((a, b) => cmpNome(a, b));
   if (alvoSlug) {
-    const indiceAlvo = itens.findIndex(p => slug(p.nome) === alvoSlug);
+    const alvo = porSlug(alvoSlug);
+    const identidadeAlvo = alvo && identidadeConfirmada(alvo);
+    const indiceAlvo = itens.findIndex(p => slug(p.nome) === alvoSlug || (identidadeAlvo && identidadeConfirmada(p) === identidadeAlvo));
     if (indiceAlvo >= 0) limiteVisivel = Math.ceil((indiceAlvo + 1) / ITENS_POR_PAGINA) * ITENS_POR_PAGINA;
   }
   const exibidos = itens.slice(0, limiteVisivel);
   const facil = facilChk.checked;
-  document.getElementById("contagem").textContent = `${exibidos.length} ${tr("itens exibidos")} · ${itens.length} de ${PEPTIDES.length} ${tr("substâncias")}`;
+  const total = new Set(PEPTIDES.map(p => identidadeConfirmada(p) || p)).size;
+  document.getElementById("contagem").textContent = `${exibidos.length} ${tr("itens exibidos")} · ${itens.length} de ${total} ${tr("substâncias")}`;
   lista.innerHTML = exibidos.length ? exibidos.map(p => {
     const marca = q ? marcaPesquisada(p, q) : null;
     const aproximado = q && !casaBusca(p, q, true, false);
