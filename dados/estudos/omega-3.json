@@ -1,0 +1,65 @@
+[
+  {
+    "nct": "NCT00620672",
+    "titulo": "N-3 Fatty Acid Requirements for Human Development",
+    "fase": "Fase 1",
+    "n": 270,
+    "inicio": "2004",
+    "fim": "2011",
+    "condicoes": [
+      "Gravidez"
+    ],
+    "doses": [
+      "400 mg"
+    ],
+    "frequencia": [
+      "1×/dia"
+    ],
+    "via": [
+      "oral"
+    ],
+    "duracao": "18 meses",
+    "duracaoOrigem": "desfecho",
+    "braco": {
+      "nome": "1",
+      "texto": "The dietary supplement is 400 mg/day of the omega 3 fatty acid docosahexaenoic acid . The docosahexaenoic acid is provided in triglycerides from Martek Biosciences, Maryland. The supplement is a blend of soybean and canola oil, blended to resemble the usual fat composition of the diet. Both the supplement and placebo provide a total of about 10 calories per day to the diet.",
+      "textoPt": "",
+      "nomePt": "1"
+    },
+    "bracos": 2,
+    "intervencaoVerificada": true,
+    "esquema": null,
+    "condPt": true,
+    "tituloPt": ""
+  },
+  {
+    "nct": "NCT00970489",
+    "titulo": "Omega-3 Fatty Acids for Prevention of Post-Operative Atrial Fibrillation",
+    "fase": "Fase 3",
+    "n": 1516,
+    "inicio": "2010",
+    "fim": "2012",
+    "condicoes": [
+      "Fibrilação atrial"
+    ],
+    "doses": [
+      "2, 8, 10 g"
+    ],
+    "frequencia": [],
+    "via": [
+      "oral"
+    ],
+    "duracao": null,
+    "duracaoOrigem": null,
+    "braco": {
+      "nome": "Omega-3 fatty acid capsules",
+      "texto": "",
+      "nomePt": "Cápsulas de ácidos graxos ômega-3"
+    },
+    "bracos": 2,
+    "intervencaoVerificada": true,
+    "esquema": null,
+    "condPt": true,
+    "tituloPt": ""
+  }
+]

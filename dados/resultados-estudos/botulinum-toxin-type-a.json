@@ -1,0 +1,156 @@
+{
+  "consultado_em": "2026-12-08T18:16:31.449741+00:00",
+  "estudos": [
+    {
+      "nct": "NCT02498769",
+      "titulo": "Temporary Autonomic Blockade to Prevent Atrial Fibrillation After Cardiac Surgery",
+      "atualizado_em": "2019-02-22",
+      "nivel_evidencia": "humanos",
+      "linhas": [
+        "O registro foi encontrado, mas faltam dados estruturados suficientes para apresentar resultados com contexto. Consulte a fonte."
+      ],
+      "preservado": false,
+      "consultado_em_registro": "2026-12-08T18:16:31.449741+00:00",
+      "contexto_original": {
+        "fonte": "https://clinicaltrials.gov/study/NCT02498769",
+        "condicoes": [
+          "Atrial Fibrillation"
+        ],
+        "intervencoes": [
+          {
+            "type": "DRUG",
+            "name": "Botulinum Toxin Type A",
+            "description": "The botulinum toxin will be injected into epicardial fat pads shortly after cardiopulmonary bypass is initiated.",
+            "armGroupLabels": [
+              "Epicardial Botulinum"
+            ],
+            "otherNames": [
+              "Botox",
+              "Onabotulinumtoxin A"
+            ]
+          },
+          {
+            "type": "DRUG",
+            "name": "Placebo",
+            "armGroupLabels": [
+              "Epicardial Placebo"
+            ],
+            "otherNames": [
+              "normal saline"
+            ]
+          }
+        ],
+        "desenho": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE1",
+            "PHASE2"
+          ],
+          "designInfo": {
+            "allocation": "RANDOMIZED",
+            "interventionModel": "PARALLEL",
+            "primaryPurpose": "PREVENTION",
+            "maskingInfo": {
+              "masking": "QUADRUPLE",
+              "whoMasked": [
+                "PARTICIPANT",
+                "CARE_PROVIDER",
+                "INVESTIGATOR",
+                "OUTCOMES_ASSESSOR"
+              ]
+            }
+          },
+          "enrollmentInfo": {
+            "count": 130,
+            "type": "ACTUAL"
+          }
+        },
+        "elegibilidade": {
+          "eligibilityCriteria": "Inclusion Criteria:\n\n* Undergoing cardiac surgery with cardiopulmonary bypass via median sternotomy\n* coronary artery bypass graft (CABG)\n* valve surgery\n* CABG + valve surgery\n\nExclusion Criteria:\n\n* \\< 50years of age\n* \\> 90years of age\n* chronic AF or AF at the time of screening\n* preoperative heart block (second degree or greater)\n* LVEF \\< 25%\n* renal failure\n* hepatic failure\n* known sensitivity to Botulinum toxin\n* debilitating neuromuscular disease\n* preoperative need for inotropes/vasopressors or intra-aortic balloon pump\n* planned MAZE procedure\n* history of catheter ablation for AF\n* use of Vaughan-Williams class I or III drugs within 5 elimination half lives (or within 2 months for amiodarone)\n* undergoing minimally-invasive cardiac surgery\n* prior cardiac surgery",
+          "healthyVolunteers": false,
+          "sex": "ALL",
+          "minimumAge": "50 Years",
+          "maximumAge": "90 Years",
+          "stdAges": [
+            "ADULT",
+            "OLDER_ADULT"
+          ]
+        },
+        "desfechos_primarios": [
+          {
+            "title": "Time to In-hospital Post-operative Atrial Fibrillation (POAF)",
+            "description": "Patients will be seen on a daily basis and the timing of POAF compared between groups. The occurrence of in-hospital POAF will be tracked throughout the hospitalization (up to two weeks) and the time from surgery to the first and subsequent episodes of POAF recorded and compared between groups. POAF will be determined by ECG or telemetry.",
+            "timeFrame": "From the time of ICU arrival until the time of first documented POAF, or discharge whichever came first, assessed up to 2 weeks",
+            "unitOfMeasure": "hours",
+            "paramType": "MEAN",
+            "dispersionType": "Standard Error",
+            "groups": [
+              {
+                "id": "OG000",
+                "title": "Epicardial Botulinum",
+                "description": "After instituting cardiopulmonary bypass (CPB), botulinum toxin injections will be performed by the surgeon as follows: Using a standard sterile insulin syringe with a 27g needle, surgeons will inject each of the epicardial fat pads with 50U (1mL) of botulinum toxin (OnabotulinumtoxinA, Botox®). After completion of surgery and separation from CPB, patients will proceed along the institutional Cardiac Surgical Caremap. All patients will be monitored with continuous ECG (telemetry) until hospital discharge. POAF will be diagnosed by telemetry or 12-lead ECG, and will be defined as new-onset if it occurs postoperatively at any time before hospital discharge.\n\nBotulinum Toxin Type A: The botulinum toxin will be injected into epicardial fat pads shortly after cardiopulmonary bypass is initiated."
+              },
+              {
+                "id": "OG001",
+                "title": "Epicardial Placebo",
+                "description": "After instituting cardiopulmonary bypass (CPB), placebo (normal saline) injections will be performed by the surgeon as follows: Using a standard sterile insulin syringe with a 27g needle, surgeons will inject each of the epicardial fat pads with 1mL of normal saline. After completion of surgery and separation from CPB, patients will proceed along the institutional Cardiac Surgical Caremap. All patients will be monitored with continuous ECG (telemetry) until hospital discharge. POAF will be diagnosed by telemetry or 12-lead ECG, and will be defined as new-onset if it occurs postoperatively at any time before hospital discharge.\n\nPlacebo"
+              }
+            ],
+            "denoms": [
+              {
+                "units": "Participants",
+                "counts": [
+                  {
+                    "groupId": "OG000",
+                    "value": "63"
+                  },
+                  {
+                    "groupId": "OG001",
+                    "value": "67"
+                  }
+                ]
+              }
+            ],
+            "classes": [
+              {
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "224.38",
+                        "spread": "19.31"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "194.76",
+                        "spread": "18.36"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "analyses": [
+              {
+                "groupIds": [
+                  "OG000",
+                  "OG001"
+                ],
+                "nonInferiorityType": "OTHER",
+                "pValue": "0.18",
+                "statisticalMethod": "Regression, Cox",
+                "paramType": "Hazard Ratio (HR)",
+                "paramValue": "0.69",
+                "ciPctValue": "95",
+                "ciNumSides": "TWO_SIDED",
+                "ciLowerLimit": "0.41",
+                "ciUpperLimit": "1.19"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

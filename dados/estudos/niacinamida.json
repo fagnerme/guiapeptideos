@@ -1,0 +1,33 @@
+[
+  {
+    "nct": "NCT00580931",
+    "titulo": "Safety Study of Nicotinamide to Treat Alzheimer's Disease",
+    "fase": "Fase 1 / Fase 2",
+    "n": 50,
+    "inicio": "2008",
+    "fim": "2014",
+    "condicoes": [
+      "Doença de Alzheimer"
+    ],
+    "doses": [
+      "1.500 mg"
+    ],
+    "frequencia": [
+      "2×/dia"
+    ],
+    "via": [],
+    "duracao": "24 semanas",
+    "duracaoOrigem": "desfecho",
+    "braco": {
+      "nome": "1",
+      "texto": "Subjects will receive experimental drug in a blinded fashion.",
+      "textoPt": "",
+      "nomePt": "1"
+    },
+    "bracos": 2,
+    "intervencaoVerificada": true,
+    "esquema": null,
+    "condPt": true,
+    "tituloPt": ""
+  }
+]

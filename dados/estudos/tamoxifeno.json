@@ -1,1 +1,101 @@
-[{"nct":"NCT00036270","titulo":"Randomized Phase III Study Of Exemestane (Aromasin) For 5 Years Versus Tamoxifen for 2.5 to 3 Years Followed By Exemestane","fase":"Fase 3","n":9779,"inicio":"2001","fim":"2008","condicoes":["Neoplasias Mamárias"],"doses":["20, 25 mg"],"frequencia":["1×/dia"],"via":["oral"],"duracao":"5 anos","duracaoOrigem":"desfecho","braco":{"nome":"tamoxifen + exemestane","texto":"","nomePt":"tamoxifeno + exemestano"},"bracos":2,"esquema":null,"condPt":true,"tituloPt":"Estudo randomizado de fase III de exemestano (aromasina) por 5 anos versus tamoxifeno por 2,5 a 3 anos seguido de exemestano"},{"nct":"NCT00279448","titulo":"Exemestane As Treatment In Adjuvant For Post-Menopausal Patients With Non-Metastatic Breast Cancer","fase":"Fase 3","n":9779,"inicio":"2002","fim":"2008","condicoes":["Neoplasias Mamárias"],"doses":["10, 25 mg"],"frequencia":["1×/dia"],"via":["oral"],"duracao":"5 anos","duracaoOrigem":"desfecho","braco":{"nome":"B","texto":"","nomePt":"B"},"bracos":2,"esquema":null,"condPt":true,"tituloPt":"Exemestano como tratamento adjuvante para pacientes pós-menopausa com câncer de mama não metastático"},{"nct":"NCT00004205","titulo":"Letrozole or Tamoxifen in Treating Postmenopausal Women With Breast Cancer","fase":"Fase 3","n":8028,"inicio":"1998","fim":"2008","condicoes":["Câncer de mama"],"doses":["20 mg"],"frequencia":["1×/dia"],"via":["oral"],"duracao":"5 anos","duracaoOrigem":"braco","braco":{"nome":"Tamoxifen, then letrozole","texto":"Tamoxifen for 2 years after randomization, then letrozole for the next 3 years.","textoPt":"Tamoxifeno por 2 anos após a randomização e depois letrozol pelos próximos 3 anos.","nomePt":"Tamoxifeno, depois letrozol"},"bracos":4,"esquema":null,"condPt":true,"tituloPt":"Letrozol ou tamoxifeno no tratamento de mulheres na pós-menopausa com câncer de mama"}]
+[
+  {
+    "nct": "NCT00279448",
+    "titulo": "Exemestane As Treatment In Adjuvant For Post-Menopausal Patients With Non-Metastatic Breast Cancer",
+    "fase": "Fase 3",
+    "n": 9779,
+    "inicio": "2002",
+    "fim": "2008",
+    "condicoes": [
+      "Neoplasias Mamárias"
+    ],
+    "doses": [
+      "10, 25 mg"
+    ],
+    "frequencia": [
+      "1×/dia"
+    ],
+    "via": [
+      "oral"
+    ],
+    "duracao": "5 anos",
+    "duracaoOrigem": "desfecho",
+    "braco": {
+      "nome": "B",
+      "texto": "",
+      "nomePt": "B"
+    },
+    "bracos": 2,
+    "intervencaoVerificada": true,
+    "esquema": null,
+    "condPt": true,
+    "tituloPt": "Exemestano como tratamento adjuvante para pacientes pós-menopausa com câncer de mama não metastático"
+  },
+  {
+    "nct": "NCT04079517",
+    "titulo": "Karolinska Interventional Study of Mammograhic Density (Karisma-1)",
+    "fase": "Fase 1 / Fase 2",
+    "n": 42,
+    "inicio": "2015",
+    "fim": "2016",
+    "condicoes": [
+      "Câncer de mama",
+      "Mammographic Density"
+    ],
+    "doses": [
+      "10, 20 mg"
+    ],
+    "frequencia": [
+      "1×/dia"
+    ],
+    "via": [
+      "oral"
+    ],
+    "duracao": "6 meses",
+    "duracaoOrigem": "desfecho",
+    "braco": {
+      "nome": "Tamoxifen 10mg",
+      "texto": "Randomised dose of daily oral Tamoxifen 10mg, for 180 days",
+      "textoPt": "",
+      "nomePt": ""
+    },
+    "bracos": 2,
+    "intervencaoVerificada": true,
+    "esquema": null,
+    "condPt": true,
+    "tituloPt": ""
+  },
+  {
+    "nct": "NCT00784862",
+    "titulo": "ATAC - Pharmacokinetics (PK) Sub-Protocol",
+    "fase": "Fase 3",
+    "n": 9358,
+    "inicio": "1998",
+    "fim": "",
+    "condicoes": [
+      "Câncer de mama"
+    ],
+    "doses": [
+      "1, 20 mg"
+    ],
+    "frequencia": [
+      "1×/dia"
+    ],
+    "via": [
+      "oral"
+    ],
+    "duracao": null,
+    "duracaoOrigem": null,
+    "braco": {
+      "nome": "3",
+      "texto": "Arimidex 1mg + Nolvadex 20mg",
+      "textoPt": "",
+      "nomePt": "3"
+    },
+    "bracos": 3,
+    "intervencaoVerificada": true,
+    "esquema": null,
+    "condPt": true,
+    "tituloPt": ""
+  }
+]

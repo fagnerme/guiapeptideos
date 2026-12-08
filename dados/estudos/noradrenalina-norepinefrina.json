@@ -1,1 +1,97 @@
-[{"nct":"NCT00604019","titulo":"Dopamine Versus Norepinephrine for the Treatment of Vasopressor Dependent Septic Shock","fase":"Fase 3","n":252,"inicio":"2003","fim":"2009","condicoes":["Choque Séptico"],"doses":["20 mcg"],"frequencia":[],"via":["intravenosa"],"duracao":"28 dias","duracaoOrigem":"desfecho","braco":{"nome":"Norepinephrine","texto":"Patients that get norepinephrine as an infusion for hypotension","textoPt":"Pacientes que recebem norepinefrina como infusão para hipotensão","nomePt":"Norepinefrina"},"bracos":2,"esquema":{"tags":["Aumento gradual da dose"],"trechos":["The administration and titration of vasopressors was directed to achieve a mean arterial pressure ≥ 60 mmHg or a systolic pressure ≥ 90 mmHg."],"trechosPt":["A administração e titulação de vasopressores foram direcionadas para atingir pressão arterial média ≥ 60 mmHg ou pressão sistólica ≥ 90 mmHg."]},"condPt":true,"tituloPt":"Dopamina versus norepinefrina para o tratamento de choque séptico dependente de vasopressor"},{"nct":"NCT01153802","titulo":"An Open Label Positron Emission Tomography Study in Healthy Male Subjects to Investigate Brain DAT and SERT Occupancy,Pharmacokinetics and Safety of Single Oral Doses of GSK1360707, Using 11C- PE2I and 11C-DASB as PET Ligands","fase":"Fase 1","n":12,"inicio":"2009","fim":"2009","condicoes":["Transtorno Depressivo"],"doses":["15, 30, 60, 90, 120, 150 mg"],"frequencia":["1×/dia"],"via":[],"duracao":"7 semanas","duracaoOrigem":"desfecho","braco":{"nome":"Healthy Male Volunteers","texto":"All the 12 subjects enrolled in the study were exposed to at least one dose of GSK1360707 15 mg, 30 mg, 60 mg, 90 mg, 120 mg and 150 mg. All the subjects completed the study. The initial dose, given in the study as a single-dose was 15 mg GSK1360707. The remaining subjects were dosed either as a single or split dose, as determined by the PET and tolerability data collected in the preceding subjects. The total dose di","textoPt":"Todos os 12 indivíduos inscritos no estudo foram expostos a pelo menos uma dose de GSK1360707 15 mg, 30 mg, 60 mg, 90 mg, 120 mg e 150 mg. Todos os sujeitos completaram o estudo. A dose inicial, administrada no estudo em dose única, foi de 15 mg GSK1360707. Os restantes indivíduos foram administrados em dose única ou dividida, conforme determinado pelo PET e pelos dados de tolerabilidade recolhidos nos indivíduos anteriores. A dose total di","nomePt":"Voluntários Masculinos Saudáveis"},"bracos":1,"esquema":{"tags":["Pausa entre períodos (washout)","Aumento gradual da dose"],"trechos":["EC50 \\~ = 10 ng/ml @ 2-2.5 hr post dose), and as was the time course of GSK1360707 washout inferred from the occupancy data (t1/2 of effective free concentration = 3 hr).","GSK1360707 has recently completed a FTIH single dose, dose escalation study in healthy young subjects (study SNV111914)."],"trechosPt":["EC50 \\~ = 10 ng/ml @ 2-2,5 horas após a dose), e como foi o tempo de lavagem de GSK1360707 inferido a partir dos dados de ocupação (t1/2 da concentração livre eficaz = 3 horas).","GSK1360707 concluiu recentemente um estudo de escalonamento de dose de dose única de FTIH em indivíduos jovens saudáveis ​​(estudo SNV111914)."]},"condPt":true,"tituloPt":"Um estudo aberto de tomografia por emissão de pósitrons em indivíduos saudáveis ​​do sexo masculino para investigar a ocupação cerebral de DAT e SERT, farmacocinética e segurança de doses orais únicas de GSK1360707, usando 11C-PE2I e 11C-DASB como ligantes PET"},{"nct":"NCT05276596","titulo":"Evaluation of the Early Use of Norepinephrine in Major Abdominal Surgery on Postoperative Organ Dysfunction","fase":"Fase 3","n":500,"inicio":"2021","fim":"2024","condicoes":["Norepinefrina","Hypotension","Anesthesiology"],"doses":["0,48 mg"],"frequencia":[],"via":["intravenosa"],"duracao":null,"duracaoOrigem":null,"braco":{"nome":"Test group","texto":"Immediately use of norepinephrine by intravenous injection using an electric syringe pump, at a dilution of 0.016 mg / ml, at the time of anesthetic induction and without waiting the 1st possible arterial hypotension. Noradrenaline will be started at a dose of 0.48 mg / h and then adapted according to the blood pressure objectives.","textoPt":"","nomePt":"Grupo de teste"},"bracos":2,"esquema":null,"condPt":true,"tituloPt":""}]
+[
+  {
+    "nct": "NCT00604019",
+    "titulo": "Dopamine Versus Norepinephrine for the Treatment of Vasopressor Dependent Septic Shock",
+    "fase": "Fase 3",
+    "n": 252,
+    "inicio": "2003",
+    "fim": "2009",
+    "condicoes": [
+      "Choque Séptico"
+    ],
+    "doses": [
+      "20 mcg"
+    ],
+    "frequencia": [],
+    "via": [
+      "intravenosa"
+    ],
+    "duracao": "28 dias",
+    "duracaoOrigem": "desfecho",
+    "braco": {
+      "nome": "Norepinephrine",
+      "texto": "Patients that get norepinephrine as an infusion for hypotension",
+      "textoPt": "Pacientes que recebem norepinefrina como infusão para hipotensão",
+      "nomePt": "Norepinefrina"
+    },
+    "bracos": 2,
+    "intervencaoVerificada": true,
+    "esquema": null,
+    "condPt": true,
+    "tituloPt": "Dopamina versus norepinefrina para o tratamento de choque séptico dependente de vasopressor"
+  },
+  {
+    "nct": "NCT05276596",
+    "titulo": "Evaluation of the Early Use of Norepinephrine in Major Abdominal Surgery on Postoperative Organ Dysfunction",
+    "fase": "Fase 3",
+    "n": 500,
+    "inicio": "2021",
+    "fim": "2024",
+    "condicoes": [
+      "Norepinefrina",
+      "Hypotension",
+      "Anesthesiology"
+    ],
+    "doses": [
+      "0,48 mg"
+    ],
+    "frequencia": [],
+    "via": [
+      "intravenosa"
+    ],
+    "duracao": null,
+    "duracaoOrigem": null,
+    "braco": {
+      "nome": "Test group",
+      "texto": "Immediately use of norepinephrine by intravenous injection using an electric syringe pump, at a dilution of 0.016 mg / ml, at the time of anesthetic induction and without waiting the 1st possible arterial hypotension. Noradrenaline will be started at a dose of 0.48 mg / h and then adapted according to the blood pressure objectives.",
+      "textoPt": "",
+      "nomePt": "Grupo de teste"
+    },
+    "bracos": 2,
+    "intervencaoVerificada": true,
+    "esquema": null,
+    "condPt": true,
+    "tituloPt": ""
+  },
+  {
+    "nct": "NCT03833895",
+    "titulo": "The Phenylephrine vs. Norepinephrine Infusion Undergoing Cesarean Section",
+    "fase": "Fase 2 / Fase 3",
+    "n": 238,
+    "inicio": "2019",
+    "fim": "2019",
+    "condicoes": [
+      "Cesarean Section Complications"
+    ],
+    "doses": [
+      "0,05 mcg/kg"
+    ],
+    "frequencia": [],
+    "via": [
+      "intravenosa"
+    ],
+    "duracao": null,
+    "duracaoOrigem": null,
+    "braco": {
+      "nome": "Group 1 Elements",
+      "texto": "Continuously infusion of 0.05ug/kg/min Norepinephrine during the Cesarean Section operation",
+      "textoPt": "",
+      "nomePt": ""
+    },
+    "bracos": 3,
+    "intervencaoVerificada": true,
+    "esquema": null,
+    "condPt": true,
+    "tituloPt": ""
+  }
+]

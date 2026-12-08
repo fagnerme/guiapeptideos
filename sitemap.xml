@@ -985,7 +985,6 @@
   <url><loc>https://fagnerme.github.io/guiapeptideos/fichas/gulgafafusp.html</loc></url>
   <url><loc>https://fagnerme.github.io/guiapeptideos/fichas/halofantrine.html</loc></url>
   <url><loc>https://fagnerme.github.io/guiapeptideos/fichas/haloperidol.html</loc></url>
-  <url><loc>https://fagnerme.github.io/guiapeptideos/fichas/haloperidol-decanoate.html</loc></url>
   <url><loc>https://fagnerme.github.io/guiapeptideos/fichas/hemoglobin-sucistil-bovine.html</loc></url>
   <url><loc>https://fagnerme.github.io/guiapeptideos/fichas/hepalatide.html</loc></url>
   <url><loc>https://fagnerme.github.io/guiapeptideos/fichas/heparina-sodio.html</loc></url>
@@ -1102,7 +1101,6 @@
   <url><loc>https://fagnerme.github.io/guiapeptideos/fichas/iodo.html</loc></url>
   <url><loc>https://fagnerme.github.io/guiapeptideos/fichas/ioduro-131i-sodio.html</loc></url>
   <url><loc>https://fagnerme.github.io/guiapeptideos/fichas/iopamidol.html</loc></url>
-  <url><loc>https://fagnerme.github.io/guiapeptideos/fichas/iopodato-sodio.html</loc></url>
   <url><loc>https://fagnerme.github.io/guiapeptideos/fichas/ipafricept.html</loc></url>
   <url><loc>https://fagnerme.github.io/guiapeptideos/fichas/ipamorelina.html</loc></url>
   <url><loc>https://fagnerme.github.io/guiapeptideos/fichas/ipamorelina-cjc-1295.html</loc></url>
@@ -1113,6 +1111,7 @@
   <url><loc>https://fagnerme.github.io/guiapeptideos/fichas/isaxonine.html</loc></url>
   <url><loc>https://fagnerme.github.io/guiapeptideos/fichas/iseganan.html</loc></url>
   <url><loc>https://fagnerme.github.io/guiapeptideos/fichas/isoetharine.html</loc></url>
+  <url><loc>https://fagnerme.github.io/guiapeptideos/fichas/isoleucina.html</loc></url>
   <url><loc>https://fagnerme.github.io/guiapeptideos/fichas/isoniazida.html</loc></url>
   <url><loc>https://fagnerme.github.io/guiapeptideos/fichas/isopropyl-alcohol.html</loc></url>
   <url><loc>https://fagnerme.github.io/guiapeptideos/fichas/isoproterenol.html</loc></url>
@@ -1585,7 +1584,6 @@
   <url><loc>https://fagnerme.github.io/guiapeptideos/fichas/pegvaliase.html</loc></url>
   <url><loc>https://fagnerme.github.io/guiapeptideos/fichas/pegvisomanto.html</loc></url>
   <url><loc>https://fagnerme.github.io/guiapeptideos/fichas/peltopepimut-s.html</loc></url>
-  <url><loc>https://fagnerme.github.io/guiapeptideos/fichas/pemetrexed-monohydrate.html</loc></url>
   <url><loc>https://fagnerme.github.io/guiapeptideos/fichas/pemvidutida.html</loc></url>
   <url><loc>https://fagnerme.github.io/guiapeptideos/fichas/penetratin.html</loc></url>
   <url><loc>https://fagnerme.github.io/guiapeptideos/fichas/penicilamina.html</loc></url>
@@ -2195,6 +2193,7 @@
   <url><loc>https://fagnerme.github.io/guiapeptideos/fichas/acido-tranexamico.html</loc></url>
   <url><loc>https://fagnerme.github.io/guiapeptideos/fichas/acido-zoledronico.html</loc></url>
   <url><loc>https://fagnerme.github.io/guiapeptideos/fichas/ester-de-cetona-beta-hidroxibutirato.html</loc></url>
+  <url><loc>https://fagnerme.github.io/guiapeptideos/fichas/omega-3.html</loc></url>
   <url><loc>https://fagnerme.github.io/guiapeptideos/fichas/omega-9.html</loc></url>
   <url><loc>https://fagnerme.github.io/guiapeptideos/fichas/omega-3-epa-dha.html</loc></url>
   <url><loc>https://fagnerme.github.io/guiapeptideos/comparar/semaglutida-vs-tirzepatida.html</loc></url>
@@ -3904,6 +3903,8 @@
   <url><loc>https://fagnerme.github.io/guiapeptideos/comparar/l-carnitina-vs-selenometionina.html</loc></url>
   <url><loc>https://fagnerme.github.io/guiapeptideos/comparar/l-carnitina-vs-pantenol.html</loc></url>
   <url><loc>https://fagnerme.github.io/guiapeptideos/comparar/acido-graxo-vs-l-carnitina.html</loc></url>
+  <url><loc>https://fagnerme.github.io/guiapeptideos/comparar/l-carnitina-vs-omega-3.html</loc></url>
+  <url><loc>https://fagnerme.github.io/guiapeptideos/comparar/isoleucina-vs-l-carnitina.html</loc></url>
   <url><loc>https://fagnerme.github.io/guiapeptideos/comparar/acetil-l-carnitina-vs-n-acetilcisteina-nac.html</loc></url>
   <url><loc>https://fagnerme.github.io/guiapeptideos/comparar/acetil-l-carnitina-vs-omega-3-epa-dha.html</loc></url>
   <url><loc>https://fagnerme.github.io/guiapeptideos/comparar/acido-alfa-lipoico-vs-n-acetilcisteina-nac.html</loc></url>
@@ -3959,6 +3960,8 @@
   <url><loc>https://fagnerme.github.io/guiapeptideos/comparar/n-acetilcisteina-nac-vs-selenometionina.html</loc></url>
   <url><loc>https://fagnerme.github.io/guiapeptideos/comparar/n-acetilcisteina-nac-vs-pantenol.html</loc></url>
   <url><loc>https://fagnerme.github.io/guiapeptideos/comparar/acido-graxo-vs-n-acetilcisteina-nac.html</loc></url>
+  <url><loc>https://fagnerme.github.io/guiapeptideos/comparar/n-acetilcisteina-nac-vs-omega-3.html</loc></url>
+  <url><loc>https://fagnerme.github.io/guiapeptideos/comparar/isoleucina-vs-n-acetilcisteina-nac.html</loc></url>
   <url><loc>https://fagnerme.github.io/guiapeptideos/comparar/coenzima-q10-vs-omega-3-epa-dha.html</loc></url>
   <url><loc>https://fagnerme.github.io/guiapeptideos/comparar/creatina-vs-omega-3-epa-dha.html</loc></url>
   <url><loc>https://fagnerme.github.io/guiapeptideos/comparar/omega-3-epa-dha-vs-taurina.html</loc></url>
@@ -4009,6 +4012,8 @@
   <url><loc>https://fagnerme.github.io/guiapeptideos/comparar/omega-3-epa-dha-vs-selenometionina.html</loc></url>
   <url><loc>https://fagnerme.github.io/guiapeptideos/comparar/omega-3-epa-dha-vs-pantenol.html</loc></url>
   <url><loc>https://fagnerme.github.io/guiapeptideos/comparar/acido-graxo-vs-omega-3-epa-dha.html</loc></url>
+  <url><loc>https://fagnerme.github.io/guiapeptideos/comparar/omega-3-vs-omega-3-epa-dha.html</loc></url>
+  <url><loc>https://fagnerme.github.io/guiapeptideos/comparar/isoleucina-vs-omega-3-epa-dha.html</loc></url>
   <url><loc>https://fagnerme.github.io/guiapeptideos/comparar/dermorfina-vs-difelikefalina.html</loc></url>
   <url><loc>https://fagnerme.github.io/guiapeptideos/comparar/dermorfina-vs-ziconotida.html</loc></url>
   <url><loc>https://fagnerme.github.io/guiapeptideos/comparar/difelikefalina-vs-ziconotida.html</loc></url>

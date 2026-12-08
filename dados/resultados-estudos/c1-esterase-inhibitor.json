@@ -1,0 +1,433 @@
+{
+  "consultado_em": "2026-12-08T18:16:33.452817+00:00",
+  "estudos": [
+    {
+      "nct": "NCT01134510",
+      "titulo": "Safety & Tolerability of Berinert® (C1 Inhibitor) Therapy to Prevent Rejection",
+      "atualizado_em": "2017-03-21",
+      "nivel_evidencia": "humanos",
+      "linhas": [
+        "Condições registradas: Kidney Transplantation",
+        "Participantes inscritos: 20. Sexo: ALL; idade mínima: 18 Years; idade máxima: 65 Years.",
+        "Desfecho primário: Post-transplant Biopsy to Identify Rejection Episodes. Período: 6 month. Medida: NUMBER; unidade: Episode of rejection.",
+        "Descrição do desfecho: Subjects will have a routine kidney biopsy 6 month after transplant to screen for episodes of acute rejection.\n\nFor purposes of this investigation, antibody-mediated rejection (AMR) is defined as follows:\n\n* Deterioration of allograft function in a high-risk transplant recipient (i.e. sensitized patient with history of Donor Specific Antibodies) measured by serum Creatinine and estimated Glomerular Filtration Rate\n* Association with the presence of Donor Specific Antibody (usually increasing in strength) measured by luminex techniques.\n* Biopsy evidence of capillaritis, inflammation and C4d deposition.",
+        "População analisada: 9 patients in each arm completed 6 month protocol biopsy. 1 patient in the placebo arm was withdrawn before 6M biopsy. 1 patient in treatment arm refused protocol biopsy.",
+        "Grupo C1 Esterase Inhibitor: 10 subjects will receive C1 esterase inhibitor in addition to standard of care immunosuppressive therapy.\n\nC1 Esterase Inhibitor: C1 Esterase Inhibitor 20 units/kg vs Placebo twice weekly x 4 weeks",
+        "Grupo Normal Saline: 10 subjects placebo in addition to standard of care immunosuppressive therapy.\n\nC1 Esterase Inhibitor: C1 Esterase Inhibitor 20 units/kg vs Placebo twice weekly x 4 weeks",
+        "Desfecho primário: Post-transplant Biopsy to Identify Rejection Episodes; período: 6 month; medida: NUMBER; unidade: Episode of rejection. C1 Esterase Inhibitor: 2; Normal Saline: 3",
+        "Denominadores registrados (grupo, Participants): C1 Esterase Inhibitor: 9; Normal Saline: 9"
+      ],
+      "preservado": false,
+      "consultado_em_registro": "2026-12-08T18:16:33.452817+00:00",
+      "contexto_original": {
+        "fonte": "https://clinicaltrials.gov/study/NCT01134510",
+        "condicoes": [
+          "Kidney Transplantation"
+        ],
+        "intervencoes": [
+          {
+            "type": "DRUG",
+            "name": "C1 Esterase Inhibitor",
+            "description": "C1 Esterase Inhibitor 20 units/kg twice weekly x 4 weeks",
+            "armGroupLabels": [
+              "C1 esterase inhibitor"
+            ],
+            "otherNames": [
+              "Berinert"
+            ]
+          },
+          {
+            "type": "DRUG",
+            "name": "Placebos",
+            "description": "NS (comparable volume as intervention) twice weekly x 4wks",
+            "armGroupLabels": [
+              "Placebo"
+            ]
+          }
+        ],
+        "desenho": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE1",
+            "PHASE2"
+          ],
+          "designInfo": {
+            "allocation": "RANDOMIZED",
+            "interventionModel": "PARALLEL",
+            "primaryPurpose": "TREATMENT",
+            "maskingInfo": {
+              "masking": "TRIPLE",
+              "whoMasked": [
+                "PARTICIPANT",
+                "CARE_PROVIDER",
+                "INVESTIGATOR"
+              ]
+            }
+          },
+          "enrollmentInfo": {
+            "count": 20,
+            "type": "ACTUAL"
+          }
+        },
+        "elegibilidade": {
+          "eligibilityCriteria": "Inclusion Criteria:\n\n* End-stage renal disease.\n* No known contraindications for therapy with Immune Globuillin Intravenous 10%/Rituximab or C1 INH.\n* Age 18-65 years at the time of screening.\n* Panel Reactive Antibody \\[PRA\\] \\> 50% demonstrated on 3 consecutive samples, Patient highly-HLA (Human Leukocyte Antigen) sensitized and a candidate for Living Donor/Deceased Donor transplantation after desensitization at Cedars Sinai Medical Center.\n* At transplant, patient must have Donor Specific Antibody /Cross match + non-HLA (Human Leukocyte Antigen) identical donor.\n\nSubject/Parent/Guardian must be able to understand and provide informed consent.\n\nExclusion Criteria:\n\n* Lactating or pregnant females.\n* Women of child-bearing age who are not willing or able to practice Food and Drug Administration \\[FDA\\]-approved forms of contraception.\n* HIV-positive subjects.\n* Subjects who test positive for Hepatitis B Virus infection \\[positive Hepatitis B Virus surface Antigen, Hepatitis B Virus core Antigen, or Hepatitis B Virus e Antigen/DNA\\] or Hepatitis C Virus infection \\[positive Anti-Hepatitis C Virus (EIA) and confirmatory Hepatitis C Virus Recombinant ImmunoBlot Assay (RIBA)\\].\n* Subjects with active Tuberculosis.\n* Subjects with selective Immunoglobulin A deficiency, those who have known anti-Immunoglobulin A antibodies, and those with a history of anaphylaxis or severe systemic responses to any part of the clinical trial material.\n* Subjects who have received or for whom multiple organ transplants are planned.\n* Recent recipients of any licensed or investigational live attenuated vaccine(s) within two months of the screening visit (including but not limited to any of the following:\n* Adenovirus \\[Adenovirus vaccine live oral type 7\\] Varicella \\[Varivax\\] Hepatitis A \\[VAQTA\\] Rotavirus \\[Rotashield\\] Yellow fever \\[Y-F-Vax\\] Measles and mumps \\[Measles and mumps virus vaccine live\\] Measles, mumps, and rubella vaccine \\[M-M-R-II\\] Sabin oral polio vaccine Rabies vaccines \\[IMOVAX Rabies I.D., RabAvert\\])\n* A significantly abnormal general serum screening lab result defined as a White Blood Cell \\< .0 X 103/ml, a Hemoglobin \\< 8.0 g/dL, a platelet count \\< 100 X 103/ml, , an Serum Glutamic Oxaloacetic Transaminase \\[SGOT\\] \\> 5X upper limit of normal, and an Serum Glutamic Pyruvic Transaminase \\[SGPT\\] \\>5X upper limit of normal range.\n* Individuals deemed unable to comply with the protocol.\n* Subjects with active Cytomegalovirus or Epstein Barr Virus infection as defined by Cytomegalovirus-specific serology (Immunoglobulin G or Immunoglobulin M) and confirmed by quantitative Polymerase Chain Reaction with or without a compatible illness.\n* Subjects with a known history of previous myocardial infarction within one year of screening.\n* Subjects with a history of clinically significant thrombotic episodes, and subjects with active peripheral vascular disease.\n* Use of investigational agents within 4 weeks of participation.\n* Know allergy/sensitivity to C1 INH infusions",
+          "healthyVolunteers": false,
+          "sex": "ALL",
+          "minimumAge": "18 Years",
+          "maximumAge": "65 Years",
+          "stdAges": [
+            "ADULT",
+            "OLDER_ADULT"
+          ]
+        },
+        "desfechos_primarios": [
+          {
+            "title": "Post-transplant Biopsy to Identify Rejection Episodes",
+            "description": "Subjects will have a routine kidney biopsy 6 month after transplant to screen for episodes of acute rejection.\n\nFor purposes of this investigation, antibody-mediated rejection (AMR) is defined as follows:\n\n* Deterioration of allograft function in a high-risk transplant recipient (i.e. sensitized patient with history of Donor Specific Antibodies) measured by serum Creatinine and estimated Glomerular Filtration Rate\n* Association with the presence of Donor Specific Antibody (usually increasing in strength) measured by luminex techniques.\n* Biopsy evidence of capillaritis, inflammation and C4d deposition.",
+            "populationDescription": "9 patients in each arm completed 6 month protocol biopsy. 1 patient in the placebo arm was withdrawn before 6M biopsy. 1 patient in treatment arm refused protocol biopsy.",
+            "timeFrame": "6 month",
+            "unitOfMeasure": "Episode of rejection",
+            "paramType": "NUMBER",
+            "groups": [
+              {
+                "id": "OG000",
+                "title": "C1 Esterase Inhibitor",
+                "description": "10 subjects will receive C1 esterase inhibitor in addition to standard of care immunosuppressive therapy.\n\nC1 Esterase Inhibitor: C1 Esterase Inhibitor 20 units/kg vs Placebo twice weekly x 4 weeks"
+              },
+              {
+                "id": "OG001",
+                "title": "Normal Saline",
+                "description": "10 subjects placebo in addition to standard of care immunosuppressive therapy.\n\nC1 Esterase Inhibitor: C1 Esterase Inhibitor 20 units/kg vs Placebo twice weekly x 4 weeks"
+              }
+            ],
+            "denoms": [
+              {
+                "units": "Participants",
+                "counts": [
+                  {
+                    "groupId": "OG000",
+                    "value": "9"
+                  },
+                  {
+                    "groupId": "OG001",
+                    "value": "9"
+                  }
+                ]
+              }
+            ],
+            "classes": [
+              {
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "2"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "3"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "nct": "NCT02134314",
+      "titulo": "C1INH Inhibitor Preoperative and Post Kidney Transplant to Prevent DGF & IRI",
+      "atualizado_em": "2018-06-25",
+      "nivel_evidencia": "humanos",
+      "linhas": [
+        "O registro foi encontrado, mas faltam dados estruturados suficientes para apresentar resultados com contexto. Consulte a fonte."
+      ],
+      "preservado": false,
+      "consultado_em_registro": "2026-12-08T18:16:33.452817+00:00",
+      "contexto_original": {
+        "fonte": "https://clinicaltrials.gov/study/NCT02134314",
+        "condicoes": [
+          "End Stage Renal Disease",
+          "Kidney Failure",
+          "Delayed Graft Function",
+          "Ischemic Reperfusion Injury"
+        ],
+        "intervencoes": [
+          {
+            "type": "DRUG",
+            "name": "C1 Esterase Inhibitor",
+            "description": "C1 Esterase Inhibitor 50 units per kilogram intravenous infusion administered on day of transplant, and another dose at 24 hours post-operatively. Total: 2 doses",
+            "armGroupLabels": [
+              "C1-Inhibitor (Berinert) (Human) (C1INH)"
+            ],
+            "otherNames": [
+              "Berinert (C1INH)"
+            ]
+          },
+          {
+            "type": "DRUG",
+            "name": "Placebo",
+            "description": "Placebo medication identical to study drug (C1 esterase inhibitor) volume will be administered on day of transplant, and another dose at 24 hours post-operatively. Total: 2 doses",
+            "armGroupLabels": [
+              "Normal Saline"
+            ],
+            "otherNames": [
+              "Normal Saline (0.9%NaCl)"
+            ]
+          }
+        ],
+        "desenho": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE1",
+            "PHASE2"
+          ],
+          "designInfo": {
+            "allocation": "RANDOMIZED",
+            "interventionModel": "PARALLEL",
+            "primaryPurpose": "PREVENTION",
+            "maskingInfo": {
+              "masking": "TRIPLE",
+              "whoMasked": [
+                "PARTICIPANT",
+                "CARE_PROVIDER",
+                "INVESTIGATOR"
+              ]
+            }
+          },
+          "enrollmentInfo": {
+            "count": 70,
+            "type": "ACTUAL"
+          }
+        },
+        "elegibilidade": {
+          "eligibilityCriteria": "Inclusion Criteria:\n\n* 18-70 yrs of age; recipient of ECD/DCD/ECD\\&DCD with risk index 3-8 for DGF based on specific criteria\n* recipient who are ABO compatible with donor allograft\n* pretransplant with meningococcal vaccination\n* understand and sign a written consent prior to any study specific procedure.\n\nRisk index (minimum 3- maximum 8):\n\nDGF scale: Donor Age (\\<40yr = 0, 41-49yr = 1, 50-54yr = 2, 55-59yr = 3, \\>60yr=6), Cold Ischemia Time (0-12= 0, 13-18=1, 19-24=2, 24-30=3, 31-36=4, \\>37=6; Recipient Race (nonblack = 0, black =1); Donor death due to Cerebrovascular Accident (CVA) (donor age \\<50yrs = 0, donor age \\>50yrs = 3).\n\nExclusion Criteria:\n\n* patients with known prothrombotic disorder (e.g. factor V leiden)\n* history of thrombosis or hypercoagulable state excluding access clotting\n* history of administration of C1INH containing products or recombinant C1INH within 15 days prior to study entry\n* patients with known contraindication to treatment with C1INH\n* patients with abnormal coagulation function (INR \\>2, partial thromboplastin time (PTT) \\> 50, platelets \\<80,000)\n* who are not on anti-coagulation\n* patients with known active presence of malignancies\n* Polymerase chain reaction (PCR) positive for hep B/hep C/or HIV\n* preemptive kidney transplantation recipient\n* recipients of multi-organ transplants (kidney and any other organ)\n* recipients of kidney allograft from DD who: cold ischemia time (CIT) \\<18h, terminal serum creatinine \\</= 1mg/dl, recipient of kidney allograft that was on pump preservation for any period prior to transplantation, recipient of kidney allograft from a living donor, female subject who are pregnant or lactating.",
+          "healthyVolunteers": false,
+          "sex": "ALL",
+          "minimumAge": "18 Years",
+          "maximumAge": "70 Years",
+          "stdAges": [
+            "ADULT",
+            "OLDER_ADULT"
+          ]
+        },
+        "desfechos_primarios": [
+          {
+            "title": "Number of Patients Enrolled With Serum Creatinine >3mg/dL on Postoperative Day 5.",
+            "description": "Number of participants in the C1INH and placebo groups with serum creatinine \\>3mg/dL on postoperative day 5",
+            "timeFrame": "First 7 days post-transplant",
+            "unitOfMeasure": "Participants",
+            "paramType": "COUNT_OF_PARTICIPANTS",
+            "groups": [
+              {
+                "id": "OG000",
+                "title": "C1-Inhibitor (Berinert) (Human) (C1INH)",
+                "description": "35 patients will receive C1 esterase inhibitor in addition to standard of care immunosuppressive therapy.\n\nC1 Esterase Inhibitor: C1 Esterase Inhibitor 50 units/kg intravenous infusion administered on day of transplant, and another dose 24 hours post op. Total: 2 doses"
+              },
+              {
+                "id": "OG001",
+                "title": "Normal Saline",
+                "description": "35 patients will receive placebo in addition to standard of care immunosuppressive therapy.\n\nPlacebo: Placebo medication identical to study drug (C1 esterase inhibitor) volume will be administered on day of transplant, and another dose 24 hours post op. Total: 2 doses"
+              }
+            ],
+            "denoms": [
+              {
+                "units": "Participants",
+                "counts": [
+                  {
+                    "groupId": "OG000",
+                    "value": "34"
+                  },
+                  {
+                    "groupId": "OG001",
+                    "value": "35"
+                  }
+                ]
+              }
+            ],
+            "classes": [
+              {
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "29"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "32"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "title": "Number of Patients Enrolled Who Require at Least One Session of Dialysis in the First 7 Days Post Transplant.",
+            "description": "The proportion of patients enrolled who require at least one session of dialysis in the first 7 days post transplant (excluding those who are dialyzed for hyperkalemia).",
+            "timeFrame": "First 7 days post-transplant",
+            "unitOfMeasure": "Participants",
+            "paramType": "COUNT_OF_PARTICIPANTS",
+            "groups": [
+              {
+                "id": "OG000",
+                "title": "C1-Inhibitor (Berinert) (Human) (C1INH)",
+                "description": "35 patients will receive C1 esterase inhibitor in addition to standard of care immunosuppressive therapy.\n\nC1 Esterase Inhibitor: C1 Esterase Inhibitor 50 units/kg IVPB administered on day of transplant, and another dose 24 hours post op. Total: 2 doses"
+              },
+              {
+                "id": "OG001",
+                "title": "Normal Saline",
+                "description": "35 patients will receive placebo in addition to standard of care immunosuppressive therapy.\n\nPlacebo: Placebo medication identical to study drug (C1 esterase inhibitor) volume will be administered on day of transplant, and another dose 24 hours post op. Total: 2 doses"
+              }
+            ],
+            "denoms": [
+              {
+                "units": "Participants",
+                "counts": [
+                  {
+                    "groupId": "OG000",
+                    "value": "34"
+                  },
+                  {
+                    "groupId": "OG001",
+                    "value": "35"
+                  }
+                ]
+              }
+            ],
+            "classes": [
+              {
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "15"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "21"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "title": "Number of Patients With Serum Creatinine Reduction Ratio of < 30% From 24 to 48 Hours Post-transplant.",
+            "description": "Number of patients in the C1INH and placebo groups with serum creatinine reduction of \\< 30% from 24 to 48 hours post-transplant.",
+            "timeFrame": "First 7 days post-transplant",
+            "unitOfMeasure": "Participants",
+            "paramType": "COUNT_OF_PARTICIPANTS",
+            "groups": [
+              {
+                "id": "OG000",
+                "title": "C1-Inhibitor (Berinert) (Human) (C1INH)",
+                "description": "35 patients will receive C1 esterase inhibitor in addition to standard of care immunosuppressive therapy.\n\nC1 Esterase Inhibitor: C1 Esterase Inhibitor 50 units/kg IVPB administered on day of transplant, and another dose 24 hours post op. Total: 2 doses"
+              },
+              {
+                "id": "OG001",
+                "title": "Normal Saline",
+                "description": "35 patients will receive placebo in addition to standard of care immunosuppressive therapy.\n\nPlacebo: Placebo medication identical to study drug (C1 esterase inhibitor) volume will be administered on day of transplant, and another dose 24 hours post op. Total: 2 doses"
+              }
+            ],
+            "denoms": [
+              {
+                "units": "Participants",
+                "counts": [
+                  {
+                    "groupId": "OG000",
+                    "value": "35"
+                  },
+                  {
+                    "groupId": "OG001",
+                    "value": "35"
+                  }
+                ]
+              }
+            ],
+            "classes": [
+              {
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "30"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "28"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "title": "Number of Dialysis Sessions Per Patient in the First 7 Days Post Transplant.",
+            "description": "Mean quantity of dialysis sessions per patient in the first 7 days post transplant.",
+            "timeFrame": "First 7 days post-transplant",
+            "unitOfMeasure": "dialysis sessions",
+            "paramType": "MEAN",
+            "dispersionType": "Standard Deviation",
+            "groups": [
+              {
+                "id": "OG000",
+                "title": "C1-Inhibitor (Berinert) (Human) (C1INH)",
+                "description": "35 patients will receive C1 esterase inhibitor in addition to standard of care immunosuppressive therapy.\n\nC1 Esterase Inhibitor: C1 Esterase Inhibitor 50 units/kg IVPB administered on day of transplant, and another dose 24 hours post op. Total: 2 doses"
+              },
+              {
+                "id": "OG001",
+                "title": "Normal Saline",
+                "description": "35 patients will receive placebo in addition to standard of care immunosuppressive therapy.\n\nPlacebo: Placebo medication identical to study drug (C1 esterase inhibitor) volume will be administered on day of transplant, and another dose 24 hours post op. Total: 2 doses"
+              }
+            ],
+            "denoms": [
+              {
+                "units": "Participants",
+                "counts": [
+                  {
+                    "groupId": "OG000",
+                    "value": "34"
+                  },
+                  {
+                    "groupId": "OG001",
+                    "value": "35"
+                  }
+                ]
+              }
+            ],
+            "classes": [
+              {
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "0.97",
+                        "spread": "1.22"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "1.54",
+                        "spread": "1.54"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

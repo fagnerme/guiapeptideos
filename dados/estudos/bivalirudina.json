@@ -1,1 +1,95 @@
-[{"nct":"NCT00433966","titulo":"Harmonizing Outcomes With Revascularization and Stents in Acute Myocardial Infarction","fase":"Fase 3","n":3602,"inicio":"2005","fim":"2008","condicoes":["Infarto do Miocárdio"],"doses":["0,75, 1,75 mg/kg"],"frequencia":[],"via":["intravenosa"],"duracao":"1 ano","duracaoOrigem":"desfecho","braco":{"nome":"Pharmacology Arm","texto":"To establish the safety and efficacy of the use of bivalirudin in patients with acute myocardial infarction undergoing a primary angioplasty strategy by showing that compared to unfractionated heparin plus routine use of GP IIb/IIIa inhibitors, bivalirudin (with use of GP IIb/IIIa inhibitors reserved for angioplasty complications) results in:\n\n1. reduced rates of major bleeding events at 30 days\n2. similar rates of m","textoPt":"Para estabelecer a segurança e eficácia do uso de bivalirudina em pacientes com infarto agudo do miocárdio submetidos a uma estratégia de angioplastia primária, mostrando que, comparada à heparina não fracionada mais o uso rotineiro de inibidores da GP IIb/IIIa, a bivalirudina (com o uso de inibidores da GP IIb/IIIa reservados para complicações da angioplastia) resulta em:\n\n1. taxas reduzidas de eventos hemorrágicos maiores em 30 dias\n2. taxas semelhantes de m","nomePt":"Braço de Farmacologia"},"bracos":2,"esquema":null,"condPt":true,"tituloPt":"Harmonizando resultados com revascularização e stents no infarto agudo do miocárdio"},{"nct":"NCT00812370","titulo":"The UNBLOCK Study: Utilization of Bivalirudin On Clots in Kids","fase":"Fase 1","n":18,"inicio":"2008","fim":"2013","condicoes":["Trombose Venosa Profunda"],"doses":["0,125 mg/kg"],"frequencia":[],"via":["intravenosa"],"duracao":"30 dias","duracaoOrigem":"desfecho","braco":{"nome":"open label","texto":"","nomePt":"rótulo aberto"},"bracos":1,"esquema":{"tags":["Retirada / interrupção"],"trechos":["After completion of the study, the patient will undergo a study exit physical exam between 20-40 days after the drug was stopped."],"trechosPt":["Após a conclusão do estudo, o paciente será submetido a um exame físico de saída do estudo entre 20-40 dias após a interrupção do medicamento."]},"condPt":true,"tituloPt":"O estudo UNBLOCK: utilização de bivalirudina em coágulos em crianças"},{"nct":"NCT01087723","titulo":"European Ambulance Acute Coronary Syndrome (ACS) Angiography Trial","fase":"Fase 3","n":2198,"inicio":"2010","fim":"2013","condicoes":["Síndrome Coronariana Aguda"],"doses":["0,75 mg","0,25, 1,75 mg/kg","60 UI","0,125, 0,15, 2, 25 mcg/kg","10 mcg"],"frequencia":[],"via":["intravenosa"],"duracao":null,"duracaoOrigem":null,"braco":{"nome":"Standard of Care: Heparins with Optional GPI","texto":"Standard-of-care anti-thrombotic therapy as outlined in the European Society of Cardiology Dosing Guidelines for Management of STE-ACS, not including bivalirudin: UFH (100 international units/kg \\[IU/kg\\] without GPI and 60 IU/kg with GPI). Any of the following approved GPIs were used either as a routine strategy or as a bail out: eptifibatide (two 180-micrograms/kilogram \\[μg/kg\\] IV boluses with a 10-minute \\[min\\]","textoPt":"Terapia antitrombótica padrão, conforme descrito nas Diretrizes de Dosagem para Tratamento de SCAEST da Sociedade Europeia de Cardiologia, não incluindo bivalirudina: HNF (100 unidades internacionais/kg \\[IU/kg\\] sem GPI e 60 UI/kg com GPI). Qualquer um dos seguintes GPIs aprovados foi usado como estratégia de rotina ou como resgate: eptifibatida (dois bolus IV de 180 microgramas/quilograma \\[μg/kg\\] com dose de 10 minutos de \\[min\\]","nomePt":"Padrão de atendimento: heparinas com GPI opcional"},"bracos":2,"esquema":null,"condPt":true,"tituloPt":"Ensaio de angiografia com síndrome coronariana aguda (SCA) em ambulância europeia"}]
+[
+  {
+    "nct": "NCT00812370",
+    "titulo": "The UNBLOCK Study: Utilization of Bivalirudin On Clots in Kids",
+    "fase": "Fase 1",
+    "n": 18,
+    "inicio": "2008",
+    "fim": "2013",
+    "condicoes": [
+      "Trombose Venosa Profunda"
+    ],
+    "doses": [
+      "0,125 mg/kg"
+    ],
+    "frequencia": [],
+    "via": [
+      "intravenosa"
+    ],
+    "duracao": "30 dias",
+    "duracaoOrigem": "desfecho",
+    "braco": {
+      "nome": "open label",
+      "texto": "",
+      "nomePt": "rótulo aberto"
+    },
+    "bracos": 1,
+    "intervencaoVerificada": true,
+    "esquema": null,
+    "condPt": true,
+    "tituloPt": "O estudo UNBLOCK: utilização de bivalirudina em coágulos em crianças"
+  },
+  {
+    "nct": "NCT01087723",
+    "titulo": "European Ambulance Acute Coronary Syndrome (ACS) Angiography Trial",
+    "fase": "Fase 3",
+    "n": 2198,
+    "inicio": "2010",
+    "fim": "2013",
+    "condicoes": [
+      "Síndrome Coronariana Aguda"
+    ],
+    "doses": [
+      "0,75 mg",
+      "0,25, 1,75 mg/kg"
+    ],
+    "frequencia": [],
+    "via": [
+      "intravenosa"
+    ],
+    "duracao": null,
+    "duracaoOrigem": null,
+    "braco": {
+      "nome": "Bivalirudin",
+      "texto": "Given immediately upon enrollment as an intravenous (IV) bolus of 0.75 mg/kilogram (mg/kg), followed immediately by an infusion of 1.75 mg/kg/hour (mg/kg/h). This infusion was to be run continuously until completion of PCI, at which time the infusion was reduced to 0.25 mg/kg/h for at least 4 hours. An optional PCI-dose infusion of 1.75 mg/kg/h was also permitted for up to 4 hours at the discretion of the operator.",
+      "textoPt": "",
+      "nomePt": ""
+    },
+    "bracos": 2,
+    "intervencaoVerificada": true,
+    "esquema": null,
+    "condPt": true,
+    "tituloPt": "Ensaio de angiografia com síndrome coronariana aguda (SCA) em ambulância europeia"
+  },
+  {
+    "nct": "NCT01465503",
+    "titulo": "Novel Approaches in Preventing and Limiting Events III Trial (NAPLES III): Bivalirudin in High-risk Bleeding Patients",
+    "fase": "Fase 3",
+    "n": 837,
+    "inicio": "2008",
+    "fim": "2012",
+    "condicoes": [
+      "Sangramento"
+    ],
+    "doses": [
+      "0,75, 1, 1,75 mg/kg"
+    ],
+    "frequencia": [],
+    "via": [
+      "intravenosa"
+    ],
+    "duracao": null,
+    "duracaoOrigem": null,
+    "braco": {
+      "nome": "Bivalirudin",
+      "texto": "Patients randomized to Bivalirudin group will be treated by bivalirudin before and during the procedure. Bivalirudin will be given as bolus of 0.75 mg/kg prior to the start of the intervention, followed by infusion of 1.75 mg/kg per hour for the duration of the procedure.The infusion will be lowered to 1.0 mg/kg per hour in patients with eGFR \\<30 ml/min/1.73 m2.",
+      "textoPt": "",
+      "nomePt": ""
+    },
+    "bracos": 2,
+    "intervencaoVerificada": true,
+    "esquema": null,
+    "condPt": true,
+    "tituloPt": ""
+  }
+]

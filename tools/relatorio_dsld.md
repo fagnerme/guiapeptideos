@@ -1,6 +1,6 @@
-# Suplementos e ativos que faltam no catálogo (DSLD/NIH)
+# Candidatos de suplementos e ativos (DSLD/NIH)
 
-Gerado em 2026-12-07. Ativos de rótulos de suplementos no mercado dos EUA que ainda não têm ficha, com pelo menos 300 rótulos. Sem marcas. Esta lista é só um aviso: as fichas só entram com `--importar`, e apenas quando há texto confiável em português.
+Gerado em 2026-12-08. Grupos de rótulos de suplementos no mercado dos EUA sem correspondência textual identificada, com pelo menos 300 rótulos. Sem marcas. Esta lista é só um aviso: as fichas só entram com `--importar`, e apenas quando há texto confiável em português.
 
 | Ativo | Tipo | Rótulos no mercado |
 |---|---|---|
@@ -13,14 +13,11 @@ Gerado em 2026-12-07. Ativos de rótulos de suplementos no mercado dos EUA que a
 | Pyridoxal alpha-ketoglutarate | Suplemento e metabólito | 15400 |
 | Magnesium Citrate | Suplemento e metabólito | 14579 |
 | Magnesium Malate | Suplemento e metabólito | 14373 |
-| Vitamin B12 | Vitamina | 14308 |
 | Alpha Hydroxy Acids | Suplemento e metabólito | 13853 |
 | Citrate malate | Suplemento e metabólito | 13853 |
 | Glucono-delta-lactone | Suplemento e metabólito | 13853 |
-| Phosphorus | Mineral | 13505 |
 | Zinc carnosine | Suplemento e metabólito | 13346 |
 | Zinc Picolinate | Suplemento e metabólito | 13336 |
-| Vitamin B2 | Vitamina | 10389 |
 | Isoleucyl-Prolyl-Proline | Suplemento e metabólito | 10107 |
 | Valyl-Prolyl-Proline | Suplemento e metabólito | 10107 |
 | Calcium Ascorbate | Suplemento e metabólito | 8599 |
@@ -33,12 +30,10 @@ Gerado em 2026-12-07. Ativos de rótulos de suplementos no mercado dos EUA que a
 | Cupric ascorbate | Suplemento e metabólito | 6803 |
 | Linolenic acid | Suplemento e metabólito | 6218 |
 | Alpha-Linolenic Acid | Suplemento e metabólito | 5877 |
-| DHA | Suplemento e metabólito | 5697 |
 | Omega-3 fatty acids | Suplemento e metabólito | 5610 |
 | L-Leucine | Suplemento e metabólito | 5473 |
 | Isoleucine | Suplemento e metabólito | 5324 |
 | Valine | Suplemento e metabólito | 5324 |
-| Polyphenols | Suplemento e metabólito | 4786 |
 | IP-6 | Suplemento e metabólito | 4543 |
 | Glutamic Acid | Suplemento e metabólito | 4315 |
 | Docosahexaenoic Acid | Suplemento e metabólito | 4254 |
@@ -47,10 +42,8 @@ Gerado em 2026-12-07. Ativos de rótulos de suplementos no mercado dos EUA que a
 | 14-Hydroxydocosahexaenoic Acid | Suplemento e metabólito | 4168 |
 | Proanthocyanidins | Suplemento e metabólito | 3947 |
 | Flavoglycosides | Suplemento e metabólito | 3906 |
-| Flavanones | Suplemento e metabólito | 3828 |
 | Chromium Picolinate | Suplemento e metabólito | 3693 |
 | CoQ10 | Suplemento e metabólito | 3502 |
-| N-Acetyl-Tyrosine | Suplemento e metabólito | 3430 |
 | Sphingomyelin | Suplemento e metabólito | 3425 |
 | Curcuminoids | Suplemento e metabólito | 3366 |
 | Luteolin | Suplemento e metabólito | 3078 |
@@ -82,7 +75,6 @@ Gerado em 2026-12-07. Ativos de rótulos de suplementos no mercado dos EUA que a
 | Caffeic Acid | Suplemento e metabólito | 2382 |
 | Lycopene | Suplemento e metabólito | 2266 |
 | Potassium Citrate | Suplemento e metabólito | 2186 |
-| Vanadium | Suplemento e metabólito | 1987 |
 | Synephrine | Suplemento e metabólito | 1865 |
 | Betaine Anhydrous | Suplemento e metabólito | 1853 |
 | DL-Methionine | Suplemento e metabólito | 1844 |
@@ -92,9 +84,8 @@ Gerado em 2026-12-07. Ativos de rótulos de suplementos no mercado dos EUA que a
 | Ornithine alpha-ketoglutarate | Suplemento e metabólito | 1722 |
 | PABA | Suplemento e metabólito | 1717 |
 | Poncirin | Suplemento e metabólito | 1708 |
-| Rhoifolin | Suplemento e metabólito | 1707 |
+| Rhoifolin | Suplemento e metabólito | 1708 |
 | Cetyl myristate | Suplemento e metabólito | 1702 |
-| Cetylated Fatty Acids | Suplemento e metabólito | 1702 |
 | Arachidonic Acid | Suplemento e metabólito | 1678 |
 | Dihomo-gamma-linolenic acid | Suplemento e metabólito | 1661 |
 | Hesperetin | Suplemento e metabólito | 1622 |
@@ -124,7 +115,6 @@ Gerado em 2026-12-07. Ativos de rótulos de suplementos no mercado dos EUA que a
 | Epicatechin gallate | Suplemento e metabólito | 1088 |
 | Alliin | Suplemento e metabólito | 1048 |
 | Allicin | Suplemento e metabólito | 1043 |
-| Gamma Linolenic Acid | Suplemento e metabólito | 994 |
 | THREONINE | Suplemento e metabólito | 982 |
 | D-Aspartic Acid | Suplemento e metabólito | 981 |
 | Hydroxytyrosol | Suplemento e metabólito | 965 |
@@ -137,10 +127,8 @@ Gerado em 2026-12-07. Ativos de rótulos de suplementos no mercado dos EUA que a
 | Capsiate | Suplemento e metabólito | 893 |
 | Capsaicinoids | Suplemento e metabólito | 893 |
 | Salidrosides | Suplemento e metabólito | 859 |
-| Acetyl L-Tyrosine | Suplemento e metabólito | 857 |
 | Hesperitin | Suplemento e metabólito | 830 |
 | Histidine | Suplemento e metabólito | 829 |
-| Rosavins | Suplemento e metabólito | 828 |
 | Rosavin | Suplemento e metabólito | 828 |
 | Terpenoids | Suplemento e metabólito | 828 |
 | Ginkgetin | Suplemento e metabólito | 825 |
@@ -153,8 +141,6 @@ Gerado em 2026-12-07. Ativos de rótulos de suplementos no mercado dos EUA que a
 | Proanthocyanidin | Suplemento e metabólito | 798 |
 | Naringin | Suplemento e metabólito | 785 |
 | Sour Cherry | Suplemento e metabólito | 767 |
-| Arginine Alpha Ketoglutarate | Suplemento e metabólito | 752 |
-| Magnesium ascorbate | Mineral | 750 |
 | Astragaloside | Suplemento e metabólito | 739 |
 | Creatine Pyruvate | Suplemento e metabólito | 739 |
 | Calcium alpha-ketoglutarate | Suplemento e metabólito | 737 |
@@ -199,7 +185,6 @@ Gerado em 2026-12-07. Ativos de rótulos de suplementos no mercado dos EUA que a
 | Agnusides | Suplemento e metabólito | 479 |
 | Agnuside | Suplemento e metabólito | 479 |
 | Monoglyceride | Suplemento e metabólito | 475 |
-| Ginkgo flavones | Suplemento e metabólito | 464 |
 | Steviol glycoside | Suplemento e metabólito | 452 |
 | Mevinolin | Suplemento e metabólito | 440 |
 | Palmitoleic Acid | Suplemento e metabólito | 438 |
@@ -212,14 +197,12 @@ Gerado em 2026-12-07. Ativos de rótulos de suplementos no mercado dos EUA que a
 | NADH | Suplemento e metabólito | 422 |
 | Echinacoside | Suplemento e metabólito | 419 |
 | Echinacosides | Suplemento e metabólito | 419 |
-| Nickel | Mineral | 414 |
 | KS-2 peptidomannan | Suplemento e metabólito | 409 |
 | Salidroside | Suplemento e metabólito | 386 |
 | Palmitic Acid | Suplemento e metabólito | 385 |
 | Bacopin | Suplemento e metabólito | 381 |
 | Eurypeptides | Suplemento e metabólito | 380 |
 | Glucuronolactone | Suplemento e metabólito | 374 |
-| SAMe | Suplemento e metabólito | 372 |
 | L-DOPA | Suplemento e metabólito | 366 |
 | Theacrine | Suplemento e metabólito | 365 |
 | Teacrine | Suplemento e metabólito | 365 |

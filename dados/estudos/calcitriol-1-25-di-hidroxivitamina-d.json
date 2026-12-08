@@ -1,1 +1,102 @@
-[{"nct":"NCT00658788","titulo":"Safety & Effectiveness of Clobex Spray, Followed by Calcitriol Ointment in Management of Plaque Psoriasis","fase":"Fase 3","n":305,"inicio":"2008","fim":"2009","condicoes":["Psoríase"],"doses":["3 mcg","30 g"],"frequencia":["2×/dia"],"via":["tópica/transdérmica"],"duracao":"12 semanas","duracaoOrigem":"desfecho","braco":{"nome":"Study Treatment","texto":"clobetasol propionate spray 0.05%\n\nOther Names:\n\nClobex® Spray 0.05% clobetasol propionate spray, 0.05%, applied topically twice daily\n\ncalcitriol ointment\n\nOther Names:\n\nCalcitriol Ointment calcitriol ointment, 3 µg/g, applied topically, not to exceed 30 g daily","textoPt":"spray de propionato de clobetasol 0,05%\n\nOutros nomes:\n\nClobex® Spray 0,05% spray de propionato de clobetasol, 0,05%, aplicado topicamente duas vezes ao dia\n\npomada de calcitriol\n\nOutros nomes:\n\nPomada de calcitriol pomada de calcitriol, 3 µg/g, aplicada topicamente, não excedendo 30 g por dia","nomePt":"Tratamento do Estudo"},"bracos":1,"esquema":null,"condPt":true,"tituloPt":"Segurança e eficácia do spray Clobex, seguido de pomada de calcitriol no tratamento da psoríase em placas"},{"nct":"NCT02282813","titulo":"Extension Study of CTAP101-CL-3001 or CTAP101-CL-3002","fase":"Fase 3","n":298,"inicio":"2013","fim":"2015","condicoes":["Doença Renal Crônica","Hiperparatireoidismo Secundário","Deficiência de vitamina D"],"doses":["60 mcg"],"frequencia":["1×/dia"],"via":["oral"],"duracao":"6 meses","duracaoOrigem":"desfecho","braco":{"nome":"CTAP101 Capsules +calcitriol","texto":"CTAP101 Capsules 60 mcg +calcitriol daily for 14 weeks","textoPt":"CTAP101 Cápsulas 60 mcg + calcitriol diariamente durante 14 semanas","nomePt":"CTAP101 Cápsulas + calcitriol"},"bracos":4,"esquema":{"tags":["Fase de extensão ou seguimento"],"trechos":["Only subjects previously enrolled in studies CTAP101-CL-3001 or CTAP101-CL-3002 are eligible to participate in this extension study."],"trechosPt":["Apenas indivíduos previamente inscritos nos estudos CTAP101-CL-3001 ou CTAP101-CL-3002 são elegíveis para participar neste estudo de extensão."]},"condPt":true,"tituloPt":"Estudo de Extensão do CTAP101-CL-3001 ou CTAP101-CL-3002"},{"nct":"NCT02962102","titulo":"Activated Vitamin D for the Prevention and Treatment of Acute Kidney Injury","fase":"Fase 2","n":150,"inicio":"2017","fim":"2020","condicoes":["Criticamente doente","Lesão Renal Aguda"],"doses":["4 mcg"],"frequencia":["1×/dia"],"via":["oral"],"duracao":"7 dias","duracaoOrigem":"desfecho","braco":{"nome":"Calcitriol","texto":"Calcitriol 4mcg orally daily x 5 days","textoPt":"Calcitriol 4mcg por via oral diariamente x 5 dias","nomePt":"Calcitriol"},"bracos":3,"esquema":null,"condPt":true,"tituloPt":"Vitamina D ativada para prevenção e tratamento de lesão renal aguda"}]
+[
+  {
+    "nct": "NCT02962102",
+    "titulo": "Activated Vitamin D for the Prevention and Treatment of Acute Kidney Injury",
+    "fase": "Fase 2",
+    "n": 150,
+    "inicio": "2017",
+    "fim": "2020",
+    "condicoes": [
+      "Criticamente doente",
+      "Lesão Renal Aguda"
+    ],
+    "doses": [
+      "4 mcg"
+    ],
+    "frequencia": [
+      "1×/dia"
+    ],
+    "via": [
+      "oral"
+    ],
+    "duracao": "7 dias",
+    "duracaoOrigem": "desfecho",
+    "braco": {
+      "nome": "Calcitriol",
+      "texto": "Calcitriol 4mcg orally daily x 5 days",
+      "textoPt": "Calcitriol 4mcg por via oral diariamente x 5 dias",
+      "nomePt": "Calcitriol"
+    },
+    "bracos": 3,
+    "intervencaoVerificada": true,
+    "esquema": null,
+    "condPt": true,
+    "tituloPt": "Vitamina D ativada para prevenção e tratamento de lesão renal aguda"
+  },
+  {
+    "nct": "NCT01384539",
+    "titulo": "Vitamin D and Arterial Function in Patients With Chronic Kidney Disease",
+    "fase": "Fase 3",
+    "n": 128,
+    "inicio": "2011",
+    "fim": "2015",
+    "condicoes": [
+      "Arterial Dysfunction",
+      "Doença Renal Crônica"
+    ],
+    "doses": [
+      "0,25, 0,5 mcg"
+    ],
+    "frequencia": [
+      "1×/dia"
+    ],
+    "via": [
+      "oral"
+    ],
+    "duracao": "6 meses",
+    "duracaoOrigem": "desfecho",
+    "braco": {
+      "nome": "Calcitriol",
+      "texto": "Calcitriol 0.25 mcg capsule by mouth daily x 1 month then 0.5 mcg capsule by mouth daily x 5 months",
+      "textoPt": "",
+      "nomePt": "Calcitriol"
+    },
+    "bracos": 2,
+    "intervencaoVerificada": true,
+    "esquema": null,
+    "condPt": true,
+    "tituloPt": ""
+  },
+  {
+    "nct": "NCT00763555",
+    "titulo": "Efficacy and Safety Study of CD 2027 Spray in Subjects With Plaque-type Psoriasis",
+    "fase": "Fase 2",
+    "n": 88,
+    "inicio": "2008",
+    "fim": "2009",
+    "condicoes": [
+      "Psoríase"
+    ],
+    "doses": [
+      "3 mcg"
+    ],
+    "frequencia": [
+      "2×/dia"
+    ],
+    "via": [
+      "tópica/transdérmica"
+    ],
+    "duracao": "8 semanas",
+    "duracaoOrigem": "desfecho",
+    "braco": {
+      "nome": "Calcitriol 3 mcg/g Spray",
+      "texto": "",
+      "nomePt": ""
+    },
+    "bracos": 2,
+    "intervencaoVerificada": true,
+    "esquema": null,
+    "condPt": true,
+    "tituloPt": ""
+  }
+]
