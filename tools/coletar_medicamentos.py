@@ -92,6 +92,9 @@ def chave(n):
     s = sem_acento(n.lower())
     s = re.sub(r"\(.*?\)", " ", s)
     s = SAIS.sub(" ", s)
+    vitamina = re.fullmatch(r"\s*vitamin(?:a)?[\s-]*([a-z]\d*)\s*", s)
+    if vitamina:
+        return "vitamin:" + vitamina.group(1)
     return canonico(re.sub(r"[^a-z0-9]+", "", s))
 
 
@@ -105,6 +108,9 @@ def chave_exata(n):
     """Normaliza grafias comuns sem remover sais ou outras palavras do nome."""
     s = sem_acento(n.lower())
     s = re.sub(r"\(.*?\)", " ", s)
+    vitamina = re.fullmatch(r"\s*vitamin(?:a)?[\s-]*([a-z]\d*)\s*", s)
+    if vitamina:
+        return "vitamin:" + vitamina.group(1)
     return canonico(re.sub(r"[^a-z0-9]+", "", s))
 
 
@@ -281,7 +287,8 @@ def indice_catalogo(itens, normalizar, incluir_nome):
         if k:
             grupos.setdefault(k, {})[slug(nome)] = nome
     return {
-        k: ({"id": s, "nome": nome} if incluir_nome else s) if len(grupo) == 1 else None
+        k: ({"id": s, "nome": nome} if incluir_nome else s)
+        if len(grupo) == 1 and not k.startswith("vitamin:") else None
         for k, grupo in grupos.items()
         for s, nome in [next(iter(grupo.items()))]
     }
@@ -289,7 +296,7 @@ def indice_catalogo(itens, normalizar, incluir_nome):
 
 def correspondencia_catalogo(chaves, indice):
     encontrados = {indice[k] for k in chaves if k in indice and indice[k] is not None}
-    ambiguo = any(k in indice and indice[k] is None for k in chaves) or len(encontrados) > 1
+    ambiguo = any(k.startswith("vitamin:") or (k in indice and indice[k] is None) for k in chaves) or len(encontrados) > 1
     return (None, True) if ambiguo else (next(iter(encontrados), None), False)
 
 
@@ -343,6 +350,7 @@ def main():
     itens, vistos, marcas_cat, conflitos = [], {}, {}, []
     ids_fonte = set()
     bloqueados, marcas_bloqueadas = set(), set()
+    preparados, por_endereco, chaves_bloqueadas = [], {}, set()
     for m in mols:
         en = m.get("pref_name")
         if not en:
@@ -355,35 +363,48 @@ def main():
         ids_fonte.add(codigo)
         syn = m.get("molecule_synonyms") or []
         es = next((s["molecule_synonym"] for s in syn if s["syn_type"] == "INN_SPANISH"), None)
-        comerciais = sorted({s["molecule_synonym"].strip().title() for s in syn if s["syn_type"] == "TRADE_NAME" and len(s["molecule_synonym"]) < 32})
         nome = PT_NOME.get(chave(en)) or titulo(sem_sal(es or en))
         chaves = {chave(en), chave(nome)} - {""}
+        s = slug(nome)
+        if not s:
+            raise ValueError(f"Nome de medicamento inválido para {codigo}; coleta anterior preservada")
+        preparados.append((m, en, codigo, syn, nome, chaves, s))
+        por_endereco.setdefault(s, []).append(codigo)
+    for m, en, codigo, syn, nome, chaves, s in preparados:
         slug_cat, ambiguo = correspondencia_catalogo(chaves, cat)
-        if ambiguo:
-            anterior = anteriores.get(m["molecule_chembl_id"])
-            conflitos.append({"chembl": m["molecule_chembl_id"], "nome_fonte": en,
+        colisao = len(por_endereco[s]) > 1
+        if ambiguo or colisao:
+            anterior = anteriores.get(codigo)
+            conflito = {"chembl": codigo, "nome_fonte": en,
                               "nome_proposto": nome, "chaves": sorted(chaves),
-                              "acao": "registro anterior preservado" if anterior else "candidato pendente"})
+                              "acao": "registro anterior preservado" if anterior else "candidato pendente"}
+            if colisao:
+                conflito.update({"endereco_compartilhado": s, "identificadores": sorted(por_endereco[s]),
+                                 "dados_fonte": m})
+            conflitos.append(conflito)
+            chaves_bloqueadas.update(chaves)
+            if slug_cat in marcas_anteriores:
+                marcas_cat[slug_cat] = marcas_anteriores[slug_cat]
+                marcas_bloqueadas.add(slug_cat)
             if anterior:
                 if slug(anterior["n"]) in vistos:
                     raise ValueError("Registro anterior ambíguo conflita com outro medicamento: " + anterior["n"])
                 itens.append(anterior)
                 vistos[slug(anterior["n"])] = codigo
                 bloqueados.add(anterior["c"])
+                chaves_bloqueadas.update({chave(anterior.get("e", "")), chave(anterior["n"])} - {""})
                 if anterior.get("f") in marcas_anteriores:
                     marcas_cat[anterior["f"]] = marcas_anteriores[anterior["f"]]
                     marcas_bloqueadas.add(anterior["f"])
             continue
         br = next((anv[k] for k in chaves if k in anv), [])
-        s = slug(nome)
-        if not s:
-            raise ValueError(f"Nome de medicamento inválido para {codigo}; coleta anterior preservada")
         if s in vistos:
             raise ValueError(
                 f"Medicamentos com o mesmo endereço {s!r}: {vistos[s]} e {codigo}; "
                 "coleta anterior preservada, requer validação"
             )
         vistos[s] = codigo
+        comerciais = sorted({s["molecule_synonym"].strip().title() for s in syn if s["syn_type"] == "TRADE_NAME" and len(s["molecule_synonym"]) < 32})
         todas = []
         for n in br[:10] + comerciais:
             if chave(n) not in chaves and not any(n.lower() == x.lower() or n.lower().startswith(x.lower() + " ") for x in todas):
@@ -410,6 +431,8 @@ def main():
         for k in {chave(i["e"]), chave(i["n"])} - {""}:
             candidatos_por_chave.setdefault(k, set()).add(i.get("g") or i.get("f") or slug(i["n"]))
     alvo_de = {k: next(iter(ids)) if len(ids) == 1 else None for k, ids in candidatos_por_chave.items()}
+    for k in chaves_bloqueadas:
+        alvo_de[k] = None
     existentes = {slug(i["n"]) for i in itens}
     combos, vistos_c = [], set()
     for marca, ings in combos_br + ([] if "--sem-fda" in sys.argv else fda_combos()):

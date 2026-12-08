@@ -1,4 +1,5 @@
 import contextlib
+import hashlib
 import io
 import json
 import pathlib
@@ -10,6 +11,55 @@ from tools import mesclar_novos as mesclar
 
 
 class IdentidadeTests(unittest.TestCase):
+    def test_planejamento_inventaria_sem_alterar_as_fichas(self):
+        catalogo = {"P": [
+            {"nome": "Ativo A", "fontes": ["fonte A"], "riscos": "A"},
+            {"nome": "Ativo B", "fontes": ["fonte B"], "riscos": "B"},
+        ]}
+        with tempfile.TemporaryDirectory() as pasta:
+            raiz = pathlib.Path(pasta)
+            (raiz / "dados").mkdir()
+            arquivo = raiz / "dados" / "data.js"
+            conteudo = 'referencia("Ativo A");\n'
+            arquivo.write_text(conteudo, encoding="utf-8")
+            (raiz / "fichas").mkdir()
+            imagem = raiz / "fichas" / "ativo-b.png"
+            imagem.write_bytes(b"imagem")
+
+            plano = mesclar.planejar_consolidacao(catalogo, "ativo-a", "ativo-b", raiz)
+
+            self.assertEqual(["fonte B"], plano["registros"]["ativo-b"]["fontes"])
+            self.assertIn("riscos", plano["campos_diferentes"])
+            referencias = {r["arquivo"]: r for r in plano["arquivos_com_indicios"]}
+            self.assertEqual(hashlib.sha256(arquivo.read_bytes()).hexdigest(),
+                             referencias[str(arquivo.relative_to(raiz))]["sha256"])
+            self.assertTrue(referencias[str(imagem.relative_to(raiz))]["nome_corresponde"])
+            self.assertEqual(conteudo, arquivo.read_text(encoding="utf-8"))
+            self.assertIn("nenhuma ficha foi alterada", plano["limitacoes"][0])
+
+    def test_planejamento_rejeita_identificadores_invalidos_ausentes_ou_ambiguos(self):
+        catalogo = {"P": [{"nome": "Ativo A"}, {"nome": "Ativo-A"}, {"nome": "Ativo B"}]}
+        with tempfile.TemporaryDirectory() as pasta:
+            raiz = pathlib.Path(pasta)
+            for principal, outro in (("ativo-a", "ativo-b"), ("ativo-b", "inexistente"),
+                                      ("ativo-b", "ativo-b"), ("../dados", "ativo-b")):
+                with self.subTest(principal=principal, outro=outro):
+                    with self.assertRaises(ValueError):
+                        mesclar.planejar_consolidacao(catalogo, principal, outro, raiz)
+
+    def test_planejamento_nao_sobrescreve_relatorio_existente(self):
+        catalogo = {"P": [{"nome": "A"}, {"nome": "B"}]}
+        with tempfile.TemporaryDirectory() as pasta:
+            raiz = pathlib.Path(pasta)
+            arquivo = raiz / "relatorio.json"
+            arquivo.write_text("anterior", encoding="utf-8")
+            with patch.object(mesclar, "RAIZ", raiz), \
+                 patch.object(mesclar, "carregar_catalogo_atual", return_value=catalogo), \
+                 patch.object(mesclar.sys, "argv", ["mesclar_novos.py", "--planejar-consolidacao", "a", "b", str(arquivo)]):
+                with self.assertRaises(FileExistsError):
+                    mesclar.main()
+            self.assertEqual("anterior", arquivo.read_text(encoding="utf-8"))
+
     def test_limite_inclui_conflitos_indiretos_sem_incluir_outros(self):
         candidatos = [
             {"nome": "A", "sinonimos": ["AB"]},

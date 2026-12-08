@@ -72,6 +72,48 @@ class ColetorMedicamentos(unittest.TestCase):
         for nome in ("DHEA", "Melanotan I"):
             self.assertEqual((None, True), coletor.correspondencia_catalogo({coletor.chave(nome)}, indice))
 
+    def test_vitaminas_distintas_nao_se_tornam_equivalentes(self):
+        itens = [("Vitamina A (retinol)", "Aprovado", "retinol"),
+                 ("Vitamina E (tocoferol)", "Aprovado", "alpha-tocopherol")]
+        for normalizar in (coletor.chave, coletor.chave_exata):
+            with self.subTest(normalizar=normalizar.__name__):
+                self.assertNotEqual(normalizar("Vitamin E"), normalizar("Vitamina A (retinol)"))
+                indice = coletor.indice_catalogo(itens, normalizar, False)
+                self.assertEqual((None, True), coletor.correspondencia_catalogo({normalizar("Vitamin E")}, indice))
+                self.assertEqual((None, True), coletor.correspondencia_catalogo({normalizar("Vitamin A")}, indice))
+                self.assertEqual((None, True), coletor.correspondencia_catalogo({normalizar("Vitamin E")}, {}))
+        self.assertEqual((None, True), coletor.correspondencia_catalogo({coletor.chave("Vitamin E acetate")}, {}))
+
+    def test_coleta_nao_recria_associacao_de_vitamina_e_ao_retinol(self):
+        anterior = {"n": "Vitamin E", "e": "Vitamin E", "c": "CHEMBL3989727",
+                    "m": ["Aquasol E"], "a": "", "y": None, "v": [], "tipo": "vitamina"}
+        catalogo = [("Vitamina A (retinol)", "Aprovado", "retinol"),
+                    ("Vitamina E (tocoferol)", "Aprovado", "alpha-tocopherol")]
+        with tempfile.TemporaryDirectory() as pasta:
+            raiz = pathlib.Path(pasta)
+            (raiz / "dados").mkdir()
+            (raiz / "js").mkdir()
+            (raiz / "dados" / "medicamentos.js").write_text(
+                "const MEDICAMENTOS = " + json.dumps({"itens": [anterior], "combos": []}) + ";\n", encoding="utf-8"
+            )
+            (raiz / "js" / "core.js").write_text(
+                coletor.INI + "\nconst MARCAS_AUTO = {};\n" + coletor.FIM, encoding="utf-8"
+            )
+            novo = {"pref_name": "VITAMIN E", "molecule_chembl_id": anterior["c"]}
+            with patch.object(coletor, "RAIZ", raiz), \
+                 patch.object(coletor, "catalogo", return_value=coletor.indice_catalogo(catalogo, coletor.chave, False)), \
+                 patch.object(coletor, "catalogo_nomes", return_value=coletor.indice_catalogo(catalogo, coletor.chave_exata, True)), \
+                 patch.object(coletor, "chembl", return_value=[novo]), \
+                 patch.object(coletor.sys, "argv", ["coletar_medicamentos.py", "--sem-anvisa", "--sem-fda"]), \
+                 contextlib.redirect_stdout(io.StringIO()):
+                coletor.main()
+            dados = json.loads((raiz / "dados" / "medicamentos.js").read_text(encoding="utf-8")
+                               [len("const MEDICAMENTOS = "):].rstrip(";\n"))
+            self.assertEqual([anterior], dados["itens"])
+            self.assertNotIn("Aquasol E", (raiz / "js" / "core.js").read_text(encoding="utf-8"))
+            relatorio = json.loads((raiz / "tools" / "novos" / "conflitos-medicamentos.json").read_text(encoding="utf-8"))
+            self.assertEqual("CHEMBL3989727", relatorio["candidatos"][0]["chembl"])
+
     def test_forma_nao_usa_pai_quando_catalogo_e_ambiguo(self):
         indice = {coletor.chave_exata("Testosterone"): None}
         pai = {"n": "Testosterone", "e": "Testosterone", "c": "CHEMBL1"}
@@ -139,10 +181,82 @@ class ColetorMedicamentos(unittest.TestCase):
             relatorio = json.loads((raiz / "tools" / "novos" / "conflitos-medicamentos.json").read_text(encoding="utf-8"))
             self.assertIn("associação anterior preservada", [x["acao"] for x in relatorio["candidatos"]])
 
-    def test_lote_com_colisao_ou_identificador_invalido_nao_altera_dados_anteriores(self):
+    def test_colisao_de_formas_preserva_registro_e_permite_demais_atualizacoes(self):
+        anterior = {"n": "Saquinavir", "e": "Saquinavir", "c": "CHEMBL114",
+                    "m": ["Fortovase"], "a": "J05AE01", "y": 1995, "v": ["oral"]}
+        combo = ["Associação X", ["saquinavir", "outro"]]
+        mols = [
+            {"pref_name": "SAQUINAVIR", "molecule_chembl_id": "CHEMBL114"},
+            {"pref_name": "SAQUINAVIR MESYLATE", "molecule_chembl_id": "CHEMBL282042",
+             "molecule_synonyms": [{"syn_type": "TRADE_NAME", "molecule_synonym": "Invirase"}]},
+            {"pref_name": "OUTRO", "molecule_chembl_id": "CHEMBL3", "molecule_type": "Small molecule"},
+        ]
+        for lote in (mols, list(reversed(mols))):
+            with self.subTest(ordem=lote[0]["pref_name"]), tempfile.TemporaryDirectory() as pasta:
+                raiz = pathlib.Path(pasta)
+                (raiz / "dados").mkdir()
+                (raiz / "js").mkdir()
+                (raiz / "dados" / "medicamentos.js").write_text(
+                    "const MEDICAMENTOS = " + json.dumps({"itens": [anterior], "combos": [combo]}) + ";\n", encoding="utf-8"
+                )
+                (raiz / "js" / "core.js").write_text(
+                    coletor.INI + "\nconst MARCAS_AUTO = {};\n" + coletor.FIM, encoding="utf-8"
+                )
+                with patch.object(coletor, "RAIZ", raiz), \
+                     patch.object(coletor, "catalogo", return_value={}), \
+                     patch.object(coletor, "catalogo_nomes", return_value={}), \
+                     patch.object(coletor, "chembl", return_value=lote), \
+                     patch.object(coletor, "marcas_anvisa", return_value=({}, [("Associação X", ["Saquinavir", "Outro"])])), \
+                     patch.object(coletor.sys, "argv", ["coletar_medicamentos.py", "--sem-fda"]), \
+                     contextlib.redirect_stdout(io.StringIO()):
+                    coletor.main()
+                dados = json.loads((raiz / "dados" / "medicamentos.js").read_text(encoding="utf-8")
+                                   [len("const MEDICAMENTOS = "):].rstrip(";\n"))
+                self.assertEqual(anterior, next(i for i in dados["itens"] if i["c"] == "CHEMBL114"))
+                self.assertEqual({"CHEMBL114", "CHEMBL3"}, {i["c"] for i in dados["itens"]})
+                self.assertEqual([combo], dados["combos"])
+                relatorio = json.loads((raiz / "tools" / "novos" / "conflitos-medicamentos.json").read_text(encoding="utf-8"))
+                candidatos = {c["chembl"]: c for c in relatorio["candidatos"] if "chembl" in c}
+                self.assertEqual({"CHEMBL114", "CHEMBL282042"}, set(candidatos))
+                self.assertEqual("candidato pendente", candidatos["CHEMBL282042"]["acao"])
+                self.assertEqual(mols[1], candidatos["CHEMBL282042"]["dados_fonte"])
+                self.assertIn("associação anterior preservada", [c["acao"] for c in relatorio["candidatos"]])
+
+    def test_colisao_sem_registro_anterior_nao_escolhe_um_candidato(self):
+        mols = [{"pref_name": "EXEMPLO", "molecule_chembl_id": "CHEMBL1"},
+                {"pref_name": "EXEMPLO", "molecule_chembl_id": "CHEMBL2"},
+                {"pref_name": "OUTRO", "molecule_chembl_id": "CHEMBL3", "molecule_type": "Small molecule"}]
+        with tempfile.TemporaryDirectory() as pasta:
+            raiz = pathlib.Path(pasta)
+            (raiz / "dados").mkdir()
+            (raiz / "js").mkdir()
+            (raiz / "dados" / "medicamentos.js").write_text(
+                'const MEDICAMENTOS = {"itens":[],"combos":[]};\n', encoding="utf-8"
+            )
+            (raiz / "js" / "core.js").write_text(
+                coletor.INI + '\nconst MARCAS_AUTO = {"exemplo":["Marca antiga"]};\n' + coletor.FIM, encoding="utf-8"
+            )
+            with patch.object(coletor, "RAIZ", raiz), \
+                 patch.object(coletor, "catalogo", return_value={coletor.chave("Exemplo"): "exemplo"}), \
+                 patch.object(coletor, "catalogo_nomes", return_value={}), \
+                 patch.object(coletor, "chembl", return_value=mols), \
+                 patch.object(coletor, "marcas_anvisa", return_value=({}, [("Associação X", ["Exemplo", "Outro"])])), \
+                 patch.object(coletor.sys, "argv", ["coletar_medicamentos.py", "--sem-fda"]), \
+                 contextlib.redirect_stdout(io.StringIO()):
+                coletor.main()
+            dados = json.loads((raiz / "dados" / "medicamentos.js").read_text(encoding="utf-8")
+                               [len("const MEDICAMENTOS = "):].rstrip(";\n"))
+            self.assertEqual(["CHEMBL3"], [item["c"] for item in dados["itens"]])
+            self.assertEqual([], dados["combos"])
+            relatorio = json.loads((raiz / "tools" / "novos" / "conflitos-medicamentos.json").read_text(encoding="utf-8"))
+            candidatos = [c for c in relatorio["candidatos"] if "chembl" in c]
+            self.assertEqual({"CHEMBL1", "CHEMBL2"}, {c["chembl"] for c in candidatos})
+            self.assertTrue(all(c["acao"] == "candidato pendente" for c in candidatos))
+            self.assertIn("associação pendente", [c["acao"] for c in relatorio["candidatos"]])
+            self.assertIn('"exemplo":["Marca antiga"]', (raiz / "js" / "core.js").read_text(encoding="utf-8"))
+
+    def test_lote_com_identificador_invalido_nao_altera_dados_anteriores(self):
         casos = (
-            ([{"pref_name": "EXEMPLO", "molecule_chembl_id": "CHEMBL1"},
-              {"pref_name": "EXEMPLO", "molecule_chembl_id": "CHEMBL2"}], "mesmo endereço"),
             ([{"pref_name": "EXEMPLO", "molecule_chembl_id": "CHEMBL1"},
               {"pref_name": "OUTRO", "molecule_chembl_id": "CHEMBL1"}], "duplicado no lote"),
             ([{"pref_name": "EXEMPLO", "molecule_chembl_id": "inválido"}], "ChEMBL inválido"),

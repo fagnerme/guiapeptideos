@@ -71,7 +71,9 @@ O coletor de medicamentos também sinaliza chaves ambíguas em `tools/novos/conf
 
 Ganirrelix e Ganirelix estão ligadas como possível duplicidade: o termo em inglês cadastrado para a primeira coincide com o nome da segunda. Os endereços e dados seguem separados até haver consolidação auditável e reversível.
 
-Identificadores ChEMBL inválidos ou duplicados, colisões de endereço entre medicamentos do lote e duplicidades na base anterior interrompem a coleta antes da gravação dos dados. Esses casos exigem investigação; a interrupção preserva os arquivos anteriores em vez de escolher um candidato.
+Para preparar a análise de duas fichas, execute `python tools\mesclar_novos.py --planejar-consolidacao SLUG_PRINCIPAL SLUG_OUTRO RELATORIO.json`. O comando exige dois identificadores distintos e não sobrescreve relatórios existentes. Ele registra os dados atuais de ambas as fichas, os campos diferentes e arquivos que contêm seus nomes ou identificadores, com hashes para identificar alterações posteriores. É apenas um diagnóstico: referências indiretas, sinônimos, parte dos arquivos binários e dados dos navegadores podem não aparecer. Os hashes não são backups, e o relatório não confirma equivalência nem implementa consolidação ou reversão.
+
+Quando medicamentos do mesmo lote produzem o mesmo endereço, nenhum deles é escolhido automaticamente: os registros anteriores são preservados e os candidatos, com os dados recebidos da fonte, ficam em `conflitos-medicamentos.json` para análise. Associações com ingredientes ambíguos também preservam a versão anterior quando disponível. As demais atualizações podem continuar. Identificadores ChEMBL inválidos ou duplicados, duplicidades na base anterior e conflitos com endereços históricos ainda interrompem a coleta antes de substituir os dados.
 
 ## Revisão profissional
 Os sinais em `revisao.html` são avisos automáticos, não diagnósticos nem classificação de urgência. Uma revisão anterior não comprova que sinais pendentes foram avaliados. Só registre a revisão depois de realizada por profissional de saúde, com identificação autorizada para publicação.

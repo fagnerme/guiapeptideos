@@ -22,7 +22,7 @@ def tem_ficha_estatica(p):
         return True
     if not p.get("_med"):
         return True
-    return p["_med"] in ("farmaco", "biologico") and p.get("fase") != "Descontinuado" and len(p.get("_marcas") or []) >= MIN_MARCAS_FICHA
+    return p["_med"] in ("farmaco", "biologico", "vitamina") and p.get("fase") != "Descontinuado" and len(p.get("_marcas") or []) >= MIN_MARCAS_FICHA
 
 def slug(nome):
     s = unicodedata.normalize("NFD", nome.lower())

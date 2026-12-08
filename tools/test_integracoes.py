@@ -444,6 +444,29 @@ class Integracoes(unittest.TestCase):
         item.locator("summary").click()
         self.assertIn("Wegovy", item.locator(".alvo-marcas span").inner_text())
 
+    def test_marcas_curadas_nao_sao_herdadas_por_variantes_distintas(self):
+        self.pg.goto(self.base + "index.html")
+        marcas = self.pg.evaluate("""() => ({
+            insulina: marcasDe({nome: "Insulina"}),
+            glargina: marcasDe({nome: "Insulina glargina"}),
+            lispro: marcasDe({nome: "Insulina lispro"}),
+            glp1: marcasDe({nome: "Glucagon-like Peptide 1"}),
+            levotiroxina: marcasDe({nome: "Levotiroxina (T4)"})
+        })""")
+        self.assertIn("Admelog", marcas["insulina"])
+        self.assertNotIn("Admelog", marcas["glargina"])
+        self.assertNotIn("Lantus", marcas["lispro"])
+        self.assertNotIn("GlucaGen", marcas["glp1"])
+        self.assertIn("Synthroid", marcas["levotiroxina"])
+
+    def test_vitamina_e_nao_atribui_marcas_ao_retinol(self):
+        self.pg.goto(self.base + "fichas/vitamina-a-retinol.html")
+        self.assertNotIn("Aquasol E", self.pg.locator(".pagina-pep").text_content())
+        self.assertNotIn("Aquasol E", self.pg.evaluate("() => marcasDe(porSlug('vitamina-a-retinol'))"))
+        self.pg.goto(self.base + "fichas/vitamin-e.html")
+        self.assertIn("Aquasol E", self.pg.locator(".pagina-pep").text_content())
+        self.assertEqual("vitamina", self.pg.evaluate("() => chaveTipo(porSlug('vitamin-e'))"))
+
     def test_protocolo_de_medicamento_sem_meia_vida(self):
         self.pg.goto(self.base + "meus-protocolos.html")
         self.pg.locator("#novo").click()

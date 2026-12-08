@@ -1,5 +1,5 @@
 """Mescla tools/novos/novos_*.py no catalogo (idempotente). Uso: python tools\\mesclar_novos.py"""
-import json, re, runpy, sys, unicodedata
+import hashlib, json, re, runpy, sys, unicodedata
 from datetime import datetime, timezone
 from pathlib import Path
 
@@ -124,6 +124,55 @@ def auditar_catalogo(dados):
     }
 
 
+def planejar_consolidacao(dados, principal, outro, raiz):
+    if not all(re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*", s) for s in (principal, outro)) or principal == outro:
+        raise ValueError("Informe dois identificadores distintos e válidos.")
+    registros = {}
+    for identificador in (principal, outro):
+        encontrados = [p for p in dados["P"] if slug(p["nome"]) == identificador]
+        if len(encontrados) != 1:
+            raise ValueError(f"Identificador {identificador!r} não corresponde a exatamente uma ficha.")
+        registros[identificador] = encontrados[0]
+    termos = {principal, outro, *(p["nome"].casefold() for p in registros.values())}
+    referencias = []
+    extensoes_texto = {".js", ".json", ".html", ".py", ".md", ".xml", ".yml", ".yaml", ".svg"}
+    extensoes_binarias = {".png", ".jpg", ".jpeg", ".webp"}
+    caminhos = [p for p in raiz.iterdir() if p.is_file()]
+    for pasta in ("dados", "js", "tools", "fichas", "comparar", "api", "cards", ".github"):
+        diretorio = raiz / pasta
+        if diretorio.is_dir():
+            caminhos.extend(p for p in diretorio.rglob("*") if p.is_file())
+    for caminho in sorted(caminhos):
+        if caminho.is_symlink() or "__pycache__" in caminho.parts or caminho.suffix.lower() not in extensoes_texto | extensoes_binarias:
+            continue
+        relativo = str(caminho.relative_to(raiz))
+        nome_corresponde = any(t in relativo.casefold() for t in (principal, outro))
+        if caminho.suffix.lower() in extensoes_binarias and not nome_corresponde:
+            continue
+        conteudo = caminho.read_bytes()
+        termos_encontrados = []
+        if caminho.suffix.lower() in extensoes_texto:
+            texto = conteudo.decode("utf-8").casefold()
+            termos_encontrados = sorted(t for t in termos if t in texto)
+        if nome_corresponde or termos_encontrados:
+            referencias.append({"arquivo": relativo, "sha256": hashlib.sha256(conteudo).hexdigest(),
+                                "nome_corresponde": nome_corresponde, "termos": termos_encontrados})
+    a, b = registros[principal], registros[outro]
+    diferencas = [k for k in sorted(a.keys() | b.keys()) if k not in a or k not in b or a[k] != b[k]]
+    return {
+        "gerado_em": datetime.now(timezone.utc).isoformat(),
+        "principal_proposto": principal, "outro": outro,
+        "registros": registros, "campos_diferentes": diferencas,
+        "arquivos_com_indicios": referencias,
+        "limitacoes": [
+            "Somente diagnóstico: nenhuma equivalência foi confirmada e nenhuma ficha foi alterada.",
+            "A busca textual e por nome de arquivo pode omitir referências indiretas, sinônimos, arquivos binários e dados externos.",
+            "Os hashes não são cópias de segurança; dados locais dos usuários e versões anteriores não foram capturados.",
+            "A consolidação e a reversão ainda exigem planejamento e validação humana.",
+        ],
+    }
+
+
 def registrar_conflitos(conflitos):
     CONFLITOS.write_text(json.dumps({
         "gerado_em": datetime.now(timezone.utc).isoformat(),
@@ -133,6 +182,16 @@ def registrar_conflitos(conflitos):
 
 
 def main():
+    if "--planejar-consolidacao" in sys.argv:
+        if len(sys.argv) != 5 or sys.argv[1] != "--planejar-consolidacao":
+            raise SystemExit("Uso: --planejar-consolidacao SLUG_PRINCIPAL SLUG_OUTRO RELATORIO.json")
+        principal, outro, destino = sys.argv[2:]
+        resultado = planejar_consolidacao(carregar_catalogo_atual(), principal, outro, RAIZ)
+        with Path(destino).open("x", encoding="utf-8") as arquivo:
+            json.dump(resultado, arquivo, ensure_ascii=False, indent=2)
+            arquivo.write("\n")
+        print("Diagnóstico criado; nenhuma ficha foi alterada. Arquivos com indícios:", len(resultado["arquivos_com_indicios"]))
+        return
     if "--auditar" in sys.argv:
         pos = sys.argv.index("--auditar")
         if len(sys.argv) <= pos + 1:
