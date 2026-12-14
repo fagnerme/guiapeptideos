@@ -33,37 +33,6 @@
     "tituloPt": "L-citrulina para prevenção de sequelas de lesão pulmonar aguda em pediatria submetida a circulação extracorpórea para defeitos cardíacos"
   },
   {
-    "nct": "NCT02104375",
-    "titulo": "L-citrulline Supplementation, Cold Exposure, & Post-Exercise Muscle Ischemia",
-    "fase": "Fase 1 / Fase 2",
-    "n": 16,
-    "inicio": "2013",
-    "fim": "2013",
-    "condicoes": [
-      "Hipertensão"
-    ],
-    "doses": [
-      "6 g"
-    ],
-    "frequencia": [
-      "1×/dia"
-    ],
-    "via": [],
-    "duracao": "6 semanas",
-    "duracaoOrigem": "desfecho",
-    "braco": {
-      "nome": "L-citrulline",
-      "texto": "L-citrulline (6 g/day for 2 weeks)",
-      "textoPt": "",
-      "nomePt": "L-citrulina"
-    },
-    "bracos": 2,
-    "intervencaoVerificada": true,
-    "esquema": null,
-    "condPt": true,
-    "tituloPt": ""
-  },
-  {
     "nct": "NCT01462591",
     "titulo": "L-citrulline Supplementation & Cold Exposure",
     "fase": "Fase 1 / Fase 2",
@@ -85,6 +54,37 @@
     "braco": {
       "nome": "L-citrulline",
       "texto": "L-citrulline (100mg/kg of body weight per day for 2 weeks)",
+      "textoPt": "",
+      "nomePt": "L-citrulina"
+    },
+    "bracos": 2,
+    "intervencaoVerificada": true,
+    "esquema": null,
+    "condPt": true,
+    "tituloPt": ""
+  },
+  {
+    "nct": "NCT02104375",
+    "titulo": "L-citrulline Supplementation, Cold Exposure, & Post-Exercise Muscle Ischemia",
+    "fase": "Fase 1 / Fase 2",
+    "n": 16,
+    "inicio": "2013",
+    "fim": "2013",
+    "condicoes": [
+      "Hipertensão"
+    ],
+    "doses": [
+      "6 g"
+    ],
+    "frequencia": [
+      "1×/dia"
+    ],
+    "via": [],
+    "duracao": "6 semanas",
+    "duracaoOrigem": "desfecho",
+    "braco": {
+      "nome": "L-citrulline",
+      "texto": "L-citrulline (6 g/day for 2 weeks)",
       "textoPt": "",
       "nomePt": "L-citrulina"
     },

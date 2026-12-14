@@ -1,0 +1,239 @@
+{
+  "consultado_em": "2026-12-14T16:32:42.151075+00:00",
+  "estudos": [
+    {
+      "nct": "NCT03368066",
+      "titulo": "Is Adrenal Insufficiency Under-diagnosed in Hospitalized Cirrhosis Patients?",
+      "atualizado_em": "2021-12-09",
+      "nivel_evidencia": "humanos",
+      "linhas": [
+        "Condições registradas: Adrenal Insufficiency; Cirrhosis; Spur Cell Anemia; Lecithin Acyltransferase Deficiency",
+        "Participantes inscritos: 100. Sexo: ALL; idade mínima: 18 Years; idade máxima: 110 Years.",
+        "Desfecho primário: Number of Participants With Cholesterol Esterification Deficiency. Período: 24 hours. Medida: COUNT_OF_PARTICIPANTS; unidade: Participants.",
+        "Descrição do desfecho: A percent quantification of serum cholesterol esterification will be measured via blood draw. Low values represent deficiency in esterification, which is a surrogate measure of lecthicin-cholesterol acetyltransferase (LCAT) enzymatic deficiency.",
+        "População analisada: 2 patients in normal adrenal response group and 3 patients in RAI group were missing cholesterol ester percentage measurements",
+        "Grupo Normal Adrenal Response: Delta cortisol response to 250mcg Cosyntropin \\> 9 micrograms/dL",
+        "Grupo Relative Adrenal Insufficiency: Delta cortisol response to 250mcg Cosyntropin \\< 9 micrograms/dL",
+        "Desfecho primário: Number of Participants With Cholesterol Esterification Deficiency; período: 24 hours; medida: COUNT_OF_PARTICIPANTS; unidade: Participants. Normal Adrenal Response: 10; Relative Adrenal Insufficiency: 11",
+        "Denominadores registrados (grupo, Participants): Normal Adrenal Response: 56; Relative Adrenal Insufficiency: 34",
+        "Desfecho primário: Number of Participants With Spur Cell Anemia. Período: 24 hours. Medida: COUNT_OF_PARTICIPANTS; unidade: Participants.",
+        "Descrição do desfecho: A peripheral blood smear will be obtained and assessed for presence of acanthocytes (spur cells). Spur cell anemia is defined as a serum hemoglobin \\< 10g/dL and the presence of \\>= 5% spur cells on blood smear.",
+        "População analisada: 2 patients with RAI were missing peripheral smears to assess for the presence of spur cells",
+        "Grupo Normal Adrenal Response: Delta cortisol response to 250mcg Cosyntropin \\> 9 micrograms/dL",
+        "Grupo Relative Adrenal Insufficiency: Delta cortisol response to 250mcg Cosyntropin \\< 9 micrograms/dL",
+        "Desfecho primário: Number of Participants With Spur Cell Anemia; período: 24 hours; medida: COUNT_OF_PARTICIPANTS; unidade: Participants. Normal Adrenal Response: 6; Relative Adrenal Insufficiency: 8",
+        "Denominadores registrados (grupo, Participants): Normal Adrenal Response: 58; Relative Adrenal Insufficiency: 35"
+      ],
+      "preservado": false,
+      "consultado_em_registro": "2026-12-14T16:32:42.151075+00:00",
+      "contexto_original": {
+        "fonte": "https://clinicaltrials.gov/study/NCT03368066",
+        "condicoes": [
+          "Adrenal Insufficiency",
+          "Cirrhosis",
+          "Spur Cell Anemia",
+          "Lecithin Acyltransferase Deficiency"
+        ],
+        "intervencoes": [
+          {
+            "type": "DRUG",
+            "name": "Cosyntropin",
+            "description": "Administer 250mcg cosyntropin to hospitalized cirrhosis patients to assess for the presence of adrenal insufficiency",
+            "armGroupLabels": [
+              "Hospitalized cirrhosis patients"
+            ]
+          }
+        ],
+        "desenho": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE3"
+          ],
+          "designInfo": {
+            "allocation": "NA",
+            "interventionModel": "SINGLE_GROUP",
+            "primaryPurpose": "DIAGNOSTIC",
+            "maskingInfo": {
+              "masking": "NONE"
+            }
+          },
+          "enrollmentInfo": {
+            "count": 100,
+            "type": "ACTUAL"
+          }
+        },
+        "elegibilidade": {
+          "eligibilityCriteria": "Inclusion Criteria:\n\n* Age \\>=18 years\n* Diagnosis of cirrhosis\n* Admission to hospital\n\nExclusion Criteria:\n\n* Age \\< 18 years\n* Prior enrollment in study (i.e. readmission)\n* Prisoner\n* Pregnancy\n* Prednisone or Hydrocortisone use in last 24 hours",
+          "healthyVolunteers": false,
+          "sex": "ALL",
+          "minimumAge": "18 Years",
+          "maximumAge": "110 Years",
+          "stdAges": [
+            "ADULT",
+            "OLDER_ADULT"
+          ]
+        },
+        "desfechos_primarios": [
+          {
+            "title": "Number of Participants With Cholesterol Esterification Deficiency",
+            "description": "A percent quantification of serum cholesterol esterification will be measured via blood draw. Low values represent deficiency in esterification, which is a surrogate measure of lecthicin-cholesterol acetyltransferase (LCAT) enzymatic deficiency.",
+            "populationDescription": "2 patients in normal adrenal response group and 3 patients in RAI group were missing cholesterol ester percentage measurements",
+            "timeFrame": "24 hours",
+            "unitOfMeasure": "Participants",
+            "paramType": "COUNT_OF_PARTICIPANTS",
+            "groups": [
+              {
+                "id": "OG000",
+                "title": "Normal Adrenal Response",
+                "description": "Delta cortisol response to 250mcg Cosyntropin \\> 9 micrograms/dL"
+              },
+              {
+                "id": "OG001",
+                "title": "Relative Adrenal Insufficiency",
+                "description": "Delta cortisol response to 250mcg Cosyntropin \\< 9 micrograms/dL"
+              }
+            ],
+            "denoms": [
+              {
+                "units": "Participants",
+                "counts": [
+                  {
+                    "groupId": "OG000",
+                    "value": "56"
+                  },
+                  {
+                    "groupId": "OG001",
+                    "value": "34"
+                  }
+                ]
+              }
+            ],
+            "classes": [
+              {
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "10"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "11"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "title": "Number of Participants With Spur Cell Anemia",
+            "description": "A peripheral blood smear will be obtained and assessed for presence of acanthocytes (spur cells). Spur cell anemia is defined as a serum hemoglobin \\< 10g/dL and the presence of \\>= 5% spur cells on blood smear.",
+            "populationDescription": "2 patients with RAI were missing peripheral smears to assess for the presence of spur cells",
+            "timeFrame": "24 hours",
+            "unitOfMeasure": "Participants",
+            "paramType": "COUNT_OF_PARTICIPANTS",
+            "groups": [
+              {
+                "id": "OG000",
+                "title": "Normal Adrenal Response",
+                "description": "Delta cortisol response to 250mcg Cosyntropin \\> 9 micrograms/dL"
+              },
+              {
+                "id": "OG001",
+                "title": "Relative Adrenal Insufficiency",
+                "description": "Delta cortisol response to 250mcg Cosyntropin \\< 9 micrograms/dL"
+              }
+            ],
+            "denoms": [
+              {
+                "units": "Participants",
+                "counts": [
+                  {
+                    "groupId": "OG000",
+                    "value": "58"
+                  },
+                  {
+                    "groupId": "OG001",
+                    "value": "35"
+                  }
+                ]
+              }
+            ],
+            "classes": [
+              {
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "6"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "8"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "title": "Participant Transplant-Free Survival",
+            "description": "Transplant and Death are considered equivalent outcomes",
+            "timeFrame": "6 months",
+            "unitOfMeasure": "Participants",
+            "paramType": "COUNT_OF_PARTICIPANTS",
+            "groups": [
+              {
+                "id": "OG000",
+                "title": "Normal Adrenal Response",
+                "description": "Delta cortisol response to 250mcg Cosyntropin \\> 9 micrograms/dL"
+              },
+              {
+                "id": "OG001",
+                "title": "Relative Adrenal Insufficiency",
+                "description": "Delta cortisol response to 250mcg Cosyntropin \\< 9 micrograms/dL"
+              }
+            ],
+            "denoms": [
+              {
+                "units": "Participants",
+                "counts": [
+                  {
+                    "groupId": "OG000",
+                    "value": "58"
+                  },
+                  {
+                    "groupId": "OG001",
+                    "value": "37"
+                  }
+                ]
+              }
+            ],
+            "classes": [
+              {
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "41"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "16"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

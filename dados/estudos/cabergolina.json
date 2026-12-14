@@ -66,8 +66,8 @@
     "tituloPt": "Um estudo de cabergolina para o tratamento da dependência de cocaína - 1"
   },
   {
-    "nct": "NCT02134249",
-    "titulo": "Diosmin Versus Cabergoline for Prevention of Ovarian Hyperstimulation Syndrome",
+    "nct": "NCT02271360",
+    "titulo": "Calcium Dobesilate Versus Cabergoline for Prevention of Ovarian Hyperstimulation Syndrome",
     "fase": "Fase 2 / Fase 3",
     "n": 200,
     "inicio": "2014",
@@ -85,8 +85,8 @@
     "duracao": "8 dias",
     "duracaoOrigem": "braco",
     "braco": {
-      "nome": "Group B(Cabergoline group)",
-      "texto": "while in group B (Cabergoline group), 1 tab/day Cabergoline(Dostinex)( 0.5 mg) will be given at day of HCG injection and for 8 days .",
+      "nome": "group B",
+      "texto": "while in group B (Cabergoline group), 1 tab/day Cabergoline(Dostinex)( 0.5 mg) will be givenat day of HCG injection and for 8 days .",
       "textoPt": "",
       "nomePt": ""
     },
@@ -94,6 +94,6 @@
     "intervencaoVerificada": true,
     "esquema": null,
     "condPt": true,
-    "tituloPt": "Diosmina versus cabergolina para prevenção da síndrome de hiperestimulação ovariana"
+    "tituloPt": ""
   }
 ]

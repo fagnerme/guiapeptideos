@@ -1,5 +1,47 @@
 [
   {
+    "nct": "NCT05931367",
+    "titulo": "A Study of Retatrutide (LY3437943) Once Weekly in Participants Who Have Obesity or Overweight and Osteoarthritis of the Knee",
+    "fase": "Fase 3",
+    "n": 445,
+    "inicio": "2023",
+    "fim": "2025",
+    "condicoes": [
+      "Obesidade",
+      "Sobrepeso",
+      "Osteo Arthritis Knee"
+    ],
+    "doses": [
+      "2, 9, 12 mg"
+    ],
+    "frequencia": [
+      "1×/semana"
+    ],
+    "via": [
+      "subcutânea"
+    ],
+    "duracao": "68 semanas",
+    "duracaoOrigem": "desfecho",
+    "braco": {
+      "nome": "Retatrutide 9 mg",
+      "texto": "Participants received retatrutide, administered subcutaneously QW, starting at a dose of 2 milligrams (mg) and escalated every 4 weeks until reaching a dose of 9 mg at week 12, which was then maintained up to week 68.",
+      "textoPt": "",
+      "nomePt": ""
+    },
+    "bracos": 3,
+    "intervencaoVerificada": true,
+    "esquema": {
+      "tags": [
+        "Aumento gradual da dose"
+      ],
+      "trechos": [
+        "Participants received retatrutide, administered subcutaneously QW, starting at a dose of 2 milligrams (mg) and escalated every 4 weeks until reaching a dose of 9 mg at week 12, which was then maintained up to week 68."
+      ]
+    },
+    "condPt": true,
+    "tituloPt": ""
+  },
+  {
     "nct": "NCT05936151",
     "titulo": "A Study of Retatrutide (LY3437943) on Renal Function in Participants With Overweight or Obesity and Chronic Kidney Disease With or Without Type 2 Diabetes",
     "fase": "Fase 2",

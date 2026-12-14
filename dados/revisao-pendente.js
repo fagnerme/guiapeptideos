@@ -134,6 +134,12 @@ const REVISAO_PENDENTE = {
  ],
  "defensinas-humanas": [
   {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 22 → 23; fase 1/2/3 1/1/2 → 1/1/2; recrutando 1 → 1; registro mais recente 2026-12-14.",
+   "fato": "2026-12-14"
+  },
+  {
    "data": "2026-11-06",
    "tipo": "fase",
    "texto": "2 ensaio(s) de fase 3 encontrados, catálogo marca 'In vitro'."
@@ -153,6 +159,12 @@ const REVISAO_PENDENTE = {
   }
  ],
  "nad": [
+  {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 275 → 277; fase 1/2/3 45/71/26 → 45/71/26; recrutando 47 → 48; registro mais recente 2026-12-14.",
+   "fato": "2026-12-14"
+  },
   {
    "data": "2026-12-07",
    "tipo": "estudos",
@@ -236,6 +248,12 @@ const REVISAO_PENDENTE = {
  ],
  "nicotinamida-ribosideo-nr": [
   {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 128 → 128; fase 1/2/3 20/48/5 → 20/48/5; recrutando 36 → 36; registro mais recente 2026-12-14.",
+   "fato": "2026-12-14"
+  },
+  {
    "data": "2026-12-07",
    "tipo": "estudos",
    "texto": "Dados do ClinicalTrials.gov mudaram: estudos 128 → 128; fase 1/2/3 20/48/5 → 20/48/5; recrutando 36 → 36; registro mais recente 2026-12-04.",
@@ -282,6 +300,12 @@ const REVISAO_PENDENTE = {
   }
  ],
  "taurina": [
+  {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 157 → 157; fase 1/2/3 16/36/11 → 16/36/11; recrutando 14 → 14; registro mais recente 2026-12-14.",
+   "fato": "2026-12-14"
+  },
   {
    "data": "2026-12-02",
    "tipo": "seguranca",
@@ -337,6 +361,17 @@ const REVISAO_PENDENTE = {
   }
  ],
  "glicina": [
+  {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 251 → 251; fase 1/2/3 38/66/24 → 38/66/24; recrutando 15 → 15; registro mais recente 2026-12-11.",
+   "fato": "2026-12-11"
+  },
+  {
+   "data": "2026-12-14",
+   "tipo": "seguranca",
+   "texto": "Aumento de publicações sobre segurança/efeitos adversos no PubMed (464 → 473 no último ano). Reveja riscos."
+  },
   {
    "data": "2026-12-08",
    "tipo": "estudos",
@@ -405,6 +440,17 @@ const REVISAO_PENDENTE = {
  ],
  "resveratrol": [
   {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 240 → 240; fase 1/2/3 33/41/18 → 33/41/18; recrutando 12 → 12; registro mais recente 2026-12-11.",
+   "fato": "2026-12-11"
+  },
+  {
+   "data": "2026-12-14",
+   "tipo": "seguranca",
+   "texto": "Aumento de publicações sobre segurança/efeitos adversos no PubMed (516 → 525 no último ano). Reveja riscos."
+  },
+  {
    "data": "2026-12-03",
    "tipo": "estudos",
    "texto": "Dados do ClinicalTrials.gov mudaram: estudos 239 → 240; fase 1/2/3 33/41/18 → 33/41/18; recrutando 12 → 12; registro mais recente 2026-12-03.",
@@ -462,6 +508,12 @@ const REVISAO_PENDENTE = {
  ],
  "pterostilbeno": [
   {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 21 → 21; fase 1/2/3 4/5/2 → 4/5/2; recrutando 4 → 4; registro mais recente 2026-12-14.",
+   "fato": "2026-12-14"
+  },
+  {
    "data": "2026-12-03",
    "tipo": "estudos",
    "texto": "Dados do ClinicalTrials.gov mudaram: estudos 21 → 21; fase 1/2/3 4/5/2 → 4/5/2; recrutando 4 → 4; registro mais recente 2026-12-03.",
@@ -474,6 +526,12 @@ const REVISAO_PENDENTE = {
   }
  ],
  "urolitina-a": [
+  {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 38 → 38; fase 1/2/3 1/4/1 → 1/4/1; recrutando 6 → 7; registro mais recente 2026-12-14.",
+   "fato": "2026-12-14"
+  },
   {
    "data": "2026-12-08",
    "tipo": "estudos",
@@ -578,6 +636,12 @@ const REVISAO_PENDENTE = {
  ],
  "fisetina": [
   {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 38 → 39; fase 1/2/3 8/26/2 → 8/26/2; recrutando 10 → 10; registro mais recente 2026-12-14.",
+   "fato": "2026-12-14"
+  },
+  {
    "data": "2026-11-23",
    "tipo": "estudos",
    "texto": "Dados do ClinicalTrials.gov mudaram: estudos 38 → 38; fase 1/2/3 8/26/2 → 8/26/2; recrutando 10 → 10; registro mais recente 2026-11-20.",
@@ -595,6 +659,12 @@ const REVISAO_PENDENTE = {
   }
  ],
  "quercetina": [
+  {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 136 → 137; fase 1/2/3 29/40/5 → 29/40/5; recrutando 16 → 16; registro mais recente 2026-12-11.",
+   "fato": "2026-12-11"
+  },
   {
    "data": "2026-12-07",
    "tipo": "estudos",
@@ -673,6 +743,17 @@ const REVISAO_PENDENTE = {
  ],
  "riboflavina-vitamina-b2": [
   {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 354 → 354; fase 1/2/3 24/75/76 → 24/75/76; recrutando 28 → 28; registro mais recente 2026-12-11.",
+   "fato": "2026-12-11"
+  },
+  {
+   "data": "2026-12-14",
+   "tipo": "conteudo",
+   "texto": "2 nova(s) revisão(ões) sistemática(s)/meta-análise(s) no PubMed. Reveja evidência e benefícios."
+  },
+  {
    "data": "2026-12-08",
    "tipo": "conteudo",
    "texto": "Bula da FDA atualizada (2026-08-11 → 2026-12-03). Reveja riscos e status.",
@@ -731,6 +812,23 @@ const REVISAO_PENDENTE = {
  ],
  "biotina-vitamina-b7": [
   {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 125 → 125; fase 1/2/3 22/19/10 → 22/19/10; recrutando 13 → 13; registro mais recente 2026-12-09.",
+   "fato": "2026-12-09"
+  },
+  {
+   "data": "2026-12-14",
+   "tipo": "conteudo",
+   "texto": "Bula da FDA atualizada (2026-10-29 → 2026-12-06). Reveja riscos e status.",
+   "fato": "2026-12-06"
+  },
+  {
+   "data": "2026-12-14",
+   "tipo": "conteudo",
+   "texto": "1 nova(s) revisão(ões) sistemática(s)/meta-análise(s) no PubMed. Reveja evidência e benefícios."
+  },
+  {
    "data": "2026-12-07",
    "tipo": "estudos",
    "texto": "Dados do ClinicalTrials.gov mudaram: estudos 125 → 125; fase 1/2/3 22/19/10 → 22/19/10; recrutando 13 → 13; registro mais recente 2026-12-07.",
@@ -781,6 +879,12 @@ const REVISAO_PENDENTE = {
  ],
  "petrelintida": [
   {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 9 → 9; fase 1/2/3 3/3/3 → 3/3/3; recrutando 5 → 5; registro mais recente 2026-12-14.",
+   "fato": "2026-12-14"
+  },
+  {
    "data": "2026-12-08",
    "tipo": "estudos",
    "texto": "Dados do ClinicalTrials.gov mudaram: estudos 9 → 9; fase 1/2/3 3/3/3 → 3/3/3; recrutando 5 → 5; registro mais recente 2026-12-08.",
@@ -804,6 +908,12 @@ const REVISAO_PENDENTE = {
   }
  ],
  "eloralintida": [
+  {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 22 → 22; fase 1/2/3 10/4/8 → 10/4/8; recrutando 12 → 13; registro mais recente 2026-12-14.",
+   "fato": "2026-12-14"
+  },
   {
    "data": "2026-12-08",
    "tipo": "estudos",
@@ -859,6 +969,12 @@ const REVISAO_PENDENTE = {
  ],
  "orforglipron": [
   {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 53 → 53; fase 1/2/3 21/3/27 → 21/3/27; recrutando 11 → 10; registro mais recente 2026-12-14.",
+   "fato": "2026-12-14"
+  },
+  {
    "data": "2026-12-08",
    "tipo": "estudos",
    "texto": "Dados do ClinicalTrials.gov mudaram: estudos 53 → 53; fase 1/2/3 21/3/27 → 21/3/27; recrutando 11 → 11; registro mais recente 2026-12-08.",
@@ -901,6 +1017,17 @@ const REVISAO_PENDENTE = {
   }
  ],
  "semaglutida": [
+  {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 818 → 825; fase 1/2/3 130/158/189 → 132/159/190; recrutando 184 → 188; registro mais recente 2026-12-14.",
+   "fato": "2026-12-14"
+  },
+  {
+   "data": "2026-12-14",
+   "tipo": "seguranca",
+   "texto": "Aumento de publicações sobre segurança/efeitos adversos no PubMed (1112 → 1122 no último ano). Reveja riscos."
+  },
   {
    "data": "2026-12-08",
    "tipo": "estudos",
@@ -1029,6 +1156,12 @@ const REVISAO_PENDENTE = {
  ],
  "gonadorelina-gnrh": [
   {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 1166 → 1168; fase 1/2/3 103/410/300 → 103/411/301; recrutando 111 → 111; registro mais recente 2026-12-14.",
+   "fato": "2026-12-14"
+  },
+  {
    "data": "2026-12-08",
    "tipo": "estudos",
    "texto": "Dados do ClinicalTrials.gov mudaram: estudos 1165 → 1166; fase 1/2/3 103/409/300 → 103/410/300; recrutando 111 → 111; registro mais recente 2026-12-08.",
@@ -1095,6 +1228,12 @@ const REVISAO_PENDENTE = {
   }
  ],
  "leuprorrelina": [
+  {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 521 → 522; fase 1/2/3 44/213/124 → 44/214/124; recrutando 56 → 56; registro mais recente 2026-12-11.",
+   "fato": "2026-12-11"
+  },
   {
    "data": "2026-12-08",
    "tipo": "estudos",
@@ -1172,6 +1311,12 @@ const REVISAO_PENDENTE = {
   }
  ],
  "octreotida": [
+  {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 330 → 332; fase 1/2/3 49/111/74 → 50/112/74; recrutando 29 → 29; registro mais recente 2026-12-11.",
+   "fato": "2026-12-11"
+  },
   {
    "data": "2026-12-08",
    "tipo": "estudos",
@@ -1303,6 +1448,12 @@ const REVISAO_PENDENTE = {
  ],
  "pegcetacoplana": [
   {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 37 → 37; fase 1/2/3 8/12/12 → 8/12/12; recrutando 9 → 9; registro mais recente 2026-12-10.",
+   "fato": "2026-12-10"
+  },
+  {
    "data": "2026-12-02",
    "tipo": "aprovacao",
    "texto": "Situação na EMA mudou: sem registro → autorizado."
@@ -1337,6 +1488,17 @@ const REVISAO_PENDENTE = {
   }
  ],
  "tirzepatida": [
+  {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 326 → 331; fase 1/2/3 42/82/61 → 42/84/60; recrutando 111 → 114; registro mais recente 2026-12-11.",
+   "fato": "2026-12-11"
+  },
+  {
+   "data": "2026-12-14",
+   "tipo": "seguranca",
+   "texto": "Aumento de publicações sobre segurança/efeitos adversos no PubMed (686 → 697 no último ano). Reveja riscos."
+  },
   {
    "data": "2026-12-08",
    "tipo": "estudos",
@@ -1446,6 +1608,17 @@ const REVISAO_PENDENTE = {
  ],
  "ocitocina": [
   {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 941 → 942; fase 1/2/3 92/185/73 → 92/185/73; recrutando 76 → 75; registro mais recente 2026-12-14.",
+   "fato": "2026-12-14"
+  },
+  {
+   "data": "2026-12-14",
+   "tipo": "seguranca",
+   "texto": "Aumento de publicações sobre segurança/efeitos adversos no PubMed (267 → 274 no último ano). Reveja riscos."
+  },
+  {
    "data": "2026-12-07",
    "tipo": "estudos",
    "texto": "Dados do ClinicalTrials.gov mudaram: estudos 941 → 941; fase 1/2/3 92/185/73 → 92/185/73; recrutando 76 → 76; registro mais recente 2026-12-07.",
@@ -1520,6 +1693,12 @@ const REVISAO_PENDENTE = {
   }
  ],
  "hormonio-do-crescimento-somatropina": [
+  {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 822 → 822; fase 1/2/3 81/169/184 → 81/169/184; recrutando 45 → 45; registro mais recente 2026-12-11.",
+   "fato": "2026-12-11"
+  },
   {
    "data": "2026-12-08",
    "tipo": "estudos",
@@ -1596,6 +1775,12 @@ const REVISAO_PENDENTE = {
  ],
  "liraglutida": [
   {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 523 → 524; fase 1/2/3 72/79/113 → 72/79/113; recrutando 25 → 26; registro mais recente 2026-12-11.",
+   "fato": "2026-12-11"
+  },
+  {
    "data": "2026-12-08",
    "tipo": "conteudo",
    "texto": "1 nova(s) revisão(ões) sistemática(s)/meta-análise(s) no PubMed. Reveja evidência e benefícios."
@@ -1640,6 +1825,17 @@ const REVISAO_PENDENTE = {
   }
  ],
  "insulina": [
+  {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 8278 → 8284; fase 1/2/3 787/991/935 → 788/992/937; recrutando 508 → 503; registro mais recente 2026-12-14.",
+   "fato": "2026-12-14"
+  },
+  {
+   "data": "2026-12-14",
+   "tipo": "seguranca",
+   "texto": "Aumento de publicações sobre segurança/efeitos adversos no PubMed (4685 → 4715 no último ano). Reveja riscos."
+  },
   {
    "data": "2026-12-08",
    "tipo": "conteudo",
@@ -1863,6 +2059,12 @@ const REVISAO_PENDENTE = {
  ],
  "retatrutida": [
   {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 33 → 33; fase 1/2/3 14/4/14 → 14/4/14; recrutando 2 → 2; registro mais recente 2026-12-09.",
+   "fato": "2026-12-09"
+  },
+  {
    "data": "2026-12-01",
    "tipo": "estudos",
    "texto": "Dados do ClinicalTrials.gov mudaram: estudos 33 → 33; fase 1/2/3 14/4/14 → 14/4/14; recrutando 2 → 2; registro mais recente 2026-12-01.",
@@ -1888,6 +2090,12 @@ const REVISAO_PENDENTE = {
  ],
  "cagrilintida": [
   {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 45 → 46; fase 1/2/3 17/5/23 → 18/5/23; recrutando 11 → 12; registro mais recente 2026-12-11.",
+   "fato": "2026-12-11"
+  },
+  {
    "data": "2026-12-07",
    "tipo": "conteudo",
    "texto": "2 nova(s) revisão(ões) sistemática(s)/meta-análise(s) no PubMed. Reveja evidência e benefícios."
@@ -1910,6 +2118,12 @@ const REVISAO_PENDENTE = {
   }
  ],
  "survodutida": [
+  {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 30 → 30; fase 1/2/3 15/3/12 → 15/3/12; recrutando 6 → 6; registro mais recente 2026-12-11.",
+   "fato": "2026-12-11"
+  },
   {
    "data": "2026-11-30",
    "tipo": "estudos",
@@ -2036,6 +2250,22 @@ const REVISAO_PENDENTE = {
   }
  ],
  "glutationa": [
+  {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 285 → 286; fase 1/2/3 41/71/28 → 41/71/28; recrutando 24 → 24; registro mais recente 2026-12-14.",
+   "fato": "2026-12-14"
+  },
+  {
+   "data": "2026-12-14",
+   "tipo": "conteudo",
+   "texto": "2 nova(s) revisão(ões) sistemática(s)/meta-análise(s) no PubMed. Reveja evidência e benefícios."
+  },
+  {
+   "data": "2026-12-14",
+   "tipo": "seguranca",
+   "texto": "Aumento de publicações sobre segurança/efeitos adversos no PubMed (3642 → 3676 no último ano). Reveja riscos."
+  },
   {
    "data": "2026-12-08",
    "tipo": "seguranca",
@@ -2166,6 +2396,17 @@ const REVISAO_PENDENTE = {
   }
  ],
  "testosterona": [
+  {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 1044 → 1045; fase 1/2/3 107/284/182 → 107/285/182; recrutando 98 → 98; registro mais recente 2026-12-14.",
+   "fato": "2026-12-14"
+  },
+  {
+   "data": "2026-12-14",
+   "tipo": "seguranca",
+   "texto": "Aumento de publicações sobre segurança/efeitos adversos no PubMed (1142 → 1150 no último ano). Reveja riscos."
+  },
   {
    "data": "2026-12-08",
    "tipo": "conteudo",
@@ -2310,6 +2551,17 @@ const REVISAO_PENDENTE = {
  ],
  "estradiol": [
   {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 2038 → 2039; fase 1/2/3 441/572/360 → 441/572/360; recrutando 219 → 217; registro mais recente 2026-12-14.",
+   "fato": "2026-12-14"
+  },
+  {
+   "data": "2026-12-14",
+   "tipo": "seguranca",
+   "texto": "Aumento de publicações sobre segurança/efeitos adversos no PubMed (739 → 748 no último ano). Reveja riscos."
+  },
+  {
    "data": "2026-12-08",
    "tipo": "conteudo",
    "texto": "Bula da FDA atualizada (2026-12-01 → 2026-12-03). Reveja riscos e status.",
@@ -2442,6 +2694,17 @@ const REVISAO_PENDENTE = {
  ],
  "progesterona": [
   {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 1267 → 1269; fase 1/2/3 104/274/215 → 104/274/215; recrutando 129 → 127; registro mais recente 2026-12-14.",
+   "fato": "2026-12-14"
+  },
+  {
+   "data": "2026-12-14",
+   "tipo": "seguranca",
+   "texto": "Aumento de publicações sobre segurança/efeitos adversos no PubMed (604 → 612 no último ano). Reveja riscos."
+  },
+  {
    "data": "2026-12-08",
    "tipo": "conteudo",
    "texto": "Bula da FDA atualizada (2026-12-01 → 2026-12-04). Reveja riscos e status.",
@@ -2554,6 +2817,12 @@ const REVISAO_PENDENTE = {
   }
  ],
  "hidrocortisona-cortisol": [
+  {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 1619 → 1622; fase 1/2/3 134/265/164 → 134/265/164; recrutando 174 → 173; registro mais recente 2026-12-14.",
+   "fato": "2026-12-14"
+  },
   {
    "data": "2026-12-08",
    "tipo": "conteudo",
@@ -2694,6 +2963,12 @@ const REVISAO_PENDENTE = {
  ],
  "dhea-prasterona": [
   {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 143 → 143; fase 1/2/3 12/35/47 → 12/35/47; recrutando 7 → 7; registro mais recente 2026-12-10.",
+   "fato": "2026-12-10"
+  },
+  {
    "data": "2026-12-08",
    "tipo": "estudos",
    "texto": "Dados do ClinicalTrials.gov mudaram: estudos 143 → 143; fase 1/2/3 12/35/47 → 12/35/47; recrutando 7 → 7; registro mais recente 2026-12-08.",
@@ -2734,6 +3009,23 @@ const REVISAO_PENDENTE = {
   }
  ],
  "levotiroxina-t4": [
+  {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 345 → 345; fase 1/2/3 41/44/37 → 41/44/37; recrutando 31 → 33; registro mais recente 2026-12-14.",
+   "fato": "2026-12-14"
+  },
+  {
+   "data": "2026-12-14",
+   "tipo": "conteudo",
+   "texto": "Bula da FDA atualizada (2026-12-03 → 2026-12-07). Reveja riscos e status.",
+   "fato": "2026-12-07"
+  },
+  {
+   "data": "2026-12-14",
+   "tipo": "seguranca",
+   "texto": "A bula da FDA passou a ter alerta em caixa preta (boxed warning)."
+  },
   {
    "data": "2026-12-08",
    "tipo": "conteudo",
@@ -2823,6 +3115,12 @@ const REVISAO_PENDENTE = {
  ],
  "liotironina-t3": [
   {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 919 → 922; fase 1/2/3 81/98/46 → 81/99/46; recrutando 121 → 121; registro mais recente 2026-12-14.",
+   "fato": "2026-12-14"
+  },
+  {
    "data": "2026-12-08",
    "tipo": "conteudo",
    "texto": "Bula da FDA atualizada (2026-11-12 → 2026-12-03). Reveja riscos e status.",
@@ -2900,6 +3198,17 @@ const REVISAO_PENDENTE = {
   }
  ],
  "melatonina": [
+  {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 733 → 734; fase 1/2/3 55/154/101 → 55/154/100; recrutando 90 → 88; registro mais recente 2026-12-14.",
+   "fato": "2026-12-14"
+  },
+  {
+   "data": "2026-12-14",
+   "tipo": "seguranca",
+   "texto": "Aumento de publicações sobre segurança/efeitos adversos no PubMed (597 → 605 no último ano). Reveja riscos."
+  },
   {
    "data": "2026-12-08",
    "tipo": "estudos",
@@ -2980,6 +3289,12 @@ const REVISAO_PENDENTE = {
  ],
  "gonadotrofina-corionica-hcg": [
   {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 414 → 414; fase 1/2/3 22/57/64 → 22/57/64; recrutando 26 → 26; registro mais recente 2026-12-11.",
+   "fato": "2026-12-11"
+  },
+  {
    "data": "2026-12-08",
    "tipo": "estudos",
    "texto": "Dados do ClinicalTrials.gov mudaram: estudos 414 → 414; fase 1/2/3 22/57/64 → 22/57/64; recrutando 26 → 26; registro mais recente 2026-12-08.",
@@ -3010,6 +3325,22 @@ const REVISAO_PENDENTE = {
   }
  ],
  "glucagon": [
+  {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 1554 → 1561; fase 1/2/3 243/312/253 → 244/313/252; recrutando 203 → 208; registro mais recente 2026-12-14.",
+   "fato": "2026-12-14"
+  },
+  {
+   "data": "2026-12-14",
+   "tipo": "conteudo",
+   "texto": "5 nova(s) revisão(ões) sistemática(s)/meta-análise(s) no PubMed. Reveja evidência e benefícios."
+  },
+  {
+   "data": "2026-12-14",
+   "tipo": "seguranca",
+   "texto": "Aumento de publicações sobre segurança/efeitos adversos no PubMed (2262 → 2278 no último ano). Reveja riscos."
+  },
   {
    "data": "2026-12-08",
    "tipo": "estudos",
@@ -3148,6 +3479,12 @@ const REVISAO_PENDENTE = {
  ],
  "calcitonina": [
   {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 156 → 157; fase 1/2/3 11/15/16 → 11/16/16; recrutando 14 → 15; registro mais recente 2026-12-11.",
+   "fato": "2026-12-11"
+  },
+  {
    "data": "2026-12-08",
    "tipo": "estudos",
    "texto": "Dados do ClinicalTrials.gov mudaram: estudos 156 → 156; fase 1/2/3 11/15/17 → 11/15/16; recrutando 14 → 14; registro mais recente 2026-12-08.",
@@ -3239,6 +3576,12 @@ const REVISAO_PENDENTE = {
  ],
  "vitamina-d3-colecalciferol": [
   {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 3335 → 3341; fase 1/2/3 205/484/391 → 205/484/391; recrutando 162 → 161; registro mais recente 2026-12-14.",
+   "fato": "2026-12-14"
+  },
+  {
    "data": "2026-12-08",
    "tipo": "estudos",
    "texto": "Dados do ClinicalTrials.gov mudaram: estudos 3332 → 3335; fase 1/2/3 205/483/391 → 205/484/391; recrutando 160 → 162; registro mais recente 2026-12-08.",
@@ -3315,6 +3658,12 @@ const REVISAO_PENDENTE = {
   }
  ],
  "vitamina-b12-cobalamina": [
+  {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 781 → 782; fase 1/2/3 42/129/100 → 42/129/100; recrutando 63 → 62; registro mais recente 2026-12-11.",
+   "fato": "2026-12-11"
+  },
   {
    "data": "2026-12-08",
    "tipo": "conteudo",
@@ -3403,6 +3752,17 @@ const REVISAO_PENDENTE = {
   }
  ],
  "vitamina-c-acido-ascorbico": [
+  {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 1260 → 1260; fase 1/2/3 111/241/162 → 111/241/162; recrutando 96 → 95; registro mais recente 2026-12-14.",
+   "fato": "2026-12-14"
+  },
+  {
+   "data": "2026-12-14",
+   "tipo": "seguranca",
+   "texto": "Aumento de publicações sobre segurança/efeitos adversos no PubMed (419 → 425 no último ano). Reveja riscos."
+  },
   {
    "data": "2026-12-08",
    "tipo": "conteudo",
@@ -3517,6 +3877,12 @@ const REVISAO_PENDENTE = {
  ],
  "vitamina-b6-piridoxina": [
   {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 394 → 395; fase 1/2/3 23/64/75 → 23/64/75; recrutando 27 → 27; registro mais recente 2026-12-10.",
+   "fato": "2026-12-10"
+  },
+  {
    "data": "2026-12-08",
    "tipo": "conteudo",
    "texto": "Bula da FDA atualizada (2026-10-23 → 2026-12-03). Reveja riscos e status.",
@@ -3586,6 +3952,12 @@ const REVISAO_PENDENTE = {
   }
  ],
  "folato-vitamina-b9": [
+  {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 2762 → 2767; fase 1/2/3 475/1160/580 → 475/1163/582; recrutando 317 → 317; registro mais recente 2026-12-14.",
+   "fato": "2026-12-14"
+  },
   {
    "data": "2026-12-08",
    "tipo": "conteudo",
@@ -3707,6 +4079,12 @@ const REVISAO_PENDENTE = {
  ],
  "vitamina-a-retinol": [
   {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 796 → 797; fase 1/2/3 83/163/116 → 83/163/116; recrutando 44 → 43; registro mais recente 2026-12-14.",
+   "fato": "2026-12-14"
+  },
+  {
    "data": "2026-12-08",
    "tipo": "estudos",
    "texto": "Dados do ClinicalTrials.gov mudaram: estudos 796 → 796; fase 1/2/3 83/163/116 → 83/163/116; recrutando 44 → 44; registro mais recente 2026-12-08.",
@@ -3766,6 +4144,12 @@ const REVISAO_PENDENTE = {
   }
  ],
  "vitamina-e-tocoferol": [
+  {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 282 → 282; fase 1/2/3 22/74/48 → 22/74/48; recrutando 14 → 14; registro mais recente 2026-12-14.",
+   "fato": "2026-12-14"
+  },
   {
    "data": "2026-12-08",
    "tipo": "conteudo",
@@ -3850,6 +4234,12 @@ const REVISAO_PENDENTE = {
  ],
  "niacina-vitamina-b3": [
   {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 1461 → 1465; fase 1/2/3 318/555/221 → 318/555/221; recrutando 105 → 106; registro mais recente 2026-12-14.",
+   "fato": "2026-12-14"
+  },
+  {
    "data": "2026-12-08",
    "tipo": "estudos",
    "texto": "Dados do ClinicalTrials.gov mudaram: estudos 1461 → 1461; fase 1/2/3 318/555/221 → 318/555/221; recrutando 105 → 105; registro mais recente 2026-12-08.",
@@ -3917,6 +4307,12 @@ const REVISAO_PENDENTE = {
  ],
  "l-carnitina": [
   {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 317 → 318; fase 1/2/3 16/89/55 → 16/89/55; recrutando 21 → 21; registro mais recente 2026-12-11.",
+   "fato": "2026-12-11"
+  },
+  {
    "data": "2026-12-07",
    "tipo": "estudos",
    "texto": "Dados do ClinicalTrials.gov mudaram: estudos 316 → 317; fase 1/2/3 16/89/55 → 16/89/55; recrutando 21 → 21; registro mais recente 2026-12-07.",
@@ -3968,6 +4364,12 @@ const REVISAO_PENDENTE = {
   }
  ],
  "acido-alfa-lipoico": [
+  {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 244 → 244; fase 1/2/3 39/67/37 → 39/67/37; recrutando 18 → 18; registro mais recente 2026-12-14.",
+   "fato": "2026-12-14"
+  },
   {
    "data": "2026-12-08",
    "tipo": "estudos",
@@ -4041,6 +4443,12 @@ const REVISAO_PENDENTE = {
  ],
  "n-acetilcisteina-nac": [
   {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 678 → 678; fase 1/2/3 106/226/114 → 106/226/114; recrutando 50 → 49; registro mais recente 2026-12-10.",
+   "fato": "2026-12-10"
+  },
+  {
    "data": "2026-12-08",
    "tipo": "estudos",
    "texto": "Dados do ClinicalTrials.gov mudaram: estudos 678 → 678; fase 1/2/3 106/226/114 → 106/226/114; recrutando 50 → 50; registro mais recente 2026-12-08.",
@@ -4111,6 +4519,12 @@ const REVISAO_PENDENTE = {
  ],
  "coenzima-q10": [
   {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 267 → 267; fase 1/2/3 19/64/41 → 19/64/41; recrutando 19 → 19; registro mais recente 2026-12-14.",
+   "fato": "2026-12-14"
+  },
+  {
    "data": "2026-12-08",
    "tipo": "estudos",
    "texto": "Dados do ClinicalTrials.gov mudaram: estudos 267 → 267; fase 1/2/3 20/64/41 → 19/64/41; recrutando 19 → 19; registro mais recente 2026-12-08.",
@@ -4165,6 +4579,17 @@ const REVISAO_PENDENTE = {
   }
  ],
  "creatina": [
+  {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 376 → 377; fase 1/2/3 17/37/23 → 17/37/23; recrutando 49 → 48; registro mais recente 2026-12-11.",
+   "fato": "2026-12-11"
+  },
+  {
+   "data": "2026-12-14",
+   "tipo": "seguranca",
+   "texto": "Aumento de publicações sobre segurança/efeitos adversos no PubMed (645 → 658 no último ano). Reveja riscos."
+  },
   {
    "data": "2026-12-08",
    "tipo": "estudos",
@@ -4252,6 +4677,12 @@ const REVISAO_PENDENTE = {
  ],
  "omega-3-epa-dha": [
   {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 530 → 530; fase 1/2/3 30/89/64 → 30/89/64; recrutando 40 → 40; registro mais recente 2026-12-11.",
+   "fato": "2026-12-11"
+  },
+  {
    "data": "2026-12-07",
    "tipo": "estudos",
    "texto": "Dados do ClinicalTrials.gov mudaram: estudos 529 → 530; fase 1/2/3 30/88/64 → 30/89/64; recrutando 40 → 40; registro mais recente 2026-12-07.",
@@ -4307,6 +4738,12 @@ const REVISAO_PENDENTE = {
  ],
  "citicolina": [
   {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 75 → 76; fase 1/2/3 5/12/15 → 5/12/15; recrutando 6 → 5; registro mais recente 2026-12-10.",
+   "fato": "2026-12-10"
+  },
+  {
    "data": "2026-11-30",
    "tipo": "estudos",
    "texto": "Dados do ClinicalTrials.gov mudaram: estudos 74 → 75; fase 1/2/3 5/12/15 → 5/12/15; recrutando 6 → 6; registro mais recente 2026-11-27.",
@@ -4338,6 +4775,17 @@ const REVISAO_PENDENTE = {
   }
  ],
  "magnesio": [
+  {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 2170 → 2178; fase 1/2/3 211/397/312 → 212/400/312; recrutando 181 → 184; registro mais recente 2026-12-14.",
+   "fato": "2026-12-14"
+  },
+  {
+   "data": "2026-12-14",
+   "tipo": "conteudo",
+   "texto": "4 nova(s) revisão(ões) sistemática(s)/meta-análise(s) no PubMed. Reveja evidência e benefícios."
+  },
   {
    "data": "2026-12-08",
    "tipo": "estudos",
@@ -4459,6 +4907,23 @@ const REVISAO_PENDENTE = {
   }
  ],
  "zinco": [
+  {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 1158 → 1160; fase 1/2/3 70/153/150 → 70/153/150; recrutando 79 → 78; registro mais recente 2026-12-14.",
+   "fato": "2026-12-14"
+  },
+  {
+   "data": "2026-12-14",
+   "tipo": "conteudo",
+   "texto": "Bula da FDA atualizada (2026-12-04 → 2026-12-07). Reveja riscos e status.",
+   "fato": "2026-12-07"
+  },
+  {
+   "data": "2026-12-14",
+   "tipo": "seguranca",
+   "texto": "Aumento de publicações sobre segurança/efeitos adversos no PubMed (2491 → 2501 no último ano). Reveja riscos."
+  },
   {
    "data": "2026-12-08",
    "tipo": "conteudo",
@@ -4667,6 +5132,12 @@ const REVISAO_PENDENTE = {
  ],
  "selenio": [
   {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 352 → 354; fase 1/2/3 23/54/58 → 23/54/58; recrutando 17 → 16; registro mais recente 2026-12-14.",
+   "fato": "2026-12-14"
+  },
+  {
    "data": "2026-12-07",
    "tipo": "estudos",
    "texto": "Dados do ClinicalTrials.gov mudaram: estudos 352 → 352; fase 1/2/3 23/54/58 → 23/54/58; recrutando 17 → 17; registro mais recente 2026-12-07.",
@@ -4732,6 +5203,22 @@ const REVISAO_PENDENTE = {
   }
  ],
  "ferro": [
+  {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 2481 → 2483; fase 1/2/3 166/322/306 → 166/322/306; recrutando 206 → 207; registro mais recente 2026-12-14.",
+   "fato": "2026-12-14"
+  },
+  {
+   "data": "2026-12-14",
+   "tipo": "conteudo",
+   "texto": "6 nova(s) revisão(ões) sistemática(s)/meta-análise(s) no PubMed. Reveja evidência e benefícios."
+  },
+  {
+   "data": "2026-12-14",
+   "tipo": "seguranca",
+   "texto": "Aumento de publicações sobre segurança/efeitos adversos no PubMed (3855 → 3875 no último ano). Reveja riscos."
+  },
   {
    "data": "2026-12-08",
    "tipo": "conteudo",
@@ -4876,6 +5363,12 @@ const REVISAO_PENDENTE = {
  ],
  "tiamina-vitamina-b1": [
   {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 269 → 269; fase 1/2/3 20/55/46 → 20/55/46; recrutando 22 → 21; registro mais recente 2026-12-09.",
+   "fato": "2026-12-09"
+  },
+  {
    "data": "2026-12-08",
    "tipo": "conteudo",
    "texto": "Bula da FDA atualizada (2026-11-24 → 2026-12-03). Reveja riscos e status.",
@@ -5015,6 +5508,12 @@ const REVISAO_PENDENTE = {
  ],
  "dulaglutida": [
   {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 145 → 145; fase 1/2/3 24/28/36 → 24/28/36; recrutando 10 → 10; registro mais recente 2026-12-11.",
+   "fato": "2026-12-11"
+  },
+  {
    "data": "2026-12-03",
    "tipo": "estudos",
    "texto": "Dados do ClinicalTrials.gov mudaram: estudos 145 → 145; fase 1/2/3 24/28/36 → 24/28/36; recrutando 10 → 10; registro mais recente 2026-12-03.",
@@ -5060,6 +5559,12 @@ const REVISAO_PENDENTE = {
  ],
  "maridebart-cafraglutida-maritide": [
   {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 30 → 32; fase 1/2/3 15/3/12 → 15/3/14; recrutando 9 → 9; registro mais recente 2026-12-14.",
+   "fato": "2026-12-14"
+  },
+  {
    "data": "2026-12-03",
    "tipo": "estudos",
    "texto": "Dados do ClinicalTrials.gov mudaram: estudos 30 → 30; fase 1/2/3 15/3/12 → 15/3/12; recrutando 8 → 9; registro mais recente 2026-12-03.",
@@ -5091,6 +5596,12 @@ const REVISAO_PENDENTE = {
  ],
  "lanreotida": [
   {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 119 → 120; fase 1/2/3 4/34/39 → 4/35/39; recrutando 6 → 6; registro mais recente 2026-12-10.",
+   "fato": "2026-12-10"
+  },
+  {
    "data": "2026-12-01",
    "tipo": "estudos",
    "texto": "Dados do ClinicalTrials.gov mudaram: estudos 119 → 119; fase 1/2/3 4/34/39 → 4/34/39; recrutando 6 → 6; registro mais recente 2026-12-01.",
@@ -5108,6 +5619,12 @@ const REVISAO_PENDENTE = {
   }
  ],
  "vasopressina": [
+  {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 434 → 435; fase 1/2/3 19/80/85 → 19/80/85; recrutando 42 → 42; registro mais recente 2026-12-11.",
+   "fato": "2026-12-11"
+  },
   {
    "data": "2026-12-07",
    "tipo": "estudos",
@@ -5146,6 +5663,12 @@ const REVISAO_PENDENTE = {
  ],
  "terlipressina": [
   {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 116 → 116; fase 1/2/3 3/26/28 → 3/26/28; recrutando 4 → 4; registro mais recente 2026-12-11.",
+   "fato": "2026-12-11"
+  },
+  {
    "data": "2026-12-07",
    "tipo": "estudos",
    "texto": "Dados do ClinicalTrials.gov mudaram: estudos 116 → 116; fase 1/2/3 3/26/28 → 3/26/28; recrutando 4 → 4; registro mais recente 2026-12-07.",
@@ -5180,6 +5703,12 @@ const REVISAO_PENDENTE = {
   }
  ],
  "degarelix": [
+  {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 170 → 170; fase 1/2/3 16/79/40 → 16/79/40; recrutando 22 → 22; registro mais recente 2026-12-14.",
+   "fato": "2026-12-14"
+  },
   {
    "data": "2026-12-07",
    "tipo": "estudos",
@@ -5292,6 +5821,12 @@ const REVISAO_PENDENTE = {
  ],
  "goserelina": [
   {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 418 → 418; fase 1/2/3 38/185/126 → 38/185/126; recrutando 49 → 49; registro mais recente 2026-12-14.",
+   "fato": "2026-12-14"
+  },
+  {
    "data": "2026-12-08",
    "tipo": "estudos",
    "texto": "Dados do ClinicalTrials.gov mudaram: estudos 418 → 418; fase 1/2/3 38/185/126 → 38/185/126; recrutando 49 → 49; registro mais recente 2026-12-08.",
@@ -5370,6 +5905,12 @@ const REVISAO_PENDENTE = {
  ],
  "linaclotida": [
   {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 61 → 62; fase 1/2/3 6/14/16 → 6/14/16; recrutando 2 → 1; registro mais recente 2026-12-11.",
+   "fato": "2026-12-11"
+  },
+  {
    "data": "2026-12-02",
    "tipo": "aprovacao",
    "texto": "Situação na EMA mudou: sem registro → autorizado."
@@ -5439,6 +5980,17 @@ const REVISAO_PENDENTE = {
   }
  ],
  "aldosterona": [
+  {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 394 → 394; fase 1/2/3 19/47/51 → 19/47/51; recrutando 45 → 43; registro mais recente 2026-12-11.",
+   "fato": "2026-12-11"
+  },
+  {
+   "data": "2026-12-14",
+   "tipo": "seguranca",
+   "texto": "Aumento de publicações sobre segurança/efeitos adversos no PubMed (472 → 479 no último ano). Reveja riscos."
+  },
   {
    "data": "2026-12-08",
    "tipo": "estudos",
@@ -5518,6 +6070,17 @@ const REVISAO_PENDENTE = {
   }
  ],
  "cobre": [
+  {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 435 → 437; fase 1/2/3 44/67/37 → 44/67/37; recrutando 39 → 39; registro mais recente 2026-12-11.",
+   "fato": "2026-12-11"
+  },
+  {
+   "data": "2026-12-14",
+   "tipo": "seguranca",
+   "texto": "Aumento de publicações sobre segurança/efeitos adversos no PubMed (2208 → 2213 no último ano). Reveja riscos."
+  },
   {
    "data": "2026-12-08",
    "tipo": "conteudo",
@@ -5664,6 +6227,12 @@ const REVISAO_PENDENTE = {
  ],
  "l-citrulina": [
   {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 163 → 164; fase 1/2/3 24/28/11 → 24/28/11; recrutando 15 → 16; registro mais recente 2026-12-10.",
+   "fato": "2026-12-10"
+  },
+  {
    "data": "2026-12-07",
    "tipo": "estudos",
    "texto": "Dados do ClinicalTrials.gov mudaram: estudos 163 → 163; fase 1/2/3 24/28/11 → 24/28/11; recrutando 15 → 15; registro mais recente 2026-12-07.",
@@ -5714,6 +6283,12 @@ const REVISAO_PENDENTE = {
   }
  ],
  "l-triptofano": [
+  {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 177 → 178; fase 1/2/3 15/33/13 → 15/33/13; recrutando 19 → 19; registro mais recente 2026-12-10.",
+   "fato": "2026-12-10"
+  },
   {
    "data": "2026-12-07",
    "tipo": "estudos",
@@ -5776,6 +6351,17 @@ const REVISAO_PENDENTE = {
   }
  ],
  "l-tirosina": [
+  {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 2128 → 2130; fase 1/2/3 540/979/255 → 540/980/256; recrutando 290 → 288; registro mais recente 2026-12-14.",
+   "fato": "2026-12-14"
+  },
+  {
+   "data": "2026-12-14",
+   "tipo": "fase",
+   "texto": "256 ensaio(s) de fase 3 encontrados, catálogo marca 'Fase 2'."
+  },
   {
    "data": "2026-12-08",
    "tipo": "estudos",
@@ -5874,6 +6460,17 @@ const REVISAO_PENDENTE = {
  ],
  "gaba": [
   {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 1070 → 1073; fase 1/2/3 96/216/249 → 96/216/249; recrutando 55 → 54; registro mais recente 2026-12-14.",
+   "fato": "2026-12-14"
+  },
+  {
+   "data": "2026-12-14",
+   "tipo": "seguranca",
+   "texto": "Aumento de publicações sobre segurança/efeitos adversos no PubMed (335 → 340 no último ano). Reveja riscos."
+  },
+  {
    "data": "2026-12-08",
    "tipo": "estudos",
    "texto": "Dados do ClinicalTrials.gov mudaram: estudos 1070 → 1070; fase 1/2/3 96/216/249 → 96/216/249; recrutando 55 → 55; registro mais recente 2026-12-08.",
@@ -5966,6 +6563,12 @@ const REVISAO_PENDENTE = {
  ],
  "ashwagandha-withania-somnifera": [
   {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 89 → 89; fase 1/2/3 6/13/3 → 6/13/3; recrutando 9 → 9; registro mais recente 2026-12-14.",
+   "fato": "2026-12-14"
+  },
+  {
    "data": "2026-12-08",
    "tipo": "estudos",
    "texto": "Dados do ClinicalTrials.gov mudaram: estudos 89 → 89; fase 1/2/3 6/13/3 → 6/13/3; recrutando 10 → 9; registro mais recente 2026-12-08.",
@@ -6024,6 +6627,12 @@ const REVISAO_PENDENTE = {
   }
  ],
  "ginseng-panax": [
+  {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 228 → 228; fase 1/2/3 17/42/27 → 17/42/27; recrutando 21 → 22; registro mais recente 2026-12-10.",
+   "fato": "2026-12-10"
+  },
   {
    "data": "2026-12-08",
    "tipo": "estudos",
@@ -6088,6 +6697,12 @@ const REVISAO_PENDENTE = {
  ],
  "egcg-epigalocatequina-galato-cha-verde": [
   {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 113 → 113; fase 1/2/3 18/45/11 → 18/45/11; recrutando 6 → 6; registro mais recente 2026-12-10.",
+   "fato": "2026-12-10"
+  },
+  {
    "data": "2026-11-16",
    "tipo": "estudos",
    "texto": "Dados do ClinicalTrials.gov mudaram: estudos 144 → 113; fase 1/2/3 24/53/14 → 18/45/11; recrutando 9 → 6; registro mais recente 2026-10-26."
@@ -6104,6 +6719,12 @@ const REVISAO_PENDENTE = {
   }
  ],
  "astaxantina": [
+  {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 76 → 77; fase 1/2/3 3/10/6 → 3/10/6; recrutando 2 → 2; registro mais recente 2026-12-14.",
+   "fato": "2026-12-14"
+  },
   {
    "data": "2026-12-01",
    "tipo": "estudos",
@@ -6143,6 +6764,12 @@ const REVISAO_PENDENTE = {
   }
  ],
  "acido-hialuronico": [
+  {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 1780 → 1785; fase 1/2/3 106/174/141 → 106/174/142; recrutando 148 → 151; registro mais recente 2026-12-14.",
+   "fato": "2026-12-14"
+  },
   {
    "data": "2026-12-08",
    "tipo": "estudos",
@@ -6279,6 +6906,12 @@ const REVISAO_PENDENTE = {
  ],
  "gip-polipeptideo-insulinotropico-dependente-de-glicose": [
   {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 121 → 121; fase 1/2/3 17/16/12 → 17/16/12; recrutando 18 → 17; registro mais recente 2026-12-11.",
+   "fato": "2026-12-11"
+  },
+  {
    "data": "2026-12-08",
    "tipo": "estudos",
    "texto": "Dados do ClinicalTrials.gov mudaram: estudos 121 → 121; fase 1/2/3 17/16/12 → 17/16/12; recrutando 17 → 18; registro mais recente 2026-12-08.",
@@ -6342,6 +6975,12 @@ const REVISAO_PENDENTE = {
   }
  ],
  "endothelin": [
+  {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 177 → 177; fase 1/2/3 14/58/31 → 14/58/31; recrutando 22 → 22; registro mais recente 2026-12-14.",
+   "fato": "2026-12-14"
+  },
   {
    "data": "2026-12-07",
    "tipo": "estudos",
@@ -6442,6 +7081,12 @@ const REVISAO_PENDENTE = {
  ],
  "peptide-t": [
   {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 1819 → 1823; fase 1/2/3 690/928/178 → 692/929/178; recrutando 251 → 253; registro mais recente 2026-12-14.",
+   "fato": "2026-12-14"
+  },
+  {
    "data": "2026-12-08",
    "tipo": "estudos",
    "texto": "Dados do ClinicalTrials.gov mudaram: estudos 1819 → 1819; fase 1/2/3 690/928/178 → 690/928/178; recrutando 251 → 251; registro mais recente 2026-12-08.",
@@ -6516,6 +7161,12 @@ const REVISAO_PENDENTE = {
  ],
  "calcitonin-eel": [
   {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 155 → 156; fase 1/2/3 11/15/16 → 11/16/16; recrutando 14 → 15; registro mais recente 2026-12-11.",
+   "fato": "2026-12-11"
+  },
+  {
    "data": "2026-12-08",
    "tipo": "estudos",
    "texto": "Dados do ClinicalTrials.gov mudaram: estudos 155 → 155; fase 1/2/3 11/15/17 → 11/15/16; recrutando 14 → 14; registro mais recente 2026-12-08.",
@@ -6552,6 +7203,11 @@ const REVISAO_PENDENTE = {
  ],
  "pancreatic-polypeptide": [
   {
+   "data": "2026-12-14",
+   "tipo": "conteudo",
+   "texto": "1 nova(s) revisão(ões) sistemática(s)/meta-análise(s) no PubMed. Reveja evidência e benefícios."
+  },
+  {
    "data": "2026-11-23",
    "tipo": "estudos",
    "texto": "Dados do ClinicalTrials.gov mudaram: estudos 37 → 37; fase 1/2/3 7/11/3 → 7/11/3; recrutando 2 → 4; registro mais recente 2026-11-23.",
@@ -6571,6 +7227,12 @@ const REVISAO_PENDENTE = {
   }
  ],
  "c-peptide": [
+  {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 2380 → 2385; fase 1/2/3 640/992/427 → 640/995/428; recrutando 268 → 268; registro mais recente 2026-12-14.",
+   "fato": "2026-12-14"
+  },
   {
    "data": "2026-12-08",
    "tipo": "estudos",
@@ -6762,6 +7424,12 @@ const REVISAO_PENDENTE = {
  ],
  "olatorepatide": [
   {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 4 → 4; fase 1/2/3 0/3/1 → 0/3/1; recrutando 3 → 2; registro mais recente 2026-12-09.",
+   "fato": "2026-12-09"
+  },
+  {
    "data": "2026-12-08",
    "tipo": "estudos",
    "texto": "Dados do ClinicalTrials.gov mudaram: estudos 4 → 4; fase 1/2/3 0/3/1 → 0/3/1; recrutando 2 → 3; registro mais recente 2026-12-08.",
@@ -6812,6 +7480,17 @@ const REVISAO_PENDENTE = {
   }
  ],
  "glp-1": [
+  {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 2222 → 2233; fase 1/2/3 315/397/313 → 316/398/313; recrutando 332 → 339; registro mais recente 2026-12-14.",
+   "fato": "2026-12-14"
+  },
+  {
+   "data": "2026-12-14",
+   "tipo": "seguranca",
+   "texto": "Aumento de publicações sobre segurança/efeitos adversos no PubMed (2148 → 2170 no último ano). Reveja riscos."
+  },
   {
    "data": "2026-12-08",
    "tipo": "estudos",
@@ -7008,6 +7687,12 @@ const REVISAO_PENDENTE = {
  ],
  "sonermin": [
   {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 277 → 277; fase 1/2/3 18/51/40 → 18/51/40; recrutando 12 → 12; registro mais recente 2026-12-10.",
+   "fato": "2026-12-10"
+  },
+  {
    "data": "2026-12-07",
    "tipo": "estudos",
    "texto": "Dados do ClinicalTrials.gov mudaram: estudos 277 → 277; fase 1/2/3 18/51/40 → 18/51/40; recrutando 12 → 12; registro mais recente 2026-12-04.",
@@ -7048,6 +7733,12 @@ const REVISAO_PENDENTE = {
  ],
  "argipressin": [
   {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 348 → 349; fase 1/2/3 16/62/63 → 16/62/63; recrutando 39 → 39; registro mais recente 2026-12-11.",
+   "fato": "2026-12-11"
+  },
+  {
    "data": "2026-12-07",
    "tipo": "estudos",
    "texto": "Dados do ClinicalTrials.gov mudaram: estudos 348 → 348; fase 1/2/3 16/62/63 → 16/62/63; recrutando 39 → 39; registro mais recente 2026-12-04.",
@@ -7079,6 +7770,12 @@ const REVISAO_PENDENTE = {
   }
  ],
  "gonadotropin-serum": [
+  {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 144 → 144; fase 1/2/3 4/37/14 → 4/37/14; recrutando 12 → 12; registro mais recente 2026-12-14.",
+   "fato": "2026-12-14"
+  },
   {
    "data": "2026-12-07",
    "tipo": "estudos",
@@ -7119,6 +7816,12 @@ const REVISAO_PENDENTE = {
  ],
  "nogapendekin": [
   {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 18 → 18; fase 1/2/3 4/10/4 → 4/10/4; recrutando 5 → 5; registro mais recente 2026-12-11.",
+   "fato": "2026-12-11"
+  },
+  {
    "data": "2026-11-30",
    "tipo": "estudos",
    "texto": "Dados do ClinicalTrials.gov mudaram: estudos 18 → 18; fase 1/2/3 4/10/4 → 4/10/4; recrutando 5 → 5; registro mais recente 2026-11-27.",
@@ -7143,6 +7846,17 @@ const REVISAO_PENDENTE = {
   }
  ],
  "glucagon-like-peptide-1": [
+  {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 1554 → 1561; fase 1/2/3 243/312/253 → 244/313/252; recrutando 203 → 208; registro mais recente 2026-12-14.",
+   "fato": "2026-12-14"
+  },
+  {
+   "data": "2026-12-14",
+   "tipo": "seguranca",
+   "texto": "Aumento de publicações sobre segurança/efeitos adversos no PubMed (2084 → 2099 no último ano). Reveja riscos."
+  },
   {
    "data": "2026-12-08",
    "tipo": "estudos",
@@ -7421,6 +8135,12 @@ const REVISAO_PENDENTE = {
  ],
  "substancia-p": [
   {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 152 → 153; fase 1/2/3 20/17/13 → 20/17/13; recrutando 15 → 15; registro mais recente 2026-12-14.",
+   "fato": "2026-12-14"
+  },
+  {
    "data": "2026-12-07",
    "tipo": "estudos",
    "texto": "Dados do ClinicalTrials.gov mudaram: estudos 152 → 152; fase 1/2/3 20/17/13 → 20/17/13; recrutando 15 → 15; registro mais recente 2026-12-07.",
@@ -7472,6 +8192,12 @@ const REVISAO_PENDENTE = {
   }
  ],
  "orexina-a-hipocretina-1": [
+  {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 79 → 79; fase 1/2/3 5/21/4 → 5/21/4; recrutando 21 → 21; registro mais recente 2026-12-11.",
+   "fato": "2026-12-11"
+  },
   {
    "data": "2026-12-03",
    "tipo": "estudos",
@@ -7553,6 +8279,12 @@ const REVISAO_PENDENTE = {
   }
  ],
  "beta-endorfina": [
+  {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 180 → 180; fase 1/2/3 9/32/24 → 9/32/24; recrutando 15 → 15; registro mais recente 2026-12-10.",
+   "fato": "2026-12-10"
+  },
   {
    "data": "2026-11-30",
    "tipo": "estudos",
@@ -7867,6 +8599,12 @@ const REVISAO_PENDENTE = {
  ],
  "cortisona": [
   {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 205 → 205; fase 1/2/3 41/91/40 → 41/91/40; recrutando 38 → 38; registro mais recente 2026-12-14.",
+   "fato": "2026-12-14"
+  },
+  {
    "data": "2026-12-08",
    "tipo": "conteudo",
    "texto": "Bula da FDA atualizada (2026-08-11 → 2026-12-02). Reveja riscos e status.",
@@ -7974,6 +8712,12 @@ const REVISAO_PENDENTE = {
   }
  ],
  "prednisona": [
+  {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 2524 → 2527; fase 1/2/3 398/1164/633 → 398/1165/634; recrutando 311 → 310; registro mais recente 2026-12-14.",
+   "fato": "2026-12-14"
+  },
   {
    "data": "2026-12-08",
    "tipo": "conteudo",
@@ -8107,6 +8851,28 @@ const REVISAO_PENDENTE = {
   }
  ],
  "dexametasona": [
+  {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 4874 → 4878; fase 1/2/3 743/1708/953 → 743/1709/953; recrutando 567 → 566; registro mais recente 2026-12-14.",
+   "fato": "2026-12-14"
+  },
+  {
+   "data": "2026-12-14",
+   "tipo": "conteudo",
+   "texto": "Bula da FDA atualizada (2026-12-01 → 2026-12-04). Reveja riscos e status.",
+   "fato": "2026-12-04"
+  },
+  {
+   "data": "2026-12-14",
+   "tipo": "conteudo",
+   "texto": "3 nova(s) revisão(ões) sistemática(s)/meta-análise(s) no PubMed. Reveja evidência e benefícios."
+  },
+  {
+   "data": "2026-12-14",
+   "tipo": "seguranca",
+   "texto": "Aumento de publicações sobre segurança/efeitos adversos no PubMed (1256 → 1277 no último ano). Reveja riscos."
+  },
   {
    "data": "2026-12-08",
    "tipo": "estudos",
@@ -8257,6 +9023,12 @@ const REVISAO_PENDENTE = {
  ],
  "fludrocortisona": [
   {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 75 → 75; fase 1/2/3 23/20/15 → 23/20/15; recrutando 16 → 16; registro mais recente 2026-12-14.",
+   "fato": "2026-12-14"
+  },
+  {
    "data": "2026-12-03",
    "tipo": "estudos",
    "texto": "Dados do ClinicalTrials.gov mudaram: estudos 75 → 75; fase 1/2/3 23/20/15 → 23/20/15; recrutando 16 → 16; registro mais recente 2026-12-03.",
@@ -8295,6 +9067,17 @@ const REVISAO_PENDENTE = {
   }
  ],
  "adrenalina-epinefrina": [
+  {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 3669 → 3677; fase 1/2/3 243/650/493 → 243/651/494; recrutando 392 → 389; registro mais recente 2026-12-14.",
+   "fato": "2026-12-14"
+  },
+  {
+   "data": "2026-12-14",
+   "tipo": "seguranca",
+   "texto": "Aumento de publicações sobre segurança/efeitos adversos no PubMed (337 → 342 no último ano). Reveja riscos."
+  },
   {
    "data": "2026-12-08",
    "tipo": "estudos",
@@ -8415,6 +9198,12 @@ const REVISAO_PENDENTE = {
  ],
  "noradrenalina-norepinefrina": [
   {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 882 → 885; fase 1/2/3 55/107/123 → 55/107/123; recrutando 125 → 125; registro mais recente 2026-12-14.",
+   "fato": "2026-12-14"
+  },
+  {
    "data": "2026-12-08",
    "tipo": "conteudo",
    "texto": "Bula da FDA atualizada (2026-11-13 → 2026-12-01). Reveja riscos e status.",
@@ -8516,6 +9305,17 @@ const REVISAO_PENDENTE = {
   }
  ],
  "dopamina": [
+  {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 930 → 930; fase 1/2/3 145/179/110 → 145/179/110; recrutando 110 → 110; registro mais recente 2026-12-14.",
+   "fato": "2026-12-14"
+  },
+  {
+   "data": "2026-12-14",
+   "tipo": "seguranca",
+   "texto": "Aumento de publicações sobre segurança/efeitos adversos no PubMed (1074 → 1086 no último ano). Reveja riscos."
+  },
   {
    "data": "2026-12-08",
    "tipo": "estudos",
@@ -8629,6 +9429,17 @@ const REVISAO_PENDENTE = {
  ],
  "serotonina-5-ht": [
   {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 846 → 847; fase 1/2/3 90/157/88 → 90/157/88; recrutando 92 → 92; registro mais recente 2026-12-14.",
+   "fato": "2026-12-14"
+  },
+  {
+   "data": "2026-12-14",
+   "tipo": "seguranca",
+   "texto": "Aumento de publicações sobre segurança/efeitos adversos no PubMed (1034 → 1042 no último ano). Reveja riscos."
+  },
+  {
    "data": "2026-12-07",
    "tipo": "estudos",
    "texto": "Dados do ClinicalTrials.gov mudaram: estudos 846 → 846; fase 1/2/3 90/157/88 → 90/157/88; recrutando 92 → 92; registro mais recente 2026-12-04.",
@@ -8714,6 +9525,12 @@ const REVISAO_PENDENTE = {
  ],
  "prolactina": [
   {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 190 → 191; fase 1/2/3 12/23/8 → 12/24/8; recrutando 21 → 21; registro mais recente 2026-12-10.",
+   "fato": "2026-12-10"
+  },
+  {
    "data": "2026-12-08",
    "tipo": "estudos",
    "texto": "Dados do ClinicalTrials.gov mudaram: estudos 190 → 190; fase 1/2/3 12/23/8 → 12/23/8; recrutando 21 → 21; registro mais recente 2026-12-08.",
@@ -8772,6 +9589,17 @@ const REVISAO_PENDENTE = {
  ],
  "fsh-hormonio-foliculo-estimulante": [
   {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 492 → 492; fase 1/2/3 35/53/87 → 35/53/87; recrutando 33 → 33; registro mais recente 2026-12-09.",
+   "fato": "2026-12-09"
+  },
+  {
+   "data": "2026-12-14",
+   "tipo": "seguranca",
+   "texto": "Aumento de publicações sobre segurança/efeitos adversos no PubMed (288 → 293 no último ano). Reveja riscos."
+  },
+  {
    "data": "2026-12-08",
    "tipo": "estudos",
    "texto": "Dados do ClinicalTrials.gov mudaram: estudos 492 → 492; fase 1/2/3 35/53/87 → 35/53/87; recrutando 32 → 33; registro mais recente 2026-12-08.",
@@ -8827,6 +9655,12 @@ const REVISAO_PENDENTE = {
  ],
  "lh-hormonio-luteinizante": [
   {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 353 → 354; fase 1/2/3 30/91/69 → 30/91/70; recrutando 37 → 36; registro mais recente 2026-12-14.",
+   "fato": "2026-12-14"
+  },
+  {
    "data": "2026-12-08",
    "tipo": "estudos",
    "texto": "Dados do ClinicalTrials.gov mudaram: estudos 353 → 353; fase 1/2/3 30/91/69 → 30/91/69; recrutando 37 → 37; registro mais recente 2026-12-08.",
@@ -8879,6 +9713,12 @@ const REVISAO_PENDENTE = {
   }
  ],
  "tsh-tireotropina": [
+  {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 108 → 108; fase 1/2/3 9/31/18 → 9/31/18; recrutando 8 → 8; registro mais recente 2026-12-14.",
+   "fato": "2026-12-14"
+  },
   {
    "data": "2026-12-07",
    "tipo": "estudos",
@@ -8942,6 +9782,17 @@ const REVISAO_PENDENTE = {
   }
  ],
  "eritropoetina-epo": [
+  {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 979 → 979; fase 1/2/3 86/289/303 → 86/289/303; recrutando 26 → 25; registro mais recente 2026-12-14.",
+   "fato": "2026-12-14"
+  },
+  {
+   "data": "2026-12-14",
+   "tipo": "conteudo",
+   "texto": "1 nova(s) revisão(ões) sistemática(s)/meta-análise(s) no PubMed. Reveja evidência e benefícios."
+  },
   {
    "data": "2026-12-08",
    "tipo": "estudos",
@@ -9043,6 +9894,12 @@ const REVISAO_PENDENTE = {
  ],
  "bromocriptina": [
   {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 51 → 52; fase 1/2/3 8/12/13 → 8/13/13; recrutando 2 → 2; registro mais recente 2026-12-10.",
+   "fato": "2026-12-10"
+  },
+  {
    "data": "2026-12-01",
    "tipo": "estudos",
    "texto": "Dados do ClinicalTrials.gov mudaram: estudos 51 → 51; fase 1/2/3 8/12/13 → 8/12/13; recrutando 3 → 2; registro mais recente 2026-08-10.",
@@ -9070,6 +9927,12 @@ const REVISAO_PENDENTE = {
   }
  ],
  "anastrozol": [
+  {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 495 → 495; fase 1/2/3 50/214/121 → 50/214/121; recrutando 64 → 63; registro mais recente 2026-12-11.",
+   "fato": "2026-12-11"
+  },
   {
    "data": "2026-12-08",
    "tipo": "estudos",
@@ -9170,6 +10033,12 @@ const REVISAO_PENDENTE = {
  ],
  "letrozol": [
   {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 910 → 910; fase 1/2/3 109/409/203 → 109/409/203; recrutando 139 → 139; registro mais recente 2026-12-14.",
+   "fato": "2026-12-14"
+  },
+  {
    "data": "2026-12-08",
    "tipo": "estudos",
    "texto": "Dados do ClinicalTrials.gov mudaram: estudos 910 → 910; fase 1/2/3 109/409/203 → 109/409/203; recrutando 139 → 139; registro mais recente 2026-12-08.",
@@ -9267,6 +10136,12 @@ const REVISAO_PENDENTE = {
   }
  ],
  "tamoxifeno": [
+  {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 687 → 688; fase 1/2/3 52/254/202 → 52/254/203; recrutando 67 → 66; registro mais recente 2026-12-11.",
+   "fato": "2026-12-11"
+  },
   {
    "data": "2026-12-08",
    "tipo": "estudos",
@@ -9448,6 +10323,12 @@ const REVISAO_PENDENTE = {
  ],
  "finasterida": [
   {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 96 → 96; fase 1/2/3 22/26/21 → 22/26/21; recrutando 6 → 6; registro mais recente 2026-12-10.",
+   "fato": "2026-12-10"
+  },
+  {
    "data": "2026-12-07",
    "tipo": "estudos",
    "texto": "Dados do ClinicalTrials.gov mudaram: estudos 95 → 96; fase 1/2/3 22/25/20 → 22/26/21; recrutando 6 → 6; registro mais recente 2026-12-07.",
@@ -9499,6 +10380,12 @@ const REVISAO_PENDENTE = {
  ],
  "dutasterida": [
   {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 143 → 143; fase 1/2/3 30/33/26 → 30/33/26; recrutando 7 → 7; registro mais recente 2026-12-10.",
+   "fato": "2026-12-10"
+  },
+  {
    "data": "2026-11-16",
    "tipo": "aprovacao",
    "texto": "Registro de aprovação no Drugs@FDA mudou."
@@ -9520,6 +10407,12 @@ const REVISAO_PENDENTE = {
   }
  ],
  "espironolactona": [
+  {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 331 → 333; fase 1/2/3 25/73/54 → 26/74/54; recrutando 32 → 31; registro mais recente 2026-12-11.",
+   "fato": "2026-12-11"
+  },
   {
    "data": "2026-12-08",
    "tipo": "conteudo",
@@ -9683,6 +10576,12 @@ const REVISAO_PENDENTE = {
  ],
  "drospirenona": [
   {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 170 → 170; fase 1/2/3 37/17/48 → 37/17/48; recrutando 10 → 10; registro mais recente 2026-12-09.",
+   "fato": "2026-12-09"
+  },
+  {
    "data": "2026-12-08",
    "tipo": "conteudo",
    "texto": "Bula da FDA atualizada (2026-11-24 → 2026-12-01). Reveja riscos e status.",
@@ -9749,6 +10648,12 @@ const REVISAO_PENDENTE = {
  ],
  "etinilestradiol": [
   {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 543 → 543; fase 1/2/3 195/65/115 → 195/65/115; recrutando 25 → 23; registro mais recente 2026-12-11.",
+   "fato": "2026-12-11"
+  },
+  {
    "data": "2026-12-07",
    "tipo": "estudos",
    "texto": "Dados do ClinicalTrials.gov mudaram: estudos 543 → 543; fase 1/2/3 195/65/115 → 195/65/115; recrutando 24 → 25; registro mais recente 2026-12-07.",
@@ -9802,6 +10707,17 @@ const REVISAO_PENDENTE = {
   }
  ],
  "metformina": [
+  {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 3164 → 3165; fase 1/2/3 574/656/761 → 574/656/761; recrutando 173 → 172; registro mais recente 2026-12-14.",
+   "fato": "2026-12-14"
+  },
+  {
+   "data": "2026-12-14",
+   "tipo": "conteudo",
+   "texto": "3 nova(s) revisão(ões) sistemática(s)/meta-análise(s) no PubMed. Reveja evidência e benefícios."
+  },
   {
    "data": "2026-12-08",
    "tipo": "conteudo",
@@ -9968,6 +10884,12 @@ const REVISAO_PENDENTE = {
  ],
  "sulfato-de-dhea-dhea-s": [
   {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 140 → 140; fase 1/2/3 12/35/45 → 12/35/45; recrutando 7 → 7; registro mais recente 2026-12-10.",
+   "fato": "2026-12-10"
+  },
+  {
    "data": "2026-12-08",
    "tipo": "estudos",
    "texto": "Dados do ClinicalTrials.gov mudaram: estudos 140 → 140; fase 1/2/3 12/35/45 → 12/35/45; recrutando 7 → 7; registro mais recente 2026-12-08.",
@@ -10053,6 +10975,12 @@ const REVISAO_PENDENTE = {
   }
  ],
  "vitamina-k1-filoquinona": [
+  {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 476 → 476; fase 1/2/3 34/45/72 → 34/45/72; recrutando 38 → 39; registro mais recente 2026-12-14.",
+   "fato": "2026-12-14"
+  },
   {
    "data": "2026-12-08",
    "tipo": "estudos",
@@ -10176,6 +11104,12 @@ const REVISAO_PENDENTE = {
  ],
  "colina": [
   {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 385 → 386; fase 1/2/3 37/58/51 → 37/58/51; recrutando 37 → 36; registro mais recente 2026-12-11.",
+   "fato": "2026-12-11"
+  },
+  {
    "data": "2026-12-02",
    "tipo": "aprovacao",
    "texto": "Situação na EMA mudou: retirado → autorizado."
@@ -10257,6 +11191,12 @@ const REVISAO_PENDENTE = {
  ],
  "mio-inositol": [
   {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 199 → 200; fase 1/2/3 12/28/18 → 12/28/18; recrutando 16 → 16; registro mais recente 2026-12-11.",
+   "fato": "2026-12-11"
+  },
+  {
    "data": "2026-12-03",
    "tipo": "estudos",
    "texto": "Dados do ClinicalTrials.gov mudaram: estudos 198 → 199; fase 1/2/3 12/28/18 → 12/28/18; recrutando 16 → 16; registro mais recente 2026-12-03.",
@@ -10307,6 +11247,28 @@ const REVISAO_PENDENTE = {
   }
  ],
  "calcio": [
+  {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 5843 → 5857; fase 1/2/3 894/1301/875 → 895/1306/876; recrutando 478 → 479; registro mais recente 2026-12-14.",
+   "fato": "2026-12-14"
+  },
+  {
+   "data": "2026-12-14",
+   "tipo": "conteudo",
+   "texto": "Bula da FDA atualizada (2026-12-04 → 2026-12-07). Reveja riscos e status.",
+   "fato": "2026-12-07"
+  },
+  {
+   "data": "2026-12-14",
+   "tipo": "conteudo",
+   "texto": "12 nova(s) revisão(ões) sistemática(s)/meta-análise(s) no PubMed. Reveja evidência e benefícios."
+  },
+  {
+   "data": "2026-12-14",
+   "tipo": "seguranca",
+   "texto": "Aumento de publicações sobre segurança/efeitos adversos no PubMed (4146 → 4178 no último ano). Reveja riscos."
+  },
   {
    "data": "2026-12-08",
    "tipo": "conteudo",
@@ -10529,6 +11491,28 @@ const REVISAO_PENDENTE = {
  ],
  "potassio": [
   {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 2078 → 2085; fase 1/2/3 184/341/315 → 185/344/316; recrutando 188 → 191; registro mais recente 2026-12-14.",
+   "fato": "2026-12-14"
+  },
+  {
+   "data": "2026-12-14",
+   "tipo": "conteudo",
+   "texto": "Bula da FDA atualizada (2026-12-03 → 2026-12-07). Reveja riscos e status.",
+   "fato": "2026-12-07"
+  },
+  {
+   "data": "2026-12-14",
+   "tipo": "conteudo",
+   "texto": "4 nova(s) revisão(ões) sistemática(s)/meta-análise(s) no PubMed. Reveja evidência e benefícios."
+  },
+  {
+   "data": "2026-12-14",
+   "tipo": "seguranca",
+   "texto": "Aumento de publicações sobre segurança/efeitos adversos no PubMed (1605 → 1614 no último ano). Reveja riscos."
+  },
+  {
    "data": "2026-12-08",
    "tipo": "conteudo",
    "texto": "Bula da FDA atualizada (2026-12-01 → 2026-12-03). Reveja riscos e status.",
@@ -10708,6 +11692,23 @@ const REVISAO_PENDENTE = {
  ],
  "iodo": [
   {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 1296 → 1300; fase 1/2/3 115/200/130 → 115/201/130; recrutando 98 → 99; registro mais recente 2026-12-14.",
+   "fato": "2026-12-14"
+  },
+  {
+   "data": "2026-12-14",
+   "tipo": "conteudo",
+   "texto": "Bula da FDA atualizada (2026-12-03 → 2026-12-04). Reveja riscos e status.",
+   "fato": "2026-12-04"
+  },
+  {
+   "data": "2026-12-14",
+   "tipo": "seguranca",
+   "texto": "Aumento de publicações sobre segurança/efeitos adversos no PubMed (773 → 779 no último ano). Reveja riscos."
+  },
+  {
    "data": "2026-12-08",
    "tipo": "conteudo",
    "texto": "Bula da FDA atualizada (2026-11-29 → 2026-12-03). Reveja riscos e status.",
@@ -10848,6 +11849,11 @@ const REVISAO_PENDENTE = {
  ],
  "manganes": [
   {
+   "data": "2026-12-14",
+   "tipo": "conteudo",
+   "texto": "2 nova(s) revisão(ões) sistemática(s)/meta-análise(s) no PubMed. Reveja evidência e benefícios."
+  },
+  {
    "data": "2026-12-08",
    "tipo": "conteudo",
    "texto": "1 nova(s) revisão(ões) sistemática(s)/meta-análise(s) no PubMed. Reveja evidência e benefícios."
@@ -10907,6 +11913,12 @@ const REVISAO_PENDENTE = {
   }
  ],
  "cromo": [
+  {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 317 → 317; fase 1/2/3 8/20/29 → 8/20/29; recrutando 28 → 27; registro mais recente 2026-12-14.",
+   "fato": "2026-12-14"
+  },
   {
    "data": "2026-12-07",
    "tipo": "estudos",
@@ -10970,6 +11982,12 @@ const REVISAO_PENDENTE = {
   }
  ],
  "boro": [
+  {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 994 → 994; fase 1/2/3 305/582/140 → 305/582/140; recrutando 72 → 71; registro mais recente 2026-12-14.",
+   "fato": "2026-12-14"
+  },
   {
    "data": "2026-12-08",
    "tipo": "estudos",
@@ -11067,6 +12085,12 @@ const REVISAO_PENDENTE = {
  ],
  "litio-microdoses-orotato": [
   {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 3 → 3; fase 1/2/3 1/1/0 → 1/1/0; recrutando 0 → 0; registro mais recente 2026-12-11.",
+   "fato": "2026-12-11"
+  },
+  {
    "data": "2026-12-03",
    "tipo": "estudos",
    "texto": "Dados do ClinicalTrials.gov mudaram: estudos 3 → 3; fase 1/2/3 1/1/0 → 1/1/0; recrutando 0 → 0; registro mais recente 2026-12-03.",
@@ -11091,6 +12115,12 @@ const REVISAO_PENDENTE = {
   }
  ],
  "l-arginina": [
+  {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 800 → 801; fase 1/2/3 130/150/98 → 130/150/98; recrutando 70 → 70; registro mais recente 2026-12-14.",
+   "fato": "2026-12-14"
+  },
   {
    "data": "2026-12-08",
    "tipo": "estudos",
@@ -11198,6 +12228,12 @@ const REVISAO_PENDENTE = {
   }
  ],
  "l-glutamina": [
+  {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 294 → 294; fase 1/2/3 40/73/45 → 40/73/45; recrutando 22 → 22; registro mais recente 2026-12-10.",
+   "fato": "2026-12-10"
+  },
   {
    "data": "2026-12-02",
    "tipo": "estudos",
@@ -11320,6 +12356,17 @@ const REVISAO_PENDENTE = {
  ],
  "beta-alanina": [
   {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 87 → 87; fase 1/2/3 18/27/6 → 18/27/6; recrutando 9 → 9; registro mais recente 2026-12-14.",
+   "fato": "2026-12-14"
+  },
+  {
+   "data": "2026-12-14",
+   "tipo": "conteudo",
+   "texto": "1 nova(s) revisão(ões) sistemática(s)/meta-análise(s) no PubMed. Reveja evidência e benefícios."
+  },
+  {
    "data": "2026-11-30",
    "tipo": "estudos",
    "texto": "Dados do ClinicalTrials.gov mudaram: estudos 87 → 87; fase 1/2/3 18/27/6 → 18/27/6; recrutando 9 → 9; registro mais recente 2026-11-27.",
@@ -11380,6 +12427,17 @@ const REVISAO_PENDENTE = {
  ],
  "curcumina": [
   {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 406 → 406; fase 1/2/3 59/103/42 → 59/103/42; recrutando 28 → 28; registro mais recente 2026-12-11.",
+   "fato": "2026-12-11"
+  },
+  {
+   "data": "2026-12-14",
+   "tipo": "seguranca",
+   "texto": "Aumento de publicações sobre segurança/efeitos adversos no PubMed (879 → 889 no último ano). Reveja riscos."
+  },
+  {
    "data": "2026-12-07",
    "tipo": "estudos",
    "texto": "Dados do ClinicalTrials.gov mudaram: estudos 405 → 406; fase 1/2/3 59/103/42 → 59/103/42; recrutando 28 → 28; registro mais recente 2026-12-07.",
@@ -11437,6 +12495,12 @@ const REVISAO_PENDENTE = {
  ],
  "berberina": [
   {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 129 → 129; fase 1/2/3 7/20/18 → 7/20/18; recrutando 10 → 11; registro mais recente 2026-12-14.",
+   "fato": "2026-12-14"
+  },
+  {
    "data": "2026-12-07",
    "tipo": "estudos",
    "texto": "Dados do ClinicalTrials.gov mudaram: estudos 128 → 129; fase 1/2/3 7/20/18 → 7/20/18; recrutando 10 → 10; registro mais recente 2026-12-07.",
@@ -11481,6 +12545,18 @@ const REVISAO_PENDENTE = {
   }
  ],
  "cafeina": [
+  {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 1256 → 1260; fase 1/2/3 161/72/70 → 161/73/72; recrutando 118 → 119; registro mais recente 2026-12-11.",
+   "fato": "2026-12-11"
+  },
+  {
+   "data": "2026-12-14",
+   "tipo": "conteudo",
+   "texto": "Bula da FDA atualizada (2026-12-03 → 2026-12-07). Reveja riscos e status.",
+   "fato": "2026-12-07"
+  },
   {
    "data": "2026-12-08",
    "tipo": "conteudo",
@@ -11624,6 +12700,12 @@ const REVISAO_PENDENTE = {
   }
  ],
  "probioticos": [
+  {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 2915 → 2921; fase 1/2/3 158/375/210 → 158/375/210; recrutando 271 → 269; registro mais recente 2026-12-14.",
+   "fato": "2026-12-14"
+  },
   {
    "data": "2026-12-08",
    "tipo": "estudos",
@@ -11788,6 +12870,12 @@ const REVISAO_PENDENTE = {
  ],
  "luteina": [
   {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 147 → 149; fase 1/2/3 9/19/10 → 9/19/10; recrutando 7 → 8; registro mais recente 2026-12-11.",
+   "fato": "2026-12-11"
+  },
+  {
    "data": "2026-12-07",
    "tipo": "estudos",
    "texto": "Dados do ClinicalTrials.gov mudaram: estudos 146 → 147; fase 1/2/3 9/18/10 → 9/19/10; recrutando 7 → 7; registro mais recente 2026-12-04.",
@@ -11850,6 +12938,12 @@ const REVISAO_PENDENTE = {
  ],
  "glucosamina": [
   {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 149 → 149; fase 1/2/3 11/17/33 → 11/17/33; recrutando 10 → 9; registro mais recente 2026-12-11.",
+   "fato": "2026-12-11"
+  },
+  {
    "data": "2026-12-07",
    "tipo": "estudos",
    "texto": "Dados do ClinicalTrials.gov mudaram: estudos 149 → 149; fase 1/2/3 11/17/33 → 11/17/33; recrutando 10 → 10; registro mais recente 2026-12-04.",
@@ -11896,6 +12990,12 @@ const REVISAO_PENDENTE = {
   }
  ],
  "lactoferrina": [
+  {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 174 → 174; fase 1/2/3 17/39/22 → 17/39/22; recrutando 12 → 13; registro mais recente 2026-12-11.",
+   "fato": "2026-12-11"
+  },
   {
    "data": "2026-12-07",
    "tipo": "estudos",
@@ -11953,6 +13053,12 @@ const REVISAO_PENDENTE = {
   }
  ],
  "rapamicina-sirolimo": [
+  {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 1036 → 1036; fase 1/2/3 388/500/104 → 388/500/104; recrutando 78 → 78; registro mais recente 2026-12-14.",
+   "fato": "2026-12-14"
+  },
   {
    "data": "2026-12-08",
    "tipo": "estudos",
@@ -12035,6 +13141,12 @@ const REVISAO_PENDENTE = {
   }
  ],
  "ester-de-cetona-beta-hidroxibutirato": [
+  {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 41 → 42; fase 1/2/3 3/7/2 → 3/7/2; recrutando 3 → 4; registro mais recente 2026-12-14.",
+   "fato": "2026-12-14"
+  },
   {
    "data": "2026-12-02",
    "tipo": "estudos",
@@ -12136,6 +13248,12 @@ const REVISAO_PENDENTE = {
   }
  ],
  "carbetocina": [
+  {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 104 → 105; fase 1/2/3 3/4/13 → 3/4/13; recrutando 11 → 11; registro mais recente 2026-12-11.",
+   "fato": "2026-12-11"
+  },
   {
    "data": "2026-12-07",
    "tipo": "estudos",
@@ -12486,6 +13604,12 @@ const REVISAO_PENDENTE = {
  ],
  "efruxifermina": [
   {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 6 → 6; fase 1/2/3 0/3/3 → 0/3/3; recrutando 2 → 2; registro mais recente 2026-12-11.",
+   "fato": "2026-12-11"
+  },
+  {
    "data": "2026-12-03",
    "tipo": "estudos",
    "texto": "Dados do ClinicalTrials.gov mudaram: estudos 6 → 6; fase 1/2/3 0/3/3 → 0/3/3; recrutando 2 → 2; registro mais recente 2026-12-03.",
@@ -12686,6 +13810,12 @@ const REVISAO_PENDENTE = {
  ],
  "insulina-glargina": [
   {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 727 → 728; fase 1/2/3 78/38/240 → 78/39/240; recrutando 9 → 9; registro mais recente 2026-12-09.",
+   "fato": "2026-12-09"
+  },
+  {
    "data": "2026-12-07",
    "tipo": "conteudo",
    "texto": "1 nova(s) revisão(ões) sistemática(s)/meta-análise(s) no PubMed. Reveja evidência e benefícios."
@@ -12814,6 +13944,11 @@ const REVISAO_PENDENTE = {
   }
  ],
  "insulina-asparte": [
+  {
+   "data": "2026-12-14",
+   "tipo": "aprovacao",
+   "texto": "Situação ou registros na Anvisa mudaram: autorizado → autorizado."
+  },
   {
    "data": "2026-12-08",
    "tipo": "conteudo",
@@ -13045,6 +14180,17 @@ const REVISAO_PENDENTE = {
  ],
  "acido-malico": [
   {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 333 → 334; fase 1/2/3 74/174/32 → 74/174/32; recrutando 16 → 17; registro mais recente 2026-12-14.",
+   "fato": "2026-12-14"
+  },
+  {
+   "data": "2026-12-14",
+   "tipo": "conteudo",
+   "texto": "1 nova(s) revisão(ões) sistemática(s)/meta-análise(s) no PubMed. Reveja evidência e benefícios."
+  },
+  {
    "data": "2026-12-08",
    "tipo": "estudos",
    "texto": "Dados do ClinicalTrials.gov mudaram: estudos 333 → 333; fase 1/2/3 74/174/32 → 74/174/32; recrutando 16 → 16; registro mais recente 2026-12-08.",
@@ -13102,6 +14248,12 @@ const REVISAO_PENDENTE = {
   }
  ],
  "acido-lactico": [
+  {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 1522 → 1526; fase 1/2/3 99/172/162 → 99/172/162; recrutando 138 → 137; registro mais recente 2026-12-14.",
+   "fato": "2026-12-14"
+  },
   {
    "data": "2026-12-08",
    "tipo": "estudos",
@@ -13214,6 +14366,12 @@ const REVISAO_PENDENTE = {
  ],
  "carotenoide": [
   {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 858 → 860; fase 1/2/3 132/244/133 → 132/244/134; recrutando 53 → 55; registro mais recente 2026-12-14.",
+   "fato": "2026-12-14"
+  },
+  {
    "data": "2026-12-08",
    "tipo": "estudos",
    "texto": "Dados do ClinicalTrials.gov mudaram: estudos 858 → 858; fase 1/2/3 132/244/133 → 132/244/133; recrutando 53 → 53; registro mais recente 2026-12-08.",
@@ -13308,6 +14466,17 @@ const REVISAO_PENDENTE = {
  ],
  "flavonoide": [
   {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 569 → 570; fase 1/2/3 79/140/50 → 79/140/50; recrutando 48 → 48; registro mais recente 2026-12-10.",
+   "fato": "2026-12-10"
+  },
+  {
+   "data": "2026-12-14",
+   "tipo": "seguranca",
+   "texto": "Aumento de publicações sobre segurança/efeitos adversos no PubMed (1652 → 1673 no último ano). Reveja riscos."
+  },
+  {
    "data": "2026-12-08",
    "tipo": "estudos",
    "texto": "Dados do ClinicalTrials.gov mudaram: estudos 568 → 569; fase 1/2/3 79/140/50 → 79/140/50; recrutando 47 → 48; registro mais recente 2026-12-08.",
@@ -13394,6 +14563,12 @@ const REVISAO_PENDENTE = {
  ],
  "molibdenio": [
   {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 43 → 43; fase 1/2/3 5/9/3 → 5/9/3; recrutando 5 → 5; registro mais recente 2026-12-10.",
+   "fato": "2026-12-10"
+  },
+  {
    "data": "2026-11-16",
    "tipo": "seguranca",
    "texto": "Situação ou registros na Health Canada mudaram: sem_registro → sem_registro_ativo."
@@ -13415,6 +14590,12 @@ const REVISAO_PENDENTE = {
   }
  ],
  "acido-lipoico": [
+  {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 250 → 250; fase 1/2/3 40/68/38 → 40/68/38; recrutando 18 → 18; registro mais recente 2026-12-14.",
+   "fato": "2026-12-14"
+  },
   {
    "data": "2026-12-08",
    "tipo": "estudos",
@@ -13531,6 +14712,18 @@ const REVISAO_PENDENTE = {
  ],
  "cisteina": [
   {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 749 → 749; fase 1/2/3 115/228/119 → 115/228/119; recrutando 50 → 49; registro mais recente 2026-12-10.",
+   "fato": "2026-12-10"
+  },
+  {
+   "data": "2026-12-14",
+   "tipo": "conteudo",
+   "texto": "Bula da FDA atualizada (2026-11-24 → 2026-08-19). Reveja riscos e status.",
+   "fato": "2026-08-19"
+  },
+  {
    "data": "2026-12-08",
    "tipo": "estudos",
    "texto": "Dados do ClinicalTrials.gov mudaram: estudos 749 → 749; fase 1/2/3 115/228/119 → 115/228/119; recrutando 50 → 50; registro mais recente 2026-12-08.",
@@ -13627,6 +14820,11 @@ const REVISAO_PENDENTE = {
  ],
  "hesperidina": [
   {
+   "data": "2026-12-14",
+   "tipo": "conteudo",
+   "texto": "1 nova(s) revisão(ões) sistemática(s)/meta-análise(s) no PubMed. Reveja evidência e benefícios."
+  },
+  {
    "data": "2026-11-30",
    "tipo": "estudos",
    "texto": "Dados do ClinicalTrials.gov mudaram: estudos 64 → 65; fase 1/2/3 2/7/9 → 3/8/9; recrutando 9 → 10; registro mais recente 2026-11-27.",
@@ -13674,6 +14872,12 @@ const REVISAO_PENDENTE = {
  ],
  "crisina": [
   {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 4 → 5; fase 1/2/3 0/1/0 → 0/1/0; recrutando 1 → 1; registro mais recente 2026-12-11.",
+   "fato": "2026-12-11"
+  },
+  {
    "data": "2026-11-16",
    "tipo": "estudos",
    "texto": "Dados do ClinicalTrials.gov mudaram: estudos 0 → 4; fase 1/2/3 0/0/0 → 0/1/0; recrutando 0 → 1; registro mais recente 2026-10-13."
@@ -13690,6 +14894,12 @@ const REVISAO_PENDENTE = {
   }
  ],
  "flavan-3-ol": [
+  {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 84 → 84; fase 1/2/3 12/9/1 → 12/9/1; recrutando 5 → 5; registro mais recente 2026-12-09.",
+   "fato": "2026-12-09"
+  },
   {
    "data": "2026-12-07",
    "tipo": "estudos",
@@ -13724,6 +14934,12 @@ const REVISAO_PENDENTE = {
   }
  ],
  "bivalirudina": [
+  {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 92 → 92; fase 1/2/3 3/7/23 → 3/7/23; recrutando 6 → 5; registro mais recente 2026-12-11.",
+   "fato": "2026-12-11"
+  },
   {
    "data": "2026-12-02",
    "tipo": "seguranca",
@@ -13765,6 +14981,28 @@ const REVISAO_PENDENTE = {
   }
  ],
  "sodio": [
+  {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 13195 → 13219; fase 1/2/3 1921/2902/2322 → 1922/2910/2325; recrutando 1085 → 1092; registro mais recente 2026-12-14.",
+   "fato": "2026-12-14"
+  },
+  {
+   "data": "2026-12-14",
+   "tipo": "conteudo",
+   "texto": "Bula da FDA atualizada (2026-12-04 → 2026-12-07). Reveja riscos e status.",
+   "fato": "2026-12-07"
+  },
+  {
+   "data": "2026-12-14",
+   "tipo": "conteudo",
+   "texto": "6 nova(s) revisão(ões) sistemática(s)/meta-análise(s) no PubMed. Reveja evidência e benefícios."
+  },
+  {
+   "data": "2026-12-14",
+   "tipo": "seguranca",
+   "texto": "Aumento de publicações sobre segurança/efeitos adversos no PubMed (5658 → 5695 no último ano). Reveja riscos."
+  },
   {
    "data": "2026-12-08",
    "tipo": "conteudo",
@@ -13987,6 +15225,12 @@ const REVISAO_PENDENTE = {
  ],
  "gamacaroteno": [
   {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 3 → 3; fase 1/2/3 1/0/1 → 1/0/1; recrutando 1 → 1; registro mais recente 2026-12-14.",
+   "fato": "2026-12-14"
+  },
+  {
    "data": "2026-11-24",
    "tipo": "estudos",
    "texto": "Dados do ClinicalTrials.gov mudaram: estudos 3 → 3; fase 1/2/3 1/0/1 → 1/0/1; recrutando 1 → 1; registro mais recente 2026-11-24.",
@@ -14032,6 +15276,12 @@ const REVISAO_PENDENTE = {
   }
  ],
  "ghk-cu": [
+  {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 4 → 4; fase 1/2/3 0/1/0 → 0/1/0; recrutando 1 → 1; registro mais recente 2026-12-11.",
+   "fato": "2026-12-11"
+  },
   {
    "data": "2026-12-03",
    "tipo": "estudos",
@@ -14105,6 +15355,12 @@ const REVISAO_PENDENTE = {
  ],
  "acetil-l-carnitina": [
   {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 68 → 69; fase 1/2/3 6/21/9 → 6/21/9; recrutando 2 → 2; registro mais recente 2026-12-11.",
+   "fato": "2026-12-11"
+  },
+  {
    "data": "2026-11-25",
    "tipo": "estudos",
    "texto": "Dados do ClinicalTrials.gov mudaram: estudos 68 → 68; fase 1/2/3 6/21/9 → 6/21/9; recrutando 1 → 2; registro mais recente 2026-11-25.",
@@ -14150,6 +15406,17 @@ const REVISAO_PENDENTE = {
   }
  ],
  "cyclosporine": [
+  {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 1326 → 1326; fase 1/2/3 197/485/252 → 197/485/252; recrutando 82 → 83; registro mais recente 2026-12-11.",
+   "fato": "2026-12-11"
+  },
+  {
+   "data": "2026-12-14",
+   "tipo": "conteudo",
+   "texto": "2 nova(s) revisão(ões) sistemática(s)/meta-análise(s) no PubMed. Reveja evidência e benefícios."
+  },
   {
    "data": "2026-12-07",
    "tipo": "estudos",
@@ -14241,6 +15508,17 @@ const REVISAO_PENDENTE = {
  ],
  "enlicitide-decanoate": [
   {
+   "data": "2026-12-14",
+   "tipo": "seguranca",
+   "texto": "Situação na EMA mudou: sem registro → retirado."
+  },
+  {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 26 → 26; fase 1/2/3 17/2/8 → 17/2/8; recrutando 3 → 3; registro mais recente 2026-12-14.",
+   "fato": "2026-12-14"
+  },
+  {
    "data": "2026-12-08",
    "tipo": "estudos",
    "texto": "Dados do ClinicalTrials.gov mudaram: estudos 26 → 26; fase 1/2/3 17/2/8 → 17/2/8; recrutando 3 → 3; registro mais recente 2026-12-08.",
@@ -14269,6 +15547,17 @@ const REVISAO_PENDENTE = {
  ],
  "enlicitide": [
   {
+   "data": "2026-12-14",
+   "tipo": "seguranca",
+   "texto": "Situação na EMA mudou: sem registro → retirado."
+  },
+  {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 33 → 33; fase 1/2/3 23/3/8 → 23/3/8; recrutando 3 → 3; registro mais recente 2026-12-14.",
+   "fato": "2026-12-14"
+  },
+  {
    "data": "2026-12-08",
    "tipo": "estudos",
    "texto": "Dados do ClinicalTrials.gov mudaram: estudos 33 → 33; fase 1/2/3 23/3/8 → 23/3/8; recrutando 3 → 3; registro mais recente 2026-12-08.",
@@ -14293,6 +15582,17 @@ const REVISAO_PENDENTE = {
   }
  ],
  "angiotensin-ii": [
+  {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 358 → 360; fase 1/2/3 21/71/55 → 21/71/55; recrutando 41 → 40; registro mais recente 2026-12-11.",
+   "fato": "2026-12-11"
+  },
+  {
+   "data": "2026-12-14",
+   "tipo": "conteudo",
+   "texto": "1 nova(s) revisão(ões) sistemática(s)/meta-análise(s) no PubMed. Reveja evidência e benefícios."
+  },
   {
    "data": "2026-12-02",
    "tipo": "aprovacao",
@@ -14342,6 +15642,12 @@ const REVISAO_PENDENTE = {
  ],
  "lypressin": [
   {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 87 → 87; fase 1/2/3 2/19/17 → 2/19/17; recrutando 3 → 3; registro mais recente 2026-12-11.",
+   "fato": "2026-12-11"
+  },
+  {
    "data": "2026-12-07",
    "tipo": "estudos",
    "texto": "Dados do ClinicalTrials.gov mudaram: estudos 87 → 87; fase 1/2/3 2/19/17 → 2/19/17; recrutando 3 → 3; registro mais recente 2026-12-07.",
@@ -14361,6 +15667,17 @@ const REVISAO_PENDENTE = {
   }
  ],
  "somatostatin": [
+  {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 365 → 367; fase 1/2/3 75/118/58 → 75/119/58; recrutando 55 → 55; registro mais recente 2026-12-14.",
+   "fato": "2026-12-14"
+  },
+  {
+   "data": "2026-12-14",
+   "tipo": "seguranca",
+   "texto": "Aumento de publicações sobre segurança/efeitos adversos no PubMed (198 → 204 no último ano). Reveja riscos."
+  },
   {
    "data": "2026-12-08",
    "tipo": "estudos",
@@ -14455,6 +15772,12 @@ const REVISAO_PENDENTE = {
  ],
  "nepidermin": [
   {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 538 → 538; fase 1/2/3 150/241/88 → 150/241/88; recrutando 104 → 107; registro mais recente 2026-12-14.",
+   "fato": "2026-12-14"
+  },
+  {
    "data": "2026-12-08",
    "tipo": "estudos",
    "texto": "Dados do ClinicalTrials.gov mudaram: estudos 537 → 538; fase 1/2/3 149/241/88 → 150/241/88; recrutando 104 → 104; registro mais recente 2026-12-08.",
@@ -14541,6 +15864,12 @@ const REVISAO_PENDENTE = {
  ],
  "troriluzole": [
   {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 15 → 15; fase 1/2/3 1/5/8 → 1/5/8; recrutando 3 → 3; registro mais recente 2026-12-11.",
+   "fato": "2026-12-11"
+  },
+  {
    "data": "2026-11-24",
    "tipo": "estudos",
    "texto": "Dados do ClinicalTrials.gov mudaram: estudos 15 → 15; fase 1/2/3 1/5/8 → 1/5/8; recrutando 3 → 3; registro mais recente 2026-11-24.",
@@ -14554,6 +15883,12 @@ const REVISAO_PENDENTE = {
   }
  ],
  "bulevirtide": [
+  {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 25 → 25; fase 1/2/3 2/4/4 → 2/4/4; recrutando 6 → 6; registro mais recente 2026-12-11.",
+   "fato": "2026-12-11"
+  },
   {
    "data": "2026-12-07",
    "tipo": "estudos",
@@ -14579,6 +15914,12 @@ const REVISAO_PENDENTE = {
  ],
  "somatrogon": [
   {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 10 → 10; fase 1/2/3 1/0/4 → 1/0/4; recrutando 2 → 2; registro mais recente 2026-12-11.",
+   "fato": "2026-12-11"
+  },
+  {
    "data": "2026-12-07",
    "tipo": "estudos",
    "texto": "Dados do ClinicalTrials.gov mudaram: estudos 10 → 10; fase 1/2/3 1/0/4 → 1/0/4; recrutando 2 → 2; registro mais recente 2026-12-07.",
@@ -14602,6 +15943,12 @@ const REVISAO_PENDENTE = {
   }
  ],
  "inositol": [
+  {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 200 → 201; fase 1/2/3 12/28/18 → 12/28/18; recrutando 16 → 16; registro mais recente 2026-12-11.",
+   "fato": "2026-12-11"
+  },
   {
    "data": "2026-12-03",
    "tipo": "estudos",
@@ -14633,6 +15980,11 @@ const REVISAO_PENDENTE = {
   }
  ],
  "clorofila": [
+  {
+   "data": "2026-12-14",
+   "tipo": "conteudo",
+   "texto": "1 nova(s) revisão(ões) sistemática(s)/meta-análise(s) no PubMed. Reveja evidência e benefícios."
+  },
   {
    "data": "2026-12-03",
    "tipo": "estudos",
@@ -14735,6 +16087,17 @@ const REVISAO_PENDENTE = {
  ],
  "bdnf": [
   {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 305 → 305; fase 1/2/3 12/20/6 → 12/20/6; recrutando 36 → 36; registro mais recente 2026-12-11.",
+   "fato": "2026-12-11"
+  },
+  {
+   "data": "2026-12-14",
+   "tipo": "seguranca",
+   "texto": "Aumento de publicações sobre segurança/efeitos adversos no PubMed (626 → 632 no último ano). Reveja riscos."
+  },
+  {
    "data": "2026-12-08",
    "tipo": "seguranca",
    "texto": "Aumento de publicações sobre segurança/efeitos adversos no PubMed (621 → 626 no último ano). Reveja riscos."
@@ -14816,6 +16179,12 @@ const REVISAO_PENDENTE = {
   }
  ],
  "estriol-e3": [
+  {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 82 → 82; fase 1/2/3 15/22/9 → 15/22/9; recrutando 6 → 5; registro mais recente 2026-12-11.",
+   "fato": "2026-12-11"
+  },
   {
    "data": "2026-11-23",
    "tipo": "estudos",
@@ -14900,6 +16269,12 @@ const REVISAO_PENDENTE = {
  ],
  "brivekimig": [
   {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 5 → 5; fase 1/2/3 0/5/0 → 0/5/0; recrutando 3 → 3; registro mais recente 2026-12-11.",
+   "fato": "2026-12-11"
+  },
+  {
    "data": "2026-11-25",
    "tipo": "estudos",
    "texto": "Dados do ClinicalTrials.gov mudaram: estudos 5 → 5; fase 1/2/3 0/5/0 → 0/5/0; recrutando 3 → 3; registro mais recente 2026-11-25.",
@@ -14939,6 +16314,12 @@ const REVISAO_PENDENTE = {
   }
  ],
  "nesiritide": [
+  {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 291 → 291; fase 1/2/3 17/33/20 → 17/33/20; recrutando 19 → 19; registro mais recente 2026-12-11.",
+   "fato": "2026-12-11"
+  },
   {
    "data": "2026-12-07",
    "tipo": "estudos",
@@ -15029,6 +16410,12 @@ const REVISAO_PENDENTE = {
   }
  ],
  "filgrastim": [
+  {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 1745 → 1745; fase 1/2/3 438/949/309 → 438/949/309; recrutando 131 → 133; registro mais recente 2026-12-14.",
+   "fato": "2026-12-14"
+  },
   {
    "data": "2026-12-08",
    "tipo": "estudos",
@@ -15122,6 +16509,12 @@ const REVISAO_PENDENTE = {
  ],
  "ciclosporina": [
   {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 1324 → 1324; fase 1/2/3 196/485/252 → 196/485/252; recrutando 82 → 83; registro mais recente 2026-12-11.",
+   "fato": "2026-12-11"
+  },
+  {
    "data": "2026-12-07",
    "tipo": "estudos",
    "texto": "Dados do ClinicalTrials.gov mudaram: estudos 1324 → 1324; fase 1/2/3 196/485/252 → 196/485/252; recrutando 81 → 82; registro mais recente 2026-12-07.",
@@ -15165,6 +16558,12 @@ const REVISAO_PENDENTE = {
   }
  ],
  "vancomicina": [
+  {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 710 → 711; fase 1/2/3 65/143/126 → 65/143/126; recrutando 79 → 79; registro mais recente 2026-12-11.",
+   "fato": "2026-12-11"
+  },
   {
    "data": "2026-12-08",
    "tipo": "estudos",
@@ -15222,6 +16621,12 @@ const REVISAO_PENDENTE = {
  ],
  "colistina": [
   {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 127 → 128; fase 1/2/3 7/14/39 → 7/14/39; recrutando 16 → 16; registro mais recente 2026-12-11.",
+   "fato": "2026-12-11"
+  },
+  {
    "data": "2026-11-30",
    "tipo": "estudos",
    "texto": "Dados do ClinicalTrials.gov mudaram: estudos 127 → 127; fase 1/2/3 7/14/39 → 7/14/39; recrutando 16 → 16; registro mais recente 2026-11-30.",
@@ -15235,6 +16640,12 @@ const REVISAO_PENDENTE = {
   }
  ],
  "ngf": [
+  {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 368 → 368; fase 1/2/3 51/60/25 → 51/60/25; recrutando 27 → 27; registro mais recente 2026-12-11.",
+   "fato": "2026-12-11"
+  },
   {
    "data": "2026-12-07",
    "tipo": "estudos",
@@ -15266,6 +16677,12 @@ const REVISAO_PENDENTE = {
   }
  ],
  "acido-salicilico": [
+  {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 858 → 867; fase 1/2/3 32/60/51 → 32/60/51; recrutando 63 → 66; registro mais recente 2026-12-14.",
+   "fato": "2026-12-14"
+  },
   {
    "data": "2026-12-08",
    "tipo": "estudos",
@@ -15316,6 +16733,17 @@ const REVISAO_PENDENTE = {
   }
  ],
  "acido-graxo": [
+  {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 6452 → 6457; fase 1/2/3 671/1394/986 → 672/1394/986; recrutando 389 → 388; registro mais recente 2026-12-14.",
+   "fato": "2026-12-14"
+  },
+  {
+   "data": "2026-12-14",
+   "tipo": "seguranca",
+   "texto": "Aumento de publicações sobre segurança/efeitos adversos no PubMed (2449 → 2466 no último ano). Reveja riscos."
+  },
   {
    "data": "2026-12-08",
    "tipo": "estudos",
@@ -15502,6 +16930,17 @@ const REVISAO_PENDENTE = {
  ],
  "selenometionina": [
   {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 48 → 49; fase 1/2/3 6/11/9 → 6/11/9; recrutando 1 → 1; registro mais recente 2026-12-14.",
+   "fato": "2026-12-14"
+  },
+  {
+   "data": "2026-12-14",
+   "tipo": "seguranca",
+   "texto": "Aumento de publicações sobre segurança/efeitos adversos no PubMed (42 → 47 no último ano). Reveja riscos."
+  },
+  {
    "data": "2026-12-07",
    "tipo": "estudos",
    "texto": "Dados do ClinicalTrials.gov mudaram: estudos 48 → 48; fase 1/2/3 6/11/9 → 6/11/9; recrutando 1 → 1; registro mais recente 2026-12-07.",
@@ -15522,6 +16961,12 @@ const REVISAO_PENDENTE = {
   }
  ],
  "acido-azelaico": [
+  {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 48 → 48; fase 1/2/3 8/9/10 → 8/9/10; recrutando 2 → 2; registro mais recente 2026-12-11.",
+   "fato": "2026-12-11"
+  },
   {
    "data": "2026-11-30",
    "tipo": "estudos",
@@ -15568,6 +17013,12 @@ const REVISAO_PENDENTE = {
   }
  ],
  "elritercept": [
+  {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 6 → 6; fase 1/2/3 0/3/3 → 0/3/3; recrutando 6 → 6; registro mais recente 2026-12-09.",
+   "fato": "2026-12-09"
+  },
   {
    "data": "2026-12-07",
    "tipo": "estudos",
@@ -15755,6 +17206,17 @@ const REVISAO_PENDENTE = {
  ],
  "interferon": [
   {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 2156 → 2156; fase 1/2/3 299/759/453 → 299/759/453; recrutando 100 → 101; registro mais recente 2026-12-14.",
+   "fato": "2026-12-14"
+  },
+  {
+   "data": "2026-12-14",
+   "tipo": "seguranca",
+   "texto": "Aumento de publicações sobre segurança/efeitos adversos no PubMed (1412 → 1428 no último ano). Reveja riscos."
+  },
+  {
    "data": "2026-12-08",
    "tipo": "estudos",
    "texto": "Dados do ClinicalTrials.gov mudaram: estudos 2155 → 2156; fase 1/2/3 299/758/453 → 299/759/453; recrutando 100 → 100; registro mais recente 2026-12-08.",
@@ -15867,6 +17329,12 @@ const REVISAO_PENDENTE = {
  ],
  "inbakicept": [
   {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 17 → 17; fase 1/2/3 4/9/3 → 4/9/3; recrutando 5 → 5; registro mais recente 2026-12-11.",
+   "fato": "2026-12-11"
+  },
+  {
    "data": "2026-11-30",
    "tipo": "estudos",
    "texto": "Dados do ClinicalTrials.gov mudaram: estudos 17 → 17; fase 1/2/3 4/9/3 → 4/9/3; recrutando 5 → 5; registro mais recente 2026-11-27.",
@@ -15903,6 +17371,12 @@ const REVISAO_PENDENTE = {
   }
  ],
  "mecapegfilgrastim": [
+  {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 114 → 114; fase 1/2/3 19/41/12 → 19/41/12; recrutando 24 → 24; registro mais recente 2026-12-11.",
+   "fato": "2026-12-11"
+  },
   {
    "data": "2026-12-07",
    "tipo": "estudos",
@@ -15998,6 +17472,12 @@ const REVISAO_PENDENTE = {
  ],
  "etanercept": [
   {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 512 → 512; fase 1/2/3 53/89/111 → 53/89/111; recrutando 18 → 18; registro mais recente 2026-12-14.",
+   "fato": "2026-12-14"
+  },
+  {
    "data": "2026-12-07",
    "tipo": "estudos",
    "texto": "Dados do ClinicalTrials.gov mudaram: estudos 512 → 512; fase 1/2/3 53/89/111 → 53/89/111; recrutando 18 → 18; registro mais recente 2026-12-07.",
@@ -16026,6 +17506,22 @@ const REVISAO_PENDENTE = {
   }
  ],
  "albumin": [
+  {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 3138 → 3141; fase 1/2/3 596/1371/385 → 596/1372/385; recrutando 515 → 512; registro mais recente 2026-12-14.",
+   "fato": "2026-12-14"
+  },
+  {
+   "data": "2026-12-14",
+   "tipo": "conteudo",
+   "texto": "3 nova(s) revisão(ões) sistemática(s)/meta-análise(s) no PubMed. Reveja evidência e benefícios."
+  },
+  {
+   "data": "2026-12-14",
+   "tipo": "seguranca",
+   "texto": "Aumento de publicações sobre segurança/efeitos adversos no PubMed (3159 → 3181 no último ano). Reveja riscos."
+  },
   {
    "data": "2026-12-08",
    "tipo": "estudos",
@@ -16104,6 +17600,11 @@ const REVISAO_PENDENTE = {
   }
  ],
  "epitalon-epithalon": [
+  {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 1 → 0; fase 1/2/3 0/0/0 → 0/0/0; recrutando 0 → 0; registro mais recente sem data."
+  },
   {
    "data": "2026-12-03",
    "tipo": "estudos",
@@ -16227,6 +17728,17 @@ const REVISAO_PENDENTE = {
  ],
  "procalcitonin": [
   {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 312 → 312; fase 1/2/3 1/5/10 → 1/5/10; recrutando 20 → 21; registro mais recente 2026-12-10.",
+   "fato": "2026-12-10"
+  },
+  {
+   "data": "2026-12-14",
+   "tipo": "conteudo",
+   "texto": "2 nova(s) revisão(ões) sistemática(s)/meta-análise(s) no PubMed. Reveja evidência e benefícios."
+  },
+  {
    "data": "2026-12-08",
    "tipo": "conteudo",
    "texto": "1 nova(s) revisão(ões) sistemática(s)/meta-análise(s) no PubMed. Reveja evidência e benefícios."
@@ -16246,6 +17758,11 @@ const REVISAO_PENDENTE = {
  ],
  "dalbavancin": [
   {
+   "data": "2026-12-14",
+   "tipo": "conteudo",
+   "texto": "1 nova(s) revisão(ões) sistemática(s)/meta-análise(s) no PubMed. Reveja evidência e benefícios."
+  },
+  {
    "data": "2026-12-02",
    "tipo": "aprovacao",
    "texto": "Situação na EMA mudou: sem registro → autorizado."
@@ -16263,6 +17780,12 @@ const REVISAO_PENDENTE = {
   }
  ],
  "avexitide": [
+  {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 57 → 57; fase 1/2/3 14/10/1 → 14/10/1; recrutando 7 → 7; registro mais recente 2026-12-14.",
+   "fato": "2026-12-14"
+  },
   {
    "data": "2026-12-01",
    "tipo": "estudos",
@@ -16292,6 +17815,12 @@ const REVISAO_PENDENTE = {
   }
  ],
  "pegfilgrastim": [
+  {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 429 → 429; fase 1/2/3 109/241/72 → 109/241/72; recrutando 31 → 32; registro mais recente 2026-12-14.",
+   "fato": "2026-12-14"
+  },
   {
    "data": "2026-12-07",
    "tipo": "estudos",
@@ -16325,6 +17854,12 @@ const REVISAO_PENDENTE = {
  ],
  "interferon-gamma-1b": [
   {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 256 → 256; fase 1/2/3 47/90/32 → 47/90/32; recrutando 24 → 25; registro mais recente 2026-12-10.",
+   "fato": "2026-12-10"
+  },
+  {
    "data": "2026-12-08",
    "tipo": "estudos",
    "texto": "Dados do ClinicalTrials.gov mudaram: estudos 255 → 256; fase 1/2/3 47/89/32 → 47/90/32; recrutando 24 → 24; registro mais recente 2026-12-08.",
@@ -16344,6 +17879,12 @@ const REVISAO_PENDENTE = {
   }
  ],
  "aldesleukin": [
+  {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 536 → 536; fase 1/2/3 245/319/39 → 245/319/39; recrutando 38 → 37; registro mais recente 2026-12-11.",
+   "fato": "2026-12-11"
+  },
   {
    "data": "2026-12-07",
    "tipo": "estudos",
@@ -16370,6 +17911,12 @@ const REVISAO_PENDENTE = {
   }
  ],
  "lutropin": [
+  {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 353 → 354; fase 1/2/3 30/91/69 → 30/91/70; recrutando 37 → 36; registro mais recente 2026-12-14.",
+   "fato": "2026-12-14"
+  },
   {
    "data": "2026-12-08",
    "tipo": "estudos",
@@ -16413,6 +17960,12 @@ const REVISAO_PENDENTE = {
  ],
  "sargramostim": [
   {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 677 → 678; fase 1/2/3 216/412/65 → 216/413/65; recrutando 40 → 41; registro mais recente 2026-12-14.",
+   "fato": "2026-12-14"
+  },
+  {
    "data": "2026-12-08",
    "tipo": "estudos",
    "texto": "Dados do ClinicalTrials.gov mudaram: estudos 677 → 677; fase 1/2/3 216/412/65 → 216/412/65; recrutando 40 → 40; registro mais recente 2026-12-08.",
@@ -16451,6 +18004,12 @@ const REVISAO_PENDENTE = {
  ],
  "retlirafusp": [
   {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 33 → 34; fase 1/2/3 1/27/1 → 1/28/1; recrutando 4 → 5; registro mais recente 2026-12-11.",
+   "fato": "2026-12-11"
+  },
+  {
    "data": "2026-12-01",
    "tipo": "estudos",
    "texto": "Dados do ClinicalTrials.gov mudaram: estudos 33 → 33; fase 1/2/3 1/27/1 → 1/27/1; recrutando 4 → 4; registro mais recente 2026-12-01.",
@@ -16465,6 +18024,12 @@ const REVISAO_PENDENTE = {
  ],
  "nogapendekin-inbakicept": [
   {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 17 → 17; fase 1/2/3 4/9/3 → 4/9/3; recrutando 5 → 5; registro mais recente 2026-12-11.",
+   "fato": "2026-12-11"
+  },
+  {
    "data": "2026-11-30",
    "tipo": "estudos",
    "texto": "Dados do ClinicalTrials.gov mudaram: estudos 17 → 17; fase 1/2/3 4/9/3 → 4/9/3; recrutando 5 → 5; registro mais recente 2026-11-27.",
@@ -16472,6 +18037,12 @@ const REVISAO_PENDENTE = {
   }
  ],
  "protein-s": [
+  {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 1256 → 1261; fase 1/2/3 282/459/243 → 283/460/243; recrutando 154 → 159; registro mais recente 2026-12-14.",
+   "fato": "2026-12-14"
+  },
   {
    "data": "2026-12-08",
    "tipo": "estudos",
@@ -16521,6 +18092,12 @@ const REVISAO_PENDENTE = {
  ],
  "prothrombin": [
   {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 621 → 623; fase 1/2/3 41/70/94 → 42/70/94; recrutando 53 → 54; registro mais recente 2026-12-14.",
+   "fato": "2026-12-14"
+  },
+  {
    "data": "2026-12-07",
    "tipo": "estudos",
    "texto": "Dados do ClinicalTrials.gov mudaram: estudos 621 → 621; fase 1/2/3 41/70/94 → 41/70/94; recrutando 54 → 53; registro mais recente 2026-12-07.",
@@ -16558,6 +18135,12 @@ const REVISAO_PENDENTE = {
  ],
  "thyrotropin": [
   {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 201 → 201; fase 1/2/3 14/32/23 → 14/32/23; recrutando 18 → 19; registro mais recente 2026-12-11.",
+   "fato": "2026-12-11"
+  },
+  {
    "data": "2026-12-07",
    "tipo": "estudos",
    "texto": "Dados do ClinicalTrials.gov mudaram: estudos 201 → 201; fase 1/2/3 14/32/23 → 14/32/23; recrutando 18 → 18; registro mais recente 2026-12-07.",
@@ -16581,6 +18164,12 @@ const REVISAO_PENDENTE = {
   }
  ],
  "palifermin": [
+  {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 62 → 62; fase 1/2/3 28/37/8 → 28/37/8; recrutando 5 → 5; registro mais recente 2026-12-10.",
+   "fato": "2026-12-10"
+  },
   {
    "data": "2026-12-08",
    "tipo": "estudos",
@@ -16611,6 +18200,12 @@ const REVISAO_PENDENTE = {
   }
  ],
  "abatacept": [
+  {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 327 → 327; fase 1/2/3 55/114/64 → 55/114/64; recrutando 36 → 35; registro mais recente 2026-12-11.",
+   "fato": "2026-12-11"
+  },
   {
    "data": "2026-12-07",
    "tipo": "estudos",
@@ -16646,6 +18241,12 @@ const REVISAO_PENDENTE = {
   }
  ],
  "aflibercept": [
+  {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 618 → 619; fase 1/2/3 67/170/139 → 67/170/139; recrutando 45 → 47; registro mais recente 2026-12-14.",
+   "fato": "2026-12-14"
+  },
   {
    "data": "2026-12-08",
    "tipo": "estudos",
@@ -16690,6 +18291,17 @@ const REVISAO_PENDENTE = {
  ],
  "parathyroid-hormone": [
   {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 628 → 629; fase 1/2/3 62/92/95 → 62/92/95; recrutando 54 → 53; registro mais recente 2026-12-11.",
+   "fato": "2026-12-11"
+  },
+  {
+   "data": "2026-12-14",
+   "tipo": "seguranca",
+   "texto": "Aumento de publicações sobre segurança/efeitos adversos no PubMed (362 → 369 no último ano). Reveja riscos."
+  },
+  {
    "data": "2026-12-07",
    "tipo": "estudos",
    "texto": "Dados do ClinicalTrials.gov mudaram: estudos 628 → 628; fase 1/2/3 62/92/95 → 62/92/95; recrutando 54 → 54; registro mais recente 2026-12-07.",
@@ -16720,6 +18332,12 @@ const REVISAO_PENDENTE = {
  ],
  "conbercept": [
   {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 50 → 51; fase 1/2/3 1/10/8 → 1/10/8; recrutando 3 → 3; registro mais recente 2026-12-10.",
+   "fato": "2026-12-10"
+  },
+  {
    "data": "2026-11-30",
    "tipo": "estudos",
    "texto": "Dados do ClinicalTrials.gov mudaram: estudos 50 → 50; fase 1/2/3 1/10/8 → 1/10/8; recrutando 3 → 3; registro mais recente 2026-11-27.",
@@ -16727,6 +18345,12 @@ const REVISAO_PENDENTE = {
   }
  ],
  "lenograstim": [
+  {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 1739 → 1739; fase 1/2/3 436/948/307 → 436/948/307; recrutando 130 → 132; registro mais recente 2026-12-14.",
+   "fato": "2026-12-14"
+  },
   {
    "data": "2026-12-08",
    "tipo": "estudos",
@@ -16776,6 +18400,12 @@ const REVISAO_PENDENTE = {
  ],
  "molgramostim": [
   {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 678 → 679; fase 1/2/3 220/412/65 → 220/413/65; recrutando 41 → 42; registro mais recente 2026-12-14.",
+   "fato": "2026-12-14"
+  },
+  {
    "data": "2026-12-08",
    "tipo": "estudos",
    "texto": "Dados do ClinicalTrials.gov mudaram: estudos 678 → 678; fase 1/2/3 220/412/65 → 220/412/65; recrutando 41 → 41; registro mais recente 2026-12-08.",
@@ -16813,6 +18443,12 @@ const REVISAO_PENDENTE = {
   }
  ],
  "luspatercept": [
+  {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 74 → 74; fase 1/2/3 6/37/12 → 6/37/12; recrutando 19 → 20; registro mais recente 2026-12-11.",
+   "fato": "2026-12-11"
+  },
   {
    "data": "2026-12-08",
    "tipo": "estudos",
@@ -16868,6 +18504,17 @@ const REVISAO_PENDENTE = {
  ],
  "botulinum-toxin-type-a": [
   {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 1337 → 1340; fase 1/2/3 113/329/326 → 113/329/326; recrutando 89 → 89; registro mais recente 2026-12-14.",
+   "fato": "2026-12-14"
+  },
+  {
+   "data": "2026-12-14",
+   "tipo": "conteudo",
+   "texto": "1 nova(s) revisão(ões) sistemática(s)/meta-análise(s) no PubMed. Reveja evidência e benefícios."
+  },
+  {
    "data": "2026-12-08",
    "tipo": "estudos",
    "texto": "Dados do ClinicalTrials.gov mudaram: estudos 1336 → 1337; fase 1/2/3 113/329/326 → 113/329/326; recrutando 89 → 89; registro mais recente 2026-12-08.",
@@ -16916,6 +18563,12 @@ const REVISAO_PENDENTE = {
  ],
  "1-proteinase-inhibitor": [
   {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 644 → 644; fase 1/2/3 100/183/149 → 100/183/149; recrutando 22 → 21; registro mais recente 2026-12-14.",
+   "fato": "2026-12-14"
+  },
+  {
    "data": "2026-12-03",
    "tipo": "estudos",
    "texto": "Dados do ClinicalTrials.gov mudaram: estudos 644 → 644; fase 1/2/3 100/183/149 → 100/183/149; recrutando 21 → 22; registro mais recente 2026-12-03.",
@@ -16959,6 +18612,12 @@ const REVISAO_PENDENTE = {
   }
  ],
  "lipegfilgrastim": [
+  {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 429 → 429; fase 1/2/3 109/241/72 → 109/241/72; recrutando 31 → 32; registro mais recente 2026-12-14.",
+   "fato": "2026-12-14"
+  },
   {
    "data": "2026-12-07",
    "tipo": "estudos",
@@ -17036,6 +18695,12 @@ const REVISAO_PENDENTE = {
  ],
  "pasireotida": [
   {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 87 → 87; fase 1/2/3 18/45/12 → 18/45/12; recrutando 5 → 4; registro mais recente 2026-12-14.",
+   "fato": "2026-12-14"
+  },
+  {
    "data": "2026-12-02",
    "tipo": "aprovacao",
    "texto": "Situação na EMA mudou: sem registro → autorizado."
@@ -17108,6 +18773,12 @@ const REVISAO_PENDENTE = {
  ],
  "telavancin": [
   {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 17 → 17; fase 1/2/3 3/4/5 → 3/4/5; recrutando 1 → 1; registro mais recente 2026-12-09.",
+   "fato": "2026-12-09"
+  },
+  {
    "data": "2026-12-02",
    "tipo": "seguranca",
    "texto": "Situação na EMA mudou: sem registro → retirado."
@@ -17119,6 +18790,12 @@ const REVISAO_PENDENTE = {
   }
  ],
  "pegvaliase": [
+  {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 20 → 20; fase 1/2/3 1/4/4 → 1/4/4; recrutando 5 → 5; registro mais recente 2026-12-14.",
+   "fato": "2026-12-14"
+  },
   {
    "data": "2026-12-02",
    "tipo": "aprovacao",
@@ -17143,6 +18820,12 @@ const REVISAO_PENDENTE = {
   }
  ],
  "antithrombin": [
+  {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 131 → 132; fase 1/2/3 9/24/28 → 9/24/28; recrutando 13 → 13; registro mais recente 2026-12-14.",
+   "fato": "2026-12-14"
+  },
   {
    "data": "2026-12-07",
    "tipo": "estudos",
@@ -17174,6 +18857,12 @@ const REVISAO_PENDENTE = {
  ],
  "darbepoetin": [
   {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 246 → 246; fase 1/2/3 18/76/100 → 18/76/100; recrutando 11 → 10; registro mais recente 2026-12-14.",
+   "fato": "2026-12-14"
+  },
+  {
    "data": "2026-12-07",
    "tipo": "estudos",
    "texto": "Dados do ClinicalTrials.gov mudaram: estudos 246 → 246; fase 1/2/3 18/76/100 → 18/76/100; recrutando 11 → 11; registro mais recente 2026-12-04.",
@@ -17191,6 +18880,12 @@ const REVISAO_PENDENTE = {
   }
  ],
  "choriogonadotropin": [
+  {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 404 → 404; fase 1/2/3 22/57/63 → 22/57/63; recrutando 25 → 25; registro mais recente 2026-12-11.",
+   "fato": "2026-12-11"
+  },
   {
    "data": "2026-12-08",
    "tipo": "estudos",
@@ -17301,6 +18996,12 @@ const REVISAO_PENDENTE = {
  ],
  "anakinra": [
   {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 219 → 219; fase 1/2/3 51/114/40 → 51/114/40; recrutando 20 → 19; registro mais recente 2026-12-11.",
+   "fato": "2026-12-11"
+  },
+  {
    "data": "2026-12-08",
    "tipo": "estudos",
    "texto": "Dados do ClinicalTrials.gov mudaram: estudos 219 → 219; fase 1/2/3 51/114/40 → 51/114/40; recrutando 20 → 20; registro mais recente 2026-12-08.",
@@ -17366,6 +19067,11 @@ const REVISAO_PENDENTE = {
   }
  ],
  "belatacept": [
+  {
+   "data": "2026-12-14",
+   "tipo": "conteudo",
+   "texto": "1 nova(s) revisão(ões) sistemática(s)/meta-análise(s) no PubMed. Reveja evidência e benefícios."
+  },
   {
    "data": "2026-12-02",
    "tipo": "aprovacao",
@@ -17602,6 +19308,12 @@ const REVISAO_PENDENTE = {
  ],
  "efgartigimod": [
   {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 86 → 86; fase 1/2/3 9/36/34 → 9/36/34; recrutando 23 → 23; registro mais recente 2026-12-14.",
+   "fato": "2026-12-14"
+  },
+  {
    "data": "2026-12-02",
    "tipo": "aprovacao",
    "texto": "Situação na EMA mudou: sem registro → autorizado."
@@ -17676,6 +19388,12 @@ const REVISAO_PENDENTE = {
  ],
  "efineptakin": [
   {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 36 → 36; fase 1/2/3 27/12/0 → 27/12/0; recrutando 4 → 4; registro mais recente 2026-12-11.",
+   "fato": "2026-12-11"
+  },
+  {
    "data": "2026-12-03",
    "tipo": "estudos",
    "texto": "Dados do ClinicalTrials.gov mudaram: estudos 36 → 36; fase 1/2/3 27/12/0 → 27/12/0; recrutando 4 → 4; registro mais recente 2026-12-03.",
@@ -17721,6 +19439,12 @@ const REVISAO_PENDENTE = {
   }
  ],
  "goflikicept": [
+  {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 7 → 8; fase 1/2/3 1/1/5 → 1/2/6; recrutando 2 → 2; registro mais recente 2026-12-11.",
+   "fato": "2026-12-11"
+  },
   {
    "data": "2026-12-08",
    "tipo": "estudos",
@@ -17777,6 +19501,12 @@ const REVISAO_PENDENTE = {
  ],
  "gozetotide": [
   {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 32 → 33; fase 1/2/3 6/15/5 → 6/16/5; recrutando 7 → 7; registro mais recente 2026-12-09.",
+   "fato": "2026-12-09"
+  },
+  {
    "data": "2026-12-02",
    "tipo": "aprovacao",
    "texto": "Situação na EMA mudou: sem registro → autorizado."
@@ -17820,6 +19550,12 @@ const REVISAO_PENDENTE = {
   }
  ],
  "daptomicina": [
+  {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 122 → 122; fase 1/2/3 9/21/20 → 9/21/20; recrutando 6 → 6; registro mais recente 2026-12-11.",
+   "fato": "2026-12-11"
+  },
   {
    "data": "2026-12-08",
    "tipo": "estudos",
@@ -17873,6 +19609,17 @@ const REVISAO_PENDENTE = {
   }
  ],
  "niacinamida": [
+  {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 1478 → 1482; fase 1/2/3 322/569/222 → 322/569/222; recrutando 105 → 106; registro mais recente 2026-12-14.",
+   "fato": "2026-12-14"
+  },
+  {
+   "data": "2026-12-14",
+   "tipo": "conteudo",
+   "texto": "1 nova(s) revisão(ões) sistemática(s)/meta-análise(s) no PubMed. Reveja evidência e benefícios."
+  },
   {
    "data": "2026-12-08",
    "tipo": "aprovacao",
@@ -17938,6 +19685,12 @@ const REVISAO_PENDENTE = {
  ],
  "isoleucina": [
   {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 65 → 65; fase 1/2/3 5/7/4 → 5/7/4; recrutando 5 → 4; registro mais recente 2026-12-09.",
+   "fato": "2026-12-09"
+  },
+  {
    "data": "2026-12-08",
    "tipo": "fase",
    "texto": "há registro na FDA, mas o catálogo marca 'Não classificado'."
@@ -17946,6 +19699,78 @@ const REVISAO_PENDENTE = {
    "data": "2026-12-08",
    "tipo": "fase",
    "texto": "aprovação oficial detectada; o site já mostra 'Aprovado' automaticamente. Revise o texto do catálogo."
+  }
+ ],
+ "cbl-514": [
+  {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 16 → 17; fase 1/2/3 1/12/3 → 1/13/3; recrutando 3 → 3; registro mais recente 2026-12-11.",
+   "fato": "2026-12-11"
+  }
+ ],
+ "azd9550": [
+  {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 7 → 7; fase 1/2/3 5/3/0 → 5/3/0; recrutando 1 → 2; registro mais recente 2026-12-11.",
+   "fato": "2026-12-11"
+  }
+ ],
+ "pf-08653945": [
+  {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 2 → 2; fase 1/2/3 1/1/0 → 1/1/0; recrutando 0 → 0; registro mais recente 2026-12-11.",
+   "fato": "2026-12-11"
+  }
+ ],
+ "corticorelin": [
+  {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 39 → 39; fase 1/2/3 6/9/3 → 6/9/3; recrutando 5 → 4; registro mais recente 2026-12-11.",
+   "fato": "2026-12-11"
+  }
+ ],
+ "interferon-1a": [
+  {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 86 → 86; fase 1/2/3 11/29/14 → 11/29/14; recrutando 4 → 4; registro mais recente 2026-12-11.",
+   "fato": "2026-12-11"
+  }
+ ],
+ "interferon-1b": [
+  {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 93 → 93; fase 1/2/3 21/39/19 → 21/39/19; recrutando 4 → 4; registro mais recente 2026-12-11.",
+   "fato": "2026-12-11"
+  }
+ ],
+ "etakafusp": [
+  {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 2 → 2; fase 1/2/3 2/0/0 → 2/0/0; recrutando 0 → 0; registro mais recente 2026-12-10.",
+   "fato": "2026-12-10"
+  }
+ ],
+ "cenegermin": [
+  {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 25 → 25; fase 1/2/3 6/8/4 → 6/8/4; recrutando 2 → 2; registro mais recente 2026-12-11.",
+   "fato": "2026-12-11"
+  }
+ ],
+ "omega-3": [
+  {
+   "data": "2026-12-14",
+   "tipo": "estudos",
+   "texto": "Dados do ClinicalTrials.gov mudaram: estudos 1590 → 1590; fase 1/2/3 100/271/209 → 100/271/209; recrutando 94 → 93; registro mais recente 2026-12-14.",
+   "fato": "2026-12-14"
   }
  ]
 };

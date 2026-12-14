@@ -1,7 +1,7 @@
 {
-  "gerado_em": "2026-12-08T22:44:34.861996+00:00",
+  "gerado_em": "2026-12-14T17:00:44.728873+00:00",
   "origem": "Catálogo executado em navegador, incluindo medicamentos e formas relacionadas.",
-  "registros_analisados": 5867,
+  "registros_analisados": 5843,
   "grupos_de_possivel_conflito": [
     {
       "chave": "abasaglar",
@@ -24,7 +24,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:11:00+00:00",
+                "coletadaEm": "2026-12-14T16:37:17+00:00",
                 "bulas": [
                   {
                     "setid": "d5e07a0c-7e14-4756-9152-9fea485d654a",
@@ -65,7 +65,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:27:19+00:00",
+                "coletadaEm": "2026-12-14T16:49:40+00:00",
                 "bulas": [
                   {
                     "setid": "d5e07a0c-7e14-4756-9152-9fea485d654a",
@@ -166,7 +166,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:32:04+00:00",
+                "coletadaEm": "2026-12-14T16:53:17+00:00",
                 "bulas": [
                   {
                     "setid": "5d0b1256-1981-4519-94f4-a4a2f98bd8a3",
@@ -226,7 +226,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:11:00+00:00",
+                "coletadaEm": "2026-12-14T16:37:17+00:00",
                 "bulas": [
                   {
                     "setid": "d5e07a0c-7e14-4756-9152-9fea485d654a",
@@ -294,7 +294,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:11:00+00:00",
+                "coletadaEm": "2026-12-14T16:37:17+00:00",
                 "bulas": [
                   {
                     "setid": "d5e07a0c-7e14-4756-9152-9fea485d654a",
@@ -335,7 +335,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:27:22+00:00",
+                "coletadaEm": "2026-12-14T16:49:45+00:00",
                 "bulas": [
                   {
                     "setid": "b34cd3ff-d0af-4852-b4ef-2a8b4a93aeae",
@@ -382,7 +382,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:11:00+00:00",
+                "coletadaEm": "2026-12-14T16:37:17+00:00",
                 "bulas": [
                   {
                     "setid": "d5e07a0c-7e14-4756-9152-9fea485d654a",
@@ -423,7 +423,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:27:22+00:00",
+                "coletadaEm": "2026-12-14T16:49:45+00:00",
                 "bulas": [
                   {
                     "setid": "b34cd3ff-d0af-4852-b4ef-2a8b4a93aeae",
@@ -615,7 +615,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:28:30+00:00",
+                "coletadaEm": "2026-12-14T16:50:36+00:00",
                 "bulas": [
                   {
                     "setid": "d35d9fbb-4dd6-4565-9d5a-a14ceaafc021",
@@ -892,7 +892,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:11:00+00:00",
+                "coletadaEm": "2026-12-14T16:37:17+00:00",
                 "bulas": [
                   {
                     "setid": "d5e07a0c-7e14-4756-9152-9fea485d654a",
@@ -1424,11 +1424,19 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:13:28+00:00",
+                "coletadaEm": "2026-12-14T16:39:18+00:00",
                 "bulas": [
                   {
-                    "setid": "25279d46-6bad-471f-8bd6-736d53cfd942",
-                    "titulo": "TEXACORT (HYDROCORTISONE) SOLUTION [MISSION PHARMACAL COMPANY]",
+                    "setid": "6214b0e3-77c0-b302-e063-6294a90a7942",
+                    "titulo": "HYDROCORTISONE SOLUTION [CORAL WAY PHARMA LLC]",
+                    "validacao": {
+                      "estado": "nome_compativel",
+                      "termo_referencia": "hydrocortisone"
+                    }
+                  },
+                  {
+                    "setid": "7c1d2c8c-26e2-432f-b983-505f259665a9",
+                    "titulo": "HYDROCORTISONE ACETATE SUPPOSITORY [PATRIN PHARMA, INC]",
                     "validacao": {
                       "estado": "nome_compativel",
                       "termo_referencia": "hydrocortisone"
@@ -1457,7 +1465,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:20:45+00:00",
+                "coletadaEm": "2026-12-14T16:44:47+00:00",
                 "bulas": [
                   {
                     "setid": "cc158d11-f356-4696-8b73-5d2681dcbcf2",
@@ -1896,7 +1904,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:35:47+00:00",
+                "coletadaEm": "2026-12-14T16:56:12+00:00",
                 "bulas": [
                   {
                     "setid": "01411972-df40-4ccf-88f0-d3220e5abda9",
@@ -2676,7 +2684,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:25:06+00:00",
+                "coletadaEm": "2026-12-14T16:47:50+00:00",
                 "bulas": [
                   {
                     "setid": "4c31f28a-b0db-4762-a293-554118b2328f",
@@ -2969,7 +2977,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:11:00+00:00",
+                "coletadaEm": "2026-12-14T16:37:17+00:00",
                 "bulas": [
                   {
                     "setid": "d5e07a0c-7e14-4756-9152-9fea485d654a",
@@ -3011,7 +3019,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:33:13+00:00",
+                "coletadaEm": "2026-12-14T16:54:13+00:00",
                 "bulas": [
                   {
                     "setid": "e7af6a7a-8046-4fb4-9979-4ec4230b23aa",
@@ -3050,7 +3058,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:11:00+00:00",
+                "coletadaEm": "2026-12-14T16:37:17+00:00",
                 "bulas": [
                   {
                     "setid": "d5e07a0c-7e14-4756-9152-9fea485d654a",
@@ -3092,7 +3100,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:33:13+00:00",
+                "coletadaEm": "2026-12-14T16:54:13+00:00",
                 "bulas": [
                   {
                     "setid": "e7af6a7a-8046-4fb4-9979-4ec4230b23aa",
@@ -3132,7 +3140,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:32:01+00:00",
+                "coletadaEm": "2026-12-14T16:53:20+00:00",
                 "bulas": [
                   {
                     "setid": "0fd36cb9-c4f6-4167-93c9-8530865db3f9",
@@ -3415,7 +3423,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:11:59+00:00",
+                "coletadaEm": "2026-12-14T16:38:02+00:00",
                 "bulas": [
                   {
                     "setid": "c23d89e9-b00b-4520-e053-2995a90a95af",
@@ -3531,7 +3539,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:21:08+00:00",
+                "coletadaEm": "2026-12-14T16:45:01+00:00",
                 "bulas": [
                   {
                     "setid": "933e28ef-05e8-419e-a786-21eab67f33a2",
@@ -3777,7 +3785,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:31:34+00:00",
+                "coletadaEm": "2026-12-14T16:52:58+00:00",
                 "bulas": [
                   {
                     "setid": "b2a9f856-3ef7-8da4-920c-f738e4f1f7d7",
@@ -3885,7 +3893,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:12:48+00:00",
+                "coletadaEm": "2026-12-14T16:38:39+00:00",
                 "bulas": [
                   {
                     "setid": "7d655d6d-01da-488c-bd4e-c7fbe0ace38c",
@@ -4158,7 +4166,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:11:00+00:00",
+                "coletadaEm": "2026-12-14T16:37:17+00:00",
                 "bulas": [
                   {
                     "setid": "d5e07a0c-7e14-4756-9152-9fea485d654a",
@@ -4199,7 +4207,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:27:30+00:00",
+                "coletadaEm": "2026-12-14T16:49:48+00:00",
                 "bulas": [
                   {
                     "setid": "5162b93e-5775-4581-a5e9-e8783ae0acd7",
@@ -4403,7 +4411,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:12:48+00:00",
+                "coletadaEm": "2026-12-14T16:38:39+00:00",
                 "bulas": [
                   {
                     "setid": "7d655d6d-01da-488c-bd4e-c7fbe0ace38c",
@@ -4971,7 +4979,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:17:55+00:00",
+                "coletadaEm": "2026-12-14T16:42:43+00:00",
                 "bulas": [
                   {
                     "setid": "06c529fc-272c-f889-f5e5-7f3e5ef2c59d",
@@ -5704,11 +5712,11 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:25:48+00:00",
+                "coletadaEm": "2026-12-14T16:48:47+00:00",
                 "bulas": [
                   {
-                    "setid": "f0a2acff-e9d8-496f-87fa-bc7f13d50712",
-                    "titulo": "METFORMIN HYDROCHLORIDE TABLET, EXTENDED RELEASE [ALIGNSCIENCE PHARMA INC.]",
+                    "setid": "2655ec6d-4528-91ef-e063-6394a90a4386",
+                    "titulo": "METFORMIN HYDROCHLORIDE TABLET, FILM COATED [COUPLER LLC]",
                     "validacao": {
                       "estado": "nome_compativel",
                       "termo_referencia": "metformin"
@@ -5762,7 +5770,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:11:01+00:00",
+                "coletadaEm": "2026-12-14T16:37:18+00:00",
                 "bulas": [
                   {
                     "setid": "ab322675-4769-45b0-b146-14fbaa3135d0",
@@ -6011,7 +6019,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:22:40+00:00",
+                "coletadaEm": "2026-12-14T16:46:10+00:00",
                 "bulas": [
                   {
                     "setid": "d69003ee-0b6f-47a9-834e-ba59c02f566c",
@@ -6204,6 +6212,54 @@
       "estado": "inconclusivo"
     },
     {
+      "chave": "busnoron",
+      "registros": [
+        {
+          "id": "buspirona",
+          "nome": "Buspirona",
+          "termos": [
+            {
+              "termo": "Busnoron",
+              "origem": "marca"
+            }
+          ],
+          "fontes_cadastradas": [
+            {
+              "nome": "Buspirona",
+              "fontes": [
+                "ChEMBL CHEMBL49 (https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL49/)",
+                "Anvisa (dados abertos)",
+                "DailyMed"
+              ],
+              "snapshot_bulas": null
+            }
+          ]
+        },
+        {
+          "id": "buspirone",
+          "nome": "Buspirone",
+          "termos": [
+            {
+              "termo": "Busnoron",
+              "origem": "marca"
+            }
+          ],
+          "fontes_cadastradas": [
+            {
+              "nome": "Buspirone",
+              "fontes": [
+                "ChEMBL CHEMBL1200399 (https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL1200399/)",
+                "Anvisa (dados abertos)",
+                "DailyMed"
+              ],
+              "snapshot_bulas": null
+            }
+          ]
+        }
+      ],
+      "estado": "inconclusivo"
+    },
+    {
       "chave": "bynfezia-pen",
       "registros": [
         {
@@ -6223,7 +6279,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:11:51+00:00",
+                "coletadaEm": "2026-12-14T16:37:56+00:00",
                 "bulas": [
                   {
                     "setid": "e5c21813-4714-4f23-be8b-765bd58f63b3",
@@ -6407,7 +6463,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:14:38+00:00",
+                "coletadaEm": "2026-12-14T16:40:08+00:00",
                 "bulas": [
                   {
                     "setid": "c82eb602-12e1-692b-d660-f8d5b5736b54",
@@ -6568,7 +6624,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:30:20+00:00",
+                "coletadaEm": "2026-12-14T16:52:07+00:00",
                 "bulas": [
                   {
                     "setid": "df918ec2-0907-443f-a52a-b72866959644",
@@ -6579,8 +6635,8 @@
                     }
                   },
                   {
-                    "setid": "74e1ec6e-1630-4654-895c-2bd355f939e7",
-                    "titulo": "RELEUKO (FILGRASTIM) INJECTION, SOLUTION [AMNEAL PHARMACEUTICALS LLC]",
+                    "setid": "c0d1c22b-566b-4776-bdbf-00f96dad0cae",
+                    "titulo": "ZARXIO (FILGRASTIM-SNDZ) INJECTION, SOLUTION [SANDOZ INC.]",
                     "validacao": {
                       "estado": "nome_compativel",
                       "termo_referencia": "Filgrastim"
@@ -6610,7 +6666,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:31:33+00:00",
+                "coletadaEm": "2026-12-14T16:53:00+00:00",
                 "bulas": [
                   {
                     "setid": "c48fe1a7-63d7-4dce-bb53-a913cb0ade83",
@@ -6793,7 +6849,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:30:20+00:00",
+                "coletadaEm": "2026-12-14T16:52:07+00:00",
                 "bulas": [
                   {
                     "setid": "df918ec2-0907-443f-a52a-b72866959644",
@@ -6804,8 +6860,8 @@
                     }
                   },
                   {
-                    "setid": "74e1ec6e-1630-4654-895c-2bd355f939e7",
-                    "titulo": "RELEUKO (FILGRASTIM) INJECTION, SOLUTION [AMNEAL PHARMACEUTICALS LLC]",
+                    "setid": "c0d1c22b-566b-4776-bdbf-00f96dad0cae",
+                    "titulo": "ZARXIO (FILGRASTIM-SNDZ) INJECTION, SOLUTION [SANDOZ INC.]",
                     "validacao": {
                       "estado": "nome_compativel",
                       "termo_referencia": "Filgrastim"
@@ -6835,7 +6891,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:31:33+00:00",
+                "coletadaEm": "2026-12-14T16:53:00+00:00",
                 "bulas": [
                   {
                     "setid": "c48fe1a7-63d7-4dce-bb53-a913cb0ade83",
@@ -6875,7 +6931,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:28:12+00:00",
+                "coletadaEm": "2026-12-14T16:50:22+00:00",
                 "bulas": [
                   {
                     "setid": "7bb2078d-17c2-4e6a-9f61-26c7ecbce945",
@@ -7183,7 +7239,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:32:13+00:00",
+                "coletadaEm": "2026-12-14T16:53:28+00:00",
                 "bulas": [
                   {
                     "setid": "1e9d5093-fbfc-470a-8520-811c46a8870c",
@@ -7244,7 +7300,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:32:28+00:00",
+                "coletadaEm": "2026-12-14T16:53:38+00:00",
                 "bulas": [
                   {
                     "setid": "1e94155f-19be-4944-b197-be4edbb4faf9",
@@ -7360,7 +7416,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:33:30+00:00",
+                "coletadaEm": "2026-12-14T16:54:27+00:00",
                 "bulas": [
                   {
                     "setid": "b52dfa36-f90b-4e19-9b5e-26db9d04df2b",
@@ -7469,7 +7525,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:31:34+00:00",
+                "coletadaEm": "2026-12-14T16:52:58+00:00",
                 "bulas": [
                   {
                     "setid": "b2a9f856-3ef7-8da4-920c-f738e4f1f7d7",
@@ -7770,7 +7826,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:32:01+00:00",
+                "coletadaEm": "2026-12-14T16:53:20+00:00",
                 "bulas": [
                   {
                     "setid": "0fd36cb9-c4f6-4167-93c9-8530865db3f9",
@@ -7831,7 +7887,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:28:42+00:00",
+                "coletadaEm": "2026-12-14T16:50:45+00:00",
                 "bulas": [
                   {
                     "setid": "3c39dcea-d8f7-8594-01e6-24e8d6fa4d2f",
@@ -8515,7 +8571,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:34:45+00:00",
+                "coletadaEm": "2026-12-14T16:55:25+00:00",
                 "bulas": [
                   {
                     "setid": "fc94baa4-3606-48bc-a781-9617ab6960ef",
@@ -8768,7 +8824,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:35:16+00:00",
+                "coletadaEm": "2026-12-14T16:55:48+00:00",
                 "bulas": [
                   {
                     "setid": "f5070a92-96b8-476a-a2dc-18b22d95e5e0",
@@ -8884,7 +8940,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:34:55+00:00",
+                "coletadaEm": "2026-12-14T16:55:32+00:00",
                 "bulas": [
                   {
                     "setid": "2d9d90a6-63e6-46ef-96ff-dd6519ae7b6c",
@@ -8945,7 +9001,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:29:40+00:00",
+                "coletadaEm": "2026-12-14T16:51:29+00:00",
                 "bulas": [
                   {
                     "setid": "39c9013f-2c63-4369-9dc5-618d18f6ca1c",
@@ -9005,7 +9061,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:29:03+00:00",
+                "coletadaEm": "2026-12-14T16:51:01+00:00",
                 "bulas": [
                   {
                     "setid": "cd270093-c6a8-4596-a4ab-e6aa0a2c8a0c",
@@ -9065,7 +9121,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:34:56+00:00",
+                "coletadaEm": "2026-12-14T16:55:33+00:00",
                 "bulas": [
                   {
                     "setid": "22c56f2a-f73c-60e7-e054-00144ff88e88",
@@ -9126,7 +9182,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:35:18+00:00",
+                "coletadaEm": "2026-12-14T16:55:49+00:00",
                 "bulas": [
                   {
                     "setid": "d53a911f-070d-498a-8a61-baab72b9d0fe",
@@ -9195,7 +9251,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:35:13+00:00",
+                "coletadaEm": "2026-12-14T16:55:46+00:00",
                 "bulas": [
                   {
                     "setid": "7104d9e5-9910-47f5-9a93-741ac50f43b6",
@@ -9456,7 +9512,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:35:35+00:00",
+                "coletadaEm": "2026-12-14T16:56:03+00:00",
                 "bulas": [
                   {
                     "setid": "290ed754-758c-9cae-e063-6294a90ae68b",
@@ -9613,7 +9669,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:35:47+00:00",
+                "coletadaEm": "2026-12-14T16:56:12+00:00",
                 "bulas": [
                   {
                     "setid": "01411972-df40-4ccf-88f0-d3220e5abda9",
@@ -9914,7 +9970,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:33:04+00:00",
+                "coletadaEm": "2026-12-14T16:54:07+00:00",
                 "bulas": [
                   {
                     "setid": "b23ad666-8ce0-4e0b-9eff-c6983ac5f7e6",
@@ -9975,7 +10031,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:33:33+00:00",
+                "coletadaEm": "2026-12-14T16:54:29+00:00",
                 "bulas": [
                   {
                     "setid": "1e9d5093-fbfc-470a-8520-811c46a8870c",
@@ -10051,7 +10107,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:26:38+00:00",
+                "coletadaEm": "2026-12-14T16:49:13+00:00",
                 "bulas": [
                   {
                     "setid": "b4dfe70f-0a86-4488-9ba1-dcd8f86cbfcd",
@@ -10274,7 +10330,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:14:24+00:00",
+                "coletadaEm": "2026-12-14T16:39:37+00:00",
                 "bulas": [
                   {
                     "setid": "f93b2baa-03ac-4650-b35a-20b818d712d6",
@@ -10712,7 +10768,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:23:32+00:00",
+                "coletadaEm": "2026-12-14T16:46:47+00:00",
                 "bulas": [
                   {
                     "setid": "72719958-7454-4c54-9bb4-f3054d0c5d82",
@@ -11090,7 +11146,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:15:20+00:00",
+                "coletadaEm": "2026-12-14T16:40:45+00:00",
                 "bulas": [
                   {
                     "setid": "4c0e1356-d14f-cfb4-e063-6294a90acd27",
@@ -11300,7 +11356,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:20:45+00:00",
+                "coletadaEm": "2026-12-14T16:44:47+00:00",
                 "bulas": [
                   {
                     "setid": "cc158d11-f356-4696-8b73-5d2681dcbcf2",
@@ -11359,11 +11415,19 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:13:28+00:00",
+                "coletadaEm": "2026-12-14T16:39:18+00:00",
                 "bulas": [
                   {
-                    "setid": "25279d46-6bad-471f-8bd6-736d53cfd942",
-                    "titulo": "TEXACORT (HYDROCORTISONE) SOLUTION [MISSION PHARMACAL COMPANY]",
+                    "setid": "6214b0e3-77c0-b302-e063-6294a90a7942",
+                    "titulo": "HYDROCORTISONE SOLUTION [CORAL WAY PHARMA LLC]",
+                    "validacao": {
+                      "estado": "nome_compativel",
+                      "termo_referencia": "hydrocortisone"
+                    }
+                  },
+                  {
+                    "setid": "7c1d2c8c-26e2-432f-b983-505f259665a9",
+                    "titulo": "HYDROCORTISONE ACETATE SUPPOSITORY [PATRIN PHARMA, INC]",
                     "validacao": {
                       "estado": "nome_compativel",
                       "termo_referencia": "hydrocortisone"
@@ -11419,7 +11483,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:20:45+00:00",
+                "coletadaEm": "2026-12-14T16:44:47+00:00",
                 "bulas": [
                   {
                     "setid": "cc158d11-f356-4696-8b73-5d2681dcbcf2",
@@ -11478,7 +11542,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:20:45+00:00",
+                "coletadaEm": "2026-12-14T16:44:47+00:00",
                 "bulas": [
                   {
                     "setid": "cc158d11-f356-4696-8b73-5d2681dcbcf2",
@@ -11537,7 +11601,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:20:45+00:00",
+                "coletadaEm": "2026-12-14T16:44:47+00:00",
                 "bulas": [
                   {
                     "setid": "cc158d11-f356-4696-8b73-5d2681dcbcf2",
@@ -11596,7 +11660,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:20:45+00:00",
+                "coletadaEm": "2026-12-14T16:44:47+00:00",
                 "bulas": [
                   {
                     "setid": "cc158d11-f356-4696-8b73-5d2681dcbcf2",
@@ -11902,7 +11966,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:22:40+00:00",
+                "coletadaEm": "2026-12-14T16:46:10+00:00",
                 "bulas": [
                   {
                     "setid": "d69003ee-0b6f-47a9-834e-ba59c02f566c",
@@ -12324,7 +12388,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:29:40+00:00",
+                "coletadaEm": "2026-12-14T16:51:29+00:00",
                 "bulas": [
                   {
                     "setid": "39c9013f-2c63-4369-9dc5-618d18f6ca1c",
@@ -12382,7 +12446,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:15:20+00:00",
+                "coletadaEm": "2026-12-14T16:40:45+00:00",
                 "bulas": [
                   {
                     "setid": "4c0e1356-d14f-cfb4-e063-6294a90acd27",
@@ -12450,7 +12514,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:19:50+00:00",
+                "coletadaEm": "2026-12-14T16:44:03+00:00",
                 "bulas": [
                   {
                     "setid": "a586b484-1b46-40b9-9508-fd28002ad383",
@@ -12852,7 +12916,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:12:48+00:00",
+                "coletadaEm": "2026-12-14T16:38:39+00:00",
                 "bulas": [
                   {
                     "setid": "7d655d6d-01da-488c-bd4e-c7fbe0ace38c",
@@ -13259,7 +13323,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:15:20+00:00",
+                "coletadaEm": "2026-12-14T16:40:45+00:00",
                 "bulas": [
                   {
                     "setid": "4c0e1356-d14f-cfb4-e063-6294a90acd27",
@@ -13325,7 +13389,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:15:20+00:00",
+                "coletadaEm": "2026-12-14T16:40:45+00:00",
                 "bulas": [
                   {
                     "setid": "4c0e1356-d14f-cfb4-e063-6294a90acd27",
@@ -13391,7 +13455,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:15:20+00:00",
+                "coletadaEm": "2026-12-14T16:40:45+00:00",
                 "bulas": [
                   {
                     "setid": "4c0e1356-d14f-cfb4-e063-6294a90acd27",
@@ -13834,7 +13898,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:21:11+00:00",
+                "coletadaEm": "2026-12-14T16:45:07+00:00",
                 "bulas": [
                   {
                     "setid": "33de419e-a89b-47e5-952b-87e837f5d531",
@@ -13853,8 +13917,8 @@
                     }
                   },
                   {
-                    "setid": "4fedef4f-ec96-4f36-b2f0-01e243e3b89e",
-                    "titulo": "DEXAMETHASONE SODIUM PHOSPHATE INJECTION, SOLUTION [FRESENIUS KABI USA, LLC]",
+                    "setid": "02d25ab8-8f51-452b-b944-f569fbae36fe",
+                    "titulo": "DEXAMETHASONE SODIUM PHOSPHATE (DEXAMETHASONE SODIUM PHOSPHATE) INJECTION, SOLUTION [PHLOW CORPORATION]",
                     "validacao": {
                       "estado": "nome_compativel",
                       "termo_referencia": "dexamethasone"
@@ -13996,11 +14060,11 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:25:48+00:00",
+                "coletadaEm": "2026-12-14T16:48:47+00:00",
                 "bulas": [
                   {
-                    "setid": "f0a2acff-e9d8-496f-87fa-bc7f13d50712",
-                    "titulo": "METFORMIN HYDROCHLORIDE TABLET, EXTENDED RELEASE [ALIGNSCIENCE PHARMA INC.]",
+                    "setid": "2655ec6d-4528-91ef-e063-6394a90a4386",
+                    "titulo": "METFORMIN HYDROCHLORIDE TABLET, FILM COATED [COUPLER LLC]",
                     "validacao": {
                       "estado": "nome_compativel",
                       "termo_referencia": "metformin"
@@ -14248,11 +14312,11 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:25:48+00:00",
+                "coletadaEm": "2026-12-14T16:48:47+00:00",
                 "bulas": [
                   {
-                    "setid": "f0a2acff-e9d8-496f-87fa-bc7f13d50712",
-                    "titulo": "METFORMIN HYDROCHLORIDE TABLET, EXTENDED RELEASE [ALIGNSCIENCE PHARMA INC.]",
+                    "setid": "2655ec6d-4528-91ef-e063-6394a90a4386",
+                    "titulo": "METFORMIN HYDROCHLORIDE TABLET, FILM COATED [COUPLER LLC]",
                     "validacao": {
                       "estado": "nome_compativel",
                       "termo_referencia": "metformin"
@@ -14827,6 +14891,54 @@
       "estado": "inconclusivo"
     },
     {
+      "chave": "donaren-gotas",
+      "registros": [
+        {
+          "id": "trazodona",
+          "nome": "Trazodona",
+          "termos": [
+            {
+              "termo": "Donaren Gotas",
+              "origem": "marca"
+            }
+          ],
+          "fontes_cadastradas": [
+            {
+              "nome": "Trazodona",
+              "fontes": [
+                "ChEMBL CHEMBL621 (https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL621/)",
+                "Anvisa (dados abertos)",
+                "DailyMed"
+              ],
+              "snapshot_bulas": null
+            }
+          ]
+        },
+        {
+          "id": "trazodone",
+          "nome": "Trazodone",
+          "termos": [
+            {
+              "termo": "Donaren Gotas",
+              "origem": "marca"
+            }
+          ],
+          "fontes_cadastradas": [
+            {
+              "nome": "Trazodone",
+              "fontes": [
+                "ChEMBL CHEMBL1200798 (https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL1200798/)",
+                "Anvisa (dados abertos)",
+                "DailyMed"
+              ],
+              "snapshot_bulas": null
+            }
+          ]
+        }
+      ],
+      "estado": "inconclusivo"
+    },
+    {
       "chave": "donaren-lp",
       "registros": [
         {
@@ -14991,7 +15103,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:21:51+00:00",
+                "coletadaEm": "2026-12-14T16:45:29+00:00",
                 "bulas": [
                   {
                     "setid": "08f23f6e-150d-45ea-098e-f2edf64c21a1",
@@ -15050,7 +15162,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:21:51+00:00",
+                "coletadaEm": "2026-12-14T16:45:29+00:00",
                 "bulas": [
                   {
                     "setid": "08f23f6e-150d-45ea-098e-f2edf64c21a1",
@@ -15109,7 +15221,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:21:51+00:00",
+                "coletadaEm": "2026-12-14T16:45:29+00:00",
                 "bulas": [
                   {
                     "setid": "08f23f6e-150d-45ea-098e-f2edf64c21a1",
@@ -15168,7 +15280,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:21:51+00:00",
+                "coletadaEm": "2026-12-14T16:45:29+00:00",
                 "bulas": [
                   {
                     "setid": "08f23f6e-150d-45ea-098e-f2edf64c21a1",
@@ -15396,7 +15508,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:15:20+00:00",
+                "coletadaEm": "2026-12-14T16:40:45+00:00",
                 "bulas": [
                   {
                     "setid": "4c0e1356-d14f-cfb4-e063-6294a90acd27",
@@ -16082,7 +16194,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:19:50+00:00",
+                "coletadaEm": "2026-12-14T16:44:03+00:00",
                 "bulas": [
                   {
                     "setid": "a586b484-1b46-40b9-9508-fd28002ad383",
@@ -16299,7 +16411,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:21:51+00:00",
+                "coletadaEm": "2026-12-14T16:45:29+00:00",
                 "bulas": [
                   {
                     "setid": "08f23f6e-150d-45ea-098e-f2edf64c21a1",
@@ -16358,7 +16470,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:30:20+00:00",
+                "coletadaEm": "2026-12-14T16:52:07+00:00",
                 "bulas": [
                   {
                     "setid": "df918ec2-0907-443f-a52a-b72866959644",
@@ -16369,8 +16481,8 @@
                     }
                   },
                   {
-                    "setid": "74e1ec6e-1630-4654-895c-2bd355f939e7",
-                    "titulo": "RELEUKO (FILGRASTIM) INJECTION, SOLUTION [AMNEAL PHARMACEUTICALS LLC]",
+                    "setid": "c0d1c22b-566b-4776-bdbf-00f96dad0cae",
+                    "titulo": "ZARXIO (FILGRASTIM-SNDZ) INJECTION, SOLUTION [SANDOZ INC.]",
                     "validacao": {
                       "estado": "nome_compativel",
                       "termo_referencia": "Filgrastim"
@@ -16400,7 +16512,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:31:33+00:00",
+                "coletadaEm": "2026-12-14T16:53:00+00:00",
                 "bulas": [
                   {
                     "setid": "c48fe1a7-63d7-4dce-bb53-a913cb0ade83",
@@ -16727,11 +16839,19 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:13:28+00:00",
+                "coletadaEm": "2026-12-14T16:39:18+00:00",
                 "bulas": [
                   {
-                    "setid": "25279d46-6bad-471f-8bd6-736d53cfd942",
-                    "titulo": "TEXACORT (HYDROCORTISONE) SOLUTION [MISSION PHARMACAL COMPANY]",
+                    "setid": "6214b0e3-77c0-b302-e063-6294a90a7942",
+                    "titulo": "HYDROCORTISONE SOLUTION [CORAL WAY PHARMA LLC]",
+                    "validacao": {
+                      "estado": "nome_compativel",
+                      "termo_referencia": "hydrocortisone"
+                    }
+                  },
+                  {
+                    "setid": "7c1d2c8c-26e2-432f-b983-505f259665a9",
+                    "titulo": "HYDROCORTISONE ACETATE SUPPOSITORY [PATRIN PHARMA, INC]",
                     "validacao": {
                       "estado": "nome_compativel",
                       "termo_referencia": "hydrocortisone"
@@ -16760,7 +16880,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:20:45+00:00",
+                "coletadaEm": "2026-12-14T16:44:47+00:00",
                 "bulas": [
                   {
                     "setid": "cc158d11-f356-4696-8b73-5d2681dcbcf2",
@@ -16907,7 +17027,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:11:49+00:00",
+                "coletadaEm": "2026-12-14T16:37:55+00:00",
                 "bulas": [
                   {
                     "setid": "5fc04a39-4024-4d95-a32c-b8ea6cd6f223",
@@ -17293,7 +17413,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:11:59+00:00",
+                "coletadaEm": "2026-12-14T16:38:02+00:00",
                 "bulas": [
                   {
                     "setid": "c23d89e9-b00b-4520-e053-2995a90a95af",
@@ -17469,7 +17589,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:15:20+00:00",
+                "coletadaEm": "2026-12-14T16:40:45+00:00",
                 "bulas": [
                   {
                     "setid": "4c0e1356-d14f-cfb4-e063-6294a90acd27",
@@ -17597,7 +17717,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:25:07+00:00",
+                "coletadaEm": "2026-12-14T16:48:04+00:00",
                 "bulas": [
                   {
                     "setid": "7e9b75e3-eb7c-4227-b953-166ac6897e54",
@@ -17779,7 +17899,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:23:33+00:00",
+                "coletadaEm": "2026-12-14T16:46:49+00:00",
                 "bulas": [
                   {
                     "setid": "e2967d3c-238c-40cf-b3d8-89482a502928",
@@ -18161,11 +18281,11 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:13:47+00:00",
+                "coletadaEm": "2026-12-14T16:39:50+00:00",
                 "bulas": [
                   {
-                    "setid": "5c5f2307-8679-4e34-9bcd-c22219b14a15",
-                    "titulo": "BLISOVI FE 1.5/30 ( NORETHINDRONE ACETATE AND ETHINYL ESTRADIOL ) KIT [LUPIN PHARMACEUTICALS, INC.]",
+                    "setid": "e8f91d0c-014f-4c1c-a472-1b1947ab96a6",
+                    "titulo": "NORETHINDRONE AND ETHINYL ESTRADIOL KIT [APOTEX CORP.]",
                     "validacao": {
                       "estado": "falha",
                       "termo_referencia": "estradiol"
@@ -18807,7 +18927,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:11:00+00:00",
+                "coletadaEm": "2026-12-14T16:37:17+00:00",
                 "bulas": [
                   {
                     "setid": "d5e07a0c-7e14-4756-9152-9fea485d654a",
@@ -18848,7 +18968,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:27:23+00:00",
+                "coletadaEm": "2026-12-14T16:49:46+00:00",
                 "bulas": [
                   {
                     "setid": "1861fcee-7673-4afe-a206-08fa05c0add2",
@@ -18964,7 +19084,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:19:47+00:00",
+                "coletadaEm": "2026-12-14T16:43:58+00:00",
                 "bulas": [
                   {
                     "setid": "ed6657ca-ab68-477a-9968-e12dc928b540",
@@ -19070,7 +19190,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:21:08+00:00",
+                "coletadaEm": "2026-12-14T16:45:01+00:00",
                 "bulas": [
                   {
                     "setid": "933e28ef-05e8-419e-a786-21eab67f33a2",
@@ -19129,7 +19249,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:21:08+00:00",
+                "coletadaEm": "2026-12-14T16:45:01+00:00",
                 "bulas": [
                   {
                     "setid": "933e28ef-05e8-419e-a786-21eab67f33a2",
@@ -19188,7 +19308,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:21:08+00:00",
+                "coletadaEm": "2026-12-14T16:45:01+00:00",
                 "bulas": [
                   {
                     "setid": "933e28ef-05e8-419e-a786-21eab67f33a2",
@@ -19417,7 +19537,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:14:38+00:00",
+                "coletadaEm": "2026-12-14T16:40:08+00:00",
                 "bulas": [
                   {
                     "setid": "c82eb602-12e1-692b-d660-f8d5b5736b54",
@@ -19486,11 +19606,11 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:25:48+00:00",
+                "coletadaEm": "2026-12-14T16:48:47+00:00",
                 "bulas": [
                   {
-                    "setid": "f0a2acff-e9d8-496f-87fa-bc7f13d50712",
-                    "titulo": "METFORMIN HYDROCHLORIDE TABLET, EXTENDED RELEASE [ALIGNSCIENCE PHARMA INC.]",
+                    "setid": "2655ec6d-4528-91ef-e063-6394a90a4386",
+                    "titulo": "METFORMIN HYDROCHLORIDE TABLET, FILM COATED [COUPLER LLC]",
                     "validacao": {
                       "estado": "nome_compativel",
                       "termo_referencia": "metformin"
@@ -19546,11 +19666,11 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:25:48+00:00",
+                "coletadaEm": "2026-12-14T16:48:47+00:00",
                 "bulas": [
                   {
-                    "setid": "f0a2acff-e9d8-496f-87fa-bc7f13d50712",
-                    "titulo": "METFORMIN HYDROCHLORIDE TABLET, EXTENDED RELEASE [ALIGNSCIENCE PHARMA INC.]",
+                    "setid": "2655ec6d-4528-91ef-e063-6394a90a4386",
+                    "titulo": "METFORMIN HYDROCHLORIDE TABLET, FILM COATED [COUPLER LLC]",
                     "validacao": {
                       "estado": "nome_compativel",
                       "termo_referencia": "metformin"
@@ -19604,7 +19724,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:11:01+00:00",
+                "coletadaEm": "2026-12-14T16:37:18+00:00",
                 "bulas": [
                   {
                     "setid": "ab322675-4769-45b0-b146-14fbaa3135d0",
@@ -19662,7 +19782,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:11:01+00:00",
+                "coletadaEm": "2026-12-14T16:37:18+00:00",
                 "bulas": [
                   {
                     "setid": "ab322675-4769-45b0-b146-14fbaa3135d0",
@@ -19862,11 +19982,11 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:25:48+00:00",
+                "coletadaEm": "2026-12-14T16:48:47+00:00",
                 "bulas": [
                   {
-                    "setid": "f0a2acff-e9d8-496f-87fa-bc7f13d50712",
-                    "titulo": "METFORMIN HYDROCHLORIDE TABLET, EXTENDED RELEASE [ALIGNSCIENCE PHARMA INC.]",
+                    "setid": "2655ec6d-4528-91ef-e063-6394a90a4386",
+                    "titulo": "METFORMIN HYDROCHLORIDE TABLET, FILM COATED [COUPLER LLC]",
                     "validacao": {
                       "estado": "nome_compativel",
                       "termo_referencia": "metformin"
@@ -19968,7 +20088,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:15:20+00:00",
+                "coletadaEm": "2026-12-14T16:40:45+00:00",
                 "bulas": [
                   {
                     "setid": "4c0e1356-d14f-cfb4-e063-6294a90acd27",
@@ -20133,7 +20253,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:26:29+00:00",
+                "coletadaEm": "2026-12-14T16:49:08+00:00",
                 "bulas": [
                   {
                     "setid": "9c286f64-8039-44ec-8fdd-d1a2f52b4c3c",
@@ -20168,7 +20288,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:30:27+00:00",
+                "coletadaEm": "2026-12-14T16:52:05+00:00",
                 "bulas": [
                   {
                     "setid": "9c286f64-8039-44ec-8fdd-d1a2f52b4c3c",
@@ -20305,7 +20425,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:26:29+00:00",
+                "coletadaEm": "2026-12-14T16:49:08+00:00",
                 "bulas": [
                   {
                     "setid": "9c286f64-8039-44ec-8fdd-d1a2f52b4c3c",
@@ -20340,7 +20460,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:30:27+00:00",
+                "coletadaEm": "2026-12-14T16:52:05+00:00",
                 "bulas": [
                   {
                     "setid": "9c286f64-8039-44ec-8fdd-d1a2f52b4c3c",
@@ -20381,7 +20501,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:26:29+00:00",
+                "coletadaEm": "2026-12-14T16:49:08+00:00",
                 "bulas": [
                   {
                     "setid": "9c286f64-8039-44ec-8fdd-d1a2f52b4c3c",
@@ -20416,7 +20536,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:30:27+00:00",
+                "coletadaEm": "2026-12-14T16:52:05+00:00",
                 "bulas": [
                   {
                     "setid": "9c286f64-8039-44ec-8fdd-d1a2f52b4c3c",
@@ -20634,7 +20754,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:28:12+00:00",
+                "coletadaEm": "2026-12-14T16:50:22+00:00",
                 "bulas": [
                   {
                     "setid": "7bb2078d-17c2-4e6a-9f61-26c7ecbce945",
@@ -20700,7 +20820,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:10:11+00:00",
+                "coletadaEm": "2026-12-14T16:36:42+00:00",
                 "bulas": [
                   {
                     "setid": "62b01d29-90f0-45b2-a0c4-3a750ba36c8a",
@@ -20862,7 +20982,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:28:28+00:00",
+                "coletadaEm": "2026-12-14T16:50:35+00:00",
                 "bulas": [
                   {
                     "setid": "c265d69a-3efe-4107-9a9e-e6fd3d531c48",
@@ -21135,11 +21255,11 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:25:48+00:00",
+                "coletadaEm": "2026-12-14T16:48:47+00:00",
                 "bulas": [
                   {
-                    "setid": "f0a2acff-e9d8-496f-87fa-bc7f13d50712",
-                    "titulo": "METFORMIN HYDROCHLORIDE TABLET, EXTENDED RELEASE [ALIGNSCIENCE PHARMA INC.]",
+                    "setid": "2655ec6d-4528-91ef-e063-6394a90a4386",
+                    "titulo": "METFORMIN HYDROCHLORIDE TABLET, FILM COATED [COUPLER LLC]",
                     "validacao": {
                       "estado": "nome_compativel",
                       "termo_referencia": "metformin"
@@ -21195,11 +21315,11 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:25:48+00:00",
+                "coletadaEm": "2026-12-14T16:48:47+00:00",
                 "bulas": [
                   {
-                    "setid": "f0a2acff-e9d8-496f-87fa-bc7f13d50712",
-                    "titulo": "METFORMIN HYDROCHLORIDE TABLET, EXTENDED RELEASE [ALIGNSCIENCE PHARMA INC.]",
+                    "setid": "2655ec6d-4528-91ef-e063-6394a90a4386",
+                    "titulo": "METFORMIN HYDROCHLORIDE TABLET, FILM COATED [COUPLER LLC]",
                     "validacao": {
                       "estado": "nome_compativel",
                       "termo_referencia": "metformin"
@@ -21255,11 +21375,11 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:25:48+00:00",
+                "coletadaEm": "2026-12-14T16:48:47+00:00",
                 "bulas": [
                   {
-                    "setid": "f0a2acff-e9d8-496f-87fa-bc7f13d50712",
-                    "titulo": "METFORMIN HYDROCHLORIDE TABLET, EXTENDED RELEASE [ALIGNSCIENCE PHARMA INC.]",
+                    "setid": "2655ec6d-4528-91ef-e063-6394a90a4386",
+                    "titulo": "METFORMIN HYDROCHLORIDE TABLET, FILM COATED [COUPLER LLC]",
                     "validacao": {
                       "estado": "nome_compativel",
                       "termo_referencia": "metformin"
@@ -21315,11 +21435,11 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:25:48+00:00",
+                "coletadaEm": "2026-12-14T16:48:47+00:00",
                 "bulas": [
                   {
-                    "setid": "f0a2acff-e9d8-496f-87fa-bc7f13d50712",
-                    "titulo": "METFORMIN HYDROCHLORIDE TABLET, EXTENDED RELEASE [ALIGNSCIENCE PHARMA INC.]",
+                    "setid": "2655ec6d-4528-91ef-e063-6394a90a4386",
+                    "titulo": "METFORMIN HYDROCHLORIDE TABLET, FILM COATED [COUPLER LLC]",
                     "validacao": {
                       "estado": "nome_compativel",
                       "termo_referencia": "metformin"
@@ -21375,11 +21495,11 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:25:48+00:00",
+                "coletadaEm": "2026-12-14T16:48:47+00:00",
                 "bulas": [
                   {
-                    "setid": "f0a2acff-e9d8-496f-87fa-bc7f13d50712",
-                    "titulo": "METFORMIN HYDROCHLORIDE TABLET, EXTENDED RELEASE [ALIGNSCIENCE PHARMA INC.]",
+                    "setid": "2655ec6d-4528-91ef-e063-6394a90a4386",
+                    "titulo": "METFORMIN HYDROCHLORIDE TABLET, FILM COATED [COUPLER LLC]",
                     "validacao": {
                       "estado": "nome_compativel",
                       "termo_referencia": "metformin"
@@ -21435,11 +21555,11 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:25:48+00:00",
+                "coletadaEm": "2026-12-14T16:48:47+00:00",
                 "bulas": [
                   {
-                    "setid": "f0a2acff-e9d8-496f-87fa-bc7f13d50712",
-                    "titulo": "METFORMIN HYDROCHLORIDE TABLET, EXTENDED RELEASE [ALIGNSCIENCE PHARMA INC.]",
+                    "setid": "2655ec6d-4528-91ef-e063-6394a90a4386",
+                    "titulo": "METFORMIN HYDROCHLORIDE TABLET, FILM COATED [COUPLER LLC]",
                     "validacao": {
                       "estado": "nome_compativel",
                       "termo_referencia": "metformin"
@@ -21495,11 +21615,11 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:25:48+00:00",
+                "coletadaEm": "2026-12-14T16:48:47+00:00",
                 "bulas": [
                   {
-                    "setid": "f0a2acff-e9d8-496f-87fa-bc7f13d50712",
-                    "titulo": "METFORMIN HYDROCHLORIDE TABLET, EXTENDED RELEASE [ALIGNSCIENCE PHARMA INC.]",
+                    "setid": "2655ec6d-4528-91ef-e063-6394a90a4386",
+                    "titulo": "METFORMIN HYDROCHLORIDE TABLET, FILM COATED [COUPLER LLC]",
                     "validacao": {
                       "estado": "nome_compativel",
                       "termo_referencia": "metformin"
@@ -21601,11 +21721,11 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:25:48+00:00",
+                "coletadaEm": "2026-12-14T16:48:47+00:00",
                 "bulas": [
                   {
-                    "setid": "f0a2acff-e9d8-496f-87fa-bc7f13d50712",
-                    "titulo": "METFORMIN HYDROCHLORIDE TABLET, EXTENDED RELEASE [ALIGNSCIENCE PHARMA INC.]",
+                    "setid": "2655ec6d-4528-91ef-e063-6394a90a4386",
+                    "titulo": "METFORMIN HYDROCHLORIDE TABLET, FILM COATED [COUPLER LLC]",
                     "validacao": {
                       "estado": "nome_compativel",
                       "termo_referencia": "metformin"
@@ -21661,11 +21781,11 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:25:48+00:00",
+                "coletadaEm": "2026-12-14T16:48:47+00:00",
                 "bulas": [
                   {
-                    "setid": "f0a2acff-e9d8-496f-87fa-bc7f13d50712",
-                    "titulo": "METFORMIN HYDROCHLORIDE TABLET, EXTENDED RELEASE [ALIGNSCIENCE PHARMA INC.]",
+                    "setid": "2655ec6d-4528-91ef-e063-6394a90a4386",
+                    "titulo": "METFORMIN HYDROCHLORIDE TABLET, FILM COATED [COUPLER LLC]",
                     "validacao": {
                       "estado": "nome_compativel",
                       "termo_referencia": "metformin"
@@ -21766,7 +21886,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:18:44+00:00",
+                "coletadaEm": "2026-12-14T16:43:12+00:00",
                 "bulas": [
                   {
                     "setid": "b1b84d62-a369-a4b7-5c41-dd1f553a18f3",
@@ -21826,7 +21946,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:18:44+00:00",
+                "coletadaEm": "2026-12-14T16:43:12+00:00",
                 "bulas": [
                   {
                     "setid": "b1b84d62-a369-a4b7-5c41-dd1f553a18f3",
@@ -21978,7 +22098,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:28:30+00:00",
+                "coletadaEm": "2026-12-14T16:50:36+00:00",
                 "bulas": [
                   {
                     "setid": "d35d9fbb-4dd6-4565-9d5a-a14ceaafc021",
@@ -22347,7 +22467,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:29:14+00:00",
+                "coletadaEm": "2026-12-14T16:51:10+00:00",
                 "bulas": [
                   {
                     "setid": "12391cc2-38c2-4cf5-86d3-2be9370127fc",
@@ -22523,7 +22643,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:11:00+00:00",
+                "coletadaEm": "2026-12-14T16:37:17+00:00",
                 "bulas": [
                   {
                     "setid": "d5e07a0c-7e14-4756-9152-9fea485d654a",
@@ -22564,7 +22684,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:27:22+00:00",
+                "coletadaEm": "2026-12-14T16:49:45+00:00",
                 "bulas": [
                   {
                     "setid": "b34cd3ff-d0af-4852-b4ef-2a8b4a93aeae",
@@ -22610,7 +22730,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:10:11+00:00",
+                "coletadaEm": "2026-12-14T16:36:42+00:00",
                 "bulas": [
                   {
                     "setid": "62b01d29-90f0-45b2-a0c4-3a750ba36c8a",
@@ -22773,11 +22893,19 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:13:28+00:00",
+                "coletadaEm": "2026-12-14T16:39:18+00:00",
                 "bulas": [
                   {
-                    "setid": "25279d46-6bad-471f-8bd6-736d53cfd942",
-                    "titulo": "TEXACORT (HYDROCORTISONE) SOLUTION [MISSION PHARMACAL COMPANY]",
+                    "setid": "6214b0e3-77c0-b302-e063-6294a90a7942",
+                    "titulo": "HYDROCORTISONE SOLUTION [CORAL WAY PHARMA LLC]",
+                    "validacao": {
+                      "estado": "nome_compativel",
+                      "termo_referencia": "hydrocortisone"
+                    }
+                  },
+                  {
+                    "setid": "7c1d2c8c-26e2-432f-b983-505f259665a9",
+                    "titulo": "HYDROCORTISONE ACETATE SUPPOSITORY [PATRIN PHARMA, INC]",
                     "validacao": {
                       "estado": "nome_compativel",
                       "termo_referencia": "hydrocortisone"
@@ -23104,7 +23232,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:19:47+00:00",
+                "coletadaEm": "2026-12-14T16:43:58+00:00",
                 "bulas": [
                   {
                     "setid": "ed6657ca-ab68-477a-9968-e12dc928b540",
@@ -23164,7 +23292,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:19:47+00:00",
+                "coletadaEm": "2026-12-14T16:43:58+00:00",
                 "bulas": [
                   {
                     "setid": "ed6657ca-ab68-477a-9968-e12dc928b540",
@@ -23273,7 +23401,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:36:18+00:00",
+                "coletadaEm": "2026-12-14T16:56:19+00:00",
                 "bulas": [
                   {
                     "setid": "b6253a7b-0f73-36be-e053-2a95a90a9015",
@@ -23332,7 +23460,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:10:57+00:00",
+                "coletadaEm": "2026-12-14T16:37:15+00:00",
                 "bulas": [
                   {
                     "setid": "70c3ccf7-4df0-4c75-ba07-fede9970c8d9",
@@ -23631,7 +23759,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:21:51+00:00",
+                "coletadaEm": "2026-12-14T16:45:29+00:00",
                 "bulas": [
                   {
                     "setid": "08f23f6e-150d-45ea-098e-f2edf64c21a1",
@@ -23738,7 +23866,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:27:23+00:00",
+                "coletadaEm": "2026-12-14T16:49:46+00:00",
                 "bulas": [
                   {
                     "setid": "1861fcee-7673-4afe-a206-08fa05c0add2",
@@ -23806,7 +23934,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:27:30+00:00",
+                "coletadaEm": "2026-12-14T16:49:48+00:00",
                 "bulas": [
                   {
                     "setid": "5162b93e-5775-4581-a5e9-e8783ae0acd7",
@@ -23914,7 +24042,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:13:23+00:00",
+                "coletadaEm": "2026-12-14T16:39:05+00:00",
                 "bulas": [
                   {
                     "setid": "ada639d4-bac0-2ad0-e053-2a95a90afce7",
@@ -23974,7 +24102,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:21:51+00:00",
+                "coletadaEm": "2026-12-14T16:45:29+00:00",
                 "bulas": [
                   {
                     "setid": "08f23f6e-150d-45ea-098e-f2edf64c21a1",
@@ -24286,7 +24414,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:24:21+00:00",
+                "coletadaEm": "2026-12-14T16:47:21+00:00",
                 "bulas": [
                   {
                     "setid": "960797b3-09b1-4d6a-8ece-8b5d918e93e4",
@@ -24442,7 +24570,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:12:48+00:00",
+                "coletadaEm": "2026-12-14T16:38:39+00:00",
                 "bulas": [
                   {
                     "setid": "7d655d6d-01da-488c-bd4e-c7fbe0ace38c",
@@ -25193,7 +25321,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:10:07+00:00",
+                "coletadaEm": "2026-12-14T16:36:39+00:00",
                 "bulas": [
                   {
                     "setid": "27f15fac-7d98-4114-a2ec-92494a91da98",
@@ -25234,7 +25362,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:27:30+00:00",
+                "coletadaEm": "2026-12-14T16:49:48+00:00",
                 "bulas": [
                   {
                     "setid": "5162b93e-5775-4581-a5e9-e8783ae0acd7",
@@ -25560,7 +25688,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:11:00+00:00",
+                "coletadaEm": "2026-12-14T16:37:17+00:00",
                 "bulas": [
                   {
                     "setid": "d5e07a0c-7e14-4756-9152-9fea485d654a",
@@ -25601,7 +25729,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:27:19+00:00",
+                "coletadaEm": "2026-12-14T16:49:40+00:00",
                 "bulas": [
                   {
                     "setid": "d5e07a0c-7e14-4756-9152-9fea485d654a",
@@ -25693,11 +25821,11 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:25:48+00:00",
+                "coletadaEm": "2026-12-14T16:48:47+00:00",
                 "bulas": [
                   {
-                    "setid": "f0a2acff-e9d8-496f-87fa-bc7f13d50712",
-                    "titulo": "METFORMIN HYDROCHLORIDE TABLET, EXTENDED RELEASE [ALIGNSCIENCE PHARMA INC.]",
+                    "setid": "2655ec6d-4528-91ef-e063-6394a90a4386",
+                    "titulo": "METFORMIN HYDROCHLORIDE TABLET, FILM COATED [COUPLER LLC]",
                     "validacao": {
                       "estado": "nome_compativel",
                       "termo_referencia": "metformin"
@@ -25812,7 +25940,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:11:49+00:00",
+                "coletadaEm": "2026-12-14T16:37:55+00:00",
                 "bulas": [
                   {
                     "setid": "5fc04a39-4024-4d95-a32c-b8ea6cd6f223",
@@ -25917,7 +26045,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:11:00+00:00",
+                "coletadaEm": "2026-12-14T16:37:17+00:00",
                 "bulas": [
                   {
                     "setid": "d5e07a0c-7e14-4756-9152-9fea485d654a",
@@ -25958,7 +26086,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:30:02+00:00",
+                "coletadaEm": "2026-12-14T16:51:46+00:00",
                 "bulas": [
                   {
                     "setid": "2b8d9730-686b-444b-9941-7b5877255924",
@@ -26026,13 +26154,13 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:13:52+00:00",
+                "coletadaEm": "2026-12-14T16:39:48+00:00",
                 "bulas": [
                   {
-                    "setid": "0f0c1875-7706-43ec-a9ef-ad82a49e46ec",
-                    "titulo": "RENTHYROID (LEVOTHYROXINE AND LIOTHYRONINE) TABLET [GENUS LIFESCIENCES]",
+                    "setid": "7a7ade79-0165-4e31-b84e-667416c00c7e",
+                    "titulo": "TIROSINT (LEVOTHYROXINE SODIUM) CAPSULE [IBSA PHARMA INC.]",
                     "validacao": {
-                      "estado": "nao_confirmada",
+                      "estado": "nome_compativel",
                       "termo_referencia": "levothyroxine"
                     }
                   },
@@ -26191,11 +26319,11 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:25:48+00:00",
+                "coletadaEm": "2026-12-14T16:48:47+00:00",
                 "bulas": [
                   {
-                    "setid": "f0a2acff-e9d8-496f-87fa-bc7f13d50712",
-                    "titulo": "METFORMIN HYDROCHLORIDE TABLET, EXTENDED RELEASE [ALIGNSCIENCE PHARMA INC.]",
+                    "setid": "2655ec6d-4528-91ef-e063-6394a90a4386",
+                    "titulo": "METFORMIN HYDROCHLORIDE TABLET, FILM COATED [COUPLER LLC]",
                     "validacao": {
                       "estado": "nome_compativel",
                       "termo_referencia": "metformin"
@@ -26419,6 +26547,54 @@
       "estado": "inconclusivo"
     },
     {
+      "chave": "lipfendra",
+      "registros": [
+        {
+          "id": "enlicitide-decanoate",
+          "nome": "Enlicitide Decanoate",
+          "termos": [
+            {
+              "termo": "Lipfendra",
+              "origem": "marca"
+            }
+          ],
+          "fontes_cadastradas": [
+            {
+              "nome": "Enlicitide Decanoate",
+              "fontes": [
+                "ChEMBL CHEMBL6068420 (https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL6068420/)",
+                "ClinicalTrials.gov",
+                "openFDA / EMA"
+              ],
+              "snapshot_bulas": null
+            }
+          ]
+        },
+        {
+          "id": "enlicitide",
+          "nome": "Enlicitide",
+          "termos": [
+            {
+              "termo": "Lipfendra",
+              "origem": "marca"
+            }
+          ],
+          "fontes_cadastradas": [
+            {
+              "nome": "Enlicitide",
+              "fontes": [
+                "ChEMBL CHEMBL6068773 (https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL6068773/)",
+                "ClinicalTrials.gov",
+                "openFDA / EMA"
+              ],
+              "snapshot_bulas": null
+            }
+          ]
+        }
+      ],
+      "estado": "inconclusivo"
+    },
+    {
       "chave": "lipitor",
       "registros": [
         {
@@ -26536,7 +26712,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:36:18+00:00",
+                "coletadaEm": "2026-12-14T16:56:19+00:00",
                 "bulas": [
                   {
                     "setid": "b6253a7b-0f73-36be-e053-2a95a90a9015",
@@ -26987,7 +27163,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:11:49+00:00",
+                "coletadaEm": "2026-12-14T16:37:55+00:00",
                 "bulas": [
                   {
                     "setid": "5fc04a39-4024-4d95-a32c-b8ea6cd6f223",
@@ -27065,6 +27241,54 @@
                   }
                 ]
               }
+            }
+          ]
+        }
+      ],
+      "estado": "inconclusivo"
+    },
+    {
+      "chave": "lurabem",
+      "registros": [
+        {
+          "id": "lurasidona",
+          "nome": "Lurasidona",
+          "termos": [
+            {
+              "termo": "Lurabem",
+              "origem": "marca"
+            }
+          ],
+          "fontes_cadastradas": [
+            {
+              "nome": "Lurasidona",
+              "fontes": [
+                "ChEMBL CHEMBL1237021 (https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL1237021/)",
+                "Anvisa (dados abertos)",
+                "DailyMed"
+              ],
+              "snapshot_bulas": null
+            }
+          ]
+        },
+        {
+          "id": "lurasidone",
+          "nome": "Lurasidone",
+          "termos": [
+            {
+              "termo": "Lurabem",
+              "origem": "marca"
+            }
+          ],
+          "fontes_cadastradas": [
+            {
+              "nome": "Lurasidone",
+              "fontes": [
+                "ChEMBL CHEMBL1615372 (https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL1615372/)",
+                "Anvisa (dados abertos)",
+                "DailyMed"
+              ],
+              "snapshot_bulas": null
             }
           ]
         }
@@ -27496,7 +27720,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:19:30+00:00",
+                "coletadaEm": "2026-12-14T16:43:49+00:00",
                 "bulas": [
                   {
                     "setid": "aeb30f1a-4815-47ae-a2cb-b6b4e26372e1",
@@ -28089,11 +28313,11 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:25:48+00:00",
+                "coletadaEm": "2026-12-14T16:48:47+00:00",
                 "bulas": [
                   {
-                    "setid": "f0a2acff-e9d8-496f-87fa-bc7f13d50712",
-                    "titulo": "METFORMIN HYDROCHLORIDE TABLET, EXTENDED RELEASE [ALIGNSCIENCE PHARMA INC.]",
+                    "setid": "2655ec6d-4528-91ef-e063-6394a90a4386",
+                    "titulo": "METFORMIN HYDROCHLORIDE TABLET, FILM COATED [COUPLER LLC]",
                     "validacao": {
                       "estado": "nome_compativel",
                       "termo_referencia": "metformin"
@@ -28402,11 +28626,11 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:25:48+00:00",
+                "coletadaEm": "2026-12-14T16:48:47+00:00",
                 "bulas": [
                   {
-                    "setid": "f0a2acff-e9d8-496f-87fa-bc7f13d50712",
-                    "titulo": "METFORMIN HYDROCHLORIDE TABLET, EXTENDED RELEASE [ALIGNSCIENCE PHARMA INC.]",
+                    "setid": "2655ec6d-4528-91ef-e063-6394a90a4386",
+                    "titulo": "METFORMIN HYDROCHLORIDE TABLET, FILM COATED [COUPLER LLC]",
                     "validacao": {
                       "estado": "nome_compativel",
                       "termo_referencia": "metformin"
@@ -28558,11 +28782,11 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:25:48+00:00",
+                "coletadaEm": "2026-12-14T16:48:47+00:00",
                 "bulas": [
                   {
-                    "setid": "f0a2acff-e9d8-496f-87fa-bc7f13d50712",
-                    "titulo": "METFORMIN HYDROCHLORIDE TABLET, EXTENDED RELEASE [ALIGNSCIENCE PHARMA INC.]",
+                    "setid": "2655ec6d-4528-91ef-e063-6394a90a4386",
+                    "titulo": "METFORMIN HYDROCHLORIDE TABLET, FILM COATED [COUPLER LLC]",
                     "validacao": {
                       "estado": "nome_compativel",
                       "termo_referencia": "metformin"
@@ -28618,11 +28842,11 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:25:48+00:00",
+                "coletadaEm": "2026-12-14T16:48:47+00:00",
                 "bulas": [
                   {
-                    "setid": "f0a2acff-e9d8-496f-87fa-bc7f13d50712",
-                    "titulo": "METFORMIN HYDROCHLORIDE TABLET, EXTENDED RELEASE [ALIGNSCIENCE PHARMA INC.]",
+                    "setid": "2655ec6d-4528-91ef-e063-6394a90a4386",
+                    "titulo": "METFORMIN HYDROCHLORIDE TABLET, FILM COATED [COUPLER LLC]",
                     "validacao": {
                       "estado": "nome_compativel",
                       "termo_referencia": "metformin"
@@ -28677,7 +28901,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:14:38+00:00",
+                "coletadaEm": "2026-12-14T16:40:08+00:00",
                 "bulas": [
                   {
                     "setid": "c82eb602-12e1-692b-d660-f8d5b5736b54",
@@ -28794,11 +29018,11 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:25:48+00:00",
+                "coletadaEm": "2026-12-14T16:48:47+00:00",
                 "bulas": [
                   {
-                    "setid": "f0a2acff-e9d8-496f-87fa-bc7f13d50712",
-                    "titulo": "METFORMIN HYDROCHLORIDE TABLET, EXTENDED RELEASE [ALIGNSCIENCE PHARMA INC.]",
+                    "setid": "2655ec6d-4528-91ef-e063-6394a90a4386",
+                    "titulo": "METFORMIN HYDROCHLORIDE TABLET, FILM COATED [COUPLER LLC]",
                     "validacao": {
                       "estado": "nome_compativel",
                       "termo_referencia": "metformin"
@@ -28854,7 +29078,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:23:32+00:00",
+                "coletadaEm": "2026-12-14T16:46:47+00:00",
                 "bulas": [
                   {
                     "setid": "72719958-7454-4c54-9bb4-f3054d0c5d82",
@@ -28913,7 +29137,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:15:20+00:00",
+                "coletadaEm": "2026-12-14T16:40:45+00:00",
                 "bulas": [
                   {
                     "setid": "4c0e1356-d14f-cfb4-e063-6294a90acd27",
@@ -29050,7 +29274,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:34:56+00:00",
+                "coletadaEm": "2026-12-14T16:55:33+00:00",
                 "bulas": [
                   {
                     "setid": "22c56f2a-f73c-60e7-e054-00144ff88e88",
@@ -29519,7 +29743,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:11:51+00:00",
+                "coletadaEm": "2026-12-14T16:37:56+00:00",
                 "bulas": [
                   {
                     "setid": "e5c21813-4714-4f23-be8b-765bd58f63b3",
@@ -29655,11 +29879,11 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:13:47+00:00",
+                "coletadaEm": "2026-12-14T16:39:50+00:00",
                 "bulas": [
                   {
-                    "setid": "5c5f2307-8679-4e34-9bcd-c22219b14a15",
-                    "titulo": "BLISOVI FE 1.5/30 ( NORETHINDRONE ACETATE AND ETHINYL ESTRADIOL ) KIT [LUPIN PHARMACEUTICALS, INC.]",
+                    "setid": "e8f91d0c-014f-4c1c-a472-1b1947ab96a6",
+                    "titulo": "NORETHINDRONE AND ETHINYL ESTRADIOL KIT [APOTEX CORP.]",
                     "validacao": {
                       "estado": "falha",
                       "termo_referencia": "estradiol"
@@ -29915,7 +30139,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:12:48+00:00",
+                "coletadaEm": "2026-12-14T16:38:39+00:00",
                 "bulas": [
                   {
                     "setid": "7d655d6d-01da-488c-bd4e-c7fbe0ace38c",
@@ -30031,7 +30255,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:21:51+00:00",
+                "coletadaEm": "2026-12-14T16:45:29+00:00",
                 "bulas": [
                   {
                     "setid": "08f23f6e-150d-45ea-098e-f2edf64c21a1",
@@ -30167,7 +30391,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:21:11+00:00",
+                "coletadaEm": "2026-12-14T16:45:07+00:00",
                 "bulas": [
                   {
                     "setid": "33de419e-a89b-47e5-952b-87e837f5d531",
@@ -30186,8 +30410,8 @@
                     }
                   },
                   {
-                    "setid": "4fedef4f-ec96-4f36-b2f0-01e243e3b89e",
-                    "titulo": "DEXAMETHASONE SODIUM PHOSPHATE INJECTION, SOLUTION [FRESENIUS KABI USA, LLC]",
+                    "setid": "02d25ab8-8f51-452b-b944-f569fbae36fe",
+                    "titulo": "DEXAMETHASONE SODIUM PHOSPHATE (DEXAMETHASONE SODIUM PHOSPHATE) INJECTION, SOLUTION [PHLOW CORPORATION]",
                     "validacao": {
                       "estado": "nome_compativel",
                       "termo_referencia": "dexamethasone"
@@ -30252,7 +30476,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:28:12+00:00",
+                "coletadaEm": "2026-12-14T16:50:22+00:00",
                 "bulas": [
                   {
                     "setid": "7bb2078d-17c2-4e6a-9f61-26c7ecbce945",
@@ -30380,7 +30604,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:25:06+00:00",
+                "coletadaEm": "2026-12-14T16:47:50+00:00",
                 "bulas": [
                   {
                     "setid": "4c31f28a-b0db-4762-a293-554118b2328f",
@@ -30535,7 +30759,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:15:20+00:00",
+                "coletadaEm": "2026-12-14T16:40:45+00:00",
                 "bulas": [
                   {
                     "setid": "4c0e1356-d14f-cfb4-e063-6294a90acd27",
@@ -30601,7 +30825,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:15:20+00:00",
+                "coletadaEm": "2026-12-14T16:40:45+00:00",
                 "bulas": [
                   {
                     "setid": "4c0e1356-d14f-cfb4-e063-6294a90acd27",
@@ -30667,7 +30891,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:15:20+00:00",
+                "coletadaEm": "2026-12-14T16:40:45+00:00",
                 "bulas": [
                   {
                     "setid": "4c0e1356-d14f-cfb4-e063-6294a90acd27",
@@ -30783,7 +31007,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:23:30+00:00",
+                "coletadaEm": "2026-12-14T16:46:44+00:00",
                 "bulas": [
                   {
                     "setid": "9b8a4211-120f-4981-ad69-928accb97637",
@@ -30951,7 +31175,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:15:20+00:00",
+                "coletadaEm": "2026-12-14T16:40:45+00:00",
                 "bulas": [
                   {
                     "setid": "4c0e1356-d14f-cfb4-e063-6294a90acd27",
@@ -31017,7 +31241,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:10:11+00:00",
+                "coletadaEm": "2026-12-14T16:36:42+00:00",
                 "bulas": [
                   {
                     "setid": "62b01d29-90f0-45b2-a0c4-3a750ba36c8a",
@@ -31229,7 +31453,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:11:00+00:00",
+                "coletadaEm": "2026-12-14T16:37:17+00:00",
                 "bulas": [
                   {
                     "setid": "d5e07a0c-7e14-4756-9152-9fea485d654a",
@@ -31270,7 +31494,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:27:23+00:00",
+                "coletadaEm": "2026-12-14T16:49:46+00:00",
                 "bulas": [
                   {
                     "setid": "1861fcee-7673-4afe-a206-08fa05c0add2",
@@ -31481,7 +31705,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:10:11+00:00",
+                "coletadaEm": "2026-12-14T16:36:42+00:00",
                 "bulas": [
                   {
                     "setid": "62b01d29-90f0-45b2-a0c4-3a750ba36c8a",
@@ -31548,7 +31772,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:10:11+00:00",
+                "coletadaEm": "2026-12-14T16:36:42+00:00",
                 "bulas": [
                   {
                     "setid": "62b01d29-90f0-45b2-a0c4-3a750ba36c8a",
@@ -31710,7 +31934,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:15:20+00:00",
+                "coletadaEm": "2026-12-14T16:40:45+00:00",
                 "bulas": [
                   {
                     "setid": "4c0e1356-d14f-cfb4-e063-6294a90acd27",
@@ -31776,7 +32000,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:15:20+00:00",
+                "coletadaEm": "2026-12-14T16:40:45+00:00",
                 "bulas": [
                   {
                     "setid": "4c0e1356-d14f-cfb4-e063-6294a90acd27",
@@ -31842,7 +32066,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:11:51+00:00",
+                "coletadaEm": "2026-12-14T16:37:56+00:00",
                 "bulas": [
                   {
                     "setid": "e5c21813-4714-4f23-be8b-765bd58f63b3",
@@ -31917,7 +32141,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:11:51+00:00",
+                "coletadaEm": "2026-12-14T16:37:56+00:00",
                 "bulas": [
                   {
                     "setid": "e5c21813-4714-4f23-be8b-765bd58f63b3",
@@ -32292,7 +32516,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:10:11+00:00",
+                "coletadaEm": "2026-12-14T16:36:42+00:00",
                 "bulas": [
                   {
                     "setid": "62b01d29-90f0-45b2-a0c4-3a750ba36c8a",
@@ -32525,7 +32749,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:34:55+00:00",
+                "coletadaEm": "2026-12-14T16:55:32+00:00",
                 "bulas": [
                   {
                     "setid": "2d9d90a6-63e6-46ef-96ff-dd6519ae7b6c",
@@ -32825,7 +33049,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:32:13+00:00",
+                "coletadaEm": "2026-12-14T16:53:28+00:00",
                 "bulas": [
                   {
                     "setid": "1e9d5093-fbfc-470a-8520-811c46a8870c",
@@ -32886,11 +33110,11 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:25:48+00:00",
+                "coletadaEm": "2026-12-14T16:48:47+00:00",
                 "bulas": [
                   {
-                    "setid": "f0a2acff-e9d8-496f-87fa-bc7f13d50712",
-                    "titulo": "METFORMIN HYDROCHLORIDE TABLET, EXTENDED RELEASE [ALIGNSCIENCE PHARMA INC.]",
+                    "setid": "2655ec6d-4528-91ef-e063-6394a90a4386",
+                    "titulo": "METFORMIN HYDROCHLORIDE TABLET, FILM COATED [COUPLER LLC]",
                     "validacao": {
                       "estado": "nome_compativel",
                       "termo_referencia": "metformin"
@@ -32925,54 +33149,6 @@
       "estado": "inconclusivo"
     },
     {
-      "chave": "oraqix",
-      "registros": [
-        {
-          "id": "lidocaina",
-          "nome": "Lidocaina",
-          "termos": [
-            {
-              "termo": "Oraqix",
-              "origem": "marca"
-            }
-          ],
-          "fontes_cadastradas": [
-            {
-              "nome": "Lidocaina",
-              "fontes": [
-                "ChEMBL CHEMBL79 (https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL79/)",
-                "Anvisa (dados abertos)",
-                "DailyMed"
-              ],
-              "snapshot_bulas": null
-            }
-          ]
-        },
-        {
-          "id": "oraqix",
-          "nome": "Oraqix",
-          "termos": [
-            {
-              "termo": "Oraqix",
-              "origem": "nome"
-            }
-          ],
-          "fontes_cadastradas": [
-            {
-              "nome": "Oraqix",
-              "fontes": [
-                "Anvisa (dados abertos)",
-                "openFDA (Drugs@FDA)",
-                "DailyMed"
-              ],
-              "snapshot_bulas": null
-            }
-          ]
-        }
-      ],
-      "estado": "inconclusivo"
-    },
-    {
       "chave": "orgalutran",
       "registros": [
         {
@@ -32995,7 +33171,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:26:29+00:00",
+                "coletadaEm": "2026-12-14T16:49:08+00:00",
                 "bulas": [
                   {
                     "setid": "9c286f64-8039-44ec-8fdd-d1a2f52b4c3c",
@@ -33030,7 +33206,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:30:27+00:00",
+                "coletadaEm": "2026-12-14T16:52:05+00:00",
                 "bulas": [
                   {
                     "setid": "9c286f64-8039-44ec-8fdd-d1a2f52b4c3c",
@@ -33165,7 +33341,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:14:24+00:00",
+                "coletadaEm": "2026-12-14T16:39:37+00:00",
                 "bulas": [
                   {
                     "setid": "f93b2baa-03ac-4650-b35a-20b818d712d6",
@@ -33199,7 +33375,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:32:28+00:00",
+                "coletadaEm": "2026-12-14T16:53:38+00:00",
                 "bulas": [
                   {
                     "setid": "1e94155f-19be-4944-b197-be4edbb4faf9",
@@ -33268,7 +33444,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:32:28+00:00",
+                "coletadaEm": "2026-12-14T16:53:38+00:00",
                 "bulas": [
                   {
                     "setid": "1e94155f-19be-4944-b197-be4edbb4faf9",
@@ -33576,7 +33752,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:21:08+00:00",
+                "coletadaEm": "2026-12-14T16:45:01+00:00",
                 "bulas": [
                   {
                     "setid": "933e28ef-05e8-419e-a786-21eab67f33a2",
@@ -33681,7 +33857,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:11:01+00:00",
+                "coletadaEm": "2026-12-14T16:37:18+00:00",
                 "bulas": [
                   {
                     "setid": "ab322675-4769-45b0-b146-14fbaa3135d0",
@@ -33740,7 +33916,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:22:40+00:00",
+                "coletadaEm": "2026-12-14T16:46:10+00:00",
                 "bulas": [
                   {
                     "setid": "d69003ee-0b6f-47a9-834e-ba59c02f566c",
@@ -33896,7 +34072,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:29:03+00:00",
+                "coletadaEm": "2026-12-14T16:51:01+00:00",
                 "bulas": [
                   {
                     "setid": "cd270093-c6a8-4596-a4ab-e6aa0a2c8a0c",
@@ -34111,7 +34287,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:11:59+00:00",
+                "coletadaEm": "2026-12-14T16:38:02+00:00",
                 "bulas": [
                   {
                     "setid": "c23d89e9-b00b-4520-e053-2995a90a95af",
@@ -34179,7 +34355,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:26:17+00:00",
+                "coletadaEm": "2026-12-14T16:48:57+00:00",
                 "bulas": [
                   {
                     "setid": "3cbb485b-6df1-49ce-8747-592b395b1988",
@@ -34478,7 +34654,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:10:10+00:00",
+                "coletadaEm": "2026-12-14T16:36:41+00:00",
                 "bulas": [
                   {
                     "setid": "6e5a66fc-e507-497c-b5ce-44a8c95898ad",
@@ -34834,11 +35010,19 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:13:28+00:00",
+                "coletadaEm": "2026-12-14T16:39:18+00:00",
                 "bulas": [
                   {
-                    "setid": "25279d46-6bad-471f-8bd6-736d53cfd942",
-                    "titulo": "TEXACORT (HYDROCORTISONE) SOLUTION [MISSION PHARMACAL COMPANY]",
+                    "setid": "6214b0e3-77c0-b302-e063-6294a90a7942",
+                    "titulo": "HYDROCORTISONE SOLUTION [CORAL WAY PHARMA LLC]",
+                    "validacao": {
+                      "estado": "nome_compativel",
+                      "termo_referencia": "hydrocortisone"
+                    }
+                  },
+                  {
+                    "setid": "7c1d2c8c-26e2-432f-b983-505f259665a9",
+                    "titulo": "HYDROCORTISONE ACETATE SUPPOSITORY [PATRIN PHARMA, INC]",
                     "validacao": {
                       "estado": "nome_compativel",
                       "termo_referencia": "hydrocortisone"
@@ -34867,7 +35051,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:20:45+00:00",
+                "coletadaEm": "2026-12-14T16:44:47+00:00",
                 "bulas": [
                   {
                     "setid": "cc158d11-f356-4696-8b73-5d2681dcbcf2",
@@ -34955,7 +35139,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:28:30+00:00",
+                "coletadaEm": "2026-12-14T16:50:36+00:00",
                 "bulas": [
                   {
                     "setid": "d35d9fbb-4dd6-4565-9d5a-a14ceaafc021",
@@ -35015,7 +35199,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:28:30+00:00",
+                "coletadaEm": "2026-12-14T16:50:36+00:00",
                 "bulas": [
                   {
                     "setid": "d35d9fbb-4dd6-4565-9d5a-a14ceaafc021",
@@ -35075,7 +35259,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:28:30+00:00",
+                "coletadaEm": "2026-12-14T16:50:36+00:00",
                 "bulas": [
                   {
                     "setid": "d35d9fbb-4dd6-4565-9d5a-a14ceaafc021",
@@ -35135,7 +35319,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:28:30+00:00",
+                "coletadaEm": "2026-12-14T16:50:36+00:00",
                 "bulas": [
                   {
                     "setid": "d35d9fbb-4dd6-4565-9d5a-a14ceaafc021",
@@ -35559,7 +35743,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:14:24+00:00",
+                "coletadaEm": "2026-12-14T16:39:37+00:00",
                 "bulas": [
                   {
                     "setid": "f93b2baa-03ac-4650-b35a-20b818d712d6",
@@ -35666,7 +35850,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:15:20+00:00",
+                "coletadaEm": "2026-12-14T16:40:45+00:00",
                 "bulas": [
                   {
                     "setid": "4c0e1356-d14f-cfb4-e063-6294a90acd27",
@@ -35781,7 +35965,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:19:02+00:00",
+                "coletadaEm": "2026-12-14T16:43:24+00:00",
                 "bulas": [
                   {
                     "setid": "57376a5b-4530-9018-e063-6394a90a9afe",
@@ -36117,7 +36301,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:14:24+00:00",
+                "coletadaEm": "2026-12-14T16:39:37+00:00",
                 "bulas": [
                   {
                     "setid": "f93b2baa-03ac-4650-b35a-20b818d712d6",
@@ -36335,7 +36519,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:32:13+00:00",
+                "coletadaEm": "2026-12-14T16:53:28+00:00",
                 "bulas": [
                   {
                     "setid": "1e9d5093-fbfc-470a-8520-811c46a8870c",
@@ -36463,7 +36647,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:16:01+00:00",
+                "coletadaEm": "2026-12-14T16:40:51+00:00",
                 "bulas": [
                   {
                     "setid": "06c529fc-272c-f889-f5e5-7f3e5ef2c59d",
@@ -36523,7 +36707,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:23:33+00:00",
+                "coletadaEm": "2026-12-14T16:46:49+00:00",
                 "bulas": [
                   {
                     "setid": "e2967d3c-238c-40cf-b3d8-89482a502928",
@@ -36596,7 +36780,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:23:33+00:00",
+                "coletadaEm": "2026-12-14T16:46:49+00:00",
                 "bulas": [
                   {
                     "setid": "e2967d3c-238c-40cf-b3d8-89482a502928",
@@ -37346,7 +37530,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:28:12+00:00",
+                "coletadaEm": "2026-12-14T16:50:22+00:00",
                 "bulas": [
                   {
                     "setid": "7bb2078d-17c2-4e6a-9f61-26c7ecbce945",
@@ -37666,11 +37850,11 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:25:48+00:00",
+                "coletadaEm": "2026-12-14T16:48:47+00:00",
                 "bulas": [
                   {
-                    "setid": "f0a2acff-e9d8-496f-87fa-bc7f13d50712",
-                    "titulo": "METFORMIN HYDROCHLORIDE TABLET, EXTENDED RELEASE [ALIGNSCIENCE PHARMA INC.]",
+                    "setid": "2655ec6d-4528-91ef-e063-6394a90a4386",
+                    "titulo": "METFORMIN HYDROCHLORIDE TABLET, FILM COATED [COUPLER LLC]",
                     "validacao": {
                       "estado": "nome_compativel",
                       "termo_referencia": "metformin"
@@ -38149,7 +38333,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:35:35+00:00",
+                "coletadaEm": "2026-12-14T16:56:03+00:00",
                 "bulas": [
                   {
                     "setid": "290ed754-758c-9cae-e063-6294a90ae68b",
@@ -38209,7 +38393,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:21:51+00:00",
+                "coletadaEm": "2026-12-14T16:45:29+00:00",
                 "bulas": [
                   {
                     "setid": "08f23f6e-150d-45ea-098e-f2edf64c21a1",
@@ -38267,7 +38451,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:10:11+00:00",
+                "coletadaEm": "2026-12-14T16:36:42+00:00",
                 "bulas": [
                   {
                     "setid": "62b01d29-90f0-45b2-a0c4-3a750ba36c8a",
@@ -38382,7 +38566,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:11:51+00:00",
+                "coletadaEm": "2026-12-14T16:37:56+00:00",
                 "bulas": [
                   {
                     "setid": "e5c21813-4714-4f23-be8b-765bd58f63b3",
@@ -38504,7 +38688,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:25:46+00:00",
+                "coletadaEm": "2026-12-14T16:48:38+00:00",
                 "bulas": [
                   {
                     "setid": "94f53286-11dd-7fbb-e053-2a95a90a7c48",
@@ -38543,6 +38727,54 @@
       "estado": "inconclusivo"
     },
     {
+      "chave": "secorzio",
+      "registros": [
+        {
+          "id": "enlicitide-decanoate",
+          "nome": "Enlicitide Decanoate",
+          "termos": [
+            {
+              "termo": "Secorzio",
+              "origem": "marca"
+            }
+          ],
+          "fontes_cadastradas": [
+            {
+              "nome": "Enlicitide Decanoate",
+              "fontes": [
+                "ChEMBL CHEMBL6068420 (https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL6068420/)",
+                "ClinicalTrials.gov",
+                "openFDA / EMA"
+              ],
+              "snapshot_bulas": null
+            }
+          ]
+        },
+        {
+          "id": "enlicitide",
+          "nome": "Enlicitide",
+          "termos": [
+            {
+              "termo": "Secorzio",
+              "origem": "marca"
+            }
+          ],
+          "fontes_cadastradas": [
+            {
+              "nome": "Enlicitide",
+              "fontes": [
+                "ChEMBL CHEMBL6068773 (https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL6068773/)",
+                "ClinicalTrials.gov",
+                "openFDA / EMA"
+              ],
+              "snapshot_bulas": null
+            }
+          ]
+        }
+      ],
+      "estado": "inconclusivo"
+    },
+    {
       "chave": "selectajet",
       "registros": [
         {
@@ -38563,7 +38795,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:21:51+00:00",
+                "coletadaEm": "2026-12-14T16:45:29+00:00",
                 "bulas": [
                   {
                     "setid": "08f23f6e-150d-45ea-098e-f2edf64c21a1",
@@ -38951,7 +39183,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:10:11+00:00",
+                "coletadaEm": "2026-12-14T16:36:42+00:00",
                 "bulas": [
                   {
                     "setid": "62b01d29-90f0-45b2-a0c4-3a750ba36c8a",
@@ -39068,7 +39300,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:18:02+00:00",
+                "coletadaEm": "2026-12-14T16:42:48+00:00",
                 "bulas": [
                   {
                     "setid": "a09a25fc-a5a3-0c82-e053-2995a90a5d74",
@@ -39137,7 +39369,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:18:02+00:00",
+                "coletadaEm": "2026-12-14T16:42:48+00:00",
                 "bulas": [
                   {
                     "setid": "a09a25fc-a5a3-0c82-e053-2995a90a5d74",
@@ -39205,7 +39437,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:18:02+00:00",
+                "coletadaEm": "2026-12-14T16:42:48+00:00",
                 "bulas": [
                   {
                     "setid": "a09a25fc-a5a3-0c82-e053-2995a90a5d74",
@@ -39793,7 +40025,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:10:11+00:00",
+                "coletadaEm": "2026-12-14T16:36:42+00:00",
                 "bulas": [
                   {
                     "setid": "62b01d29-90f0-45b2-a0c4-3a750ba36c8a",
@@ -39835,7 +40067,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:27:41+00:00",
+                "coletadaEm": "2026-12-14T16:49:58+00:00",
                 "bulas": [
                   {
                     "setid": "9229f871-bc61-4ddc-8122-d126d40e36ac",
@@ -39875,7 +40107,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:17:44+00:00",
+                "coletadaEm": "2026-12-14T16:42:18+00:00",
                 "bulas": [
                   {
                     "setid": "4bba538b-cf7c-4310-ae8f-cb711ed21bcc",
@@ -39984,7 +40216,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:23:30+00:00",
+                "coletadaEm": "2026-12-14T16:46:44+00:00",
                 "bulas": [
                   {
                     "setid": "9b8a4211-120f-4981-ad69-928accb97637",
@@ -40058,7 +40290,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:18:15+00:00",
+                "coletadaEm": "2026-12-14T16:42:42+00:00",
                 "bulas": [
                   {
                     "setid": "e240b3b9-7a07-46b5-bacc-04e915d4ebd4",
@@ -40118,7 +40350,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:18:15+00:00",
+                "coletadaEm": "2026-12-14T16:42:42+00:00",
                 "bulas": [
                   {
                     "setid": "e240b3b9-7a07-46b5-bacc-04e915d4ebd4",
@@ -40177,7 +40409,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:26:17+00:00",
+                "coletadaEm": "2026-12-14T16:48:57+00:00",
                 "bulas": [
                   {
                     "setid": "3cbb485b-6df1-49ce-8747-592b395b1988",
@@ -40236,7 +40468,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:11:01+00:00",
+                "coletadaEm": "2026-12-14T16:37:18+00:00",
                 "bulas": [
                   {
                     "setid": "ab322675-4769-45b0-b146-14fbaa3135d0",
@@ -40656,7 +40888,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:15:20+00:00",
+                "coletadaEm": "2026-12-14T16:40:45+00:00",
                 "bulas": [
                   {
                     "setid": "4c0e1356-d14f-cfb4-e063-6294a90acd27",
@@ -40724,11 +40956,11 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:25:48+00:00",
+                "coletadaEm": "2026-12-14T16:48:47+00:00",
                 "bulas": [
                   {
-                    "setid": "f0a2acff-e9d8-496f-87fa-bc7f13d50712",
-                    "titulo": "METFORMIN HYDROCHLORIDE TABLET, EXTENDED RELEASE [ALIGNSCIENCE PHARMA INC.]",
+                    "setid": "2655ec6d-4528-91ef-e063-6394a90a4386",
+                    "titulo": "METFORMIN HYDROCHLORIDE TABLET, FILM COATED [COUPLER LLC]",
                     "validacao": {
                       "estado": "nome_compativel",
                       "termo_referencia": "metformin"
@@ -40880,7 +41112,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:17:44+00:00",
+                "coletadaEm": "2026-12-14T16:42:18+00:00",
                 "bulas": [
                   {
                     "setid": "4bba538b-cf7c-4310-ae8f-cb711ed21bcc",
@@ -40913,7 +41145,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:27:19+00:00",
+                "coletadaEm": "2026-12-14T16:49:40+00:00",
                 "bulas": [
                   {
                     "setid": "d5e07a0c-7e14-4756-9152-9fea485d654a",
@@ -41047,7 +41279,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:11:59+00:00",
+                "coletadaEm": "2026-12-14T16:38:02+00:00",
                 "bulas": [
                   {
                     "setid": "c23d89e9-b00b-4520-e053-2995a90a95af",
@@ -41162,7 +41394,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:10:45+00:00",
+                "coletadaEm": "2026-12-14T16:37:07+00:00",
                 "bulas": [
                   {
                     "setid": "4aea30ff-eb0d-45c1-b114-3127966328ff",
@@ -41220,7 +41452,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:10:45+00:00",
+                "coletadaEm": "2026-12-14T16:37:07+00:00",
                 "bulas": [
                   {
                     "setid": "4aea30ff-eb0d-45c1-b114-3127966328ff",
@@ -41279,7 +41511,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:25:55+00:00",
+                "coletadaEm": "2026-12-14T16:48:43+00:00",
                 "bulas": [
                   {
                     "setid": "d0aa57cb-d2f4-46d7-af43-7c8b06aa81a6",
@@ -41337,7 +41569,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:10:10+00:00",
+                "coletadaEm": "2026-12-14T16:36:41+00:00",
                 "bulas": [
                   {
                     "setid": "6e5a66fc-e507-497c-b5ce-44a8c95898ad",
@@ -41611,7 +41843,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:23:30+00:00",
+                "coletadaEm": "2026-12-14T16:46:44+00:00",
                 "bulas": [
                   {
                     "setid": "9b8a4211-120f-4981-ad69-928accb97637",
@@ -41874,7 +42106,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:11:01+00:00",
+                "coletadaEm": "2026-12-14T16:37:18+00:00",
                 "bulas": [
                   {
                     "setid": "ab322675-4769-45b0-b146-14fbaa3135d0",
@@ -41933,7 +42165,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:21:51+00:00",
+                "coletadaEm": "2026-12-14T16:45:29+00:00",
                 "bulas": [
                   {
                     "setid": "08f23f6e-150d-45ea-098e-f2edf64c21a1",
@@ -41992,7 +42224,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:17:55+00:00",
+                "coletadaEm": "2026-12-14T16:42:43+00:00",
                 "bulas": [
                   {
                     "setid": "06c529fc-272c-f889-f5e5-7f3e5ef2c59d",
@@ -42150,7 +42382,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:21:47+00:00",
+                "coletadaEm": "2026-12-14T16:45:30+00:00",
                 "bulas": [
                   {
                     "setid": "b52dfa36-f90b-4e19-9b5e-26db9d04df2b",
@@ -42184,7 +42416,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:33:30+00:00",
+                "coletadaEm": "2026-12-14T16:54:27+00:00",
                 "bulas": [
                   {
                     "setid": "b52dfa36-f90b-4e19-9b5e-26db9d04df2b",
@@ -42244,7 +42476,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:21:11+00:00",
+                "coletadaEm": "2026-12-14T16:45:07+00:00",
                 "bulas": [
                   {
                     "setid": "33de419e-a89b-47e5-952b-87e837f5d531",
@@ -42263,8 +42495,8 @@
                     }
                   },
                   {
-                    "setid": "4fedef4f-ec96-4f36-b2f0-01e243e3b89e",
-                    "titulo": "DEXAMETHASONE SODIUM PHOSPHATE INJECTION, SOLUTION [FRESENIUS KABI USA, LLC]",
+                    "setid": "02d25ab8-8f51-452b-b944-f569fbae36fe",
+                    "titulo": "DEXAMETHASONE SODIUM PHOSPHATE (DEXAMETHASONE SODIUM PHOSPHATE) INJECTION, SOLUTION [PHLOW CORPORATION]",
                     "validacao": {
                       "estado": "nome_compativel",
                       "termo_referencia": "dexamethasone"
@@ -42424,7 +42656,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:11:00+00:00",
+                "coletadaEm": "2026-12-14T16:37:17+00:00",
                 "bulas": [
                   {
                     "setid": "d5e07a0c-7e14-4756-9152-9fea485d654a",
@@ -42465,7 +42697,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:27:19+00:00",
+                "coletadaEm": "2026-12-14T16:49:40+00:00",
                 "bulas": [
                   {
                     "setid": "d5e07a0c-7e14-4756-9152-9fea485d654a",
@@ -42601,7 +42833,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:18:44+00:00",
+                "coletadaEm": "2026-12-14T16:43:12+00:00",
                 "bulas": [
                   {
                     "setid": "b1b84d62-a369-a4b7-5c41-dd1f553a18f3",
@@ -42660,7 +42892,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:11:00+00:00",
+                "coletadaEm": "2026-12-14T16:37:17+00:00",
                 "bulas": [
                   {
                     "setid": "d5e07a0c-7e14-4756-9152-9fea485d654a",
@@ -42701,7 +42933,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:27:26+00:00",
+                "coletadaEm": "2026-12-14T16:49:47+00:00",
                 "bulas": [
                   {
                     "setid": "c1be283d-4b1d-4996-b2a7-4488dbff3037",
@@ -44047,7 +44279,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:11:49+00:00",
+                "coletadaEm": "2026-12-14T16:37:55+00:00",
                 "bulas": [
                   {
                     "setid": "5fc04a39-4024-4d95-a32c-b8ea6cd6f223",
@@ -44153,7 +44385,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:28:32+00:00",
+                "coletadaEm": "2026-12-14T16:50:37+00:00",
                 "bulas": [
                   {
                     "setid": "5359b759-db7c-4672-9e8a-59c93869bd91",
@@ -44925,7 +45157,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:12:01+00:00",
+                "coletadaEm": "2026-12-14T16:38:04+00:00",
                 "bulas": [
                   {
                     "setid": "f1d0c1b5-2f39-4bad-a6a4-0066e3ad5dcf",
@@ -44985,7 +45217,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:35:13+00:00",
+                "coletadaEm": "2026-12-14T16:55:46+00:00",
                 "bulas": [
                   {
                     "setid": "7104d9e5-9910-47f5-9a93-741ac50f43b6",
@@ -45244,7 +45476,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:10:58+00:00",
+                "coletadaEm": "2026-12-14T16:37:16+00:00",
                 "bulas": [
                   {
                     "setid": "0450d8a2-a88e-4849-9788-ed4f5246f223",
@@ -45277,7 +45509,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:27:26+00:00",
+                "coletadaEm": "2026-12-14T16:49:47+00:00",
                 "bulas": [
                   {
                     "setid": "c1be283d-4b1d-4996-b2a7-4488dbff3037",
@@ -45317,7 +45549,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:29:40+00:00",
+                "coletadaEm": "2026-12-14T16:51:29+00:00",
                 "bulas": [
                   {
                     "setid": "39c9013f-2c63-4369-9dc5-618d18f6ca1c",
@@ -45471,7 +45703,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:11:08+00:00",
+                "coletadaEm": "2026-12-14T16:37:23+00:00",
                 "bulas": [
                   {
                     "setid": "14704879-872c-4967-8779-04a3bbdfb4e6",
@@ -45503,7 +45735,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:14:34+00:00",
+                "coletadaEm": "2026-12-14T16:39:53+00:00",
                 "bulas": [
                   {
                     "setid": "92385737-dbad-98c5-e053-2995a90a2805",
@@ -45681,7 +45913,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:11:47+00:00",
+                "coletadaEm": "2026-12-14T16:37:52+00:00",
                 "bulas": [
                   {
                     "setid": "9f1d53d6-e495-4a3a-8bb9-680a15d25034",
@@ -45740,7 +45972,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:11:47+00:00",
+                "coletadaEm": "2026-12-14T16:37:52+00:00",
                 "bulas": [
                   {
                     "setid": "9f1d53d6-e495-4a3a-8bb9-680a15d25034",
@@ -45874,7 +46106,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:18:47+00:00",
+                "coletadaEm": "2026-12-14T16:43:11+00:00",
                 "bulas": [
                   {
                     "setid": "294b168b-6e5f-4db9-bf70-d599271458b3",
@@ -45980,7 +46212,7 @@
               ],
               "snapshot_bulas": {
                 "fonte": "DailyMed (NIH/NLM)",
-                "coletadaEm": "2026-12-08T22:10:11+00:00",
+                "coletadaEm": "2026-12-14T16:36:42+00:00",
                 "bulas": [
                   {
                     "setid": "62b01d29-90f0-45b2-a0c4-3a750ba36c8a",
@@ -46476,7 +46708,7 @@
   "limitacao": "Correspondência textual ou de identificador é um indício, não confirma equivalência. Marcas podem identificar associações ou produtos diferentes. Não há classificação automática de evidências. As fontes cadastradas e os snapshots de bulas não são consultados ou verificados nesta etapa; identidades confirmadas são somente as já registradas no catálogo. Casos inconclusivos permanecem separados. Nenhuma ficha é fundida. A conferência DailyMed compara o nome de referência ao ingrediente ou fração ativa estruturada, não comprova a identidade da ficha, equivalência entre formas ou aprovação.",
   "resumo_revisao": {
     "identidade_previamente_confirmada": 50,
-    "inconclusivo": 775
+    "inconclusivo": 779
   },
   "fontes_dailymed": {
     "d5e07a0c-7e14-4756-9152-9fea485d654a": {
@@ -46695,9 +46927,9 @@
       ],
       "sha256_xml": "ae81aa308fce0893c7f4a0d841dab56474b98285bbc1a41a7707a58b290a14a5"
     },
-    "25279d46-6bad-471f-8bd6-736d53cfd942": {
-      "url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls/25279d46-6bad-471f-8bd6-736d53cfd942.xml",
-      "consultado_em": "2026-12-08T21:11:01.727240+00:00",
+    "6214b0e3-77c0-b302-e063-6294a90a7942": {
+      "url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls/6214b0e3-77c0-b302-e063-6294a90a7942.xml",
+      "consultado_em": "2026-12-14T17:00:44.832320+00:00",
       "estado": "consultada",
       "produtos": [
         [
@@ -46708,7 +46940,29 @@
           }
         ]
       ],
-      "sha256_xml": "e9c694469ddafb8ad8723f624d1dced750061b4e8e42cb103104607d98b42f4e"
+      "sha256_xml": "3209342ee7bd2c850d4522b3b25724c75d1d202b35d6ac4bf84baa8a0d0d2f21"
+    },
+    "7c1d2c8c-26e2-432f-b983-505f259665a9": {
+      "url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls/7c1d2c8c-26e2-432f-b983-505f259665a9.xml",
+      "consultado_em": "2026-12-14T17:00:44.832320+00:00",
+      "estado": "consultada",
+      "produtos": [
+        [
+          {
+            "nome": "HYDROCORTISONE ACETATE",
+            "codigo": "3X7931PO74",
+            "nome_base": "HYDROCORTISONE"
+          }
+        ],
+        [
+          {
+            "nome": "HYDROCORTISONE ACETATE",
+            "codigo": "3X7931PO74",
+            "nome_base": "HYDROCORTISONE"
+          }
+        ]
+      ],
+      "sha256_xml": "540ffcc86968c84bbbefc047bfac6e742a90998c0e429db11ed4618ca338bca0"
     },
     "cc158d11-f356-4696-8b73-5d2681dcbcf2": {
       "url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls/cc158d11-f356-4696-8b73-5d2681dcbcf2.xml",
@@ -47352,9 +47606,9 @@
       ],
       "sha256_xml": "cbb6f06cf06c59e33fa8bc8fe8251444ea8e42619203c469fb463d8b4f92ef14"
     },
-    "f0a2acff-e9d8-496f-87fa-bc7f13d50712": {
-      "url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls/f0a2acff-e9d8-496f-87fa-bc7f13d50712.xml",
-      "consultado_em": "2026-12-08T19:33:32.215965+00:00",
+    "2655ec6d-4528-91ef-e063-6394a90a4386": {
+      "url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls/2655ec6d-4528-91ef-e063-6394a90a4386.xml",
+      "consultado_em": "2026-12-14T17:00:44.832320+00:00",
       "estado": "consultada",
       "produtos": [
         [
@@ -47365,7 +47619,7 @@
           }
         ]
       ],
-      "sha256_xml": "3ce9863dffe9bb265fc4b72254403ea913edcce0f1ddf7965eea82ac220c3709"
+      "sha256_xml": "3a62ea36a182081135959132e0747a38011f23cb6aa30b6bd30a643f28e2f3ca"
     },
     "ab322675-4769-45b0-b146-14fbaa3135d0": {
       "url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls/ab322675-4769-45b0-b146-14fbaa3135d0.xml",
@@ -47719,9 +47973,9 @@
       ],
       "sha256_xml": "80786ce6205da8b0124faecbf3d24359bda96be5718e7367b4b5c614bf6d97e8"
     },
-    "74e1ec6e-1630-4654-895c-2bd355f939e7": {
-      "url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls/74e1ec6e-1630-4654-895c-2bd355f939e7.xml",
-      "consultado_em": "2026-12-08T19:42:25.851103+00:00",
+    "c0d1c22b-566b-4776-bdbf-00f96dad0cae": {
+      "url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls/c0d1c22b-566b-4776-bdbf-00f96dad0cae.xml",
+      "consultado_em": "2026-12-14T17:00:44.832320+00:00",
       "estado": "consultada",
       "produtos": [
         [
@@ -47737,23 +47991,9 @@
             "codigo": "PVI5M0M1GW",
             "nome_base": "FILGRASTIM"
           }
-        ],
-        [
-          {
-            "nome": "FILGRASTIM",
-            "codigo": "PVI5M0M1GW",
-            "nome_base": "FILGRASTIM"
-          }
-        ],
-        [
-          {
-            "nome": "FILGRASTIM",
-            "codigo": "PVI5M0M1GW",
-            "nome_base": "FILGRASTIM"
-          }
         ]
       ],
-      "sha256_xml": "4e4eea07428d7704a0dbd95ecf78d65ca3865dff44d2c982753ef2171179bf7d"
+      "sha256_xml": "0934042d7f74ce2de770dd8766d2c141dadfca794c1e126df805f18e9ce69466"
     },
     "c48fe1a7-63d7-4dce-bb53-a913cb0ade83": {
       "url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls/c48fe1a7-63d7-4dce-bb53-a913cb0ade83.xml",
@@ -48422,9 +48662,9 @@
       ],
       "sha256_xml": "7a944fa47756fd01e6091c5d162940d0013eb13177bd9462d98abc4480cb892f"
     },
-    "4fedef4f-ec96-4f36-b2f0-01e243e3b89e": {
-      "url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls/4fedef4f-ec96-4f36-b2f0-01e243e3b89e.xml",
-      "consultado_em": "2026-12-08T19:42:25.851103+00:00",
+    "02d25ab8-8f51-452b-b944-f569fbae36fe": {
+      "url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls/02d25ab8-8f51-452b-b944-f569fbae36fe.xml",
+      "consultado_em": "2026-12-14T17:00:44.832320+00:00",
       "estado": "consultada",
       "produtos": [
         [
@@ -48435,7 +48675,7 @@
           }
         ]
       ],
-      "sha256_xml": "3d7ec7a393e726d94ddc21462ab8ea8fad83df33cc1e295ca0e2b7c81e94d403"
+      "sha256_xml": "27853d4d9ab7265e59420166a212ed5637219f31b63135178467fe088ef12e92"
     },
     "d21f3055-8a8a-4797-93e2-c8f582cbdae1": {
       "url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls/d21f3055-8a8a-4797-93e2-c8f582cbdae1.xml",
@@ -48676,9 +48916,9 @@
       ],
       "sha256_xml": "d1ce7b728b1a46f8bbabb19efeea3f5070a62fc4a74ace0ff0e02bfc60b76c0c"
     },
-    "5c5f2307-8679-4e34-9bcd-c22219b14a15": {
-      "url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls/5c5f2307-8679-4e34-9bcd-c22219b14a15.xml",
-      "consultado_em": "2026-12-08T21:11:01.727240+00:00",
+    "e8f91d0c-014f-4c1c-a472-1b1947ab96a6": {
+      "url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls/e8f91d0c-014f-4c1c-a472-1b1947ab96a6.xml",
+      "consultado_em": "2026-12-14T17:00:44.832320+00:00",
       "estado": "falha",
       "erro": "Produto sem ingrediente ativo estruturado."
     },
@@ -49371,109 +49611,118 @@
       ],
       "sha256_xml": "c3a84e9ee895f87b7a9e084e43757ae382249d553fe7aa9a114b8c3c6f2fb42d"
     },
-    "0f0c1875-7706-43ec-a9ef-ad82a49e46ec": {
-      "url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls/0f0c1875-7706-43ec-a9ef-ad82a49e46ec.xml",
-      "consultado_em": "2026-12-08T21:11:01.727240+00:00",
+    "7a7ade79-0165-4e31-b84e-667416c00c7e": {
+      "url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls/7a7ade79-0165-4e31-b84e-667416c00c7e.xml",
+      "consultado_em": "2026-12-14T17:00:44.832320+00:00",
       "estado": "consultada",
       "produtos": [
         [
           {
-            "nome": "LEVOTHYROXINE",
-            "codigo": "Q51BO43MG4",
+            "nome": "LEVOTHYROXINE SODIUM",
+            "codigo": "9J765S329G",
             "nome_base": "LEVOTHYROXINE"
-          },
-          {
-            "nome": "LIOTHYRONINE",
-            "codigo": "06LU7C9H1V",
-            "nome_base": "LIOTHYRONINE"
           }
         ],
         [
           {
-            "nome": "LEVOTHYROXINE",
-            "codigo": "Q51BO43MG4",
+            "nome": "LEVOTHYROXINE SODIUM",
+            "codigo": "9J765S329G",
             "nome_base": "LEVOTHYROXINE"
-          },
-          {
-            "nome": "LIOTHYRONINE",
-            "codigo": "06LU7C9H1V",
-            "nome_base": "LIOTHYRONINE"
           }
         ],
         [
           {
-            "nome": "LEVOTHYROXINE",
-            "codigo": "Q51BO43MG4",
+            "nome": "LEVOTHYROXINE SODIUM",
+            "codigo": "9J765S329G",
             "nome_base": "LEVOTHYROXINE"
-          },
-          {
-            "nome": "LIOTHYRONINE",
-            "codigo": "06LU7C9H1V",
-            "nome_base": "LIOTHYRONINE"
           }
         ],
         [
           {
-            "nome": "LEVOTHYROXINE",
-            "codigo": "Q51BO43MG4",
+            "nome": "LEVOTHYROXINE SODIUM",
+            "codigo": "9J765S329G",
             "nome_base": "LEVOTHYROXINE"
-          },
-          {
-            "nome": "LIOTHYRONINE",
-            "codigo": "06LU7C9H1V",
-            "nome_base": "LIOTHYRONINE"
           }
         ],
         [
           {
-            "nome": "LEVOTHYROXINE",
-            "codigo": "Q51BO43MG4",
+            "nome": "LEVOTHYROXINE SODIUM",
+            "codigo": "9J765S329G",
             "nome_base": "LEVOTHYROXINE"
-          },
-          {
-            "nome": "LIOTHYRONINE",
-            "codigo": "06LU7C9H1V",
-            "nome_base": "LIOTHYRONINE"
           }
         ],
         [
           {
-            "nome": "LEVOTHYROXINE",
-            "codigo": "Q51BO43MG4",
+            "nome": "LEVOTHYROXINE SODIUM",
+            "codigo": "9J765S329G",
             "nome_base": "LEVOTHYROXINE"
-          },
-          {
-            "nome": "LIOTHYRONINE",
-            "codigo": "06LU7C9H1V",
-            "nome_base": "LIOTHYRONINE"
           }
         ],
         [
           {
-            "nome": "LEVOTHYROXINE",
-            "codigo": "Q51BO43MG4",
+            "nome": "LEVOTHYROXINE SODIUM",
+            "codigo": "9J765S329G",
             "nome_base": "LEVOTHYROXINE"
-          },
-          {
-            "nome": "LIOTHYRONINE",
-            "codigo": "06LU7C9H1V",
-            "nome_base": "LIOTHYRONINE"
           }
         ],
         [
           {
-            "nome": "LEVOTHYROXINE",
-            "codigo": "Q51BO43MG4",
+            "nome": "LEVOTHYROXINE SODIUM",
+            "codigo": "9J765S329G",
             "nome_base": "LEVOTHYROXINE"
-          },
+          }
+        ],
+        [
           {
-            "nome": "LIOTHYRONINE",
-            "codigo": "06LU7C9H1V",
-            "nome_base": "LIOTHYRONINE"
+            "nome": "LEVOTHYROXINE SODIUM",
+            "codigo": "9J765S329G",
+            "nome_base": "LEVOTHYROXINE"
+          }
+        ],
+        [
+          {
+            "nome": "LEVOTHYROXINE SODIUM",
+            "codigo": "9J765S329G",
+            "nome_base": "LEVOTHYROXINE"
+          }
+        ],
+        [
+          {
+            "nome": "LEVOTHYROXINE SODIUM",
+            "codigo": "9J765S329G",
+            "nome_base": "LEVOTHYROXINE"
+          }
+        ],
+        [
+          {
+            "nome": "LEVOTHYROXINE SODIUM",
+            "codigo": "9J765S329G",
+            "nome_base": "LEVOTHYROXINE"
+          }
+        ],
+        [
+          {
+            "nome": "LEVOTHYROXINE SODIUM",
+            "codigo": "9J765S329G",
+            "nome_base": "LEVOTHYROXINE"
+          }
+        ],
+        [
+          {
+            "nome": "LEVOTHYROXINE SODIUM",
+            "codigo": "9J765S329G",
+            "nome_base": "LEVOTHYROXINE"
+          }
+        ],
+        [
+          {
+            "nome": "LEVOTHYROXINE SODIUM",
+            "codigo": "9J765S329G",
+            "nome_base": "LEVOTHYROXINE"
           }
         ]
       ],
-      "sha256_xml": "f0be55e809f89c0624e625188957d19c9894ecb8f1d69e02b82e04f285d062d2"
+      "sha256_xml": "b485327141459e2560691bce632a13cf5834908e543cc34b302af0c49c805192"
     },
     "bf8a952c-f05b-4814-b55a-ed04be015269": {
       "url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls/bf8a952c-f05b-4814-b55a-ed04be015269.xml",

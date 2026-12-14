@@ -27786,6 +27786,1732 @@
       "nome": "Colágeno hidrolisado",
       "consultado_em": "2026-12-08T22:06:10.407405+00:00",
       "sugestoes": []
+    },
+    "colina": {
+      "nome": "Colina",
+      "consultado_em": "2026-12-14T16:32:40.227223+00:00",
+      "sugestoes": []
+    },
+    "colistina": {
+      "nome": "Colistina",
+      "consultado_em": "2026-12-14T16:32:40.588928+00:00",
+      "sugestoes": []
+    },
+    "conbercept": {
+      "nome": "Conbercept",
+      "consultado_em": "2026-12-14T16:32:40.828182+00:00",
+      "sugestoes": []
+    },
+    "condroitina": {
+      "nome": "Condroitina",
+      "consultado_em": "2026-12-14T16:32:41.070569+00:00",
+      "sugestoes": [
+        {
+          "fonte": "https://clinicaltrials.gov/study/NCT01354145",
+          "nct": "NCT01354145",
+          "titulo_original": "Study of the Effect of Chondroitin Sulfate on Structural Changes in Knee Osteoarthritis Patients Assessed by MRI",
+          "condicoes_originais": [
+            "Knee Osteoarthritis"
+          ],
+          "desenho": {
+            "studyType": "INTERVENTIONAL",
+            "phases": [
+              "PHASE3"
+            ],
+            "designInfo": {
+              "allocation": "RANDOMIZED",
+              "interventionModel": "PARALLEL",
+              "primaryPurpose": "TREATMENT",
+              "maskingInfo": {
+                "masking": "QUADRUPLE",
+                "whoMasked": [
+                  "PARTICIPANT",
+                  "CARE_PROVIDER",
+                  "INVESTIGATOR",
+                  "OUTCOMES_ASSESSOR"
+                ]
+              }
+            },
+            "enrollmentInfo": {
+              "count": 194,
+              "type": "ACTUAL"
+            }
+          },
+          "elegibilidade": {
+            "eligibilityCriteria": "Inclusion Criteria:\n\n* Individuals of either sex, aged 40 years and more\n* Subjects presenting primary OA of the knee according to ACR criteria with signs of synovitis (warmth, swelling or effusion\n* OA of radiological stages 2 and 3 according to Kellgren-Lawrence;\n* Minimum joint space width ≥2 mm in the medial femorotibial compartment on standing knee X-ray\n* VAS of pain while walking ≥ 40 mm\n\nExclusion Criteria:\n\n* Known allergy to CHONDROITIN SULPHATE, hypersensitivity to CELECOXIB, demonstrated allergic-type reactions to sulphonamides, experienced asthma, urticaria or allergic-type reactions after taking sulphonamides, aspirin (acetyl salicylic acid \\[ASA\\]), lactose or NSAIDs\n* Active malignancy of any type or history of a malignancy within the last five years other than basal cell carcinoma\n* Increased risk for prostate cancer, with prostate cancer, or with a history of prostate cancer within the last five years\n* Subjects with other bone and articular diseases (antecedents and/or current signs) such as chondrocalcinosis, Paget's disease of the ipsilateral limb to the target knee, rheumatoid arthritis, aseptic osteonecrosis, gout, septic arthritis, ochronosis, acromegaly, haemochromatosis, Wilson's disease, osteochondromatosis seronegative spondylo-arthropathy, mixed connective tissue disease, collagen vascular disease, psoriasis, inflammatory bowel disease\n* Isolated knee lateral compartment OA defined by joint space loss in the lateral compartment only\n* Class IV functional capacity using the American Rheumatism Association criteria\n* Have had surgery in any lower limb or arthroscopy, aspiration or lavage in any lower limb joint within 180 days of the Baseline Visit\n* History of heart attack or stroke, or experienced serious chest pain related to heart disease, or who have had serious diseases of the heart such as congestive heart failure\n* High risk of CV events, according to the AHA assessment of CV risk tables\n* History of recurrent UGI ulceration or active inflammatory bowel disease (e.g., Crohn's disease or ulcerative colitis), a significant coagulation defect, or any other condition, which in the investigator's opinion might preclude the chronic use of CELECOXIB. Subjects may, at the Investigator's discretion, take a PPI or antacids daily as required\n* Have been diagnosed as having or have been treated for oesophageal, gastric, pyloric channel, or duodenal ulceration within 30 days prior to receiving the first dose of study medication\n* Subjects using corticosteroids (oral, injectable; exception of intraarticular/soft tissue injection at the exclusion of the target knee), indomethacin, tramadol, codeine, empracet, therapeutic dose of glucosamine or CHONDROITIN SULPHATE during the 12 weeks preceding inclusion\n* Using hyaluronic acid (intra-articular target knee) during the 26 weeks preceding inclusion\n* Using Natural Health Products (e.g. capsaicin, boswellia, willow bark), and creams and analgesic gels (e.g. camphor and alcohol based gels) during one week preceding baseline;\n* Using Natural Health Products susceptible to increase the risk of bleeding (e.g. garlic, dong quai, etc.) during one week preceding baseline;\n* Receiving radioactive synovectomy (target knee) during the 12 weeks preceding inclusion;\n* Subjects who are receiving NSAID and do not want to stop during the study\n* If treatment of osteoporosis (biphosphonates, SERMS, THS) is necessary, it will have to be continued, unmodified, for the entire duration of the study\n* Have used medications with MMP-inhibitory properties (e.g. tetracycline or structurally related compounds) within 28 days prior to the Baseline Visit\n* Are taking lithium carbonate, phenytoin or anticoagulants (with the exception of ASA up to a maximum daily dose of 325 mg)\n* Have received chondrocyte transplants in any lower extremity joint\n* Use oral or topical COXIBs, calcitonin or immunosuppressive drugs",
+            "healthyVolunteers": false,
+            "sex": "ALL",
+            "minimumAge": "40 Years",
+            "stdAges": [
+              "ADULT",
+              "OLDER_ADULT"
+            ]
+          },
+          "intervencoes_originais": [
+            {
+              "type": "DRUG",
+              "name": "Chondroitin sulfate",
+              "description": "Chondroitin sulphate 1200 mg/day, 24 months treatment period",
+              "armGroupLabels": [
+                "Chondroitin sulfate (Condrosan)"
+              ],
+              "otherNames": [
+                "Condrosan"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Celecoxib",
+              "description": "Celecoxib 200 mg/day, 24 months treatment period",
+              "armGroupLabels": [
+                "Celecoxib"
+              ]
+            }
+          ],
+          "atualizado_em": "2016-08-19",
+          "texto_sugerido": "No estudo NCT01354145, os resultados registrados para os desfechos primários estão organizados abaixo por grupo e período. Confira população, intervenções, análises e limitações na fonte antes de redigir qualquer conclusão.",
+          "desfechos_originais": [
+            {
+              "title": "Cartilage Volume Loss of the Lateral Compartment",
+              "description": "To compare the cartilage volume loss of the lateral compartment (femoral condyle and tibial plateau) at the Baseline visit and after 12 and 24 months of treatment either with CHONDROITIN SULPHATE (CONDROSAN) 1200 mg daily or with CELECOXIB 200 mg daily.",
+              "populationDescription": "Intention-To-Treat",
+              "timeFrame": "12 months (Day 364) and 24 months (Day 728)",
+              "unitOfMeasure": "cubic milimeters",
+              "paramType": "MEAN",
+              "dispersionType": "Standard Deviation",
+              "groups": [
+                {
+                  "id": "OG000",
+                  "title": "Chondroitin Sulfate (Condrosan)",
+                  "description": "CHONDROITIN SULPHATE Group: 1200 mg (three capsules of 400 mg each) taken once a day in the morning\n\nChondroitin sulfate: Chondroitin sulphate 1200 mg/day, 24 months treatment period"
+                },
+                {
+                  "id": "OG001",
+                  "title": "Celecoxib (Celebrex)",
+                  "description": "CELECOXIB Group: 200 mg (one capsule of 200 mg CELECOXIB + two placebo capsules) taken in the morning\n\nCelecoxib: Celecoxib 200 mg/day, 24 months treatment period"
+                }
+              ],
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "97"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "97"
+                    }
+                  ]
+                }
+              ],
+              "classes": [
+                {
+                  "title": "Visit 6 (Day 364)",
+                  "categories": [
+                    {
+                      "measurements": [
+                        {
+                          "groupId": "OG000",
+                          "value": "6408",
+                          "spread": "97"
+                        },
+                        {
+                          "groupId": "OG001",
+                          "value": "6196",
+                          "spread": "97"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "title": "Visit 9 (Day 728)",
+                  "categories": [
+                    {
+                      "measurements": [
+                        {
+                          "groupId": "OG000",
+                          "value": "6196",
+                          "spread": "99"
+                        },
+                        {
+                          "groupId": "OG001",
+                          "value": "6143",
+                          "spread": "99"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "texto_sugerido": "Desfecho primário: Cartilage Volume Loss of the Lateral Compartment; período: 12 months (Day 364) and 24 months (Day 728); medida: MEAN; unidade: cubic milimeters. Visit 6 (Day 364): Chondroitin Sulfate (Condrosan): 6408; Celecoxib (Celebrex): 6196 | Visit 9 (Day 728): Chondroitin Sulfate (Condrosan): 6196; Celecoxib (Celebrex): 6143"
+            }
+          ]
+        }
+      ]
+    },
+    "corifollitropin": {
+      "nome": "Corifollitropin",
+      "consultado_em": "2026-12-14T16:32:41.440505+00:00",
+      "sugestoes": []
+    },
+    "corticorelin": {
+      "nome": "Corticorelin",
+      "consultado_em": "2026-12-14T16:32:41.673289+00:00",
+      "sugestoes": []
+    },
+    "corticorelin-triflutate": {
+      "nome": "Corticorelin Triflutate",
+      "consultado_em": "2026-12-14T16:32:41.786814+00:00",
+      "sugestoes": []
+    },
+    "cortisona": {
+      "nome": "Cortisona",
+      "consultado_em": "2026-12-14T16:32:42.023595+00:00",
+      "sugestoes": []
+    },
+    "cosyntropin": {
+      "nome": "Cosyntropin",
+      "consultado_em": "2026-12-14T16:32:42.151075+00:00",
+      "sugestoes": [
+        {
+          "fonte": "https://clinicaltrials.gov/study/NCT03368066",
+          "nct": "NCT03368066",
+          "titulo_original": "Is Adrenal Insufficiency Under-diagnosed in Hospitalized Cirrhosis Patients?",
+          "condicoes_originais": [
+            "Adrenal Insufficiency",
+            "Cirrhosis",
+            "Spur Cell Anemia",
+            "Lecithin Acyltransferase Deficiency"
+          ],
+          "desenho": {
+            "studyType": "INTERVENTIONAL",
+            "phases": [
+              "PHASE3"
+            ],
+            "designInfo": {
+              "allocation": "NA",
+              "interventionModel": "SINGLE_GROUP",
+              "primaryPurpose": "DIAGNOSTIC",
+              "maskingInfo": {
+                "masking": "NONE"
+              }
+            },
+            "enrollmentInfo": {
+              "count": 100,
+              "type": "ACTUAL"
+            }
+          },
+          "elegibilidade": {
+            "eligibilityCriteria": "Inclusion Criteria:\n\n* Age \\>=18 years\n* Diagnosis of cirrhosis\n* Admission to hospital\n\nExclusion Criteria:\n\n* Age \\< 18 years\n* Prior enrollment in study (i.e. readmission)\n* Prisoner\n* Pregnancy\n* Prednisone or Hydrocortisone use in last 24 hours",
+            "healthyVolunteers": false,
+            "sex": "ALL",
+            "minimumAge": "18 Years",
+            "maximumAge": "110 Years",
+            "stdAges": [
+              "ADULT",
+              "OLDER_ADULT"
+            ]
+          },
+          "intervencoes_originais": [
+            {
+              "type": "DRUG",
+              "name": "Cosyntropin",
+              "description": "Administer 250mcg cosyntropin to hospitalized cirrhosis patients to assess for the presence of adrenal insufficiency",
+              "armGroupLabels": [
+                "Hospitalized cirrhosis patients"
+              ]
+            }
+          ],
+          "atualizado_em": "2021-12-09",
+          "texto_sugerido": "No estudo NCT03368066, os resultados registrados para os desfechos primários estão organizados abaixo por grupo e período. Confira população, intervenções, análises e limitações na fonte antes de redigir qualquer conclusão.",
+          "desfechos_originais": [
+            {
+              "title": "Number of Participants With Cholesterol Esterification Deficiency",
+              "description": "A percent quantification of serum cholesterol esterification will be measured via blood draw. Low values represent deficiency in esterification, which is a surrogate measure of lecthicin-cholesterol acetyltransferase (LCAT) enzymatic deficiency.",
+              "populationDescription": "2 patients in normal adrenal response group and 3 patients in RAI group were missing cholesterol ester percentage measurements",
+              "timeFrame": "24 hours",
+              "unitOfMeasure": "Participants",
+              "paramType": "COUNT_OF_PARTICIPANTS",
+              "groups": [
+                {
+                  "id": "OG000",
+                  "title": "Normal Adrenal Response",
+                  "description": "Delta cortisol response to 250mcg Cosyntropin \\> 9 micrograms/dL"
+                },
+                {
+                  "id": "OG001",
+                  "title": "Relative Adrenal Insufficiency",
+                  "description": "Delta cortisol response to 250mcg Cosyntropin \\< 9 micrograms/dL"
+                }
+              ],
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "56"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "34"
+                    }
+                  ]
+                }
+              ],
+              "classes": [
+                {
+                  "categories": [
+                    {
+                      "measurements": [
+                        {
+                          "groupId": "OG000",
+                          "value": "10"
+                        },
+                        {
+                          "groupId": "OG001",
+                          "value": "11"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "texto_sugerido": "Desfecho primário: Number of Participants With Cholesterol Esterification Deficiency; período: 24 hours; medida: COUNT_OF_PARTICIPANTS; unidade: Participants. Normal Adrenal Response: 10; Relative Adrenal Insufficiency: 11"
+            },
+            {
+              "title": "Number of Participants With Spur Cell Anemia",
+              "description": "A peripheral blood smear will be obtained and assessed for presence of acanthocytes (spur cells). Spur cell anemia is defined as a serum hemoglobin \\< 10g/dL and the presence of \\>= 5% spur cells on blood smear.",
+              "populationDescription": "2 patients with RAI were missing peripheral smears to assess for the presence of spur cells",
+              "timeFrame": "24 hours",
+              "unitOfMeasure": "Participants",
+              "paramType": "COUNT_OF_PARTICIPANTS",
+              "groups": [
+                {
+                  "id": "OG000",
+                  "title": "Normal Adrenal Response",
+                  "description": "Delta cortisol response to 250mcg Cosyntropin \\> 9 micrograms/dL"
+                },
+                {
+                  "id": "OG001",
+                  "title": "Relative Adrenal Insufficiency",
+                  "description": "Delta cortisol response to 250mcg Cosyntropin \\< 9 micrograms/dL"
+                }
+              ],
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "58"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "35"
+                    }
+                  ]
+                }
+              ],
+              "classes": [
+                {
+                  "categories": [
+                    {
+                      "measurements": [
+                        {
+                          "groupId": "OG000",
+                          "value": "6"
+                        },
+                        {
+                          "groupId": "OG001",
+                          "value": "8"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "texto_sugerido": "Desfecho primário: Number of Participants With Spur Cell Anemia; período: 24 hours; medida: COUNT_OF_PARTICIPANTS; unidade: Participants. Normal Adrenal Response: 6; Relative Adrenal Insufficiency: 8"
+            },
+            {
+              "title": "Participant Transplant-Free Survival",
+              "description": "Transplant and Death are considered equivalent outcomes",
+              "timeFrame": "6 months",
+              "unitOfMeasure": "Participants",
+              "paramType": "COUNT_OF_PARTICIPANTS",
+              "groups": [
+                {
+                  "id": "OG000",
+                  "title": "Normal Adrenal Response",
+                  "description": "Delta cortisol response to 250mcg Cosyntropin \\> 9 micrograms/dL"
+                },
+                {
+                  "id": "OG001",
+                  "title": "Relative Adrenal Insufficiency",
+                  "description": "Delta cortisol response to 250mcg Cosyntropin \\< 9 micrograms/dL"
+                }
+              ],
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "58"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "37"
+                    }
+                  ]
+                }
+              ],
+              "classes": [
+                {
+                  "categories": [
+                    {
+                      "measurements": [
+                        {
+                          "groupId": "OG000",
+                          "value": "41"
+                        },
+                        {
+                          "groupId": "OG001",
+                          "value": "16"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "texto_sugerido": "Desfecho primário: Participant Transplant-Free Survival; período: 6 months; medida: COUNT_OF_PARTICIPANTS; unidade: Participants. Normal Adrenal Response: 41; Relative Adrenal Insufficiency: 16"
+            }
+          ]
+        }
+      ]
+    },
+    "creatina": {
+      "nome": "Creatina",
+      "consultado_em": "2026-12-14T16:32:42.348022+00:00",
+      "sugestoes": []
+    },
+    "cromo": {
+      "nome": "Cromo",
+      "consultado_em": "2026-12-14T16:32:42.436232+00:00",
+      "sugestoes": []
+    },
+    "curcumina": {
+      "nome": "Curcumina",
+      "consultado_em": "2026-12-14T16:32:42.790146+00:00",
+      "sugestoes": [
+        {
+          "fonte": "https://clinicaltrials.gov/study/NCT01246973",
+          "nct": "NCT01246973",
+          "titulo_original": "Oral Curcumin for Radiation Dermatitis",
+          "condicoes_originais": [
+            "Radiation-induced Dermatitis"
+          ],
+          "desenho": {
+            "studyType": "INTERVENTIONAL",
+            "phases": [
+              "PHASE2",
+              "PHASE3"
+            ],
+            "designInfo": {
+              "allocation": "RANDOMIZED",
+              "interventionModel": "PARALLEL",
+              "primaryPurpose": "PREVENTION",
+              "maskingInfo": {
+                "masking": "TRIPLE",
+                "whoMasked": [
+                  "PARTICIPANT",
+                  "CARE_PROVIDER",
+                  "INVESTIGATOR"
+                ]
+              }
+            },
+            "enrollmentInfo": {
+              "count": 686,
+              "type": "ACTUAL"
+            }
+          },
+          "elegibilidade": {
+            "eligibilityCriteria": "Inclusion Criteria:\n\n* a diagnosis of non-inflammatory breast adenocarcinoma (including in situ and bilateral)\n* scheduled to begin radiotherapy without concurrent chemotherapy; concurrent hormone or Herceptin® (trastuzumab)treatment is okay\n* can have been treated by lumpectomy or mastectomy with or without adjuvant or neoadjuvant chemotherapy or hormonal treatment\n* can have had breast reconstruction\n* scheduled to receive 25-35 radiation treatment sessions (1 session per day) using standard irradiation fractionation (1.8-2.0 Gy per sessions) OR 16-20 radiation treatment sessions (1 session per day) using Canadian irradiation fractionation (2.2-3.0 Gy per session)(100, 101).\n* able to swallow medication.\n* three weeks must have elapsed after chemotherapy and surgery before the patient can begin the study\n* able to understand English\n\nExclusion Criteria:\n\n* inflammatory breast cancer\n* previous radiation therapy to the breast or chest\n* concurrent chemotherapy treatment\n* concurrent treatment with anti-coagulants (e.g., coumadin®, warfarin®), or anti-EGFR (human epidermal growth factor receptor) drugs (e.g. Iressa® (gefitinib), Erbitux® (cetuximab, C225); aspirin is allowed\n* known radiosensitivity syndromes (e.g., Ataxia-telangiectasia)\n* collagen vascular disease, unhealed surgical sites, or breast infections",
+            "healthyVolunteers": false,
+            "sex": "FEMALE",
+            "minimumAge": "21 Years",
+            "maximumAge": "120 Years",
+            "stdAges": [
+              "ADULT",
+              "OLDER_ADULT"
+            ]
+          },
+          "intervencoes_originais": [
+            {
+              "type": "DRUG",
+              "name": "Curcumin",
+              "description": "4 Curcumin C3 Complex 500mg capsules (2.0 g) taken orally 3 times/day throughout course of radiation treatments plus one week",
+              "armGroupLabels": [
+                "curcumin"
+              ],
+              "otherNames": [
+                "Curcumin C3 Complex"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Placebo",
+              "description": "4 placebo capsules taken orally 3 times/day throughout course of radiation treatments plus one week",
+              "armGroupLabels": [
+                "Placebo"
+              ]
+            }
+          ],
+          "atualizado_em": "2016-03-07",
+          "texto_sugerido": "No estudo NCT01246973, os resultados registrados para os desfechos primários estão organizados abaixo por grupo e período. Confira população, intervenções, análises e limitações na fonte antes de redigir qualquer conclusão.",
+          "desfechos_originais": [
+            {
+              "title": "Mean Radiation Dermatitis Severity Score",
+              "description": "The outcome measures will be the severity of radiation dermatitis, using the Radiation Dermatitis Score (RDS), at the end of treatment in each treatment arm. (Objective: To examine the efficacy of curcumin in preventing and/or reducing the severity of dermatitis in radiation treatment site in breast cancer patients). The RDS score ranges from 0-4 with higher scores indicating worse outcome.",
+              "timeFrame": "6 weeks",
+              "unitOfMeasure": "units on a scale",
+              "paramType": "MEAN",
+              "dispersionType": "Standard Deviation",
+              "groups": [
+                {
+                  "id": "OG000",
+                  "title": "Curcumin",
+                  "description": "4 Curcumin C3 Complex 500mg capsules (2.0 g) taken orally 3 times/day throughout course of radiation treatments plus one week\n\nCurcumin: 4 Curcumin C3 Complex 500mg capsules (2.0 g) taken orally 3 times/day throughout course of radiation treatments plus one week"
+                },
+                {
+                  "id": "OG001",
+                  "title": "Placebo",
+                  "description": "4 placebo capsules taken orally 3 times/day throughout course of radiation treatments plus one week\n\nPlacebo: 4 placebo capsules taken orally 3 times/day throughout course of radiation treatments plus one week"
+                }
+              ],
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "283"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "295"
+                    }
+                  ]
+                }
+              ],
+              "classes": [
+                {
+                  "categories": [
+                    {
+                      "measurements": [
+                        {
+                          "groupId": "OG000",
+                          "value": "2.02",
+                          "spread": "0.05"
+                        },
+                        {
+                          "groupId": "OG001",
+                          "value": "1.99",
+                          "spread": "0.06"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "analyses": [
+                {
+                  "groupIds": [
+                    "OG000",
+                    "OG001"
+                  ],
+                  "testedNonInferiority": false,
+                  "nonInferiorityType": "SUPERIORITY_OR_OTHER",
+                  "pValue": "0.6555",
+                  "statisticalMethod": "F-test",
+                  "ciNumSides": "TWO_SIDED"
+                }
+              ],
+              "texto_sugerido": "Desfecho primário: Mean Radiation Dermatitis Severity Score; período: 6 weeks; medida: MEAN; unidade: units on a scale. Curcumin: 2.02; Placebo: 1.99"
+            }
+          ]
+        },
+        {
+          "fonte": "https://clinicaltrials.gov/study/NCT03223883",
+          "nct": "NCT03223883",
+          "titulo_original": "Curcumin and Vascular and Cognitive Function in Patients With Chronic Kidney Disease",
+          "condicoes_originais": [
+            "Chronic Kidney Diseases",
+            "Cognitive Decline"
+          ],
+          "desenho": {
+            "studyType": "INTERVENTIONAL",
+            "phases": [
+              "PHASE2"
+            ],
+            "designInfo": {
+              "allocation": "RANDOMIZED",
+              "interventionModel": "PARALLEL",
+              "interventionModelDescription": "Randomized Double-Blind Placebo-Controlled Clinical Trial",
+              "primaryPurpose": "TREATMENT",
+              "maskingInfo": {
+                "masking": "QUADRUPLE",
+                "maskingDescription": "Patient, providers, and the investigative team will all be blinded to the randomization.",
+                "whoMasked": [
+                  "PARTICIPANT",
+                  "CARE_PROVIDER",
+                  "INVESTIGATOR",
+                  "OUTCOMES_ASSESSOR"
+                ]
+              }
+            },
+            "enrollmentInfo": {
+              "count": 94,
+              "type": "ACTUAL"
+            }
+          },
+          "elegibilidade": {
+            "eligibilityCriteria": "Inclusion Criteria:\n\n* CKD stage IIIB and IV\n* BMI\\<35 kg/m2\n* Able to give informed consent\n\nExclusion Criteria:\n\n* Consuming a diet rich in curcumin or taking curcumin supplements in the past 12 months\n* Life expectancy \\<1 year\n* Pregnant, breastfeeding, or unwilling to use adequate birth control\n* Uncontrolled hypertension\n* Severe liver disease\n* Severe congestive heart failure\n* Hospitalization within the last 3 months\n* Active infection or antibiotic therapy\n* Immunosuppressive therapy within the last year",
+            "healthyVolunteers": false,
+            "sex": "ALL",
+            "minimumAge": "45 Years",
+            "maximumAge": "74 Years",
+            "stdAges": [
+              "ADULT",
+              "OLDER_ADULT"
+            ]
+          },
+          "intervencoes_originais": [
+            {
+              "type": "DRUG",
+              "name": "Curcumin",
+              "description": "Oral supplement for 12 months",
+              "armGroupLabels": [
+                "Curcumin"
+              ],
+              "otherNames": [
+                "Longvida"
+              ]
+            },
+            {
+              "type": "OTHER",
+              "name": "Placebo",
+              "description": "Oral placebo for 12 months",
+              "armGroupLabels": [
+                "Placebo"
+              ]
+            }
+          ],
+          "atualizado_em": "2024-10-08",
+          "texto_sugerido": "No estudo NCT03223883, os resultados registrados para os desfechos primários estão organizados abaixo por grupo e período. Confira população, intervenções, análises e limitações na fonte antes de redigir qualquer conclusão.",
+          "desfechos_originais": [
+            {
+              "title": "Change in Vascular Endothelial Function at 12 Months",
+              "description": "Brachial artery flow-mediated dilation, changed in diameter in brachial artery in response to shear stress",
+              "timeFrame": "12 months",
+              "unitOfMeasure": "%change",
+              "paramType": "MEDIAN",
+              "dispersionType": "Inter-Quartile Range",
+              "groups": [
+                {
+                  "id": "OG000",
+                  "title": "Curcumin",
+                  "description": "Patients will receive curcumin (Lonvida) 2000 mg PO once a day\n\nCurcumin: Oral supplement for 12 months"
+                },
+                {
+                  "id": "OG001",
+                  "title": "Placebo",
+                  "description": "Patients will receive placebo pill identical in appearance and taste to the supplement\n\nPlacebo: Oral placebo for 12 months"
+                }
+              ],
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "37"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "38"
+                    }
+                  ]
+                }
+              ],
+              "classes": [
+                {
+                  "categories": [
+                    {
+                      "measurements": [
+                        {
+                          "groupId": "OG000",
+                          "value": "-0.1",
+                          "lowerLimit": "-1.5",
+                          "upperLimit": "1.5"
+                        },
+                        {
+                          "groupId": "OG001",
+                          "value": "-0.7",
+                          "lowerLimit": "-2.1",
+                          "upperLimit": "1.1"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "texto_sugerido": "Desfecho primário: Change in Vascular Endothelial Function at 12 Months; período: 12 months; medida: MEDIAN; unidade: %change. Curcumin: -0.1; Placebo: -0.7"
+            }
+          ]
+        }
+      ]
+    },
+    "cyclosporine": {
+      "nome": "Cyclosporine",
+      "consultado_em": "2026-12-14T16:32:42.916957+00:00",
+      "sugestoes": []
+    },
+    "dalantercept": {
+      "nome": "Dalantercept",
+      "consultado_em": "2026-12-14T16:32:43.037754+00:00",
+      "sugestoes": []
+    },
+    "dalazatide": {
+      "nome": "Dalazatide",
+      "consultado_em": "2026-12-14T16:32:43.282231+00:00",
+      "sugestoes": []
+    },
+    "dalbavancin": {
+      "nome": "Dalbavancin",
+      "consultado_em": "2026-12-14T16:32:43.638264+00:00",
+      "sugestoes": [
+        {
+          "fonte": "https://clinicaltrials.gov/study/NCT02814916",
+          "nct": "NCT02814916",
+          "titulo_original": "Dalbavancin for the Treatment of Acute Bacterial Skin and Skin Structure Infections in Children, Known or Suspected to be Caused by Susceptible Gram-positive Organisms, Including MRSA",
+          "condicoes_originais": [
+            "Methicillin-Resistant Staphylococcus Aureus",
+            "Bacterial Infections",
+            "Staphylococcal Skin Infections"
+          ],
+          "desenho": {
+            "studyType": "INTERVENTIONAL",
+            "phases": [
+              "PHASE3"
+            ],
+            "designInfo": {
+              "allocation": "RANDOMIZED",
+              "interventionModel": "PARALLEL",
+              "primaryPurpose": "TREATMENT",
+              "maskingInfo": {
+                "masking": "NONE"
+              }
+            },
+            "enrollmentInfo": {
+              "count": 199,
+              "type": "ACTUAL"
+            }
+          },
+          "elegibilidade": {
+            "eligibilityCriteria": "Inclusion Criteria:\n\n* Male or female patients birth to 17 years (inclusive)\n* A clinical picture compatible with Acute Bacterial Skin and Skin Structure Infections (ABSSSI) suspected or confirmed to be caused by Gram-positive bacteria, including Methicillin-resistant Staphylococcus aureus (MRSA).\n* In addition to local signs of ABSSSI, the patient has at least one of the following:\n* Fever, defined as body temperature ≥ 38.4°C (101.2°F) taken orally, ≥ 38.7°C (101.6°F) tympanically, or ≥ 39°C (102.2°F) rectally (core temperature) OR\n* Leukocytosis (WBC \\> 10,000 mm3) or leukopenia (WBC \\< 2,000 mm3) or left shift of \\>10% band neutrophils\n* Infection either involving deeper soft tissue or requiring significant surgical intervention\n* Major cutaneous abscess characterized as a collection of pus within the dermis or deeper that is accompanied by erythema, edema and/or induration which i. requires surgical incision and drainage, and ii. is associated with cellulitis such that the total affected area involves at least 35 cm2 of erythema, or total affected area of erythema is at least BSA (m2) x 43.0 (cm2/m2), OR iii. alternatively, involves the central face and is associated with an area of erythema of at least 15 cm2 b. Surgical site or traumatic wound infection characterized by purulent drainage with surrounding erythema, edema and/or induration which occurred within 30 days after the trauma or surgery and is associated with cellulitis such that: i. the total affected area involves at least 35 cm2 of erythema, or total affected area of erythema is at least BSA (m2) x 43.0 (cm2/m2), OR ii. alternatively, involves the central face and is associated with an affected area of at least 15 cm2 c. Cellulitis, defined as a diffuse skin infection characterized by spreading areas of erythema, edema and/or induration and: i. is associated with erythema that involves at least 35 cm2 of surface area, or surface area of erythema is at least BSA (m2) x 43.0 (cm2/m2), OR ii. alternatively, cellulitis of the central face that is associated with an affected area of at least 15 cm2 5. In addition to the requirement for erythema, all patients are required to have at least two (2) of the following signs of ABSSSI: a. Purulent drainage/discharge b. Fluctuance c. Heat/localized warmth d. Tenderness to palpation e. Swelling/induration\n\n  * In patients age birth to \\< 3 months, each patient must meet the following inclusion criteria to be enrolled in this study.\n\n    1. Male or female patients from birth to \\< 3 months of age, including pre-term neonates (gestational age ≥ 32 weeks)\n    2. A clinical picture compatible with an ABSSSI suspected or confirmed to be caused by Gram-positive bacteria, including MRSA.\n\n       OR\n\n       Suspected or confirmed sepsis including any of the following clinical criteria:\n       1. Hypothermia (\\<36°C) OR fever (\\>38.5°C)\n       2. Bradycardia OR tachycardia OR rhythm instability\n       3. Hypotension OR mottled skin OR impaired peripheral perfusion\n       4. Petechial rash\n       5. New onset or worsening of apnea episodes OR tachypnea episodes OR increased oxygen requirements OR requirement for ventilation support\n       6. Feeding intolerance OR poor sucking OR abdominal distension\n       7. Irritability\n       8. Lethargy\n       9. Hypotonia\n    3. In addition, patients must meet at least one of the following laboratory criteria:\n\n       a. White blood cell count ≤4.0 × 10\\^9/L OR ≥20.0 × 10\\^9/L b, Immature to total neutrophil ratio \\>0.2 c. Platelet count ≤100 × 10\\^9/L d. C-reactive protein (CRP) \\>15 mg/L OR procalcitonin ≥ 2 ng/mL e. Hyperglycemia OR Hypoglycemia f. Metabolic acidosis\n    4. Infections must be of sufficient severity to merit hospitalization and parenteral antibiotic therapy. These infections may include:\n\n       1. Cutaneous or subcutaneous abscess\n       2. Surgical site or traumatic wound infection\n       3. Cellulitis, Erysipelas\n       4. Omphalitis\n       5. Impetigo and bullous impetigo\n       6. Pustular folliculitis\n       7. Scarlet fever\n       8. Staphylococcal scalded skin syndrome\n       9. Streptococcal toxic shock syndrome\n       10. Erythematous based-erosion\n       11. Other infections originating in the skin or subcutaneous tissue and associated with signs and symptoms of sepsis as defined in Inclusion Criterion 2.\n    5. Patients must be expected to survive with appropriate antibiotic therapy and appropriate supportive care throughout the study.\n\nExclusion Criteria:\n\n1. Patients age 3 months to 17 years: Clinically significant renal impairment, defined as calculated creatinine clearance of less than 30 mL/min. (calculated by the Schwartz \"bedside\" formula). Patients birth to \\< 3 months of age: Moderate or severe renal impairment defined as serum creatinine ≥ 2 times the upper limit of normal (× ULN) for age OR urine output \\< 0.5 mL/kg/h (measured over at least 8 hours prior to dosing) OR requirement for dialysis.\n2. Clinically significant hepatic impairment, defined as serum bilirubin or alkaline phosphatase greater than 2 times the upper limits of normal (ULN) for age, and/or serum aspartate aminotransferase (AST) or alanine transaminase (ALT) greater than 3 times the upper limits of normal (ULN) for age.\n3. Treatment with an investigational drug within 30 days preceding the first dose of study medication.\n4. Patients with sustained shock defined as systolic blood pressure \\< 90 mm Hg in children ≥ 10 years old, \\< 70 mm Hg + \\[2 x age in years\\] in children 1 to \\<10 years, or \\< 70 mmHg in infants 3 to \\<12 months old for more than 2 hours despite adequate fluid resuscitation, with evidence of hypoperfusion or need for sympathomimetic agents to maintain blood pressure.\n5. More than 24 hours of any systemic antibacterial therapy within 96 hours before randomization. EXCEPTION: Microbiological or clinical treatment failure with a systemic antibiotic other than IV study drug that was administered for at least 48 hours. Failure must be confirmed by either a microbiological laboratory report or documented worsening clinical signs or symptoms.\n6. Infection due to an organism known prior to study entry to be resistant to dalbavancin (dalbavancin minimum inhibitory concentration (MIC) greater than 0.25 ug/mL) or vancomycin (vancomycin minimum inhibitory concentration (MIC) greater than 2 ug/mL).\n7. Patients with necrotizing fasciitis, or deep-seated infections that would require \\> 2 weeks of antibiotics (e.g., endocarditis, osteomyelitis or septic arthritis).\n8. Infections caused exclusively by Gram-negative bacteria (without Gram-positive bacteria present) and infections caused by fungi, whether alone or in combination with a bacterial pathogen.\n9. Venous catheter entry site infection.\n10. Infections involving diabetic foot ulceration, perirectal abscess or a decubitus ulcer.\n11. Patient with an infected device, even if the device is removed. Examples include infection of: prosthetic cardiac valve, vascular graft, a pacemaker battery pack, joint prosthesis, implantable pacemaker or defibrillator, intraaortic balloon pump, left ventricular assist device, or a neurosurgical device such as a ventricular peritoneal shunt, intra-cranial pressure monitor, or epidural catheter.\n12. Gram-negative bacteremia, even in the presence of Gram-positive infection or Gram-positive bacteremia. Note: If a Gram-negative bacteremia develops during the study, or is subsequently found to have been present at Baseline, the patient should be removed from study treatment and receive appropriate antibiotic(s) to treat the Gram-negative bacteremia.\n13. Patients whose skin infection is the result of having sustained full or partial thickness burns.\n14. Patients age 3 months to 17 years, with uncomplicated skin infections such as superficial/simple cellulitis/erysipelas, impetiginous lesion, furuncle, or simple abscess that only requires surgical drainage for cure. Patients birth to \\< 3 months of age may be enrolled if they have uncomplicated skin infections of sufficient severity to require hospitalization and parenteral antibiotic therapy.\n15. Patients age 3 months to 17 years: Concomitant condition requiring any antibiotic therapy that would interfere with the assessment of study drug for the condition under study.\n16. Sickle cell anemia\n17. Cystic fibrosis\n18. Anticipated need of antibiotic therapy for longer than 14 days.\n19. Patients who are placed in a hyperbaric chamber as adjunctive therapy for the ABSSSI.\n20. More than 2 surgical interventions (defined as procedures conducted under sterile technique and typically unable to be performed at the bedside) for the skin infection, or patients who are expected to require more than 2 such interventions.\n21. Medical conditions in which chronic inflammation may preclude assessment of clinical response to therapy even after successful treatment (e.g., chronic stasis dermatitis of the lower extremity).\n22. Immunosuppression/immune deficiency, including hematologic malignancy, recent bone marrow transplant (in post-transplant hospital stay), absolute neutrophil count \\< 500 cells/mm3, receiving immunosuppressant drugs after organ transplantation, receiving oral steroids ≥ 20 mg prednisolone per day (or equivalent) for \\> 14 days prior to enrollment, and known or suspected human immunodeficiency virus (HIV) infected patients with a CD4 cell count\\< 200 cells/mm3 or with a past or current acquired immunodeficiency syndrome (AIDS)-defining condition and unknown CD4 count.\n23. Known or suspected hypersensitivity to glycopeptide antibiotics, betalactam agents, aztreonam, or cephalosporins.\n24. Patients with a rapidly fatal illness, who are not expected to survive for 3 months.\n25. Positive urine (or serum) pregnancy test at screening (post-menarchal females only) or after admission (prior to dosing).\n26. Pregnant or nursing females; sexually active females of childbearing potential who are unwilling or unable to use adequate contraceptive precautions. Female patients to have pregnancy testing are those who are at least 10 years old with menarche and/or thelarche (beginning of breast development).",
+            "healthyVolunteers": false,
+            "sex": "ALL",
+            "minimumAge": "0 Years",
+            "maximumAge": "17 Years",
+            "stdAges": [
+              "CHILD"
+            ]
+          },
+          "intervencoes_originais": [
+            {
+              "type": "DRUG",
+              "name": "Dalbavancin",
+              "description": "Dalbavancin was administered intravenously over 30 (± 5) minutes.",
+              "armGroupLabels": [
+                "Dalbavancin single-dose",
+                "Dalbavancin two-dose"
+              ],
+              "otherNames": [
+                "Xydalba"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Vancomycin",
+              "description": "Vancomycin was administered intravenously over 60 (± 10) minutes every 6 (± 1) hours.",
+              "armGroupLabels": [
+                "Comparator"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Oxacillin",
+              "description": "Oxacillin was administered intravenously over 60 (± 10) minutes every 6 (± 1) hours.",
+              "armGroupLabels": [
+                "Comparator"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Flucloxacillin",
+              "description": "Flucloxacillin was administered intravenously over 60 (± 10) minutes every 6 (± 1) hours.",
+              "armGroupLabels": [
+                "Comparator"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Cefadroxil",
+              "description": "Cefadroxil was administered orally every 12 hours.",
+              "armGroupLabels": [
+                "Comparator"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Clindamycin",
+              "description": "Clindamycin was administered orally every 8 hours.",
+              "armGroupLabels": [
+                "Comparator"
+              ]
+            }
+          ],
+          "atualizado_em": "2024-09-19",
+          "texto_sugerido": "No estudo NCT02814916, os resultados registrados para os desfechos primários estão organizados abaixo por grupo e período. Confira população, intervenções, análises e limitações na fonte antes de redigir qualquer conclusão.",
+          "desfechos_originais": [
+            {
+              "title": "Shift From Baseline in Distortion Product Otoacoustic Emission at TOC Visit",
+              "description": "Audiologic testing was to be conducted in at least 20 children \\< 12 years old, of which at least 9 children were \\< 2 years old. Audiologic testing conducted on infants (\\< 12 months old) included: evoked otoacoustic emissions testing, acoustic immittance measures (tympanometry and contra and ipsilateral acoustic reflex thresholds) and (optional) threshold auditory brainstem responses. For the older children, testing included evoked otoacoustic emissions testing, acoustic immittance measures (tympanometry and contra ipsilateral acoustic reflex thresholds), and age appropriate behavioral audiologic threshold assessment. Participants with an abnormal audiologic assessment at Day 28 (± 2 days) that exceeded, by a clinically significant margin, any abnormality observed in the Baseline assessment, were considered to have an abnormal audiologic assessment.",
+              "populationDescription": "Participants who received at least 1 dose of study drug and had baseline and postbaseline values",
+              "timeFrame": "Baseline, Day 28 (± 2 days)",
+              "unitOfMeasure": "Participants",
+              "paramType": "COUNT_OF_PARTICIPANTS",
+              "groups": [
+                {
+                  "id": "OG000",
+                  "title": "Dalbavancin Single-dose",
+                  "description": "Participants received dalbavancin administered intravenously as follows: birth to \\< 3 months old and 3 months to \\< 6 years old: 22.5 mg/kg (maximum 1500 mg) on Day 1; ≥6 years to 17 years old (inclusive): 18 mg/kg (maximum 1500 mg) on Day 1. Participants aged birth to \\< 3 months were not randomized; all received dalbavancin single-dose."
+                },
+                {
+                  "id": "OG001",
+                  "title": "Dalbavancin Two-dose",
+                  "description": "Participants received dalbavancin administered intravenously as follows: 3 months to \\< 6 years old: 15 mg/kg (maximum 1000 mg) on Day 1, and 7.5 mg/kg (maximum 500 mg) on Day 8; ≥6 years to 17 years old (inclusive): 12 mg/kg (maximum 1000 mg) on Day 1, and 6 mg/kg (maximum 500 mg) on Day 8."
+                },
+                {
+                  "id": "OG002",
+                  "title": "Comparator",
+                  "description": "Participants 3 mos to \\< 6 yrs old and ≥6 yrs to 17 yrs old received a 10-14 day course of either vancomycin 10 to 15 mg/kg/dose, not to exceed a 4000 mg total daily dose; or oxacillin 30 mg/kg/dose, infused over 60 (± 10) mins every 6 (± 1) hrs; or flucloxacillin 50 mg/kg/dose, infused over 60 (± 10) mins every 6 (± 1) hrs, not to exceed a 2000 mg total daily dose. Vancomycin was to be taken for methicillin-resistant Gram-positive infections. Based on local practice patterns/approvals for clinical use in the pediatric population, oxacillin or flucloxacillin were supplied as an IV comparator. At investigator's discretion, after 72 hrs of IV therapy, those on oxacillin or flucloxacillin could switch to oral cefadroxil (dose for infants/children: 15 mg/kg/dose every 12 hrs, max 2 g/day; dose for adolescents: 500-1000 mg every 12 hrs), and if infection with methicillin-resistant S. aureus was confirmed, those on vancomycin were allowed to switch to oral clindamycin 10 mg/kg every 8 hrs."
+                }
+              ],
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "2"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "OG002",
+                      "value": "1"
+                    }
+                  ]
+                }
+              ],
+              "classes": [
+                {
+                  "title": "Baseline & TOC normal",
+                  "categories": [
+                    {
+                      "measurements": [
+                        {
+                          "groupId": "OG000",
+                          "value": "2"
+                        },
+                        {
+                          "groupId": "OG002",
+                          "value": "1"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "title": "Baseline normal & TOC abnormal",
+                  "categories": [
+                    {
+                      "measurements": [
+                        {
+                          "groupId": "OG000",
+                          "value": "0"
+                        },
+                        {
+                          "groupId": "OG002",
+                          "value": "0"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "title": "Baseline abnormal & TOC normal",
+                  "categories": [
+                    {
+                      "measurements": [
+                        {
+                          "groupId": "OG000",
+                          "value": "0"
+                        },
+                        {
+                          "groupId": "OG002",
+                          "value": "0"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "title": "Baseline & TOC abnormal",
+                  "categories": [
+                    {
+                      "measurements": [
+                        {
+                          "groupId": "OG000",
+                          "value": "0"
+                        },
+                        {
+                          "groupId": "OG002",
+                          "value": "0"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "texto_sugerido": "Desfecho primário: Shift From Baseline in Distortion Product Otoacoustic Emission at TOC Visit; período: Baseline, Day 28 (± 2 days); medida: COUNT_OF_PARTICIPANTS; unidade: Participants. Baseline & TOC normal: Dalbavancin Single-dose: 2; Comparator: 1 | Baseline normal & TOC abnormal: Dalbavancin Single-dose: 0; Comparator: 0 | Baseline abnormal & TOC normal: Dalbavancin Single-dose: 0; Comparator: 0 | Baseline & TOC abnormal: Dalbavancin Single-dose: 0; Comparator: 0"
+            },
+            {
+              "title": "Shift From Baseline in Auditory Brainstem Response Test at TOC Visit",
+              "description": "Audiologic testing was to be conducted in at least 20 children \\< 12 years old, of which at least 9 children were \\< 2 years old. Audiologic testing conducted on infants (\\< 12 months old) included: evoked otoacoustic emissions testing, acoustic immittance measures (tympanometry and contra and ipsilateral acoustic reflex thresholds) and (optional) threshold auditory brainstem responses. For the older children, testing included evoked otoacoustic emissions testing, acoustic immittance measures (tympanometry and contra ipsilateral acoustic reflex thresholds), and age appropriate behavioral audiologic threshold assessment. Participants with an abnormal audiologic assessment at Day 28 (± 2 days) that exceeded, by a clinically significant margin, any abnormality observed in the Baseline assessment, were considered to have an abnormal audiologic assessment.",
+              "populationDescription": "Participants who received at least 1 dose of study drug and had baseline and postbaseline values",
+              "timeFrame": "Baseline, Day 28 (± 2 days)",
+              "unitOfMeasure": "Participants",
+              "paramType": "COUNT_OF_PARTICIPANTS",
+              "groups": [
+                {
+                  "id": "OG000",
+                  "title": "Dalbavancin Single-dose",
+                  "description": "Participants received dalbavancin administered intravenously as follows: birth to \\< 3 months old and 3 months to \\< 6 years old: 22.5 mg/kg (maximum 1500 mg) on Day 1; ≥6 years to 17 years old (inclusive): 18 mg/kg (maximum 1500 mg) on Day 1. Participants aged birth to \\< 3 months were not randomized; all received dalbavancin single-dose."
+                },
+                {
+                  "id": "OG001",
+                  "title": "Dalbavancin Two-dose",
+                  "description": "Participants received dalbavancin administered intravenously as follows: 3 months to \\< 6 years old: 15 mg/kg (maximum 1000 mg) on Day 1, and 7.5 mg/kg (maximum 500 mg) on Day 8; ≥6 years to 17 years old (inclusive): 12 mg/kg (maximum 1000 mg) on Day 1, and 6 mg/kg (maximum 500 mg) on Day 8."
+                },
+                {
+                  "id": "OG002",
+                  "title": "Comparator",
+                  "description": "Participants 3 mos to \\< 6 yrs old and ≥6 yrs to 17 yrs old received a 10-14 day course of either vancomycin 10 to 15 mg/kg/dose, not to exceed a 4000 mg total daily dose; or oxacillin 30 mg/kg/dose, infused over 60 (± 10) mins every 6 (± 1) hrs; or flucloxacillin 50 mg/kg/dose, infused over 60 (± 10) mins every 6 (± 1) hrs, not to exceed a 2000 mg total daily dose. Vancomycin was to be taken for methicillin-resistant Gram-positive infections. Based on local practice patterns/approvals for clinical use in the pediatric population, oxacillin or flucloxacillin were supplied as an IV comparator. At investigator's discretion, after 72 hrs of IV therapy, those on oxacillin or flucloxacillin could switch to oral cefadroxil (dose for infants/children: 15 mg/kg/dose every 12 hrs, max 2 g/day; dose for adolescents: 500-1000 mg every 12 hrs), and if infection with methicillin-resistant S. aureus was confirmed, those on vancomycin were allowed to switch to oral clindamycin 10 mg/kg every 8 hrs."
+                }
+              ],
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "1"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "OG002",
+                      "value": "0"
+                    }
+                  ]
+                }
+              ],
+              "classes": [
+                {
+                  "title": "Baseline & TOC normal",
+                  "categories": [
+                    {
+                      "measurements": [
+                        {
+                          "groupId": "OG000",
+                          "value": "1"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "title": "Baseline normal & TOC abnormal",
+                  "categories": [
+                    {
+                      "measurements": [
+                        {
+                          "groupId": "OG000",
+                          "value": "0"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "title": "Baseline abnormal & TOC normal",
+                  "categories": [
+                    {
+                      "measurements": [
+                        {
+                          "groupId": "OG000",
+                          "value": "0"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "title": "Baseline & TOC abnormal",
+                  "categories": [
+                    {
+                      "measurements": [
+                        {
+                          "groupId": "OG000",
+                          "value": "0"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "texto_sugerido": "Desfecho primário: Shift From Baseline in Auditory Brainstem Response Test at TOC Visit; período: Baseline, Day 28 (± 2 days); medida: COUNT_OF_PARTICIPANTS; unidade: Participants. Baseline & TOC normal: Dalbavancin Single-dose: 1 | Baseline normal & TOC abnormal: Dalbavancin Single-dose: 0 | Baseline abnormal & TOC normal: Dalbavancin Single-dose: 0 | Baseline & TOC abnormal: Dalbavancin Single-dose: 0"
+            },
+            {
+              "title": "Shift From Baseline in Acoustic Immittance Test at TOC Visit",
+              "description": "Audiologic testing was to be conducted in at least 20 children \\< 12 years old, of which at least 9 children were \\< 2 years old. Audiologic testing conducted on infants (\\< 12 months old) included: evoked otoacoustic emissions testing, acoustic immittance measures (tympanometry and contra and ipsilateral acoustic reflex thresholds) and (optional) threshold auditory brainstem responses. For the older children, testing included evoked otoacoustic emissions testing, acoustic immittance measures (tympanometry and contra ipsilateral acoustic reflex thresholds), and age appropriate behavioral audiologic threshold assessment. Participants with an abnormal audiologic assessment at Day 28 (± 2 days) that exceeded, by a clinically significant margin, any abnormality observed in the Baseline assessment, were considered to have an abnormal audiologic assessment.",
+              "populationDescription": "Participants who received at least 1 dose of study drug and had baseline and postbaseline values",
+              "timeFrame": "Baseline, Day 28 (± 2 days)",
+              "unitOfMeasure": "Participants",
+              "paramType": "COUNT_OF_PARTICIPANTS",
+              "groups": [
+                {
+                  "id": "OG000",
+                  "title": "Dalbavancin Single-dose",
+                  "description": "Participants received dalbavancin administered intravenously as follows: birth to \\< 3 months old and 3 months to \\< 6 years old: 22.5 mg/kg (maximum 1500 mg) on Day 1; ≥6 years to 17 years old (inclusive): 18 mg/kg (maximum 1500 mg) on Day 1. Participants aged birth to \\< 3 months were not randomized; all received dalbavancin single-dose."
+                },
+                {
+                  "id": "OG001",
+                  "title": "Dalbavancin Two-dose",
+                  "description": "Participants received dalbavancin administered intravenously as follows: 3 months to \\< 6 years old: 15 mg/kg (maximum 1000 mg) on Day 1, and 7.5 mg/kg (maximum 500 mg) on Day 8; ≥6 years to 17 years old (inclusive): 12 mg/kg (maximum 1000 mg) on Day 1, and 6 mg/kg (maximum 500 mg) on Day 8."
+                },
+                {
+                  "id": "OG002",
+                  "title": "Comparator",
+                  "description": "Participants 3 mos to \\< 6 yrs old and ≥6 yrs to 17 yrs old received a 10-14 day course of either vancomycin 10 to 15 mg/kg/dose, not to exceed a 4000 mg total daily dose; or oxacillin 30 mg/kg/dose, infused over 60 (± 10) mins every 6 (± 1) hrs; or flucloxacillin 50 mg/kg/dose, infused over 60 (± 10) mins every 6 (± 1) hrs, not to exceed a 2000 mg total daily dose. Vancomycin was to be taken for methicillin-resistant Gram-positive infections. Based on local practice patterns/approvals for clinical use in the pediatric population, oxacillin or flucloxacillin were supplied as an IV comparator. At investigator's discretion, after 72 hrs of IV therapy, those on oxacillin or flucloxacillin could switch to oral cefadroxil (dose for infants/children: 15 mg/kg/dose every 12 hrs, max 2 g/day; dose for adolescents: 500-1000 mg every 12 hrs), and if infection with methicillin-resistant S. aureus was confirmed, those on vancomycin were allowed to switch to oral clindamycin 10 mg/kg every 8 hrs."
+                }
+              ],
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "8"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "4"
+                    },
+                    {
+                      "groupId": "OG002",
+                      "value": "3"
+                    }
+                  ]
+                }
+              ],
+              "classes": [
+                {
+                  "title": "Baseline & TOC normal",
+                  "categories": [
+                    {
+                      "measurements": [
+                        {
+                          "groupId": "OG000",
+                          "value": "8"
+                        },
+                        {
+                          "groupId": "OG001",
+                          "value": "4"
+                        },
+                        {
+                          "groupId": "OG002",
+                          "value": "3"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "title": "Baseline normal & TOC abnormal",
+                  "categories": [
+                    {
+                      "measurements": [
+                        {
+                          "groupId": "OG000",
+                          "value": "0"
+                        },
+                        {
+                          "groupId": "OG001",
+                          "value": "0"
+                        },
+                        {
+                          "groupId": "OG002",
+                          "value": "0"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "title": "Baseline abnormal & TOC normal",
+                  "categories": [
+                    {
+                      "measurements": [
+                        {
+                          "groupId": "OG000",
+                          "value": "0"
+                        },
+                        {
+                          "groupId": "OG001",
+                          "value": "0"
+                        },
+                        {
+                          "groupId": "OG002",
+                          "value": "0"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "title": "Baseline & TOC abnormal",
+                  "categories": [
+                    {
+                      "measurements": [
+                        {
+                          "groupId": "OG000",
+                          "value": "0"
+                        },
+                        {
+                          "groupId": "OG001",
+                          "value": "0"
+                        },
+                        {
+                          "groupId": "OG002",
+                          "value": "0"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "texto_sugerido": "Desfecho primário: Shift From Baseline in Acoustic Immittance Test at TOC Visit; período: Baseline, Day 28 (± 2 days); medida: COUNT_OF_PARTICIPANTS; unidade: Participants. Baseline & TOC normal: Dalbavancin Single-dose: 8; Dalbavancin Two-dose: 4; Comparator: 3 | Baseline normal & TOC abnormal: Dalbavancin Single-dose: 0; Dalbavancin Two-dose: 0; Comparator: 0 | Baseline abnormal & TOC normal: Dalbavancin Single-dose: 0; Dalbavancin Two-dose: 0; Comparator: 0 | Baseline & TOC abnormal: Dalbavancin Single-dose: 0; Dalbavancin Two-dose: 0; Comparator: 0"
+            },
+            {
+              "title": "Shift From Baseline in Behavioral Audiometric Valuation at TOC Visit",
+              "description": "Audiologic testing was to be conducted in at least 20 children \\< 12 years old, of which at least 9 children were \\< 2 years old. Audiologic testing conducted on infants (\\< 12 months old) included: evoked otoacoustic emissions testing, acoustic immittance measures (tympanometry and contra and ipsilateral acoustic reflex thresholds) and (optional) threshold auditory brainstem responses. For the older children, testing included evoked otoacoustic emissions testing, acoustic immittance measures (tympanometry and contra ipsilateral acoustic reflex thresholds), and age appropriate behavioral audiologic threshold assessment. Participants with an abnormal audiologic assessment at Day 28 (± 2 days) that exceeded, by a clinically significant margin, any abnormality observed in the Baseline assessment, were considered to have an abnormal audiologic assessment.",
+              "populationDescription": "Participants who received at least 1 dose of study drug and had baseline and postbaseline values",
+              "timeFrame": "Baseline, Day 28 (± 2 days)",
+              "unitOfMeasure": "Participants",
+              "paramType": "COUNT_OF_PARTICIPANTS",
+              "groups": [
+                {
+                  "id": "OG000",
+                  "title": "Dalbavancin Single-dose",
+                  "description": "Participants received dalbavancin administered intravenously as follows: birth to \\< 3 months old and 3 months to \\< 6 years old: 22.5 mg/kg (maximum 1500 mg) on Day 1; ≥6 years to 17 years old (inclusive): 18 mg/kg (maximum 1500 mg) on Day 1. Participants aged birth to \\< 3 months were not randomized; all received dalbavancin single-dose."
+                },
+                {
+                  "id": "OG001",
+                  "title": "Dalbavancin Two-dose",
+                  "description": "Participants received dalbavancin administered intravenously as follows: 3 months to \\< 6 years old: 15 mg/kg (maximum 1000 mg) on Day 1, and 7.5 mg/kg (maximum 500 mg) on Day 8; ≥6 years to 17 years old (inclusive): 12 mg/kg (maximum 1000 mg) on Day 1, and 6 mg/kg (maximum 500 mg) on Day 8."
+                },
+                {
+                  "id": "OG002",
+                  "title": "Comparator",
+                  "description": "Participants 3 mos to \\< 6 yrs old and ≥6 yrs to 17 yrs old received a 10-14 day course of either vancomycin 10 to 15 mg/kg/dose, not to exceed a 4000 mg total daily dose; or oxacillin 30 mg/kg/dose, infused over 60 (± 10) mins every 6 (± 1) hrs; or flucloxacillin 50 mg/kg/dose, infused over 60 (± 10) mins every 6 (± 1) hrs, not to exceed a 2000 mg total daily dose. Vancomycin was to be taken for methicillin-resistant Gram-positive infections. Based on local practice patterns/approvals for clinical use in the pediatric population, oxacillin or flucloxacillin were supplied as an IV comparator. At investigator's discretion, after 72 hrs of IV therapy, those on oxacillin or flucloxacillin could switch to oral cefadroxil (dose for infants/children: 15 mg/kg/dose every 12 hrs, max 2 g/day; dose for adolescents: 500-1000 mg every 12 hrs), and if infection with methicillin-resistant S. aureus was confirmed, those on vancomycin were allowed to switch to oral clindamycin 10 mg/kg every 8 hrs."
+                }
+              ],
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "8"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "5"
+                    },
+                    {
+                      "groupId": "OG002",
+                      "value": "4"
+                    }
+                  ]
+                }
+              ],
+              "classes": [
+                {
+                  "title": "Baseline & TOC normal",
+                  "categories": [
+                    {
+                      "measurements": [
+                        {
+                          "groupId": "OG000",
+                          "value": "8"
+                        },
+                        {
+                          "groupId": "OG001",
+                          "value": "5"
+                        },
+                        {
+                          "groupId": "OG002",
+                          "value": "4"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "title": "Baseline normal & TOC abnormal",
+                  "categories": [
+                    {
+                      "measurements": [
+                        {
+                          "groupId": "OG000",
+                          "value": "0"
+                        },
+                        {
+                          "groupId": "OG001",
+                          "value": "0"
+                        },
+                        {
+                          "groupId": "OG002",
+                          "value": "0"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "title": "Baseline abnormal & TOC normal",
+                  "categories": [
+                    {
+                      "measurements": [
+                        {
+                          "groupId": "OG000",
+                          "value": "0"
+                        },
+                        {
+                          "groupId": "OG001",
+                          "value": "0"
+                        },
+                        {
+                          "groupId": "OG002",
+                          "value": "0"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "title": "Baseline & TOC abnormal",
+                  "categories": [
+                    {
+                      "measurements": [
+                        {
+                          "groupId": "OG000",
+                          "value": "0"
+                        },
+                        {
+                          "groupId": "OG001",
+                          "value": "0"
+                        },
+                        {
+                          "groupId": "OG002",
+                          "value": "0"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "texto_sugerido": "Desfecho primário: Shift From Baseline in Behavioral Audiometric Valuation at TOC Visit; período: Baseline, Day 28 (± 2 days); medida: COUNT_OF_PARTICIPANTS; unidade: Participants. Baseline & TOC normal: Dalbavancin Single-dose: 8; Dalbavancin Two-dose: 5; Comparator: 4 | Baseline normal & TOC abnormal: Dalbavancin Single-dose: 0; Dalbavancin Two-dose: 0; Comparator: 0 | Baseline abnormal & TOC normal: Dalbavancin Single-dose: 0; Dalbavancin Two-dose: 0; Comparator: 0 | Baseline & TOC abnormal: Dalbavancin Single-dose: 0; Dalbavancin Two-dose: 0; Comparator: 0"
+            },
+            {
+              "title": "Shift From Baseline in Clostridium Difficile (CD) and Vancomycin-resistant Enterococci (VRE) at TOC Visit",
+              "description": "Bowel flora was evaluated in participants from birth to \\< 2 years of age by performing polymerase chain reaction (PCR) analysis for Clostridium difficile (C diff) and culture for vancomycin-resistant enterococci (VRE) on a stool specimen or rectal swab. Samples were analyzed at Baseline and at the Test of Cure (TOC) visit.",
+              "populationDescription": "Participants aged birth to \\< 2 years who received at least 1 dose of study drug",
+              "timeFrame": "Baseline, Day 28 (± 2 days)",
+              "unitOfMeasure": "Participants",
+              "paramType": "COUNT_OF_PARTICIPANTS",
+              "groups": [
+                {
+                  "id": "OG000",
+                  "title": "Dalbavancin Single-dose",
+                  "description": "Participants received dalbavancin administered intravenously as follows: birth to \\< 3 months of age and 3 months to \\< 6 years old: 22.5 mg/kg (maximum 1500 mg) on Day 1; ≥6 years to 17 years old (inclusive): 18 mg/kg (maximum 1500 mg) on Day 1."
+                },
+                {
+                  "id": "OG001",
+                  "title": "Dalbavancin Two-dose",
+                  "description": "Participants received dalbavancin administered intravenously as follows: 3 months to \\< 6 years old: 15 mg/kg (maximum 1000 mg) on Day 1, and 7.5 mg/kg (maximum 500 mg) on Day 8; ≥6 years to 17 years old (inclusive): 12 mg/kg (maximum 1000 mg) on Day 1, and 6 mg/kg (maximum 500 mg) on Day 8."
+                },
+                {
+                  "id": "OG002",
+                  "title": "Comparator",
+                  "description": "Participants 3 months to \\< 6 years old and ≥6 years to 17 years old (inclusive) who were randomized to the comparator arm received a 10-14 day course of either vancomycin 10 to 15 mg/kg/dose, not to exceed a total daily dose of 4000 mg; or oxacillin 30 mg/kg/dose or flucloxacillin 50 mg/kg/dose, not to exceed a total daily dose of 2000 mg. Based on local practice patterns and approvals for clinical use in the pediatric population, oxacillin or flucloxacillin were supplied as an IV comparator.\n\nThose on oxacillin or flucloxacillin were permitted to switch to oral cefadroxil (dose for infants and children: 15 mg/kg/dose every 12 hours, maximum 2 g/day; dose for adolescents: 500-1000 mg every 12 hours), and if infection with methicillin-resistant S. aureus was documented, they were allowed to switch from IV vancomycin to oral therapy with clindamycin 10 mg/kg every 8 hours at the discretion of the investigator after at least 72 hours of IV therapy."
+                }
+              ],
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "19"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "8"
+                    },
+                    {
+                      "groupId": "OG002",
+                      "value": "3"
+                    }
+                  ]
+                }
+              ],
+              "classes": [
+                {
+                  "title": "C diff Baseline & TOC positive",
+                  "categories": [
+                    {
+                      "measurements": [
+                        {
+                          "groupId": "OG000",
+                          "value": "1"
+                        },
+                        {
+                          "groupId": "OG001",
+                          "value": "0"
+                        },
+                        {
+                          "groupId": "OG002",
+                          "value": "0"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "title": "C diff Baseline positive & TOC negative",
+                  "categories": [
+                    {
+                      "measurements": [
+                        {
+                          "groupId": "OG000",
+                          "value": "3"
+                        },
+                        {
+                          "groupId": "OG001",
+                          "value": "1"
+                        },
+                        {
+                          "groupId": "OG002",
+                          "value": "0"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "title": "C diff Baseline positive & TOC missing",
+                  "categories": [
+                    {
+                      "measurements": [
+                        {
+                          "groupId": "OG000",
+                          "value": "2"
+                        },
+                        {
+                          "groupId": "OG001",
+                          "value": "1"
+                        },
+                        {
+                          "groupId": "OG002",
+                          "value": "0"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "title": "C diff Baseline negative & TOC positive",
+                  "categories": [
+                    {
+                      "measurements": [
+                        {
+                          "groupId": "OG000",
+                          "value": "0"
+                        },
+                        {
+                          "groupId": "OG001",
+                          "value": "0"
+                        },
+                        {
+                          "groupId": "OG002",
+                          "value": "0"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "title": "C diff Baseline negative & TOC negative",
+                  "categories": [
+                    {
+                      "measurements": [
+                        {
+                          "groupId": "OG000",
+                          "value": "10"
+                        },
+                        {
+                          "groupId": "OG001",
+                          "value": "4"
+                        },
+                        {
+                          "groupId": "OG002",
+                          "value": "1"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "title": "C diff Baseline negative & TOC missing",
+                  "categories": [
+                    {
+                      "measurements": [
+                        {
+                          "groupId": "OG000",
+                          "value": "1"
+                        },
+                        {
+                          "groupId": "OG001",
+                          "value": "1"
+                        },
+                        {
+                          "groupId": "OG002",
+                          "value": "0"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "title": "C diff Baseline missing & TOC positive",
+                  "categories": [
+                    {
+                      "measurements": [
+                        {
+                          "groupId": "OG000",
+                          "value": "0"
+                        },
+                        {
+                          "groupId": "OG001",
+                          "value": "0"
+                        },
+                        {
+                          "groupId": "OG002",
+                          "value": "0"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "title": "C diff Baseline missing & TOC negative",
+                  "categories": [
+                    {
+                      "measurements": [
+                        {
+                          "groupId": "OG000",
+                          "value": "2"
+                        },
+                        {
+                          "groupId": "OG001",
+                          "value": "0"
+                        },
+                        {
+                          "groupId": "OG002",
+                          "value": "1"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "title": "C diff Baseline missing & TOC missing",
+                  "categories": [
+                    {
+                      "measurements": [
+                        {
+                          "groupId": "OG000",
+                          "value": "0"
+                        },
+                        {
+                          "groupId": "OG001",
+                          "value": "1"
+                        },
+                        {
+                          "groupId": "OG002",
+                          "value": "1"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "title": "VRE Baseline & TOC positive",
+                  "categories": [
+                    {
+                      "measurements": [
+                        {
+                          "groupId": "OG000",
+                          "value": "1"
+                        },
+                        {
+                          "groupId": "OG001",
+                          "value": "0"
+                        },
+                        {
+                          "groupId": "OG002",
+                          "value": "0"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "title": "VRE Baseline positive & TOC negative",
+                  "categories": [
+                    {
+                      "measurements": [
+                        {
+                          "groupId": "OG000",
+                          "value": "0"
+                        },
+                        {
+                          "groupId": "OG001",
+                          "value": "0"
+                        },
+                        {
+                          "groupId": "OG002",
+                          "value": "0"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "title": "VRE Baseline positive & TOC missing",
+                  "categories": [
+                    {
+                      "measurements": [
+                        {
+                          "groupId": "OG000",
+                          "value": "0"
+                        },
+                        {
+                          "groupId": "OG001",
+                          "value": "1"
+                        },
+                        {
+                          "groupId": "OG002",
+                          "value": "0"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "title": "VRE Baseline negative & TOC positive",
+                  "categories": [
+                    {
+                      "measurements": [
+                        {
+                          "groupId": "OG000",
+                          "value": "0"
+                        },
+                        {
+                          "groupId": "OG001",
+                          "value": "0"
+                        },
+                        {
+                          "groupId": "OG002",
+                          "value": "0"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "title": "VRE Baseline negative & TOC negative",
+                  "categories": [
+                    {
+                      "measurements": [
+                        {
+                          "groupId": "OG000",
+                          "value": "15"
+                        },
+                        {
+                          "groupId": "OG001",
+                          "value": "5"
+                        },
+                        {
+                          "groupId": "OG002",
+                          "value": "0"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "title": "VRE Baseline negative & TOC missing",
+                  "categories": [
+                    {
+                      "measurements": [
+                        {
+                          "groupId": "OG000",
+                          "value": "1"
+                        },
+                        {
+                          "groupId": "OG001",
+                          "value": "2"
+                        },
+                        {
+                          "groupId": "OG002",
+                          "value": "2"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "title": "VRE Baseline missing & TOC positive",
+                  "categories": [
+                    {
+                      "measurements": [
+                        {
+                          "groupId": "OG000",
+                          "value": "1"
+                        },
+                        {
+                          "groupId": "OG001",
+                          "value": "0"
+                        },
+                        {
+                          "groupId": "OG002",
+                          "value": "0"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "title": "VRE Baseline missing & TOC negative",
+                  "categories": [
+                    {
+                      "measurements": [
+                        {
+                          "groupId": "OG000",
+                          "value": "1"
+                        },
+                        {
+                          "groupId": "OG001",
+                          "value": "0"
+                        },
+                        {
+                          "groupId": "OG002",
+                          "value": "1"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "title": "VRE Baseline missing & TOC missing",
+                  "categories": [
+                    {
+                      "measurements": [
+                        {
+                          "groupId": "OG000",
+                          "value": "0"
+                        },
+                        {
+                          "groupId": "OG001",
+                          "value": "0"
+                        },
+                        {
+                          "groupId": "OG002",
+                          "value": "0"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "texto_sugerido": "Desfecho primário: Shift From Baseline in Clostridium Difficile (CD) and Vancomycin-resistant Enterococci (VRE) at TOC Visit; período: Baseline, Day 28 (± 2 days); medida: COUNT_OF_PARTICIPANTS; unidade: Participants. C diff Baseline & TOC positive: Dalbavancin Single-dose: 1; Dalbavancin Two-dose: 0; Comparator: 0 | C diff Baseline positive & TOC negative: Dalbavancin Single-dose: 3; Dalbavancin Two-dose: 1; Comparator: 0 | C diff Baseline positive & TOC missing: Dalbavancin Single-dose: 2; Dalbavancin Two-dose: 1; Comparator: 0 | C diff Baseline negative & TOC positive: Dalbavancin Single-dose: 0; Dalbavancin Two-dose: 0; Comparator: 0 | C diff Baseline negative & TOC negative: Dalbavancin Single-dose: 10; Dalbavancin Two-dose: 4; Comparator: 1 | C diff Baseline negative & TOC missing: Dalbavancin Single-dose: 1; Dalbavancin Two-dose: 1; Comparator: 0 | C diff Baseline missing & TOC positive: Dalbavancin Single-dose: 0; Dalbavancin Two-dose: 0; Comparator: 0 | C diff Baseline missing & TOC negative: Dalbavancin Single-dose: 2; Dalbavancin Two-dose: 0; Comparator: 1 | C diff Baseline missing & TOC missing: Dalbavancin Single-dose: 0; Dalbavancin Two-dose: 1; Comparator: 1 | VRE Baseline & TOC positive: Dalbavancin Single-dose: 1; Dalbavancin Two-dose: 0; Comparator: 0 | VRE Baseline positive & TOC negative: Dalbavancin Single-dose: 0; Dalbavancin Two-dose: 0; Comparator: 0 | VRE Baseline positive & TOC missing: Dalbavancin Single-dose: 0; Dalbavancin Two-dose: 1; Comparator: 0 | VRE Baseline negative & TOC positive: Dalbavancin Single-dose: 0; Dalbavancin Two-dose: 0; Comparator: 0 | VRE Baseline negative & TOC negative: Dalbavancin Single-dose: 15; Dalbavancin Two-dose: 5; Comparator: 0 | VRE Baseline negative & TOC missing: Dalbavancin Single-dose: 1; Dalbavancin Two-dose: 2; Comparator: 2 | VRE Baseline missing & TOC positive: Dalbavancin Single-dose: 1; Dalbavancin Two-dose: 0; Comparator: 0 | VRE Baseline missing & TOC negative: Dalbavancin Single-dose: 1; Dalbavancin Two-dose: 0; Comparator: 1 | VRE Baseline missing & TOC missing: Dalbavancin Single-dose: 0; Dalbavancin Two-dose: 0; Comparator: 0"
+            }
+          ]
+        }
+      ]
+    },
+    "danegaptide": {
+      "nome": "Danegaptide",
+      "consultado_em": "2026-12-14T16:32:43.765498+00:00",
+      "sugestoes": []
+    },
+    "dapiglutide": {
+      "nome": "Dapiglutide",
+      "consultado_em": "2026-12-14T16:32:43.876754+00:00",
+      "sugestoes": []
+    },
+    "daptomicina": {
+      "nome": "Daptomicina",
+      "consultado_em": "2026-12-14T16:32:44.240665+00:00",
+      "sugestoes": []
+    },
+    "darbepoetin": {
+      "nome": "Darbepoetin",
+      "consultado_em": "2026-12-14T16:32:44.611196+00:00",
+      "sugestoes": []
     }
   }
 }

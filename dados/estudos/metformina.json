@@ -1,38 +1,5 @@
 [
   {
-    "nct": "NCT04068246",
-    "titulo": "The AMPK Modulator Metformin as a Novel Adjunct to Conventional Therapy in Rheumatoid Arthritis Patients",
-    "fase": "Fase 1 / Fase 2",
-    "n": 120,
-    "inicio": "2019",
-    "fim": "2020",
-    "condicoes": [
-      "Artrite reumatoide"
-    ],
-    "doses": [
-      "1 g"
-    ],
-    "frequencia": [
-      "1×/semana"
-    ],
-    "via": [
-      "oral"
-    ],
-    "duracao": "12 semanas",
-    "duracaoOrigem": "desfecho",
-    "braco": {
-      "nome": "Metformin group",
-      "texto": "patients will receive the standard therapy plus 1 g metformin daily.",
-      "textoPt": "",
-      "nomePt": ""
-    },
-    "bracos": 2,
-    "intervencaoVerificada": true,
-    "esquema": null,
-    "condPt": true,
-    "tituloPt": ""
-  },
-  {
     "nct": "NCT01804049",
     "titulo": "Metformin and Muscle in Insulin-resistant Older Veterans",
     "fase": "Fase 1 / Fase 2",
@@ -69,6 +36,39 @@
         "Metformin will be given at a dose of 850 mg orally once daily for 1 month with titration up to 850 mg orally twice daily for the remainder of the study."
       ]
     },
+    "condPt": true,
+    "tituloPt": ""
+  },
+  {
+    "nct": "NCT04068246",
+    "titulo": "The AMPK Modulator Metformin as a Novel Adjunct to Conventional Therapy in Rheumatoid Arthritis Patients",
+    "fase": "Fase 1 / Fase 2",
+    "n": 120,
+    "inicio": "2019",
+    "fim": "2020",
+    "condicoes": [
+      "Artrite reumatoide"
+    ],
+    "doses": [
+      "1 g"
+    ],
+    "frequencia": [
+      "1×/semana"
+    ],
+    "via": [
+      "oral"
+    ],
+    "duracao": "12 semanas",
+    "duracaoOrigem": "desfecho",
+    "braco": {
+      "nome": "Metformin group",
+      "texto": "patients will receive the standard therapy plus 1 g metformin daily.",
+      "textoPt": "",
+      "nomePt": ""
+    },
+    "bracos": 2,
+    "intervencaoVerificada": true,
+    "esquema": null,
     "condPt": true,
     "tituloPt": ""
   },

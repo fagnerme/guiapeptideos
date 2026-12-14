@@ -1,0 +1,1074 @@
+{
+  "consultado_em": "2026-12-14T16:32:43.638264+00:00",
+  "estudos": [
+    {
+      "nct": "NCT02814916",
+      "titulo": "Dalbavancin for the Treatment of Acute Bacterial Skin and Skin Structure Infections in Children, Known or Suspected to be Caused by Susceptible Gram-positive Organisms, Including MRSA",
+      "atualizado_em": "2024-09-19",
+      "nivel_evidencia": "humanos",
+      "linhas": [
+        "Condições registradas: Methicillin-Resistant Staphylococcus Aureus; Bacterial Infections; Staphylococcal Skin Infections",
+        "Participantes inscritos: 199. Sexo: ALL; idade mínima: 0 Years; idade máxima: 17 Years.",
+        "Desfecho primário: Shift From Baseline in Distortion Product Otoacoustic Emission at TOC Visit. Período: Baseline, Day 28 (± 2 days). Medida: COUNT_OF_PARTICIPANTS; unidade: Participants.",
+        "Descrição do desfecho: Audiologic testing was to be conducted in at least 20 children \\< 12 years old, of which at least 9 children were \\< 2 years old. Audiologic testing conducted on infants (\\< 12 months old) included: evoked otoacoustic emissions testing, acoustic immittance measures (tympanometry and contra and ipsilateral acoustic reflex thresholds) and (optional) threshold auditory brainstem responses. For the older children, testing included evoked otoacoustic emissions testing, acoustic immittance measures (tympanometry and contra ipsilateral acoustic reflex thresholds), and age appropriate behavioral audiologic threshold assessment. Participants with an abnormal audiologic assessment at Day 28 (± 2 days) that exceeded, by a clinically significant margin, any abnormality observed in the Baseline assessment, were considered to have an abnormal audiologic assessment.",
+        "População analisada: Participants who received at least 1 dose of study drug and had baseline and postbaseline values",
+        "Grupo Dalbavancin Single-dose: Participants received dalbavancin administered intravenously as follows: birth to \\< 3 months old and 3 months to \\< 6 years old: 22.5 mg/kg (maximum 1500 mg) on Day 1; ≥6 years to 17 years old (inclusive): 18 mg/kg (maximum 1500 mg) on Day 1. Participants aged birth to \\< 3 months were not randomized; all received dalbavancin single-dose.",
+        "Grupo Dalbavancin Two-dose: Participants received dalbavancin administered intravenously as follows: 3 months to \\< 6 years old: 15 mg/kg (maximum 1000 mg) on Day 1, and 7.5 mg/kg (maximum 500 mg) on Day 8; ≥6 years to 17 years old (inclusive): 12 mg/kg (maximum 1000 mg) on Day 1, and 6 mg/kg (maximum 500 mg) on Day 8.",
+        "Grupo Comparator: Participants 3 mos to \\< 6 yrs old and ≥6 yrs to 17 yrs old received a 10-14 day course of either vancomycin 10 to 15 mg/kg/dose, not to exceed a 4000 mg total daily dose; or oxacillin 30 mg/kg/dose, infused over 60 (± 10) mins every 6 (± 1) hrs; or flucloxacillin 50 mg/kg/dose, infused over 60 (± 10) mins every 6 (± 1) hrs, not to exceed a 2000 mg total daily dose. Vancomycin was to be taken for methicillin-resistant Gram-positive infections. Based on local practice patterns/approvals for clinical use in the pediatric population, oxacillin or flucloxacillin were supplied as an IV comparator. At investigator's discretion, after 72 hrs of IV therapy, those on oxacillin or flucloxacillin could switch to oral cefadroxil (dose for infants/children: 15 mg/kg/dose every 12 hrs, max 2 g/day; dose for adolescents: 500-1000 mg every 12 hrs), and if infection with methicillin-resistant S. aureus was confirmed, those on vancomycin were allowed to switch to oral clindamycin 10 mg/kg every 8 hrs.",
+        "Desfecho primário: Shift From Baseline in Distortion Product Otoacoustic Emission at TOC Visit; período: Baseline, Day 28 (± 2 days); medida: COUNT_OF_PARTICIPANTS; unidade: Participants. Baseline & TOC normal: Dalbavancin Single-dose: 2; Comparator: 1 | Baseline normal & TOC abnormal: Dalbavancin Single-dose: 0; Comparator: 0 | Baseline abnormal & TOC normal: Dalbavancin Single-dose: 0; Comparator: 0 | Baseline & TOC abnormal: Dalbavancin Single-dose: 0; Comparator: 0",
+        "Denominadores registrados (Baseline & TOC normal, Participants): Dalbavancin Single-dose: 2; Dalbavancin Two-dose: 0; Comparator: 1",
+        "Denominadores registrados (Baseline normal & TOC abnormal, Participants): Dalbavancin Single-dose: 2; Dalbavancin Two-dose: 0; Comparator: 1",
+        "Denominadores registrados (Baseline abnormal & TOC normal, Participants): Dalbavancin Single-dose: 2; Dalbavancin Two-dose: 0; Comparator: 1",
+        "Denominadores registrados (Baseline & TOC abnormal, Participants): Dalbavancin Single-dose: 2; Dalbavancin Two-dose: 0; Comparator: 1",
+        "Desfecho primário: Shift From Baseline in Auditory Brainstem Response Test at TOC Visit. Período: Baseline, Day 28 (± 2 days). Medida: COUNT_OF_PARTICIPANTS; unidade: Participants.",
+        "Descrição do desfecho: Audiologic testing was to be conducted in at least 20 children \\< 12 years old, of which at least 9 children were \\< 2 years old. Audiologic testing conducted on infants (\\< 12 months old) included: evoked otoacoustic emissions testing, acoustic immittance measures (tympanometry and contra and ipsilateral acoustic reflex thresholds) and (optional) threshold auditory brainstem responses. For the older children, testing included evoked otoacoustic emissions testing, acoustic immittance measures (tympanometry and contra ipsilateral acoustic reflex thresholds), and age appropriate behavioral audiologic threshold assessment. Participants with an abnormal audiologic assessment at Day 28 (± 2 days) that exceeded, by a clinically significant margin, any abnormality observed in the Baseline assessment, were considered to have an abnormal audiologic assessment.",
+        "População analisada: Participants who received at least 1 dose of study drug and had baseline and postbaseline values",
+        "Grupo Dalbavancin Single-dose: Participants received dalbavancin administered intravenously as follows: birth to \\< 3 months old and 3 months to \\< 6 years old: 22.5 mg/kg (maximum 1500 mg) on Day 1; ≥6 years to 17 years old (inclusive): 18 mg/kg (maximum 1500 mg) on Day 1. Participants aged birth to \\< 3 months were not randomized; all received dalbavancin single-dose.",
+        "Grupo Dalbavancin Two-dose: Participants received dalbavancin administered intravenously as follows: 3 months to \\< 6 years old: 15 mg/kg (maximum 1000 mg) on Day 1, and 7.5 mg/kg (maximum 500 mg) on Day 8; ≥6 years to 17 years old (inclusive): 12 mg/kg (maximum 1000 mg) on Day 1, and 6 mg/kg (maximum 500 mg) on Day 8.",
+        "Grupo Comparator: Participants 3 mos to \\< 6 yrs old and ≥6 yrs to 17 yrs old received a 10-14 day course of either vancomycin 10 to 15 mg/kg/dose, not to exceed a 4000 mg total daily dose; or oxacillin 30 mg/kg/dose, infused over 60 (± 10) mins every 6 (± 1) hrs; or flucloxacillin 50 mg/kg/dose, infused over 60 (± 10) mins every 6 (± 1) hrs, not to exceed a 2000 mg total daily dose. Vancomycin was to be taken for methicillin-resistant Gram-positive infections. Based on local practice patterns/approvals for clinical use in the pediatric population, oxacillin or flucloxacillin were supplied as an IV comparator. At investigator's discretion, after 72 hrs of IV therapy, those on oxacillin or flucloxacillin could switch to oral cefadroxil (dose for infants/children: 15 mg/kg/dose every 12 hrs, max 2 g/day; dose for adolescents: 500-1000 mg every 12 hrs), and if infection with methicillin-resistant S. aureus was confirmed, those on vancomycin were allowed to switch to oral clindamycin 10 mg/kg every 8 hrs.",
+        "Desfecho primário: Shift From Baseline in Auditory Brainstem Response Test at TOC Visit; período: Baseline, Day 28 (± 2 days); medida: COUNT_OF_PARTICIPANTS; unidade: Participants. Baseline & TOC normal: Dalbavancin Single-dose: 1 | Baseline normal & TOC abnormal: Dalbavancin Single-dose: 0 | Baseline abnormal & TOC normal: Dalbavancin Single-dose: 0 | Baseline & TOC abnormal: Dalbavancin Single-dose: 0",
+        "Denominadores registrados (Baseline & TOC normal, Participants): Dalbavancin Single-dose: 1; Dalbavancin Two-dose: 0; Comparator: 0",
+        "Denominadores registrados (Baseline normal & TOC abnormal, Participants): Dalbavancin Single-dose: 1; Dalbavancin Two-dose: 0; Comparator: 0",
+        "Denominadores registrados (Baseline abnormal & TOC normal, Participants): Dalbavancin Single-dose: 1; Dalbavancin Two-dose: 0; Comparator: 0",
+        "Denominadores registrados (Baseline & TOC abnormal, Participants): Dalbavancin Single-dose: 1; Dalbavancin Two-dose: 0; Comparator: 0",
+        "Desfecho primário: Shift From Baseline in Acoustic Immittance Test at TOC Visit. Período: Baseline, Day 28 (± 2 days). Medida: COUNT_OF_PARTICIPANTS; unidade: Participants.",
+        "Descrição do desfecho: Audiologic testing was to be conducted in at least 20 children \\< 12 years old, of which at least 9 children were \\< 2 years old. Audiologic testing conducted on infants (\\< 12 months old) included: evoked otoacoustic emissions testing, acoustic immittance measures (tympanometry and contra and ipsilateral acoustic reflex thresholds) and (optional) threshold auditory brainstem responses. For the older children, testing included evoked otoacoustic emissions testing, acoustic immittance measures (tympanometry and contra ipsilateral acoustic reflex thresholds), and age appropriate behavioral audiologic threshold assessment. Participants with an abnormal audiologic assessment at Day 28 (± 2 days) that exceeded, by a clinically significant margin, any abnormality observed in the Baseline assessment, were considered to have an abnormal audiologic assessment.",
+        "População analisada: Participants who received at least 1 dose of study drug and had baseline and postbaseline values",
+        "Grupo Dalbavancin Single-dose: Participants received dalbavancin administered intravenously as follows: birth to \\< 3 months old and 3 months to \\< 6 years old: 22.5 mg/kg (maximum 1500 mg) on Day 1; ≥6 years to 17 years old (inclusive): 18 mg/kg (maximum 1500 mg) on Day 1. Participants aged birth to \\< 3 months were not randomized; all received dalbavancin single-dose.",
+        "Grupo Dalbavancin Two-dose: Participants received dalbavancin administered intravenously as follows: 3 months to \\< 6 years old: 15 mg/kg (maximum 1000 mg) on Day 1, and 7.5 mg/kg (maximum 500 mg) on Day 8; ≥6 years to 17 years old (inclusive): 12 mg/kg (maximum 1000 mg) on Day 1, and 6 mg/kg (maximum 500 mg) on Day 8.",
+        "Grupo Comparator: Participants 3 mos to \\< 6 yrs old and ≥6 yrs to 17 yrs old received a 10-14 day course of either vancomycin 10 to 15 mg/kg/dose, not to exceed a 4000 mg total daily dose; or oxacillin 30 mg/kg/dose, infused over 60 (± 10) mins every 6 (± 1) hrs; or flucloxacillin 50 mg/kg/dose, infused over 60 (± 10) mins every 6 (± 1) hrs, not to exceed a 2000 mg total daily dose. Vancomycin was to be taken for methicillin-resistant Gram-positive infections. Based on local practice patterns/approvals for clinical use in the pediatric population, oxacillin or flucloxacillin were supplied as an IV comparator. At investigator's discretion, after 72 hrs of IV therapy, those on oxacillin or flucloxacillin could switch to oral cefadroxil (dose for infants/children: 15 mg/kg/dose every 12 hrs, max 2 g/day; dose for adolescents: 500-1000 mg every 12 hrs), and if infection with methicillin-resistant S. aureus was confirmed, those on vancomycin were allowed to switch to oral clindamycin 10 mg/kg every 8 hrs.",
+        "Desfecho primário: Shift From Baseline in Acoustic Immittance Test at TOC Visit; período: Baseline, Day 28 (± 2 days); medida: COUNT_OF_PARTICIPANTS; unidade: Participants. Baseline & TOC normal: Dalbavancin Single-dose: 8; Dalbavancin Two-dose: 4; Comparator: 3 | Baseline normal & TOC abnormal: Dalbavancin Single-dose: 0; Dalbavancin Two-dose: 0; Comparator: 0 | Baseline abnormal & TOC normal: Dalbavancin Single-dose: 0; Dalbavancin Two-dose: 0; Comparator: 0 | Baseline & TOC abnormal: Dalbavancin Single-dose: 0; Dalbavancin Two-dose: 0; Comparator: 0",
+        "Denominadores registrados (Baseline & TOC normal, Participants): Dalbavancin Single-dose: 8; Dalbavancin Two-dose: 4; Comparator: 3",
+        "Denominadores registrados (Baseline normal & TOC abnormal, Participants): Dalbavancin Single-dose: 8; Dalbavancin Two-dose: 4; Comparator: 3",
+        "Denominadores registrados (Baseline abnormal & TOC normal, Participants): Dalbavancin Single-dose: 8; Dalbavancin Two-dose: 4; Comparator: 3",
+        "Denominadores registrados (Baseline & TOC abnormal, Participants): Dalbavancin Single-dose: 8; Dalbavancin Two-dose: 4; Comparator: 3",
+        "Desfecho primário: Shift From Baseline in Behavioral Audiometric Valuation at TOC Visit. Período: Baseline, Day 28 (± 2 days). Medida: COUNT_OF_PARTICIPANTS; unidade: Participants.",
+        "Descrição do desfecho: Audiologic testing was to be conducted in at least 20 children \\< 12 years old, of which at least 9 children were \\< 2 years old. Audiologic testing conducted on infants (\\< 12 months old) included: evoked otoacoustic emissions testing, acoustic immittance measures (tympanometry and contra and ipsilateral acoustic reflex thresholds) and (optional) threshold auditory brainstem responses. For the older children, testing included evoked otoacoustic emissions testing, acoustic immittance measures (tympanometry and contra ipsilateral acoustic reflex thresholds), and age appropriate behavioral audiologic threshold assessment. Participants with an abnormal audiologic assessment at Day 28 (± 2 days) that exceeded, by a clinically significant margin, any abnormality observed in the Baseline assessment, were considered to have an abnormal audiologic assessment.",
+        "População analisada: Participants who received at least 1 dose of study drug and had baseline and postbaseline values",
+        "Grupo Dalbavancin Single-dose: Participants received dalbavancin administered intravenously as follows: birth to \\< 3 months old and 3 months to \\< 6 years old: 22.5 mg/kg (maximum 1500 mg) on Day 1; ≥6 years to 17 years old (inclusive): 18 mg/kg (maximum 1500 mg) on Day 1. Participants aged birth to \\< 3 months were not randomized; all received dalbavancin single-dose.",
+        "Grupo Dalbavancin Two-dose: Participants received dalbavancin administered intravenously as follows: 3 months to \\< 6 years old: 15 mg/kg (maximum 1000 mg) on Day 1, and 7.5 mg/kg (maximum 500 mg) on Day 8; ≥6 years to 17 years old (inclusive): 12 mg/kg (maximum 1000 mg) on Day 1, and 6 mg/kg (maximum 500 mg) on Day 8.",
+        "Grupo Comparator: Participants 3 mos to \\< 6 yrs old and ≥6 yrs to 17 yrs old received a 10-14 day course of either vancomycin 10 to 15 mg/kg/dose, not to exceed a 4000 mg total daily dose; or oxacillin 30 mg/kg/dose, infused over 60 (± 10) mins every 6 (± 1) hrs; or flucloxacillin 50 mg/kg/dose, infused over 60 (± 10) mins every 6 (± 1) hrs, not to exceed a 2000 mg total daily dose. Vancomycin was to be taken for methicillin-resistant Gram-positive infections. Based on local practice patterns/approvals for clinical use in the pediatric population, oxacillin or flucloxacillin were supplied as an IV comparator. At investigator's discretion, after 72 hrs of IV therapy, those on oxacillin or flucloxacillin could switch to oral cefadroxil (dose for infants/children: 15 mg/kg/dose every 12 hrs, max 2 g/day; dose for adolescents: 500-1000 mg every 12 hrs), and if infection with methicillin-resistant S. aureus was confirmed, those on vancomycin were allowed to switch to oral clindamycin 10 mg/kg every 8 hrs.",
+        "Desfecho primário: Shift From Baseline in Behavioral Audiometric Valuation at TOC Visit; período: Baseline, Day 28 (± 2 days); medida: COUNT_OF_PARTICIPANTS; unidade: Participants. Baseline & TOC normal: Dalbavancin Single-dose: 8; Dalbavancin Two-dose: 5; Comparator: 4 | Baseline normal & TOC abnormal: Dalbavancin Single-dose: 0; Dalbavancin Two-dose: 0; Comparator: 0 | Baseline abnormal & TOC normal: Dalbavancin Single-dose: 0; Dalbavancin Two-dose: 0; Comparator: 0 | Baseline & TOC abnormal: Dalbavancin Single-dose: 0; Dalbavancin Two-dose: 0; Comparator: 0",
+        "Denominadores registrados (Baseline & TOC normal, Participants): Dalbavancin Single-dose: 8; Dalbavancin Two-dose: 5; Comparator: 4",
+        "Denominadores registrados (Baseline normal & TOC abnormal, Participants): Dalbavancin Single-dose: 8; Dalbavancin Two-dose: 5; Comparator: 4",
+        "Denominadores registrados (Baseline abnormal & TOC normal, Participants): Dalbavancin Single-dose: 8; Dalbavancin Two-dose: 5; Comparator: 4",
+        "Denominadores registrados (Baseline & TOC abnormal, Participants): Dalbavancin Single-dose: 8; Dalbavancin Two-dose: 5; Comparator: 4",
+        "Desfecho primário: Shift From Baseline in Clostridium Difficile (CD) and Vancomycin-resistant Enterococci (VRE) at TOC Visit. Período: Baseline, Day 28 (± 2 days). Medida: COUNT_OF_PARTICIPANTS; unidade: Participants.",
+        "Descrição do desfecho: Bowel flora was evaluated in participants from birth to \\< 2 years of age by performing polymerase chain reaction (PCR) analysis for Clostridium difficile (C diff) and culture for vancomycin-resistant enterococci (VRE) on a stool specimen or rectal swab. Samples were analyzed at Baseline and at the Test of Cure (TOC) visit.",
+        "População analisada: Participants aged birth to \\< 2 years who received at least 1 dose of study drug",
+        "Grupo Dalbavancin Single-dose: Participants received dalbavancin administered intravenously as follows: birth to \\< 3 months of age and 3 months to \\< 6 years old: 22.5 mg/kg (maximum 1500 mg) on Day 1; ≥6 years to 17 years old (inclusive): 18 mg/kg (maximum 1500 mg) on Day 1.",
+        "Grupo Dalbavancin Two-dose: Participants received dalbavancin administered intravenously as follows: 3 months to \\< 6 years old: 15 mg/kg (maximum 1000 mg) on Day 1, and 7.5 mg/kg (maximum 500 mg) on Day 8; ≥6 years to 17 years old (inclusive): 12 mg/kg (maximum 1000 mg) on Day 1, and 6 mg/kg (maximum 500 mg) on Day 8.",
+        "Grupo Comparator: Participants 3 months to \\< 6 years old and ≥6 years to 17 years old (inclusive) who were randomized to the comparator arm received a 10-14 day course of either vancomycin 10 to 15 mg/kg/dose, not to exceed a total daily dose of 4000 mg; or oxacillin 30 mg/kg/dose or flucloxacillin 50 mg/kg/dose, not to exceed a total daily dose of 2000 mg. Based on local practice patterns and approvals for clinical use in the pediatric population, oxacillin or flucloxacillin were supplied as an IV comparator.\n\nThose on oxacillin or flucloxacillin were permitted to switch to oral cefadroxil (dose for infants and children: 15 mg/kg/dose every 12 hours, maximum 2 g/day; dose for adolescents: 500-1000 mg every 12 hours), and if infection with methicillin-resistant S. aureus was documented, they were allowed to switch from IV vancomycin to oral therapy with clindamycin 10 mg/kg every 8 hours at the discretion of the investigator after at least 72 hours of IV therapy.",
+        "Desfecho primário: Shift From Baseline in Clostridium Difficile (CD) and Vancomycin-resistant Enterococci (VRE) at TOC Visit; período: Baseline, Day 28 (± 2 days); medida: COUNT_OF_PARTICIPANTS; unidade: Participants. C diff Baseline & TOC positive: Dalbavancin Single-dose: 1; Dalbavancin Two-dose: 0; Comparator: 0 | C diff Baseline positive & TOC negative: Dalbavancin Single-dose: 3; Dalbavancin Two-dose: 1; Comparator: 0 | C diff Baseline positive & TOC missing: Dalbavancin Single-dose: 2; Dalbavancin Two-dose: 1; Comparator: 0 | C diff Baseline negative & TOC positive: Dalbavancin Single-dose: 0; Dalbavancin Two-dose: 0; Comparator: 0 | C diff Baseline negative & TOC negative: Dalbavancin Single-dose: 10; Dalbavancin Two-dose: 4; Comparator: 1 | C diff Baseline negative & TOC missing: Dalbavancin Single-dose: 1; Dalbavancin Two-dose: 1; Comparator: 0 | C diff Baseline missing & TOC positive: Dalbavancin Single-dose: 0; Dalbavancin Two-dose: 0; Comparator: 0 | C diff Baseline missing & TOC negative: Dalbavancin Single-dose: 2; Dalbavancin Two-dose: 0; Comparator: 1 | C diff Baseline missing & TOC missing: Dalbavancin Single-dose: 0; Dalbavancin Two-dose: 1; Comparator: 1 | VRE Baseline & TOC positive: Dalbavancin Single-dose: 1; Dalbavancin Two-dose: 0; Comparator: 0 | VRE Baseline positive & TOC negative: Dalbavancin Single-dose: 0; Dalbavancin Two-dose: 0; Comparator: 0 | VRE Baseline positive & TOC missing: Dalbavancin Single-dose: 0; Dalbavancin Two-dose: 1; Comparator: 0 | VRE Baseline negative & TOC positive: Dalbavancin Single-dose: 0; Dalbavancin Two-dose: 0; Comparator: 0 | VRE Baseline negative & TOC negative: Dalbavancin Single-dose: 15; Dalbavancin Two-dose: 5; Comparator: 0 | VRE Baseline negative & TOC missing: Dalbavancin Single-dose: 1; Dalbavancin Two-dose: 2; Comparator: 2 | VRE Baseline missing & TOC positive: Dalbavancin Single-dose: 1; Dalbavancin Two-dose: 0; Comparator: 0 | VRE Baseline missing & TOC negative: Dalbavancin Single-dose: 1; Dalbavancin Two-dose: 0; Comparator: 1 | VRE Baseline missing & TOC missing: Dalbavancin Single-dose: 0; Dalbavancin Two-dose: 0; Comparator: 0",
+        "Denominadores registrados (C diff Baseline & TOC positive, Participants): Dalbavancin Single-dose: 19; Dalbavancin Two-dose: 8; Comparator: 3",
+        "Denominadores registrados (C diff Baseline positive & TOC negative, Participants): Dalbavancin Single-dose: 19; Dalbavancin Two-dose: 8; Comparator: 3",
+        "Denominadores registrados (C diff Baseline positive & TOC missing, Participants): Dalbavancin Single-dose: 19; Dalbavancin Two-dose: 8; Comparator: 3",
+        "Denominadores registrados (C diff Baseline negative & TOC positive, Participants): Dalbavancin Single-dose: 19; Dalbavancin Two-dose: 8; Comparator: 3",
+        "Denominadores registrados (C diff Baseline negative & TOC negative, Participants): Dalbavancin Single-dose: 19; Dalbavancin Two-dose: 8; Comparator: 3",
+        "Denominadores registrados (C diff Baseline negative & TOC missing, Participants): Dalbavancin Single-dose: 19; Dalbavancin Two-dose: 8; Comparator: 3",
+        "Denominadores registrados (C diff Baseline missing & TOC positive, Participants): Dalbavancin Single-dose: 19; Dalbavancin Two-dose: 8; Comparator: 3",
+        "Denominadores registrados (C diff Baseline missing & TOC negative, Participants): Dalbavancin Single-dose: 19; Dalbavancin Two-dose: 8; Comparator: 3",
+        "Denominadores registrados (C diff Baseline missing & TOC missing, Participants): Dalbavancin Single-dose: 19; Dalbavancin Two-dose: 8; Comparator: 3",
+        "Denominadores registrados (VRE Baseline & TOC positive, Participants): Dalbavancin Single-dose: 19; Dalbavancin Two-dose: 8; Comparator: 3",
+        "Denominadores registrados (VRE Baseline positive & TOC negative, Participants): Dalbavancin Single-dose: 19; Dalbavancin Two-dose: 8; Comparator: 3",
+        "Denominadores registrados (VRE Baseline positive & TOC missing, Participants): Dalbavancin Single-dose: 19; Dalbavancin Two-dose: 8; Comparator: 3",
+        "Denominadores registrados (VRE Baseline negative & TOC positive, Participants): Dalbavancin Single-dose: 19; Dalbavancin Two-dose: 8; Comparator: 3",
+        "Denominadores registrados (VRE Baseline negative & TOC negative, Participants): Dalbavancin Single-dose: 19; Dalbavancin Two-dose: 8; Comparator: 3",
+        "Denominadores registrados (VRE Baseline negative & TOC missing, Participants): Dalbavancin Single-dose: 19; Dalbavancin Two-dose: 8; Comparator: 3",
+        "Denominadores registrados (VRE Baseline missing & TOC positive, Participants): Dalbavancin Single-dose: 19; Dalbavancin Two-dose: 8; Comparator: 3",
+        "Denominadores registrados (VRE Baseline missing & TOC negative, Participants): Dalbavancin Single-dose: 19; Dalbavancin Two-dose: 8; Comparator: 3",
+        "Denominadores registrados (VRE Baseline missing & TOC missing, Participants): Dalbavancin Single-dose: 19; Dalbavancin Two-dose: 8; Comparator: 3"
+      ],
+      "preservado": false,
+      "consultado_em_registro": "2026-12-14T16:32:43.638264+00:00",
+      "contexto_original": {
+        "fonte": "https://clinicaltrials.gov/study/NCT02814916",
+        "condicoes": [
+          "Methicillin-Resistant Staphylococcus Aureus",
+          "Bacterial Infections",
+          "Staphylococcal Skin Infections"
+        ],
+        "intervencoes": [
+          {
+            "type": "DRUG",
+            "name": "Dalbavancin",
+            "description": "Dalbavancin was administered intravenously over 30 (± 5) minutes.",
+            "armGroupLabels": [
+              "Dalbavancin single-dose",
+              "Dalbavancin two-dose"
+            ],
+            "otherNames": [
+              "Xydalba"
+            ]
+          },
+          {
+            "type": "DRUG",
+            "name": "Vancomycin",
+            "description": "Vancomycin was administered intravenously over 60 (± 10) minutes every 6 (± 1) hours.",
+            "armGroupLabels": [
+              "Comparator"
+            ]
+          },
+          {
+            "type": "DRUG",
+            "name": "Oxacillin",
+            "description": "Oxacillin was administered intravenously over 60 (± 10) minutes every 6 (± 1) hours.",
+            "armGroupLabels": [
+              "Comparator"
+            ]
+          },
+          {
+            "type": "DRUG",
+            "name": "Flucloxacillin",
+            "description": "Flucloxacillin was administered intravenously over 60 (± 10) minutes every 6 (± 1) hours.",
+            "armGroupLabels": [
+              "Comparator"
+            ]
+          },
+          {
+            "type": "DRUG",
+            "name": "Cefadroxil",
+            "description": "Cefadroxil was administered orally every 12 hours.",
+            "armGroupLabels": [
+              "Comparator"
+            ]
+          },
+          {
+            "type": "DRUG",
+            "name": "Clindamycin",
+            "description": "Clindamycin was administered orally every 8 hours.",
+            "armGroupLabels": [
+              "Comparator"
+            ]
+          }
+        ],
+        "desenho": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE3"
+          ],
+          "designInfo": {
+            "allocation": "RANDOMIZED",
+            "interventionModel": "PARALLEL",
+            "primaryPurpose": "TREATMENT",
+            "maskingInfo": {
+              "masking": "NONE"
+            }
+          },
+          "enrollmentInfo": {
+            "count": 199,
+            "type": "ACTUAL"
+          }
+        },
+        "elegibilidade": {
+          "eligibilityCriteria": "Inclusion Criteria:\n\n* Male or female patients birth to 17 years (inclusive)\n* A clinical picture compatible with Acute Bacterial Skin and Skin Structure Infections (ABSSSI) suspected or confirmed to be caused by Gram-positive bacteria, including Methicillin-resistant Staphylococcus aureus (MRSA).\n* In addition to local signs of ABSSSI, the patient has at least one of the following:\n* Fever, defined as body temperature ≥ 38.4°C (101.2°F) taken orally, ≥ 38.7°C (101.6°F) tympanically, or ≥ 39°C (102.2°F) rectally (core temperature) OR\n* Leukocytosis (WBC \\> 10,000 mm3) or leukopenia (WBC \\< 2,000 mm3) or left shift of \\>10% band neutrophils\n* Infection either involving deeper soft tissue or requiring significant surgical intervention\n* Major cutaneous abscess characterized as a collection of pus within the dermis or deeper that is accompanied by erythema, edema and/or induration which i. requires surgical incision and drainage, and ii. is associated with cellulitis such that the total affected area involves at least 35 cm2 of erythema, or total affected area of erythema is at least BSA (m2) x 43.0 (cm2/m2), OR iii. alternatively, involves the central face and is associated with an area of erythema of at least 15 cm2 b. Surgical site or traumatic wound infection characterized by purulent drainage with surrounding erythema, edema and/or induration which occurred within 30 days after the trauma or surgery and is associated with cellulitis such that: i. the total affected area involves at least 35 cm2 of erythema, or total affected area of erythema is at least BSA (m2) x 43.0 (cm2/m2), OR ii. alternatively, involves the central face and is associated with an affected area of at least 15 cm2 c. Cellulitis, defined as a diffuse skin infection characterized by spreading areas of erythema, edema and/or induration and: i. is associated with erythema that involves at least 35 cm2 of surface area, or surface area of erythema is at least BSA (m2) x 43.0 (cm2/m2), OR ii. alternatively, cellulitis of the central face that is associated with an affected area of at least 15 cm2 5. In addition to the requirement for erythema, all patients are required to have at least two (2) of the following signs of ABSSSI: a. Purulent drainage/discharge b. Fluctuance c. Heat/localized warmth d. Tenderness to palpation e. Swelling/induration\n\n  * In patients age birth to \\< 3 months, each patient must meet the following inclusion criteria to be enrolled in this study.\n\n    1. Male or female patients from birth to \\< 3 months of age, including pre-term neonates (gestational age ≥ 32 weeks)\n    2. A clinical picture compatible with an ABSSSI suspected or confirmed to be caused by Gram-positive bacteria, including MRSA.\n\n       OR\n\n       Suspected or confirmed sepsis including any of the following clinical criteria:\n       1. Hypothermia (\\<36°C) OR fever (\\>38.5°C)\n       2. Bradycardia OR tachycardia OR rhythm instability\n       3. Hypotension OR mottled skin OR impaired peripheral perfusion\n       4. Petechial rash\n       5. New onset or worsening of apnea episodes OR tachypnea episodes OR increased oxygen requirements OR requirement for ventilation support\n       6. Feeding intolerance OR poor sucking OR abdominal distension\n       7. Irritability\n       8. Lethargy\n       9. Hypotonia\n    3. In addition, patients must meet at least one of the following laboratory criteria:\n\n       a. White blood cell count ≤4.0 × 10\\^9/L OR ≥20.0 × 10\\^9/L b, Immature to total neutrophil ratio \\>0.2 c. Platelet count ≤100 × 10\\^9/L d. C-reactive protein (CRP) \\>15 mg/L OR procalcitonin ≥ 2 ng/mL e. Hyperglycemia OR Hypoglycemia f. Metabolic acidosis\n    4. Infections must be of sufficient severity to merit hospitalization and parenteral antibiotic therapy. These infections may include:\n\n       1. Cutaneous or subcutaneous abscess\n       2. Surgical site or traumatic wound infection\n       3. Cellulitis, Erysipelas\n       4. Omphalitis\n       5. Impetigo and bullous impetigo\n       6. Pustular folliculitis\n       7. Scarlet fever\n       8. Staphylococcal scalded skin syndrome\n       9. Streptococcal toxic shock syndrome\n       10. Erythematous based-erosion\n       11. Other infections originating in the skin or subcutaneous tissue and associated with signs and symptoms of sepsis as defined in Inclusion Criterion 2.\n    5. Patients must be expected to survive with appropriate antibiotic therapy and appropriate supportive care throughout the study.\n\nExclusion Criteria:\n\n1. Patients age 3 months to 17 years: Clinically significant renal impairment, defined as calculated creatinine clearance of less than 30 mL/min. (calculated by the Schwartz \"bedside\" formula). Patients birth to \\< 3 months of age: Moderate or severe renal impairment defined as serum creatinine ≥ 2 times the upper limit of normal (× ULN) for age OR urine output \\< 0.5 mL/kg/h (measured over at least 8 hours prior to dosing) OR requirement for dialysis.\n2. Clinically significant hepatic impairment, defined as serum bilirubin or alkaline phosphatase greater than 2 times the upper limits of normal (ULN) for age, and/or serum aspartate aminotransferase (AST) or alanine transaminase (ALT) greater than 3 times the upper limits of normal (ULN) for age.\n3. Treatment with an investigational drug within 30 days preceding the first dose of study medication.\n4. Patients with sustained shock defined as systolic blood pressure \\< 90 mm Hg in children ≥ 10 years old, \\< 70 mm Hg + \\[2 x age in years\\] in children 1 to \\<10 years, or \\< 70 mmHg in infants 3 to \\<12 months old for more than 2 hours despite adequate fluid resuscitation, with evidence of hypoperfusion or need for sympathomimetic agents to maintain blood pressure.\n5. More than 24 hours of any systemic antibacterial therapy within 96 hours before randomization. EXCEPTION: Microbiological or clinical treatment failure with a systemic antibiotic other than IV study drug that was administered for at least 48 hours. Failure must be confirmed by either a microbiological laboratory report or documented worsening clinical signs or symptoms.\n6. Infection due to an organism known prior to study entry to be resistant to dalbavancin (dalbavancin minimum inhibitory concentration (MIC) greater than 0.25 ug/mL) or vancomycin (vancomycin minimum inhibitory concentration (MIC) greater than 2 ug/mL).\n7. Patients with necrotizing fasciitis, or deep-seated infections that would require \\> 2 weeks of antibiotics (e.g., endocarditis, osteomyelitis or septic arthritis).\n8. Infections caused exclusively by Gram-negative bacteria (without Gram-positive bacteria present) and infections caused by fungi, whether alone or in combination with a bacterial pathogen.\n9. Venous catheter entry site infection.\n10. Infections involving diabetic foot ulceration, perirectal abscess or a decubitus ulcer.\n11. Patient with an infected device, even if the device is removed. Examples include infection of: prosthetic cardiac valve, vascular graft, a pacemaker battery pack, joint prosthesis, implantable pacemaker or defibrillator, intraaortic balloon pump, left ventricular assist device, or a neurosurgical device such as a ventricular peritoneal shunt, intra-cranial pressure monitor, or epidural catheter.\n12. Gram-negative bacteremia, even in the presence of Gram-positive infection or Gram-positive bacteremia. Note: If a Gram-negative bacteremia develops during the study, or is subsequently found to have been present at Baseline, the patient should be removed from study treatment and receive appropriate antibiotic(s) to treat the Gram-negative bacteremia.\n13. Patients whose skin infection is the result of having sustained full or partial thickness burns.\n14. Patients age 3 months to 17 years, with uncomplicated skin infections such as superficial/simple cellulitis/erysipelas, impetiginous lesion, furuncle, or simple abscess that only requires surgical drainage for cure. Patients birth to \\< 3 months of age may be enrolled if they have uncomplicated skin infections of sufficient severity to require hospitalization and parenteral antibiotic therapy.\n15. Patients age 3 months to 17 years: Concomitant condition requiring any antibiotic therapy that would interfere with the assessment of study drug for the condition under study.\n16. Sickle cell anemia\n17. Cystic fibrosis\n18. Anticipated need of antibiotic therapy for longer than 14 days.\n19. Patients who are placed in a hyperbaric chamber as adjunctive therapy for the ABSSSI.\n20. More than 2 surgical interventions (defined as procedures conducted under sterile technique and typically unable to be performed at the bedside) for the skin infection, or patients who are expected to require more than 2 such interventions.\n21. Medical conditions in which chronic inflammation may preclude assessment of clinical response to therapy even after successful treatment (e.g., chronic stasis dermatitis of the lower extremity).\n22. Immunosuppression/immune deficiency, including hematologic malignancy, recent bone marrow transplant (in post-transplant hospital stay), absolute neutrophil count \\< 500 cells/mm3, receiving immunosuppressant drugs after organ transplantation, receiving oral steroids ≥ 20 mg prednisolone per day (or equivalent) for \\> 14 days prior to enrollment, and known or suspected human immunodeficiency virus (HIV) infected patients with a CD4 cell count\\< 200 cells/mm3 or with a past or current acquired immunodeficiency syndrome (AIDS)-defining condition and unknown CD4 count.\n23. Known or suspected hypersensitivity to glycopeptide antibiotics, betalactam agents, aztreonam, or cephalosporins.\n24. Patients with a rapidly fatal illness, who are not expected to survive for 3 months.\n25. Positive urine (or serum) pregnancy test at screening (post-menarchal females only) or after admission (prior to dosing).\n26. Pregnant or nursing females; sexually active females of childbearing potential who are unwilling or unable to use adequate contraceptive precautions. Female patients to have pregnancy testing are those who are at least 10 years old with menarche and/or thelarche (beginning of breast development).",
+          "healthyVolunteers": false,
+          "sex": "ALL",
+          "minimumAge": "0 Years",
+          "maximumAge": "17 Years",
+          "stdAges": [
+            "CHILD"
+          ]
+        },
+        "desfechos_primarios": [
+          {
+            "title": "Shift From Baseline in Distortion Product Otoacoustic Emission at TOC Visit",
+            "description": "Audiologic testing was to be conducted in at least 20 children \\< 12 years old, of which at least 9 children were \\< 2 years old. Audiologic testing conducted on infants (\\< 12 months old) included: evoked otoacoustic emissions testing, acoustic immittance measures (tympanometry and contra and ipsilateral acoustic reflex thresholds) and (optional) threshold auditory brainstem responses. For the older children, testing included evoked otoacoustic emissions testing, acoustic immittance measures (tympanometry and contra ipsilateral acoustic reflex thresholds), and age appropriate behavioral audiologic threshold assessment. Participants with an abnormal audiologic assessment at Day 28 (± 2 days) that exceeded, by a clinically significant margin, any abnormality observed in the Baseline assessment, were considered to have an abnormal audiologic assessment.",
+            "populationDescription": "Participants who received at least 1 dose of study drug and had baseline and postbaseline values",
+            "timeFrame": "Baseline, Day 28 (± 2 days)",
+            "unitOfMeasure": "Participants",
+            "paramType": "COUNT_OF_PARTICIPANTS",
+            "groups": [
+              {
+                "id": "OG000",
+                "title": "Dalbavancin Single-dose",
+                "description": "Participants received dalbavancin administered intravenously as follows: birth to \\< 3 months old and 3 months to \\< 6 years old: 22.5 mg/kg (maximum 1500 mg) on Day 1; ≥6 years to 17 years old (inclusive): 18 mg/kg (maximum 1500 mg) on Day 1. Participants aged birth to \\< 3 months were not randomized; all received dalbavancin single-dose."
+              },
+              {
+                "id": "OG001",
+                "title": "Dalbavancin Two-dose",
+                "description": "Participants received dalbavancin administered intravenously as follows: 3 months to \\< 6 years old: 15 mg/kg (maximum 1000 mg) on Day 1, and 7.5 mg/kg (maximum 500 mg) on Day 8; ≥6 years to 17 years old (inclusive): 12 mg/kg (maximum 1000 mg) on Day 1, and 6 mg/kg (maximum 500 mg) on Day 8."
+              },
+              {
+                "id": "OG002",
+                "title": "Comparator",
+                "description": "Participants 3 mos to \\< 6 yrs old and ≥6 yrs to 17 yrs old received a 10-14 day course of either vancomycin 10 to 15 mg/kg/dose, not to exceed a 4000 mg total daily dose; or oxacillin 30 mg/kg/dose, infused over 60 (± 10) mins every 6 (± 1) hrs; or flucloxacillin 50 mg/kg/dose, infused over 60 (± 10) mins every 6 (± 1) hrs, not to exceed a 2000 mg total daily dose. Vancomycin was to be taken for methicillin-resistant Gram-positive infections. Based on local practice patterns/approvals for clinical use in the pediatric population, oxacillin or flucloxacillin were supplied as an IV comparator. At investigator's discretion, after 72 hrs of IV therapy, those on oxacillin or flucloxacillin could switch to oral cefadroxil (dose for infants/children: 15 mg/kg/dose every 12 hrs, max 2 g/day; dose for adolescents: 500-1000 mg every 12 hrs), and if infection with methicillin-resistant S. aureus was confirmed, those on vancomycin were allowed to switch to oral clindamycin 10 mg/kg every 8 hrs."
+              }
+            ],
+            "denoms": [
+              {
+                "units": "Participants",
+                "counts": [
+                  {
+                    "groupId": "OG000",
+                    "value": "2"
+                  },
+                  {
+                    "groupId": "OG001",
+                    "value": "0"
+                  },
+                  {
+                    "groupId": "OG002",
+                    "value": "1"
+                  }
+                ]
+              }
+            ],
+            "classes": [
+              {
+                "title": "Baseline & TOC normal",
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "2"
+                      },
+                      {
+                        "groupId": "OG002",
+                        "value": "1"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "Baseline normal & TOC abnormal",
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "0"
+                      },
+                      {
+                        "groupId": "OG002",
+                        "value": "0"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "Baseline abnormal & TOC normal",
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "0"
+                      },
+                      {
+                        "groupId": "OG002",
+                        "value": "0"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "Baseline & TOC abnormal",
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "0"
+                      },
+                      {
+                        "groupId": "OG002",
+                        "value": "0"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "title": "Shift From Baseline in Auditory Brainstem Response Test at TOC Visit",
+            "description": "Audiologic testing was to be conducted in at least 20 children \\< 12 years old, of which at least 9 children were \\< 2 years old. Audiologic testing conducted on infants (\\< 12 months old) included: evoked otoacoustic emissions testing, acoustic immittance measures (tympanometry and contra and ipsilateral acoustic reflex thresholds) and (optional) threshold auditory brainstem responses. For the older children, testing included evoked otoacoustic emissions testing, acoustic immittance measures (tympanometry and contra ipsilateral acoustic reflex thresholds), and age appropriate behavioral audiologic threshold assessment. Participants with an abnormal audiologic assessment at Day 28 (± 2 days) that exceeded, by a clinically significant margin, any abnormality observed in the Baseline assessment, were considered to have an abnormal audiologic assessment.",
+            "populationDescription": "Participants who received at least 1 dose of study drug and had baseline and postbaseline values",
+            "timeFrame": "Baseline, Day 28 (± 2 days)",
+            "unitOfMeasure": "Participants",
+            "paramType": "COUNT_OF_PARTICIPANTS",
+            "groups": [
+              {
+                "id": "OG000",
+                "title": "Dalbavancin Single-dose",
+                "description": "Participants received dalbavancin administered intravenously as follows: birth to \\< 3 months old and 3 months to \\< 6 years old: 22.5 mg/kg (maximum 1500 mg) on Day 1; ≥6 years to 17 years old (inclusive): 18 mg/kg (maximum 1500 mg) on Day 1. Participants aged birth to \\< 3 months were not randomized; all received dalbavancin single-dose."
+              },
+              {
+                "id": "OG001",
+                "title": "Dalbavancin Two-dose",
+                "description": "Participants received dalbavancin administered intravenously as follows: 3 months to \\< 6 years old: 15 mg/kg (maximum 1000 mg) on Day 1, and 7.5 mg/kg (maximum 500 mg) on Day 8; ≥6 years to 17 years old (inclusive): 12 mg/kg (maximum 1000 mg) on Day 1, and 6 mg/kg (maximum 500 mg) on Day 8."
+              },
+              {
+                "id": "OG002",
+                "title": "Comparator",
+                "description": "Participants 3 mos to \\< 6 yrs old and ≥6 yrs to 17 yrs old received a 10-14 day course of either vancomycin 10 to 15 mg/kg/dose, not to exceed a 4000 mg total daily dose; or oxacillin 30 mg/kg/dose, infused over 60 (± 10) mins every 6 (± 1) hrs; or flucloxacillin 50 mg/kg/dose, infused over 60 (± 10) mins every 6 (± 1) hrs, not to exceed a 2000 mg total daily dose. Vancomycin was to be taken for methicillin-resistant Gram-positive infections. Based on local practice patterns/approvals for clinical use in the pediatric population, oxacillin or flucloxacillin were supplied as an IV comparator. At investigator's discretion, after 72 hrs of IV therapy, those on oxacillin or flucloxacillin could switch to oral cefadroxil (dose for infants/children: 15 mg/kg/dose every 12 hrs, max 2 g/day; dose for adolescents: 500-1000 mg every 12 hrs), and if infection with methicillin-resistant S. aureus was confirmed, those on vancomycin were allowed to switch to oral clindamycin 10 mg/kg every 8 hrs."
+              }
+            ],
+            "denoms": [
+              {
+                "units": "Participants",
+                "counts": [
+                  {
+                    "groupId": "OG000",
+                    "value": "1"
+                  },
+                  {
+                    "groupId": "OG001",
+                    "value": "0"
+                  },
+                  {
+                    "groupId": "OG002",
+                    "value": "0"
+                  }
+                ]
+              }
+            ],
+            "classes": [
+              {
+                "title": "Baseline & TOC normal",
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "1"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "Baseline normal & TOC abnormal",
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "0"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "Baseline abnormal & TOC normal",
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "0"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "Baseline & TOC abnormal",
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "0"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "title": "Shift From Baseline in Acoustic Immittance Test at TOC Visit",
+            "description": "Audiologic testing was to be conducted in at least 20 children \\< 12 years old, of which at least 9 children were \\< 2 years old. Audiologic testing conducted on infants (\\< 12 months old) included: evoked otoacoustic emissions testing, acoustic immittance measures (tympanometry and contra and ipsilateral acoustic reflex thresholds) and (optional) threshold auditory brainstem responses. For the older children, testing included evoked otoacoustic emissions testing, acoustic immittance measures (tympanometry and contra ipsilateral acoustic reflex thresholds), and age appropriate behavioral audiologic threshold assessment. Participants with an abnormal audiologic assessment at Day 28 (± 2 days) that exceeded, by a clinically significant margin, any abnormality observed in the Baseline assessment, were considered to have an abnormal audiologic assessment.",
+            "populationDescription": "Participants who received at least 1 dose of study drug and had baseline and postbaseline values",
+            "timeFrame": "Baseline, Day 28 (± 2 days)",
+            "unitOfMeasure": "Participants",
+            "paramType": "COUNT_OF_PARTICIPANTS",
+            "groups": [
+              {
+                "id": "OG000",
+                "title": "Dalbavancin Single-dose",
+                "description": "Participants received dalbavancin administered intravenously as follows: birth to \\< 3 months old and 3 months to \\< 6 years old: 22.5 mg/kg (maximum 1500 mg) on Day 1; ≥6 years to 17 years old (inclusive): 18 mg/kg (maximum 1500 mg) on Day 1. Participants aged birth to \\< 3 months were not randomized; all received dalbavancin single-dose."
+              },
+              {
+                "id": "OG001",
+                "title": "Dalbavancin Two-dose",
+                "description": "Participants received dalbavancin administered intravenously as follows: 3 months to \\< 6 years old: 15 mg/kg (maximum 1000 mg) on Day 1, and 7.5 mg/kg (maximum 500 mg) on Day 8; ≥6 years to 17 years old (inclusive): 12 mg/kg (maximum 1000 mg) on Day 1, and 6 mg/kg (maximum 500 mg) on Day 8."
+              },
+              {
+                "id": "OG002",
+                "title": "Comparator",
+                "description": "Participants 3 mos to \\< 6 yrs old and ≥6 yrs to 17 yrs old received a 10-14 day course of either vancomycin 10 to 15 mg/kg/dose, not to exceed a 4000 mg total daily dose; or oxacillin 30 mg/kg/dose, infused over 60 (± 10) mins every 6 (± 1) hrs; or flucloxacillin 50 mg/kg/dose, infused over 60 (± 10) mins every 6 (± 1) hrs, not to exceed a 2000 mg total daily dose. Vancomycin was to be taken for methicillin-resistant Gram-positive infections. Based on local practice patterns/approvals for clinical use in the pediatric population, oxacillin or flucloxacillin were supplied as an IV comparator. At investigator's discretion, after 72 hrs of IV therapy, those on oxacillin or flucloxacillin could switch to oral cefadroxil (dose for infants/children: 15 mg/kg/dose every 12 hrs, max 2 g/day; dose for adolescents: 500-1000 mg every 12 hrs), and if infection with methicillin-resistant S. aureus was confirmed, those on vancomycin were allowed to switch to oral clindamycin 10 mg/kg every 8 hrs."
+              }
+            ],
+            "denoms": [
+              {
+                "units": "Participants",
+                "counts": [
+                  {
+                    "groupId": "OG000",
+                    "value": "8"
+                  },
+                  {
+                    "groupId": "OG001",
+                    "value": "4"
+                  },
+                  {
+                    "groupId": "OG002",
+                    "value": "3"
+                  }
+                ]
+              }
+            ],
+            "classes": [
+              {
+                "title": "Baseline & TOC normal",
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "8"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "4"
+                      },
+                      {
+                        "groupId": "OG002",
+                        "value": "3"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "Baseline normal & TOC abnormal",
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "0"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "0"
+                      },
+                      {
+                        "groupId": "OG002",
+                        "value": "0"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "Baseline abnormal & TOC normal",
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "0"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "0"
+                      },
+                      {
+                        "groupId": "OG002",
+                        "value": "0"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "Baseline & TOC abnormal",
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "0"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "0"
+                      },
+                      {
+                        "groupId": "OG002",
+                        "value": "0"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "title": "Shift From Baseline in Behavioral Audiometric Valuation at TOC Visit",
+            "description": "Audiologic testing was to be conducted in at least 20 children \\< 12 years old, of which at least 9 children were \\< 2 years old. Audiologic testing conducted on infants (\\< 12 months old) included: evoked otoacoustic emissions testing, acoustic immittance measures (tympanometry and contra and ipsilateral acoustic reflex thresholds) and (optional) threshold auditory brainstem responses. For the older children, testing included evoked otoacoustic emissions testing, acoustic immittance measures (tympanometry and contra ipsilateral acoustic reflex thresholds), and age appropriate behavioral audiologic threshold assessment. Participants with an abnormal audiologic assessment at Day 28 (± 2 days) that exceeded, by a clinically significant margin, any abnormality observed in the Baseline assessment, were considered to have an abnormal audiologic assessment.",
+            "populationDescription": "Participants who received at least 1 dose of study drug and had baseline and postbaseline values",
+            "timeFrame": "Baseline, Day 28 (± 2 days)",
+            "unitOfMeasure": "Participants",
+            "paramType": "COUNT_OF_PARTICIPANTS",
+            "groups": [
+              {
+                "id": "OG000",
+                "title": "Dalbavancin Single-dose",
+                "description": "Participants received dalbavancin administered intravenously as follows: birth to \\< 3 months old and 3 months to \\< 6 years old: 22.5 mg/kg (maximum 1500 mg) on Day 1; ≥6 years to 17 years old (inclusive): 18 mg/kg (maximum 1500 mg) on Day 1. Participants aged birth to \\< 3 months were not randomized; all received dalbavancin single-dose."
+              },
+              {
+                "id": "OG001",
+                "title": "Dalbavancin Two-dose",
+                "description": "Participants received dalbavancin administered intravenously as follows: 3 months to \\< 6 years old: 15 mg/kg (maximum 1000 mg) on Day 1, and 7.5 mg/kg (maximum 500 mg) on Day 8; ≥6 years to 17 years old (inclusive): 12 mg/kg (maximum 1000 mg) on Day 1, and 6 mg/kg (maximum 500 mg) on Day 8."
+              },
+              {
+                "id": "OG002",
+                "title": "Comparator",
+                "description": "Participants 3 mos to \\< 6 yrs old and ≥6 yrs to 17 yrs old received a 10-14 day course of either vancomycin 10 to 15 mg/kg/dose, not to exceed a 4000 mg total daily dose; or oxacillin 30 mg/kg/dose, infused over 60 (± 10) mins every 6 (± 1) hrs; or flucloxacillin 50 mg/kg/dose, infused over 60 (± 10) mins every 6 (± 1) hrs, not to exceed a 2000 mg total daily dose. Vancomycin was to be taken for methicillin-resistant Gram-positive infections. Based on local practice patterns/approvals for clinical use in the pediatric population, oxacillin or flucloxacillin were supplied as an IV comparator. At investigator's discretion, after 72 hrs of IV therapy, those on oxacillin or flucloxacillin could switch to oral cefadroxil (dose for infants/children: 15 mg/kg/dose every 12 hrs, max 2 g/day; dose for adolescents: 500-1000 mg every 12 hrs), and if infection with methicillin-resistant S. aureus was confirmed, those on vancomycin were allowed to switch to oral clindamycin 10 mg/kg every 8 hrs."
+              }
+            ],
+            "denoms": [
+              {
+                "units": "Participants",
+                "counts": [
+                  {
+                    "groupId": "OG000",
+                    "value": "8"
+                  },
+                  {
+                    "groupId": "OG001",
+                    "value": "5"
+                  },
+                  {
+                    "groupId": "OG002",
+                    "value": "4"
+                  }
+                ]
+              }
+            ],
+            "classes": [
+              {
+                "title": "Baseline & TOC normal",
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "8"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "5"
+                      },
+                      {
+                        "groupId": "OG002",
+                        "value": "4"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "Baseline normal & TOC abnormal",
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "0"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "0"
+                      },
+                      {
+                        "groupId": "OG002",
+                        "value": "0"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "Baseline abnormal & TOC normal",
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "0"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "0"
+                      },
+                      {
+                        "groupId": "OG002",
+                        "value": "0"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "Baseline & TOC abnormal",
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "0"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "0"
+                      },
+                      {
+                        "groupId": "OG002",
+                        "value": "0"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "title": "Shift From Baseline in Clostridium Difficile (CD) and Vancomycin-resistant Enterococci (VRE) at TOC Visit",
+            "description": "Bowel flora was evaluated in participants from birth to \\< 2 years of age by performing polymerase chain reaction (PCR) analysis for Clostridium difficile (C diff) and culture for vancomycin-resistant enterococci (VRE) on a stool specimen or rectal swab. Samples were analyzed at Baseline and at the Test of Cure (TOC) visit.",
+            "populationDescription": "Participants aged birth to \\< 2 years who received at least 1 dose of study drug",
+            "timeFrame": "Baseline, Day 28 (± 2 days)",
+            "unitOfMeasure": "Participants",
+            "paramType": "COUNT_OF_PARTICIPANTS",
+            "groups": [
+              {
+                "id": "OG000",
+                "title": "Dalbavancin Single-dose",
+                "description": "Participants received dalbavancin administered intravenously as follows: birth to \\< 3 months of age and 3 months to \\< 6 years old: 22.5 mg/kg (maximum 1500 mg) on Day 1; ≥6 years to 17 years old (inclusive): 18 mg/kg (maximum 1500 mg) on Day 1."
+              },
+              {
+                "id": "OG001",
+                "title": "Dalbavancin Two-dose",
+                "description": "Participants received dalbavancin administered intravenously as follows: 3 months to \\< 6 years old: 15 mg/kg (maximum 1000 mg) on Day 1, and 7.5 mg/kg (maximum 500 mg) on Day 8; ≥6 years to 17 years old (inclusive): 12 mg/kg (maximum 1000 mg) on Day 1, and 6 mg/kg (maximum 500 mg) on Day 8."
+              },
+              {
+                "id": "OG002",
+                "title": "Comparator",
+                "description": "Participants 3 months to \\< 6 years old and ≥6 years to 17 years old (inclusive) who were randomized to the comparator arm received a 10-14 day course of either vancomycin 10 to 15 mg/kg/dose, not to exceed a total daily dose of 4000 mg; or oxacillin 30 mg/kg/dose or flucloxacillin 50 mg/kg/dose, not to exceed a total daily dose of 2000 mg. Based on local practice patterns and approvals for clinical use in the pediatric population, oxacillin or flucloxacillin were supplied as an IV comparator.\n\nThose on oxacillin or flucloxacillin were permitted to switch to oral cefadroxil (dose for infants and children: 15 mg/kg/dose every 12 hours, maximum 2 g/day; dose for adolescents: 500-1000 mg every 12 hours), and if infection with methicillin-resistant S. aureus was documented, they were allowed to switch from IV vancomycin to oral therapy with clindamycin 10 mg/kg every 8 hours at the discretion of the investigator after at least 72 hours of IV therapy."
+              }
+            ],
+            "denoms": [
+              {
+                "units": "Participants",
+                "counts": [
+                  {
+                    "groupId": "OG000",
+                    "value": "19"
+                  },
+                  {
+                    "groupId": "OG001",
+                    "value": "8"
+                  },
+                  {
+                    "groupId": "OG002",
+                    "value": "3"
+                  }
+                ]
+              }
+            ],
+            "classes": [
+              {
+                "title": "C diff Baseline & TOC positive",
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "1"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "0"
+                      },
+                      {
+                        "groupId": "OG002",
+                        "value": "0"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "C diff Baseline positive & TOC negative",
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "3"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "1"
+                      },
+                      {
+                        "groupId": "OG002",
+                        "value": "0"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "C diff Baseline positive & TOC missing",
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "2"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "1"
+                      },
+                      {
+                        "groupId": "OG002",
+                        "value": "0"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "C diff Baseline negative & TOC positive",
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "0"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "0"
+                      },
+                      {
+                        "groupId": "OG002",
+                        "value": "0"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "C diff Baseline negative & TOC negative",
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "10"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "4"
+                      },
+                      {
+                        "groupId": "OG002",
+                        "value": "1"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "C diff Baseline negative & TOC missing",
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "1"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "1"
+                      },
+                      {
+                        "groupId": "OG002",
+                        "value": "0"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "C diff Baseline missing & TOC positive",
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "0"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "0"
+                      },
+                      {
+                        "groupId": "OG002",
+                        "value": "0"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "C diff Baseline missing & TOC negative",
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "2"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "0"
+                      },
+                      {
+                        "groupId": "OG002",
+                        "value": "1"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "C diff Baseline missing & TOC missing",
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "0"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "1"
+                      },
+                      {
+                        "groupId": "OG002",
+                        "value": "1"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "VRE Baseline & TOC positive",
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "1"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "0"
+                      },
+                      {
+                        "groupId": "OG002",
+                        "value": "0"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "VRE Baseline positive & TOC negative",
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "0"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "0"
+                      },
+                      {
+                        "groupId": "OG002",
+                        "value": "0"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "VRE Baseline positive & TOC missing",
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "0"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "1"
+                      },
+                      {
+                        "groupId": "OG002",
+                        "value": "0"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "VRE Baseline negative & TOC positive",
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "0"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "0"
+                      },
+                      {
+                        "groupId": "OG002",
+                        "value": "0"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "VRE Baseline negative & TOC negative",
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "15"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "5"
+                      },
+                      {
+                        "groupId": "OG002",
+                        "value": "0"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "VRE Baseline negative & TOC missing",
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "1"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "2"
+                      },
+                      {
+                        "groupId": "OG002",
+                        "value": "2"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "VRE Baseline missing & TOC positive",
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "1"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "0"
+                      },
+                      {
+                        "groupId": "OG002",
+                        "value": "0"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "VRE Baseline missing & TOC negative",
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "1"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "0"
+                      },
+                      {
+                        "groupId": "OG002",
+                        "value": "1"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "VRE Baseline missing & TOC missing",
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "0"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "0"
+                      },
+                      {
+                        "groupId": "OG002",
+                        "value": "0"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}
