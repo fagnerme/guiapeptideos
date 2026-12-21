@@ -1,5 +1,38 @@
 [
   {
+    "nct": "NCT01470027",
+    "titulo": "N-Acetylcysteine for Neuroprotection in Parkinson's Disease",
+    "fase": "Fase 1 / Fase 2",
+    "n": 50,
+    "inicio": "2012",
+    "fim": "2016",
+    "condicoes": [
+      "Doença de Parkinson"
+    ],
+    "doses": [
+      "1.800, 3.600 mg"
+    ],
+    "frequencia": [
+      "1×/dia"
+    ],
+    "via": [
+      "oral"
+    ],
+    "duracao": "30 dias",
+    "duracaoOrigem": "braco",
+    "braco": {
+      "nome": "N-acetylcysteine 3600mg",
+      "texto": "N-acetylcysteine 3600mg daily for 30 days",
+      "textoPt": "N-acetilcisteína 3.600 mg por dia durante 30 dias",
+      "nomePt": "N-acetilcisteína 3600mg"
+    },
+    "bracos": 3,
+    "intervencaoVerificada": true,
+    "esquema": null,
+    "condPt": true,
+    "tituloPt": "N-acetilcisteína para neuroproteção na doença de Parkinson"
+  },
+  {
     "nct": "NCT00497328",
     "titulo": "COmbined N-acetylcysteine and Bicarbonate in PCI To Reduce Adverse Side Effect of contrasT",
     "fase": "Fase 2 / Fase 3",
@@ -24,8 +57,8 @@
     "braco": {
       "nome": "N-acetylcysteine Group (NAC)",
       "texto": "N-acetylcysteine Group (NAC)\n\nIntravenous infusion 154mEq/L of sodium chloride (0.9% normal saline) at a rate of 1mL/kg/hour from 12 hours before till 6 hours after cardiac catheterization Oral NAC 1200mg dissolve in 250ml of water twice a day the day before to the day after the procedure (total 6 doses)",
-      "textoPt": "",
-      "nomePt": ""
+      "textoPt": "Grupo N-acetilcisteína (NAC)\n\nInfusão intravenosa 154mEq/L de cloreto de sódio (soro fisiológico 0,9%) a uma taxa de 1mL/kg/hora de 12 horas antes até 6 horas após o cateterismo cardíaco NAC oral 1200mg dissolvido em 250ml de água duas vezes ao dia no dia anterior ao dia seguinte ao procedimento (total de 6 doses)",
+      "nomePt": "Grupo N-acetilcisteína (NAC)"
     },
     "bracos": 3,
     "intervencaoVerificada": true,
@@ -41,7 +74,7 @@
     "inicio": "2014",
     "fim": "2015",
     "condicoes": [
-      "Cannabis Dependence"
+      "Dependência de Cannabis"
     ],
     "doses": [
       "1.200 mg"
@@ -55,45 +88,13 @@
     "braco": {
       "nome": "NAC plus CM",
       "texto": "N-acetylcysteine (NAC) plus Contingency Management (CM)",
-      "textoPt": "",
-      "nomePt": ""
+      "textoPt": "N-acetilcisteína (NAC) mais Gerenciamento de Contingência (CM)",
+      "nomePt": "NAC mais CM"
     },
     "bracos": 2,
     "intervencaoVerificada": true,
     "esquema": null,
     "condPt": true,
-    "tituloPt": ""
-  },
-  {
-    "nct": "NCT00998972",
-    "titulo": "N-acetyl-cysteine (NAC) and Kidney Graft Function",
-    "fase": "Fase 3",
-    "n": 236,
-    "inicio": "2006",
-    "fim": "2010",
-    "condicoes": [
-      "Brain Death",
-      "Chronic Renal Insufficiency"
-    ],
-    "doses": [
-      "600 mg"
-    ],
-    "frequencia": [],
-    "via": [
-      "intravenosa"
-    ],
-    "duracao": "1 ano",
-    "duracaoOrigem": "desfecho",
-    "braco": {
-      "nome": "N-acetylcysteine",
-      "texto": "administration of 600 mg intravenous N-acetyl cysteine before and 2 hours after angiography performed for the diagnosis of brain death",
-      "textoPt": "",
-      "nomePt": "N-acetilcisteína"
-    },
-    "bracos": 2,
-    "intervencaoVerificada": true,
-    "esquema": null,
-    "condPt": true,
-    "tituloPt": ""
+    "tituloPt": "Alcançando o tratamento com N-acetilcisteína que avalia a cessação da cannabis"
   }
 ]

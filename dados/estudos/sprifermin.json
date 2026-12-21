@@ -21,8 +21,8 @@
     "braco": {
       "nome": "Sprifermin (AS902330) 30 mcg- 4 Cycles",
       "texto": "Participants received Sprifermin 30 micrograms (mcg) as intra-articular injection once every week for 3 consecutive weeks for 4 cycles, that is at week 0, 1, 2 in Cycle 1; at week 26, 27, 28 in Cycle 2; at week 52, 53, 54 in Cycle 3 and at week 78, 79, 80 in Cycle 4 at interval of 6 months.",
-      "textoPt": "",
-      "nomePt": ""
+      "textoPt": "Os participantes receberam Sprifermin 30 microgramas (mcg) como injeção intra-articular uma vez por semana durante 3 semanas consecutivas durante 4 ciclos, ou seja, nas semanas 0, 1, 2 no Ciclo 1; nas semanas 26, 27, 28 no Ciclo 2; nas semanas 52, 53, 54 no Ciclo 3 e nas semanas 78, 79, 80 no Ciclo 4 em intervalo de 6 meses.",
+      "nomePt": "Sprifermin (AS902330) 30 mcg - 4 ciclos"
     },
     "bracos": 5,
     "intervencaoVerificada": true,
@@ -32,6 +32,9 @@
       ],
       "trechos": [
         "Sprifermin (AS902330) 30 mcg- 4 Cycles."
+      ],
+      "trechosPt": [
+        "Sprifermin (AS902330) 30 mcg - 4 ciclos."
       ]
     },
     "condPt": true,

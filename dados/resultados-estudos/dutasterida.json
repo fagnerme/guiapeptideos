@@ -1,0 +1,800 @@
+{
+  "consultado_em": "2026-12-21T17:24:30.527152+00:00",
+  "estudos": [
+    {
+      "nct": "NCT00056407",
+      "titulo": "\"REDUCE\" - A Clinical Research Study To Reduce The Incidence Of Prostate Cancer In Men Who Are At Increased Risk",
+      "atualizado_em": "2016-09-23",
+      "nivel_evidencia": "humanos",
+      "linhas": [
+        "Condições registradas: Neoplasms, Prostate",
+        "Participantes inscritos: 8231. Sexo: MALE; idade mínima: 50 Years; idade máxima: 75 Years.",
+        "Desfecho primário: Number of Participants With Biopsy-detectable Prostate Cancer at Years 2 and 4 (Crude Rate Approach). Período: Years 1-2, Years 3-4, and Overall (Years 1-4). Medida: NUMBER; unidade: participants.",
+        "Descrição do desfecho: Study biopsies consisted of 10 biopsy samples (cores) in a pre-defined pattern. Biopsies were read at the central pathology laboratory (CPL, which processed the majority, 94%, of biopsies). Biopsy cases that were positive for prostate cancer or precancerous lesions (high-grade prostatic intraepithelial neoplasia\\[HGPIN\\] or typical small acinar proliferation \\[ASAP\\]) and prostate surgeries were reviewed by the lead pathologist.",
+        "População analisada: Efficacy Population: all randomized participants with a negative entry biopsy, as determined by the CPL, who received at least 1 dose of study drug. The crude rate approach included all participants at risk at the beginning of each time period .",
+        "Grupo Placebo: Placebo, repeat oral once daily dosing for 4 years. Placebo supplied as matching dutasteride capsules.",
+        "Grupo Dutasteride 0.5 mg: Dutasteride 0.5 milligrams (mg), repeat oral once daily dosing for 4 years. Dutasteride supplied as gelatin capsule.",
+        "Desfecho primário: Number of Participants With Biopsy-detectable Prostate Cancer at Years 2 and 4 (Crude Rate Approach); período: Years 1-2, Years 3-4, and Overall (Years 1-4); medida: NUMBER; unidade: participants. Years 1- 2, n=4073, 4049: Placebo: 578; Dutasteride 0.5 mg: 435 | Years 3- 4, n=2815, 2844: Placebo: 280; Dutasteride 0.5 mg: 224 | Overall, n=4073, 4049: Placebo: 858; Dutasteride 0.5 mg: 659",
+        "Denominadores registrados (Years 1- 2, n=4073, 4049, Participants): Placebo: 4073; Dutasteride 0.5 mg: 4049",
+        "Denominadores registrados (Years 3- 4, n=2815, 2844, Participants): Placebo: 4073; Dutasteride 0.5 mg: 4049",
+        "Denominadores registrados (Overall, n=4073, 4049, Participants): Placebo: 4073; Dutasteride 0.5 mg: 4049",
+        "Desfecho primário: Number of Participants With Biopsy-detectable Prostate Cancer at Years 2 and 4 (Modified Crude Rate Approach). Período: Years 1-2, Years 3-4, and Overall (Years 1-4). Medida: NUMBER; unidade: participants.",
+        "Descrição do desfecho: Study biopsies (biop.) consisted of 10 biop. samples (cores) in a pre-defined pattern and were read at the central pathology laboratory. Biop. cases that were positive for prostate cancer or precancerous lesions (HGPIN or ASAP) and prostate surgeries were reviewed by the lead pathologist. Participants included in the risk sets at Years 1-2 and Years 3-4 included those with a positive biop. at Years 1-2 or a biop. after Months 18-24, and those with a positive biop. at Years 3-4 or a biop. after Month 42, respectively. Overall included participants with a positive biop. or biop. after Month 42.",
+        "População analisada: Efficacy Population, modified crude rate: participants who either were diagnosed with prostate cancer during the study or had an end of time period biopsy. N for each time period is the number who either had at least 1 biopsy in the final 6 months of the time period or had a positive biopsy anytime during the time period.",
+        "Grupo Placebo: Placebo, repeat oral once daily dosing for 4 years. Placebo supplied as matching dutasteride capsules.",
+        "Grupo Dutasteride 0.5 mg: Dutasteride 0.5 milligrams (mg), repeat oral once daily dosing for 4 years. Dutasteride supplied as gelatin capsule.",
+        "Desfecho primário: Number of Participants With Biopsy-detectable Prostate Cancer at Years 2 and 4 (Modified Crude Rate Approach); período: Years 1-2, Years 3-4, and Overall (Years 1-4); medida: NUMBER; unidade: participants. Years 1-2, n=3319, 3209: Placebo: 578; Dutasteride 0.5 mg: 435 | Years 3-4, n=2325, 2434: Placebo: 280; Dutasteride 0.5 mg: 224 | Overall, n=2903, 2869: Placebo: 858; Dutasteride 0.5 mg: 659",
+        "Denominadores registrados (Years 1-2, n=3319, 3209, Participants): Placebo: 3319; Dutasteride 0.5 mg: 3209",
+        "Denominadores registrados (Years 3-4, n=2325, 2434, Participants): Placebo: 3319; Dutasteride 0.5 mg: 3209",
+        "Denominadores registrados (Overall, n=2903, 2869, Participants): Placebo: 3319; Dutasteride 0.5 mg: 3209",
+        "Desfecho primário: Number of Participants With Biopsy-detectable Prostate Cancer at Years 2 and 4 (Restricted Crude Rate Approach). Período: Years 1-2, Years 3-4, and Overall (Years 1-4). Medida: NUMBER; unidade: participants.",
+        "Descrição do desfecho: Study biopsies consisted of 10 biopsy samples (cores) in a pre-defined pattern. Biopsies were read at the central pathology laboratory (which processed the majority, 94%, of biopsies). Biopsy cases that were positive for prostate cancer or precancerous lesions (HGPIN or ASAP) and prostate surgeries were reviewed by the lead pathologist. Participants included in the risk set at Years 1-2, Years 3-4, and Overall (Years 1-4) were those who had a biopsy during the specified time period.",
+        "População analisada: Efficacy Population, restricted crude rate: the number of prostate cancer events is based on the the number of participants who had at least one biopsy during the time period. Ns at Years 1-2 and Years 3-4 are the number who had a biopsy in those time periods; the overall n is the number of participants who had 1 or more biopsy during Years 1-4.",
+        "Grupo Placebo: Placebo, repeat oral once daily dosing for 4 years. Placebo supplied as matching dutasteride capsules.",
+        "Grupo Dutasteride 0.5 mg: Dutasteride 0.5 milligrams (mg), repeat oral once daily dosing for 4 years. Dutasteride supplied as gelatin capsule.",
+        "Desfecho primário: Number of Participants With Biopsy-detectable Prostate Cancer at Years 2 and 4 (Restricted Crude Rate Approach); período: Years 1-2, Years 3-4, and Overall (Years 1-4); medida: NUMBER; unidade: participants. Years 1-2, n=3364, 3244: Placebo: 578; Dutasteride 0.5 mg: 435 | Years 3- 4, n=2359, 2451: Placebo: 280; Dutasteride 0.5 mg: 224 | Overall, n=3424, 3305: Placebo: 858; Dutasteride 0.5 mg: 659",
+        "Denominadores registrados (Years 1-2, n=3364, 3244, Participants): Placebo: 3424; Dutasteride 0.5 mg: 3305",
+        "Denominadores registrados (Years 3- 4, n=2359, 2451, Participants): Placebo: 3424; Dutasteride 0.5 mg: 3305",
+        "Denominadores registrados (Overall, n=3424, 3305, Participants): Placebo: 3424; Dutasteride 0.5 mg: 3305"
+      ],
+      "preservado": false,
+      "consultado_em_registro": "2026-12-21T17:24:30.527152+00:00",
+      "contexto_original": {
+        "fonte": "https://clinicaltrials.gov/study/NCT00056407",
+        "condicoes": [
+          "Neoplasms, Prostate"
+        ],
+        "intervencoes": [
+          {
+            "type": "DRUG",
+            "name": "Dutasteride",
+            "description": "After successful completion of the placebo run-in phase, subjects who continue to meet eligibility requirements will be randomized into the double-blind phase of the study and issued a 6-month supply of study drug. Subjects will self-administer study drug once daily dosing of 0.5mg of dutasteride orally for up to 4 years.",
+            "armGroupLabels": [
+              "dustasteride arm"
+            ]
+          },
+          {
+            "type": "DRUG",
+            "name": "Placebo",
+            "description": "After successful completion of the placebo run-in phase, subjects who continue to meet eligibility requirements will be randomized into the double-blind phase of the study and issued a 6-month supply of study drug. Subjects will self-administer study drug once daily orally for up to 4 years.",
+            "armGroupLabels": [
+              "Placebo Arm"
+            ]
+          }
+        ],
+        "desenho": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE3"
+          ],
+          "designInfo": {
+            "allocation": "RANDOMIZED",
+            "interventionModel": "PARALLEL",
+            "primaryPurpose": "PREVENTION",
+            "maskingInfo": {
+              "masking": "QUADRUPLE",
+              "whoMasked": [
+                "PARTICIPANT",
+                "CARE_PROVIDER",
+                "INVESTIGATOR",
+                "OUTCOMES_ASSESSOR"
+              ]
+            }
+          },
+          "enrollmentInfo": {
+            "count": 8231,
+            "type": "ACTUAL"
+          }
+        },
+        "elegibilidade": {
+          "eligibilityCriteria": "Inclusion criteria:\n\n* Informed consent to participate in study.\n* Have had a single negative prostate biopsy within 6 months prior to enrollment in study.\n* Have a PSA (prostate specific antigen) between 2.5 and 10 if 50-60 years of age; or a PSA between 3.0 and 10 if over age 60.\n* Ability and will to participate in study for 4 years.\n\nExclusion criteria:\n\n* More than one previous negative prostate biopsy.\n* History of prostate cancer.\n* Previous prostate surgery.\n* Inability to urinate requiring the need of a catheter during the previous 2 years.\n* Any condition (other than benign prostatic hypertrophy) which may result in urinary symptoms or changes in urine flow rate.\n* Cancer within previous 5 years (other than basal or squamous cell cancers of the skin).\n* Any unstable serious medical condition.\n* Use within the past 12 months of finasteride (Proscar or Propecia), dutasteride (Avodart), testosterone, or drugs that can block the action of male hormones.",
+          "healthyVolunteers": false,
+          "sex": "MALE",
+          "minimumAge": "50 Years",
+          "maximumAge": "75 Years",
+          "stdAges": [
+            "ADULT",
+            "OLDER_ADULT"
+          ]
+        },
+        "desfechos_primarios": [
+          {
+            "title": "Number of Participants With Biopsy-detectable Prostate Cancer at Years 2 and 4 (Crude Rate Approach)",
+            "description": "Study biopsies consisted of 10 biopsy samples (cores) in a pre-defined pattern. Biopsies were read at the central pathology laboratory (CPL, which processed the majority, 94%, of biopsies). Biopsy cases that were positive for prostate cancer or precancerous lesions (high-grade prostatic intraepithelial neoplasia\\[HGPIN\\] or typical small acinar proliferation \\[ASAP\\]) and prostate surgeries were reviewed by the lead pathologist.",
+            "populationDescription": "Efficacy Population: all randomized participants with a negative entry biopsy, as determined by the CPL, who received at least 1 dose of study drug. The crude rate approach included all participants at risk at the beginning of each time period .",
+            "timeFrame": "Years 1-2, Years 3-4, and Overall (Years 1-4)",
+            "unitOfMeasure": "participants",
+            "paramType": "NUMBER",
+            "groups": [
+              {
+                "id": "OG000",
+                "title": "Placebo",
+                "description": "Placebo, repeat oral once daily dosing for 4 years. Placebo supplied as matching dutasteride capsules."
+              },
+              {
+                "id": "OG001",
+                "title": "Dutasteride 0.5 mg",
+                "description": "Dutasteride 0.5 milligrams (mg), repeat oral once daily dosing for 4 years. Dutasteride supplied as gelatin capsule."
+              }
+            ],
+            "denoms": [
+              {
+                "units": "Participants",
+                "counts": [
+                  {
+                    "groupId": "OG000",
+                    "value": "4073"
+                  },
+                  {
+                    "groupId": "OG001",
+                    "value": "4049"
+                  }
+                ]
+              }
+            ],
+            "classes": [
+              {
+                "title": "Years 1- 2, n=4073, 4049",
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "578"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "435"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "Years 3- 4, n=2815, 2844",
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "280"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "224"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "Overall, n=4073, 4049",
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "858"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "659"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "analyses": [
+              {
+                "groupIds": [
+                  "OG000",
+                  "OG001"
+                ],
+                "testedNonInferiority": false,
+                "nonInferiorityType": "SUPERIORITY_OR_OTHER",
+                "pValue": "<0.0001",
+                "pValueComment": "The p value is given is for the overall assessment.",
+                "statisticalMethod": "Mantel-Cox",
+                "paramType": "Relative Risk Reduction",
+                "paramValue": "23.3",
+                "ciPctValue": "95",
+                "ciLowerLimit": "15.6",
+                "ciUpperLimit": "30.3",
+                "estimateComment": "Estimation data given are for the overall assessment."
+              }
+            ]
+          },
+          {
+            "title": "Number of Participants With Biopsy-detectable Prostate Cancer at Years 2 and 4 (Modified Crude Rate Approach)",
+            "description": "Study biopsies (biop.) consisted of 10 biop. samples (cores) in a pre-defined pattern and were read at the central pathology laboratory. Biop. cases that were positive for prostate cancer or precancerous lesions (HGPIN or ASAP) and prostate surgeries were reviewed by the lead pathologist. Participants included in the risk sets at Years 1-2 and Years 3-4 included those with a positive biop. at Years 1-2 or a biop. after Months 18-24, and those with a positive biop. at Years 3-4 or a biop. after Month 42, respectively. Overall included participants with a positive biop. or biop. after Month 42.",
+            "populationDescription": "Efficacy Population, modified crude rate: participants who either were diagnosed with prostate cancer during the study or had an end of time period biopsy. N for each time period is the number who either had at least 1 biopsy in the final 6 months of the time period or had a positive biopsy anytime during the time period.",
+            "timeFrame": "Years 1-2, Years 3-4, and Overall (Years 1-4)",
+            "unitOfMeasure": "participants",
+            "paramType": "NUMBER",
+            "groups": [
+              {
+                "id": "OG000",
+                "title": "Placebo",
+                "description": "Placebo, repeat oral once daily dosing for 4 years. Placebo supplied as matching dutasteride capsules."
+              },
+              {
+                "id": "OG001",
+                "title": "Dutasteride 0.5 mg",
+                "description": "Dutasteride 0.5 milligrams (mg), repeat oral once daily dosing for 4 years. Dutasteride supplied as gelatin capsule."
+              }
+            ],
+            "denoms": [
+              {
+                "units": "Participants",
+                "counts": [
+                  {
+                    "groupId": "OG000",
+                    "value": "3319"
+                  },
+                  {
+                    "groupId": "OG001",
+                    "value": "3209"
+                  }
+                ]
+              }
+            ],
+            "classes": [
+              {
+                "title": "Years 1-2, n=3319, 3209",
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "578"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "435"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "Years 3-4, n=2325, 2434",
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "280"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "224"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "Overall, n=2903, 2869",
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "858"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "659"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "analyses": [
+              {
+                "groupIds": [
+                  "OG000",
+                  "OG001"
+                ],
+                "testedNonInferiority": false,
+                "nonInferiorityType": "SUPERIORITY_OR_OTHER",
+                "pValue": "<0.0001",
+                "pValueComment": "The p value is given is for the overall assessment.",
+                "statisticalMethod": "Mantel-Cox",
+                "paramType": "Relative Risk Reduction",
+                "paramValue": "23.1",
+                "ciPctValue": "95",
+                "ciLowerLimit": "15.5",
+                "ciUpperLimit": "30.0",
+                "estimateComment": "Estimation data are given are for the overall assessment."
+              }
+            ]
+          },
+          {
+            "title": "Number of Participants With Biopsy-detectable Prostate Cancer at Years 2 and 4 (Restricted Crude Rate Approach)",
+            "description": "Study biopsies consisted of 10 biopsy samples (cores) in a pre-defined pattern. Biopsies were read at the central pathology laboratory (which processed the majority, 94%, of biopsies). Biopsy cases that were positive for prostate cancer or precancerous lesions (HGPIN or ASAP) and prostate surgeries were reviewed by the lead pathologist. Participants included in the risk set at Years 1-2, Years 3-4, and Overall (Years 1-4) were those who had a biopsy during the specified time period.",
+            "populationDescription": "Efficacy Population, restricted crude rate: the number of prostate cancer events is based on the the number of participants who had at least one biopsy during the time period. Ns at Years 1-2 and Years 3-4 are the number who had a biopsy in those time periods; the overall n is the number of participants who had 1 or more biopsy during Years 1-4.",
+            "timeFrame": "Years 1-2, Years 3-4, and Overall (Years 1-4)",
+            "unitOfMeasure": "participants",
+            "paramType": "NUMBER",
+            "groups": [
+              {
+                "id": "OG000",
+                "title": "Placebo",
+                "description": "Placebo, repeat oral once daily dosing for 4 years. Placebo supplied as matching dutasteride capsules."
+              },
+              {
+                "id": "OG001",
+                "title": "Dutasteride 0.5 mg",
+                "description": "Dutasteride 0.5 milligrams (mg), repeat oral once daily dosing for 4 years. Dutasteride supplied as gelatin capsule."
+              }
+            ],
+            "denoms": [
+              {
+                "units": "Participants",
+                "counts": [
+                  {
+                    "groupId": "OG000",
+                    "value": "3424"
+                  },
+                  {
+                    "groupId": "OG001",
+                    "value": "3305"
+                  }
+                ]
+              }
+            ],
+            "classes": [
+              {
+                "title": "Years 1-2, n=3364, 3244",
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "578"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "435"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "Years 3- 4, n=2359, 2451",
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "280"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "224"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "Overall, n=3424, 3305",
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "858"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "659"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "analyses": [
+              {
+                "groupIds": [
+                  "OG000",
+                  "OG001"
+                ],
+                "testedNonInferiority": false,
+                "nonInferiorityType": "SUPERIORITY_OR_OTHER",
+                "pValue": "<0.0001",
+                "pValueComment": "The p value is given for the overall assessment.",
+                "statisticalMethod": "Mantel-Cox",
+                "paramType": "Relative Risk Reduction",
+                "paramValue": "22.8",
+                "ciPctValue": "95",
+                "ciLowerLimit": "15.2",
+                "ciUpperLimit": "29.8",
+                "estimateComment": "Estimation data are given for the overall assessment."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "nct": "NCT00090103",
+      "titulo": "Benign Prostatic Hyperplasia Trial With Dutasteride And Tamsulosin Combination Treatment",
+      "atualizado_em": "2017-02-28",
+      "nivel_evidencia": "humanos",
+      "linhas": [
+        "Condições registradas: Prostatic Hyperplasia",
+        "Participantes inscritos: 4844. Sexo: MALE; idade mínima: 50 Years; idade máxima: não informada.",
+        "Desfecho primário: Number of Events of Acute Urinary Retention (AUR) or Benign Prostatic Hyperplasia (BPH)-Related Prostatic Surgery at the Indicated Time Periods.. Período: Years 1, 2, 3, and 4. Medida: NUMBER; unidade: events.",
+        "Descrição do desfecho: A participant was considered to have AUR when he was unable to urinate and required bladder catheterization. BPH is also known as an enlarged prostate. When symptoms of BPH become bothersome, surgery may be required. When events of AUR and BPH-related surgery were participant-reported or identified, they were recorded in the participants' clinic record.",
+        "População analisada: Intent-to-Treat (ITT) Population: all participants randomized to the double-blind treatment period. As the study progressed, participants dropped out of the study.",
+        "Grupo Dutasteride 0.5 mg Plus Tamsulosin 0.4 mg: Dutasteride 0.5 milligrams (mg) plus tamsulosin 0.4 mg once daily for 208 weeks",
+        "Grupo Dutasteride 0.5 mg: Dutasteride 0.5 mg plus tamsulosin placebo once daily for 208 weeks",
+        "Grupo Tamsulosin 0.4 mg: Tamsulosin 0.4 mg plus dutasteride placebo once daily for 208 weeks",
+        "Desfecho primário: Number of Events of Acute Urinary Retention (AUR) or Benign Prostatic Hyperplasia (BPH)-Related Prostatic Surgery at the Indicated Time Periods.; período: Years 1, 2, 3, and 4; medida: NUMBER; unidade: events. Year 1, n=1610, 1623, 1611: Dutasteride 0.5 mg Plus Tamsulosin 0.4 mg: 29; Dutasteride 0.5 mg: 27; Tamsulosin 0.4 mg: 40 | Year 2, n=1457, 1484, 1464: Dutasteride 0.5 mg Plus Tamsulosin 0.4 mg: 14; Dutasteride 0.5 mg: 22; Tamsulosin 0.4 mg: 62 | Year 3, n=1347, 1365, 1307: Dutasteride 0.5 mg Plus Tamsulosin 0.4 mg: 15; Dutasteride 0.5 mg: 16; Tamsulosin 0.4 mg: 44 | Year 4, n=1274, 1277, 1176: Dutasteride 0.5 mg Plus Tamsulosin 0.4 mg: 9; Dutasteride 0.5 mg: 19; Tamsulosin 0.4 mg: 45",
+        "Denominadores registrados (Year 1, n=1610, 1623, 1611, Participants): Dutasteride 0.5 mg Plus Tamsulosin 0.4 mg: 1610; Dutasteride 0.5 mg: 1623; Tamsulosin 0.4 mg: 1611",
+        "Denominadores registrados (Year 2, n=1457, 1484, 1464, Participants): Dutasteride 0.5 mg Plus Tamsulosin 0.4 mg: 1610; Dutasteride 0.5 mg: 1623; Tamsulosin 0.4 mg: 1611",
+        "Denominadores registrados (Year 3, n=1347, 1365, 1307, Participants): Dutasteride 0.5 mg Plus Tamsulosin 0.4 mg: 1610; Dutasteride 0.5 mg: 1623; Tamsulosin 0.4 mg: 1611",
+        "Denominadores registrados (Year 4, n=1274, 1277, 1176, Participants): Dutasteride 0.5 mg Plus Tamsulosin 0.4 mg: 1610; Dutasteride 0.5 mg: 1623; Tamsulosin 0.4 mg: 1611",
+        "Desfecho primário: Number of Participants With AUR or BPH-related Surgery. Período: Baseline (Day 1) through Year 4. Medida: NUMBER; unidade: participants.",
+        "Descrição do desfecho: A participant was considered to have AUR when he was unable to urinate and required bladder catheterization. BPH is also known as an enlarged prostate. When symptoms of BPH become bothersome, surgery may be required. When events of AUR and BPH-related surgery were participant reported or identified, they were recorded in the participants' clinic record.",
+        "População analisada: ITT Population",
+        "Grupo Dutasteride 0.5 mg Plus Tamsulosin 0.4 mg: Dutasteride 0.5 milligrams (mg) plus tamsulosin 0.4 mg once daily for 208 weeks",
+        "Grupo Dutasteride 0.5 mg: Dutasteride 0.5 mg plus tamsulosin placebo once daily for 208 weeks",
+        "Grupo Tamsulosin 0.4 mg: Tamsulosin 0.4 mg plus dutasteride placebo once daily for 208 weeks",
+        "Desfecho primário: Number of Participants With AUR or BPH-related Surgery; período: Baseline (Day 1) through Year 4; medida: NUMBER; unidade: participants. AUR: Dutasteride 0.5 mg Plus Tamsulosin 0.4 mg: 35; Dutasteride 0.5 mg: 44; Tamsulosin 0.4 mg: 109 | BPH-related surgery: Dutasteride 0.5 mg Plus Tamsulosin 0.4 mg: 32; Dutasteride 0.5 mg: 40; Tamsulosin 0.4 mg: 82",
+        "Denominadores registrados (AUR, Participants): Dutasteride 0.5 mg Plus Tamsulosin 0.4 mg: 1610; Dutasteride 0.5 mg: 1623; Tamsulosin 0.4 mg: 1611",
+        "Denominadores registrados (BPH-related surgery, Participants): Dutasteride 0.5 mg Plus Tamsulosin 0.4 mg: 1610; Dutasteride 0.5 mg: 1623; Tamsulosin 0.4 mg: 1611"
+      ],
+      "preservado": false,
+      "consultado_em_registro": "2026-12-21T17:24:30.527152+00:00",
+      "contexto_original": {
+        "fonte": "https://clinicaltrials.gov/study/NCT00090103",
+        "condicoes": [
+          "Prostatic Hyperplasia"
+        ],
+        "intervencoes": [
+          {
+            "type": "DRUG",
+            "name": "dutasteride 0.5mg once daily for 4 years",
+            "description": "combination or single agent",
+            "armGroupLabels": [
+              "Combo",
+              "dutasteride"
+            ]
+          },
+          {
+            "type": "DRUG",
+            "name": "tamsulosin 0.4mg once daily for 4 years",
+            "description": "combination agent or single agent",
+            "armGroupLabels": [
+              "Combo",
+              "tamsulosin"
+            ],
+            "otherNames": [
+              "dutasteride",
+              "tamsulosin"
+            ]
+          }
+        ],
+        "desenho": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE3"
+          ],
+          "designInfo": {
+            "allocation": "RANDOMIZED",
+            "interventionModel": "PARALLEL",
+            "primaryPurpose": "TREATMENT",
+            "maskingInfo": {
+              "masking": "DOUBLE",
+              "whoMasked": [
+                "PARTICIPANT",
+                "INVESTIGATOR"
+              ]
+            }
+          },
+          "enrollmentInfo": {
+            "count": 4844,
+            "type": "ACTUAL"
+          }
+        },
+        "elegibilidade": {
+          "eligibilityCriteria": "Inclusion criteria:\n\n* A subject will be considered eligible for inclusion in this study only if all of the following criteria apply:\n* males, aged ≥50 years\n* clinical diagnosis of BPH by medical history and physical examination, including a digital rectal examination (DRE)\n* International Prostate Symptom Score (IPSS) ≥12 points at Screening\n* prostate volume ≥30 cc by transrectal ultrasonography; (TRUS)\n* total serum Prostate Specific Antigen (PSA) ≥1.5ng/mL at Screening\n* maximum flow rate (Qmax) \\>5 mL/sec and ≤15 mL/sec and minimum voided volume of ≥125 mL at Screening (based on two voids)\n* willing and able to give written informed consent and comply with study procedures\n* fluent and literate in local language with the ability to read, comprehend and record information on the IPSS, BII and Patient Perception of Study Medication\n* able to swallow and retain oral medication\n* willing and able to participate in the study for the full 4 years.\n\nExclusion Criteria:\n\nA subject will not be eligible for inclusion in this study if any of the following criteria apply:\n\n* total serum PSA \\>10.0ng/mL at Screening\n* history or evidence of prostate cancer (e.g. positive biopsy or ultrasound, suspicious DRE). Patients with suspicious ultrasound or DRE who have had a negative biopsy within the preceding 6 months and stable PSA are eligible for the study.\n\nNote: If total serum PSA is \\>4ng/mL and unless PSA value has been stable for at least the past 2 years, the investigator should make every appropriate effort to exclude the possibility of prostate cancer, e.g. further DRE, review TRUS taken within previous month, consider 8-12 core prostate biopsy in accordance with routine clinical practice.\n\n* previous prostatic surgery (including TURP, balloon dilatation, thermotherapy and stent replacement) or other invasive procedures to treat BPH.\n* history of flexible/rigid cystoscopy or other instrumentation of the urethra within 7 days prior to the Screening Visit. Routine catheterisation is acceptable with no time restriction.\n* history of AUR within 3 months prior to Screening Visit.\n* post-void residual volume \\>250mL (suprapubic ultrasound) at Screening.\n* any causes other than BPH, which may in the judgement of the investigator, result in urinary symptoms or changes in flow rate (e.g. neurogenic bladder, bladder neck contracture, urethral stricture, bladder malignancy, acute or chronic prostatitis, or acute or chronic urinary tract infections).\n* history of breast cancer or clinical breast examination finding of unclear origin or suggestive of malignancy.\n* use of any 5-alpha-reductase inhibitor (e.g. Proscar®, Propecia®, Avodart®), any drugs with antiandrogenic properties (e.g. spironolactone, flutamide, bicalutamide, cimetidine, ketoconazole, metronidazole, progestational agents), or other drugs which affect prostate volume, within past 6 months of the Screening Visit and throughout the study (other than as study medication).\n* concurrent use of anabolic steroids\n* use of phytotherapy for BPH within 2 weeks of Screening Visit and/or predicted to need phytotherapy during the study.\n* use of any alpha-adrenoreceptor blockers (i.e. indoramin, prazosin, terazosin, tamsulosin, alfuzosin and doxazosin) within 2 weeks of Screening Visit and/or predicted to need any alpha blockers other than tamsulosin during the study.\n\nNote: the purpose of this criteria is to be able to standardise baseline symptom severity for all enrolled patients prior to randomisation and not to specifically exclude current alpha-adrenoreceptor blocker users from participation in the study.\n\n* use of any alpha-adrenoreceptor agonists (e.g. pseudoephedrine, phenylephrine, ephedrine) or anticholinergics (e.g. oxybutynin, propantheline) or cholinergics (e.g. bethanecol chloride) within 48 hours prior to all uroflowmetry assessments.\n* hypersensitivity to any alpha-/beta- adrenoreceptor blocker or 5-alpha-reductase inhibitor, or other chemically-related drugs.\n* concurrent use of drugs known or thought to have an interaction with tamsulosin, e.g. cimetidine and warfarin.\n* history of hepatic impairment or abnormal liver function tests at Screening defined as alanine aminotransferase (ALT), aspartate aminotranferase (AST), and/or alkaline phosphatase \\>2 times the upper limit of normal, or total bilirubin \\>1.5 times the upper limit of normal (unless associated with predominantly indirect bilirubin elevation or Gilbert's syndrome).\n* history of renal insufficiency, or serum creatinine \\>1.5 times the upper limit of normal or serum creatinine ≥1.5 mg/dL at Screening.\n* prior history of malignancies other than basal cell carcinoma or squamous cell carcinoma of the skin within the past 5 years. Subjects with a prior malignancy who have had no evidence of disease for at least the past 5 years are eligible.\n* history of any illness that in the opinion of the investigator might confound the results of the study or poses additional risk to the patient.\n* any unstable, serious co-existing medical condition(s) including, but not limited to, myocardial infarction, coronary bypass surgery, unstable angina, cardiac arrhythmias, clinically evident congestive heart failure, or cerebrovascular accident within 6 months prior to Screening visit; uncontrolled diabetes or peptic ulcer disease which is uncontrolled by medical management.\n* history of postural hypotension, dizziness, vertigo or any other signs and symptoms of orthostasis, which in the opinion of the investigator could be exacerbated by tamsulosin and result in putting the subject at risk of injury.\n* history of unsuccessful treatment with tamsulosin or 'first dose' hypotensive episode on initiation of alpha-1-adrenoreceptor antagonist therapy.\n* history of unsuccessful treatment with finasteride or dutasteride\n* history or current evidence of drug or alcohol abuse within the previous 12 months.\n* participation in any investigational or marketed drug trial within 30 days (or 5 half-lives whichever is the longer) preceding the Screening Visit and/or during the course of this study.",
+          "healthyVolunteers": false,
+          "sex": "MALE",
+          "minimumAge": "50 Years",
+          "stdAges": [
+            "ADULT",
+            "OLDER_ADULT"
+          ]
+        },
+        "desfechos_primarios": [
+          {
+            "title": "Number of Events of Acute Urinary Retention (AUR) or Benign Prostatic Hyperplasia (BPH)-Related Prostatic Surgery at the Indicated Time Periods.",
+            "description": "A participant was considered to have AUR when he was unable to urinate and required bladder catheterization. BPH is also known as an enlarged prostate. When symptoms of BPH become bothersome, surgery may be required. When events of AUR and BPH-related surgery were participant-reported or identified, they were recorded in the participants' clinic record.",
+            "populationDescription": "Intent-to-Treat (ITT) Population: all participants randomized to the double-blind treatment period. As the study progressed, participants dropped out of the study.",
+            "timeFrame": "Years 1, 2, 3, and 4",
+            "unitOfMeasure": "events",
+            "paramType": "NUMBER",
+            "groups": [
+              {
+                "id": "OG000",
+                "title": "Dutasteride 0.5 mg Plus Tamsulosin 0.4 mg",
+                "description": "Dutasteride 0.5 milligrams (mg) plus tamsulosin 0.4 mg once daily for 208 weeks"
+              },
+              {
+                "id": "OG001",
+                "title": "Dutasteride 0.5 mg",
+                "description": "Dutasteride 0.5 mg plus tamsulosin placebo once daily for 208 weeks"
+              },
+              {
+                "id": "OG002",
+                "title": "Tamsulosin 0.4 mg",
+                "description": "Tamsulosin 0.4 mg plus dutasteride placebo once daily for 208 weeks"
+              }
+            ],
+            "denoms": [
+              {
+                "units": "Participants",
+                "counts": [
+                  {
+                    "groupId": "OG000",
+                    "value": "1610"
+                  },
+                  {
+                    "groupId": "OG001",
+                    "value": "1623"
+                  },
+                  {
+                    "groupId": "OG002",
+                    "value": "1611"
+                  }
+                ]
+              }
+            ],
+            "classes": [
+              {
+                "title": "Year 1, n=1610, 1623, 1611",
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "29"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "27"
+                      },
+                      {
+                        "groupId": "OG002",
+                        "value": "40"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "Year 2, n=1457, 1484, 1464",
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "14"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "22"
+                      },
+                      {
+                        "groupId": "OG002",
+                        "value": "62"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "Year 3, n=1347, 1365, 1307",
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "15"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "16"
+                      },
+                      {
+                        "groupId": "OG002",
+                        "value": "44"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "Year 4, n=1274, 1277, 1176",
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "9"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "19"
+                      },
+                      {
+                        "groupId": "OG002",
+                        "value": "45"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "analyses": [
+              {
+                "groupIds": [
+                  "OG000",
+                  "OG001"
+                ],
+                "testedNonInferiority": false,
+                "nonInferiorityType": "SUPERIORITY_OR_OTHER",
+                "pValue": "0.18",
+                "pValueComment": "Log-rank test with stratification by cluster.",
+                "statisticalMethod": "Log Rank",
+                "paramType": "Relative Risk Estimate",
+                "paramValue": "0.80",
+                "ciPctValue": "95",
+                "ciLowerLimit": "0.58",
+                "ciUpperLimit": "1.11"
+              },
+              {
+                "groupIds": [
+                  "OG000",
+                  "OG002"
+                ],
+                "testedNonInferiority": false,
+                "nonInferiorityType": "SUPERIORITY_OR_OTHER",
+                "pValue": "<0.001",
+                "pValueComment": "Log-rank test with stratification by cluster.",
+                "statisticalMethod": "Log Rank",
+                "paramType": "Relative Risk Estimate",
+                "paramValue": "0.34",
+                "ciPctValue": "95",
+                "ciLowerLimit": "0.26",
+                "ciUpperLimit": "0.45"
+              }
+            ]
+          },
+          {
+            "title": "Number of Participants With AUR or BPH-related Surgery",
+            "description": "A participant was considered to have AUR when he was unable to urinate and required bladder catheterization. BPH is also known as an enlarged prostate. When symptoms of BPH become bothersome, surgery may be required. When events of AUR and BPH-related surgery were participant reported or identified, they were recorded in the participants' clinic record.",
+            "populationDescription": "ITT Population",
+            "timeFrame": "Baseline (Day 1) through Year 4",
+            "unitOfMeasure": "participants",
+            "paramType": "NUMBER",
+            "groups": [
+              {
+                "id": "OG000",
+                "title": "Dutasteride 0.5 mg Plus Tamsulosin 0.4 mg",
+                "description": "Dutasteride 0.5 milligrams (mg) plus tamsulosin 0.4 mg once daily for 208 weeks"
+              },
+              {
+                "id": "OG001",
+                "title": "Dutasteride 0.5 mg",
+                "description": "Dutasteride 0.5 mg plus tamsulosin placebo once daily for 208 weeks"
+              },
+              {
+                "id": "OG002",
+                "title": "Tamsulosin 0.4 mg",
+                "description": "Tamsulosin 0.4 mg plus dutasteride placebo once daily for 208 weeks"
+              }
+            ],
+            "denoms": [
+              {
+                "units": "Participants",
+                "counts": [
+                  {
+                    "groupId": "OG000",
+                    "value": "1610"
+                  },
+                  {
+                    "groupId": "OG001",
+                    "value": "1623"
+                  },
+                  {
+                    "groupId": "OG002",
+                    "value": "1611"
+                  }
+                ]
+              }
+            ],
+            "classes": [
+              {
+                "title": "AUR",
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "35"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "44"
+                      },
+                      {
+                        "groupId": "OG002",
+                        "value": "109"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "BPH-related surgery",
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "32"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "40"
+                      },
+                      {
+                        "groupId": "OG002",
+                        "value": "82"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "analyses": [
+              {
+                "groupIds": [
+                  "OG000",
+                  "OG001"
+                ],
+                "testedNonInferiority": false,
+                "nonInferiorityType": "SUPERIORITY_OR_OTHER",
+                "pValue": "0.18",
+                "pValueComment": "Log rank test with stratification by cluster.",
+                "statisticalMethod": "Log Rank",
+                "ciPctValue": "95"
+              },
+              {
+                "groupIds": [
+                  "OG000",
+                  "OG002"
+                ],
+                "testedNonInferiority": false,
+                "nonInferiorityType": "SUPERIORITY_OR_OTHER",
+                "pValue": "<0.001",
+                "pValueComment": "Log rank test with stratification by cluster.",
+                "statisticalMethod": "Log Rank",
+                "ciPctValue": "95"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

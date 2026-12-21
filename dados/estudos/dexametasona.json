@@ -7,7 +7,7 @@
     "inicio": "2010",
     "fim": "2012",
     "condicoes": [
-      "Bronchiolitis"
+      "Bronquiolite"
     ],
     "doses": [
       "0,6, 1 mg/kg"
@@ -23,13 +23,13 @@
     "braco": {
       "nome": "Ventolin - Dexamethasone group",
       "texto": "Ventolin nebulization with normal saline is given at 0,30,60,120 and 180 minutes,then every 2 hourly. Oral Dexamethasone is also given daily for 5 days.",
-      "textoPt": "",
-      "nomePt": ""
+      "textoPt": "A nebulização Ventolin com solução salina normal é administrada aos 0,30,60,120 e 180 minutos e, a seguir, a cada 2 horas. A dexametasona oral também é administrada diariamente durante 5 dias.",
+      "nomePt": "Grupo Ventolin - Dexametasona"
     },
     "bracos": 2,
     "intervencaoVerificada": true,
     "esquema": null,
     "condPt": true,
-    "tituloPt": ""
+    "tituloPt": "Dexametasona no tratamento de bronquiolite em pacientes com eczema e/ou histórico familiar de asma"
   }
 ]

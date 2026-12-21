@@ -1,45 +1,5 @@
 [
   {
-    "nct": "NCT01804049",
-    "titulo": "Metformin and Muscle in Insulin-resistant Older Veterans",
-    "fase": "Fase 1 / Fase 2",
-    "n": 120,
-    "inicio": "2014",
-    "fim": "2018",
-    "condicoes": [
-      "Prediabetes"
-    ],
-    "doses": [
-      "850 mg"
-    ],
-    "frequencia": [
-      "2×/dia"
-    ],
-    "via": [
-      "oral"
-    ],
-    "duracao": "3 anos",
-    "duracaoOrigem": "desfecho",
-    "braco": {
-      "nome": "Metformin",
-      "texto": "60 enrolled participants will be randomized to metformin.",
-      "textoPt": "",
-      "nomePt": ""
-    },
-    "bracos": 2,
-    "intervencaoVerificada": true,
-    "esquema": {
-      "tags": [
-        "Aumento gradual da dose"
-      ],
-      "trechos": [
-        "Metformin will be given at a dose of 850 mg orally once daily for 1 month with titration up to 850 mg orally twice daily for the remainder of the study."
-      ]
-    },
-    "condPt": true,
-    "tituloPt": ""
-  },
-  {
     "nct": "NCT04068246",
     "titulo": "The AMPK Modulator Metformin as a Novel Adjunct to Conventional Therapy in Rheumatoid Arthritis Patients",
     "fase": "Fase 1 / Fase 2",
@@ -63,14 +23,57 @@
     "braco": {
       "nome": "Metformin group",
       "texto": "patients will receive the standard therapy plus 1 g metformin daily.",
-      "textoPt": "",
-      "nomePt": ""
+      "textoPt": "os pacientes receberão a terapia padrão mais 1 g de metformina diariamente.",
+      "nomePt": "Grupo Metformina"
     },
     "bracos": 2,
     "intervencaoVerificada": true,
     "esquema": null,
     "condPt": true,
-    "tituloPt": ""
+    "tituloPt": "O modulador AMPK metformina como um novo adjuvante da terapia convencional em pacientes com artrite reumatóide"
+  },
+  {
+    "nct": "NCT01804049",
+    "titulo": "Metformin and Muscle in Insulin-resistant Older Veterans",
+    "fase": "Fase 1 / Fase 2",
+    "n": 120,
+    "inicio": "2014",
+    "fim": "2018",
+    "condicoes": [
+      "Pré-diabetes"
+    ],
+    "doses": [
+      "850 mg"
+    ],
+    "frequencia": [
+      "2×/dia"
+    ],
+    "via": [
+      "oral"
+    ],
+    "duracao": "3 anos",
+    "duracaoOrigem": "desfecho",
+    "braco": {
+      "nome": "Metformin",
+      "texto": "60 enrolled participants will be randomized to metformin.",
+      "textoPt": "60 participantes inscritos serão randomizados para receber metformina.",
+      "nomePt": "Metformina"
+    },
+    "bracos": 2,
+    "intervencaoVerificada": true,
+    "esquema": {
+      "tags": [
+        "Aumento gradual da dose"
+      ],
+      "trechos": [
+        "Metformin will be given at a dose of 850 mg orally once daily for 1 month with titration up to 850 mg orally twice daily for the remainder of the study."
+      ],
+      "trechosPt": [
+        "A metformina será administrada na dose de 850 mg por via oral uma vez ao dia durante 1 mês com titulação de até 850 mg por via oral duas vezes ao dia durante o restante do estudo."
+      ]
+    },
+    "condPt": true,
+    "tituloPt": "Metformina e músculos em veteranos mais velhos resistentes à insulina"
   },
   {
     "nct": "NCT04885530",

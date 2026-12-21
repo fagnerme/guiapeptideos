@@ -23,14 +23,14 @@
     "braco": {
       "nome": "Berberine Group",
       "texto": "berberine (500 mg orally twice a day)",
-      "textoPt": "",
-      "nomePt": ""
+      "textoPt": "berberina (500 mg por via oral duas vezes ao dia)",
+      "nomePt": "Grupo Berberina"
     },
     "bracos": 2,
     "intervencaoVerificada": true,
     "esquema": null,
     "condPt": true,
-    "tituloPt": ""
+    "tituloPt": "Estudo sobre os efeitos específicos do sexo, na redução de lipídios e lipoproteínas da berberina"
   },
   {
     "nct": "NCT03770325",
@@ -40,7 +40,7 @@
     "inicio": "2019",
     "fim": "2020",
     "condicoes": [
-      "Cardiovascular Risk Factor"
+      "Fator de risco cardiovascular"
     ],
     "doses": [
       "500 mg"
@@ -56,14 +56,14 @@
     "braco": {
       "nome": "Berberine",
       "texto": "berberine (500 mg orally twice a day)",
-      "textoPt": "",
+      "textoPt": "berberina (500 mg por via oral duas vezes ao dia)",
       "nomePt": "Berberina"
     },
     "bracos": 2,
     "intervencaoVerificada": true,
     "esquema": null,
     "condPt": true,
-    "tituloPt": ""
+    "tituloPt": "Um ensaio mecanístico randomizado controlado sobre o efeito cardiovascular da berberina"
   },
   {
     "nct": "NCT02548832",
@@ -73,7 +73,7 @@
     "inicio": "2013",
     "fim": "2020",
     "condicoes": [
-      "Mixed Dyslipidemia"
+      "Dislipidemia Mista"
     ],
     "doses": [
       "500 mg"
@@ -87,13 +87,13 @@
     "braco": {
       "nome": "Berberine",
       "texto": "Berberine 500 mg with breakfast, meal, and dinner.",
-      "textoPt": "",
+      "textoPt": "Berberina 500 mg no café da manhã, refeição e jantar.",
       "nomePt": "Berberina"
     },
     "bracos": 3,
     "intervencaoVerificada": true,
     "esquema": null,
     "condPt": true,
-    "tituloPt": ""
+    "tituloPt": "Bezafibrato mais berberina na dislipidemia mista"
   }
 ]

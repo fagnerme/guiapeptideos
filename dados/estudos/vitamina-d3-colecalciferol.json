@@ -23,13 +23,13 @@
     "braco": {
       "nome": "Vitamin D",
       "texto": "Daily vitamin D3 (9600 IU/day on days 1 and 2; 3200 IU/day on days 3 through 28)",
-      "textoPt": "",
+      "textoPt": "Vitamina D3 diária (9.600 UI/dia nos dias 1 e 2; 3.200 UI/dia nos dias 3 a 28)",
       "nomePt": "Vitamina D"
     },
     "bracos": 2,
     "intervencaoVerificada": true,
     "esquema": null,
     "condPt": true,
-    "tituloPt": ""
+    "tituloPt": "Teste de vitamina D para COVID-19"
   }
 ]

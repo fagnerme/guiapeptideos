@@ -89,13 +89,13 @@
     "braco": {
       "nome": "Teduglutide",
       "texto": "0.05 mg/kg/day sc dose of teduglutide",
-      "textoPt": "",
+      "textoPt": "Dose sc de 0,05 mg/kg/dia de teduglutida",
       "nomePt": "Teduglutida"
     },
     "bracos": 2,
     "intervencaoVerificada": true,
     "esquema": null,
     "condPt": true,
-    "tituloPt": ""
+    "tituloPt": "Estudo da eficácia da teduglutida em indivíduos com síndrome do intestino curto dependente de nutrição parenteral (PN)"
   }
 ]

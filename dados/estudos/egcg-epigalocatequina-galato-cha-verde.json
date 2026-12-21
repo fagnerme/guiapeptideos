@@ -7,8 +7,8 @@
     "inicio": "2013",
     "fim": "2017",
     "condicoes": [
-      "Light Chain (AL) Amyloidosis",
-      "Cardiac Involvement"
+      "Amiloidose de cadeia leve (AL)",
+      "Envolvimento Cardíaco"
     ],
     "doses": [
       "400, 800, 1.200 mg"
@@ -22,14 +22,14 @@
     "braco": {
       "nome": "Epigallocatechin-3-gallate (EGCG)",
       "texto": "EGCG 400 mg/d p.o. for 3 months; 800 mg/d p.o. for 3 months, 1200 mg/d p.o. for 6 months",
-      "textoPt": "",
+      "textoPt": "EGCG 400 mg/d p.o. por 3 meses; 800 mg/d p.o. por 3 meses, 1200 mg/d p.o. por 6 meses",
       "nomePt": "Epigalocatequina-3-galato (EGCG)"
     },
     "bracos": 2,
     "intervencaoVerificada": true,
     "esquema": null,
     "condPt": true,
-    "tituloPt": ""
+    "tituloPt": "Um ensaio para o tratamento da AL-amiloidose cardíaca com o composto de chá verde epigalocatequina-3-galato (TAME-AL)"
   },
   {
     "nct": "NCT01183767",
@@ -39,7 +39,7 @@
     "inicio": "2010",
     "fim": "2018",
     "condicoes": [
-      "Duchenne Muscular Dystrophy"
+      "Distrofia Muscular de Duchenne"
     ],
     "doses": [
       "10 mg/kg"
@@ -51,13 +51,13 @@
     "braco": {
       "nome": "EGCG",
       "texto": "Epigallocatechin-Gallate (EGCG)",
-      "textoPt": "",
-      "nomePt": ""
+      "textoPt": "Epigalocatequina-Galato (EGCG)",
+      "nomePt": "EGCG"
     },
     "bracos": 2,
     "intervencaoVerificada": true,
     "esquema": null,
     "condPt": true,
-    "tituloPt": ""
+    "tituloPt": "Sunphenon Epigalocatequina-Galato (EGCg) na Distrofia Muscular de Duchenne"
   }
 ]

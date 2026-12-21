@@ -41,9 +41,9 @@
     "inicio": "2014",
     "fim": "2017",
     "condicoes": [
-      "Epilepsy",
-      "Electroencephalogram",
-      "Children"
+      "Epilepsia",
+      "Eletroencefalograma",
+      "Crianças"
     ],
     "doses": [
       "3, 6 mg"
@@ -57,14 +57,14 @@
     "braco": {
       "nome": "Melatonin sleep EEG induced group",
       "texto": "All children who were referred to the neurophysiology department who were either unable to keep still for their EEG, or required a sleep EEG as part of their epilepsy \"work-up\" and whose caregivers agreed to the administering of sedation with melatonin. Melatonin by mouth (3mg for children \\< 15kg, 6mg for those \\> 15kg) 1 hour before the scheduled EEG by the unit nurse. Children who can swallow the capsules directly",
-      "textoPt": "",
-      "nomePt": ""
+      "textoPt": "Todas as crianças que foram encaminhadas ao departamento de neurofisiologia que não conseguiram ficar quietas para o EEG ou necessitaram de um EEG do sono como parte da \"avaliação\" da epilepsia e cujos cuidadores concordaram com a administração de sedação com melatonina. Melatonina por via oral (3mg para crianças \\< 15kg, 6mg para aquelas \\> 15kg) 1 hora antes do EEG agendado pela enfermeira da unidade. Crianças que conseguem engolir as cápsulas diretamente",
+      "nomePt": "Grupo induzido por EEG do sono com melatonina"
     },
     "bracos": 2,
     "intervencaoVerificada": true,
     "esquema": null,
     "condPt": true,
-    "tituloPt": ""
+    "tituloPt": "O papel da melatonina na obtenção eficaz de eletroencefalogramas do sono (EEG) em crianças"
   },
   {
     "nct": "NCT01700959",
@@ -74,7 +74,7 @@
     "inicio": "2013",
     "fim": "2017",
     "condicoes": [
-      "Cancer Malignancies"
+      "Malignidades do Câncer"
     ],
     "doses": [
       "3 mg"
@@ -88,13 +88,13 @@
     "braco": {
       "nome": "Melatonin",
       "texto": "Participants receive 3 mgs of time-release melatonin 1-2 hours prior to bedtime.",
-      "textoPt": "",
+      "textoPt": "Os participantes recebem 3 mg de melatonina de liberação prolongada 1-2 horas antes de dormir.",
       "nomePt": "Melatonina"
     },
     "bracos": 2,
     "intervencaoVerificada": true,
     "esquema": null,
     "condPt": true,
-    "tituloPt": ""
+    "tituloPt": "Intervenção com melatonina para déficits neurocognitivos na coorte de vida de St. Jude"
   }
 ]

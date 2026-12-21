@@ -52,8 +52,8 @@
     "braco": {
       "nome": "Bivalirudin",
       "texto": "Given immediately upon enrollment as an intravenous (IV) bolus of 0.75 mg/kilogram (mg/kg), followed immediately by an infusion of 1.75 mg/kg/hour (mg/kg/h). This infusion was to be run continuously until completion of PCI, at which time the infusion was reduced to 0.25 mg/kg/h for at least 4 hours. An optional PCI-dose infusion of 1.75 mg/kg/h was also permitted for up to 4 hours at the discretion of the operator.",
-      "textoPt": "",
-      "nomePt": ""
+      "textoPt": "Administrado imediatamente após a inscrição como um bolus intravenoso (IV) de 0,75 mg/quilograma (mg/kg), seguido imediatamente por uma infusão de 1,75 mg/kg/hora (mg/kg/h). Esta infusão deveria ser realizada continuamente até a conclusão da ICP, momento em que a infusão foi reduzida para 0,25 mg/kg/h por pelo menos 4 horas. Uma infusão opcional de dose de ICP de 1,75 mg/kg/h também foi permitida por até 4 horas, a critério do operador.",
+      "nomePt": "Bivalirudina"
     },
     "bracos": 2,
     "intervencaoVerificada": true,
@@ -83,13 +83,13 @@
     "braco": {
       "nome": "Bivalirudin",
       "texto": "Patients randomized to Bivalirudin group will be treated by bivalirudin before and during the procedure. Bivalirudin will be given as bolus of 0.75 mg/kg prior to the start of the intervention, followed by infusion of 1.75 mg/kg per hour for the duration of the procedure.The infusion will be lowered to 1.0 mg/kg per hour in patients with eGFR \\<30 ml/min/1.73 m2.",
-      "textoPt": "",
-      "nomePt": ""
+      "textoPt": "Os pacientes randomizados para o grupo Bivalirudina serão tratados com bivalirudina antes e durante o procedimento. A bivalirudina será administrada em bolus de 0,75 mg/kg antes do início da intervenção, seguida por infusão de 1,75 mg/kg por hora durante o procedimento. A infusão será reduzida para 1,0 mg/kg por hora em pacientes com TFGe \\<30 ml/min/1,73 m2.",
+      "nomePt": "Bivalirudina"
     },
     "bracos": 2,
     "intervencaoVerificada": true,
     "esquema": null,
     "condPt": true,
-    "tituloPt": ""
+    "tituloPt": "Novas abordagens no ensaio de prevenção e limitação de eventos III (NAPLES III): bivalirudina em pacientes com sangramento de alto risco"
   }
 ]

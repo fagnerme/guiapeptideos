@@ -54,8 +54,8 @@
     "braco": {
       "nome": "Octreotide LAR",
       "texto": "Patients in this arm received Octreotide LAR 20 mg im depot injection, blinded, once every 28 days (± 2 days) for 12 months. Dose could be down- or up-titrated to 10 or 30 mg, respectively. Patients who responded to Octreotide LAR (i.e. the randomized treatment) at the end of the core (Month 12) continued Octreotide LAR treatment in the extension (up to 2 years of treatment). Patients who did not respond to Octreotid",
-      "textoPt": "",
-      "nomePt": ""
+      "textoPt": "Os pacientes neste braço receberam injeção im depot de Octreotida LAR 20 mg, às cegas, uma vez a cada 28 dias (± 2 dias) durante 12 meses. A dose pode ser reduzida ou aumentada para 10 ou 30 mg, respectivamente. Os pacientes que responderam ao Octreotide LAR (ou seja, o tratamento randomizado) no final do núcleo (mês 12) continuaram o tratamento com Octreotide LAR na extensão (até 2 anos de tratamento). Pacientes que não responderam ao Octreotid",
+      "nomePt": "Octreotida LAR"
     },
     "bracos": 2,
     "intervencaoVerificada": true,
@@ -67,10 +67,14 @@
       "trechos": [
         "Dose could be down- or up-titrated to 10 or 30 mg, respectively.",
         "the randomized treatment) at the end of the core (Month 12) continued Octreotide LAR treatment in the extension (up to 2 years of treatment)."
+      ],
+      "trechosPt": [
+        "A dose pode ser reduzida ou aumentada para 10 ou 30 mg, respectivamente.",
+        "o tratamento randomizado) no final do núcleo (mês 12) continuou o tratamento com Octreotida LAR na extensão (até 2 anos de tratamento)."
       ]
     },
     "condPt": true,
-    "tituloPt": ""
+    "tituloPt": "Segurança e eficácia da liberação de ação prolongada de pasireotida (LAR) vs. octreotida LAR em pacientes com acromegalia ativa"
   },
   {
     "nct": "NCT01561066",
@@ -80,8 +84,8 @@
     "inicio": "2008",
     "fim": "2012",
     "condicoes": [
-      "Enterocutaneous Fistulas",
-      "Intra-abdominal Infection"
+      "Fístulas Enterocutâneas",
+      "Infecção intra-abdominal"
     ],
     "doses": [
       "0,3 mg"
@@ -95,13 +99,13 @@
     "braco": {
       "nome": "conservative therapy",
       "texto": "Conservative therapy includes orrection of electrolytic disturbances, suppression of gastric/intestinal secretion with octreotide, nutritional support.",
-      "textoPt": "",
-      "nomePt": ""
+      "textoPt": "A terapia conservadora inclui correção de distúrbios eletrolíticos, supressão da secreção gástrica/intestinal com octreotida e suporte nutricional.",
+      "nomePt": "terapia conservadora"
     },
     "bracos": 2,
     "intervencaoVerificada": true,
     "esquema": null,
     "condPt": true,
-    "tituloPt": ""
+    "tituloPt": "Colas Autólogas de Fibrina para Fechamento de Fístulas"
   }
 ]

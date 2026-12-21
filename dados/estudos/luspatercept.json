@@ -84,8 +84,8 @@
     "braco": {
       "nome": "Expansion Cohort",
       "texto": "Participants receive an initial dose of luspatercept 1.0mg/kg SC on Day 1 of the Cycle 1 (Cycle length = 21 days). For each subsequent cycle (up to 5 cycles), the dose was titrated via Fibonacci scheme up to a maximum dose of 1.75mg/kg based on the safety review team (SRT) recommendations",
-      "textoPt": "",
-      "nomePt": ""
+      "textoPt": "Os participantes recebem uma dose inicial de luspatercept 1,0mg/kg SC no Dia 1 do Ciclo 1 (duração do ciclo = 21 dias). Para cada ciclo subsequente (até 5 ciclos), a dose foi titulada através do esquema de Fibonacci até uma dose máxima de 1,75 mg/kg com base nas recomendações da equipe de revisão de segurança (SRT).",
+      "nomePt": "Coorte de Expansão"
     },
     "bracos": 8,
     "intervencaoVerificada": true,
@@ -97,9 +97,13 @@
       "trechos": [
         "Participants receive luspatercept 0.125mg/kg as a subcutaneous (SC) injection every 3 weeks (Q3W) on Day 1 of each cycle for up to 5 cycles (each cycle length = 21 days).",
         "Participants receive luspatercept titrated up to 0.25mg/kg via Fibonacci scheme, SC injection Q3W on Day 1 of each cycle for up to 5 cycles (each cycle length = 21 days)."
+      ],
+      "trechosPt": [
+        "Os participantes recebem luspatercept 0,125mg/kg como injeção subcutânea (SC) a cada 3 semanas (Q3W) no dia 1 de cada ciclo por até 5 ciclos (duração de cada ciclo = 21 dias).",
+        "Os participantes recebem luspatercept titulado até 0,25mg/kg via esquema de Fibonacci, injeção SC Q3W no dia 1 de cada ciclo por até 5 ciclos (duração de cada ciclo = 21 dias)."
       ]
     },
     "condPt": true,
-    "tituloPt": ""
+    "tituloPt": "Estudo de Luspatercept para o Tratamento da Anemia em Pacientes com Síndrome Mielodisplásica (SMD) (MK-6143-001)"
   }
 ]

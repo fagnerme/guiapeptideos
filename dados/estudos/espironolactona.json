@@ -69,14 +69,14 @@
     "braco": {
       "nome": "1:Spironolactone",
       "texto": "Aldosterone blockade on top of standard therapy",
-      "textoPt": "",
-      "nomePt": ""
+      "textoPt": "Bloqueio de aldosterona além da terapia padrão",
+      "nomePt": "1: Espironolactona"
     },
     "bracos": 2,
     "intervencaoVerificada": true,
     "esquema": null,
     "condPt": true,
-    "tituloPt": ""
+    "tituloPt": "Bloqueio de aldosterona precocemente após infarto agudo do miocárdio"
   },
   {
     "nct": "NCT02194465",
@@ -86,7 +86,7 @@
     "inicio": "2014",
     "fim": "2015",
     "condicoes": [
-      "Primary Hypertension"
+      "Hipertensão Primária"
     ],
     "doses": [
       "25, 50 mg"
@@ -102,7 +102,7 @@
     "braco": {
       "nome": "Spironolactone",
       "texto": "25 mg titrated to 50 mg as tolerated of spironolactone (open label) administered orally once daily for 4 weeks.",
-      "textoPt": "",
+      "textoPt": "25 mg titulados para 50 mg conforme tolerado de espironolactona (rótulo aberto) administrado por via oral uma vez ao dia durante 4 semanas.",
       "nomePt": "Espironolactona"
     },
     "bracos": 7,
@@ -113,9 +113,12 @@
       ],
       "trechos": [
         "25 mg titrated to 50 mg as tolerated of spironolactone (open label) administered orally once daily for 4 weeks."
+      ],
+      "trechosPt": [
+        "25 mg titulados para 50 mg conforme tolerado de espironolactona (rótulo aberto) administrado por via oral uma vez ao dia durante 4 semanas."
       ]
     },
     "condPt": true,
-    "tituloPt": ""
+    "tituloPt": "Um estudo de LY2623091 em participantes com hipertensão"
   }
 ]

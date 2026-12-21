@@ -1,6 +1,6 @@
 # Candidatos de suplementos e ativos (DSLD/NIH)
 
-Gerado em 2026-12-14. Grupos de rótulos de suplementos no mercado dos EUA sem correspondência textual identificada, com pelo menos 300 rótulos. Sem marcas. Esta lista é só um aviso: as fichas só entram com `--importar`, e apenas quando há texto confiável em português.
+Gerado em 2026-12-21. Grupos de rótulos de suplementos no mercado dos EUA sem correspondência textual identificada, com pelo menos 300 rótulos. Sem marcas. Esta lista é só um aviso: as fichas só entram com `--importar`, e apenas quando há texto confiável em português.
 
 | Ativo | Tipo | Rótulos no mercado |
 |---|---|---|

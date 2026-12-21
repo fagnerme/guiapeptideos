@@ -72,7 +72,7 @@
     "inicio": "2010",
     "fim": "2013",
     "condicoes": [
-      "Acute Heart Failure"
+      "Insuficiência Cardíaca Aguda"
     ],
     "doses": [
       "0,005 mcg/kg"
@@ -84,13 +84,13 @@
     "braco": {
       "nome": "Low Dose Nesiritide",
       "texto": "Participants could be randomized to receive low dose nesiritide or placebo during the first 72 hours in the trial.",
-      "textoPt": "",
-      "nomePt": ""
+      "textoPt": "Os participantes poderiam ser randomizados para receber nesiritide em dose baixa ou placebo durante as primeiras 72 horas do estudo.",
+      "nomePt": "Nesiritida em dose baixa"
     },
     "bracos": 3,
     "intervencaoVerificada": true,
     "esquema": null,
     "condPt": true,
-    "tituloPt": ""
+    "tituloPt": "Avaliação de estratégias de otimização renal na insuficiência cardíaca aguda e avaliação confiável da dispneia no estudo Heart Failure Network (ROSE)"
   }
 ]

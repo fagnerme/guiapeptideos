@@ -7,7 +7,7 @@
     "inicio": "2003",
     "fim": "2009",
     "condicoes": [
-      "Neoplasms, Prostate"
+      "Neoplasias de Próstata"
     ],
     "doses": [
       "0,5 mg"
@@ -23,8 +23,8 @@
     "braco": {
       "nome": "dustasteride arm",
       "texto": "Eligible subjects will complete a 4-week placebo run-in followed by randomization to 0.5mg dutasteride in a 1:1 ratio. Randomization will be stratified by center.",
-      "textoPt": "",
-      "nomePt": ""
+      "textoPt": "Os indivíduos elegíveis completarão uma introdução de placebo de 4 semanas seguida de randomização para 0,5 mg de dutasterida em uma proporção de 1:1. A randomização será estratificada por centro.",
+      "nomePt": "braço de poeirasterida"
     },
     "bracos": 2,
     "intervencaoVerificada": true,
@@ -34,10 +34,13 @@
       ],
       "trechos": [
         "Eligible subjects will complete a 4-week placebo run-in followed by randomization to 0.5mg dutasteride in a 1:1 ratio."
+      ],
+      "trechosPt": [
+        "Os indivíduos elegíveis completarão uma introdução de placebo de 4 semanas seguida de randomização para 0,5 mg de dutasterida em uma proporção de 1:1."
       ]
     },
     "condPt": true,
-    "tituloPt": ""
+    "tituloPt": "\"REDUCE\" - Um estudo de pesquisa clínica para reduzir a incidência de câncer de próstata em homens com risco aumentado"
   },
   {
     "nct": "NCT00090103",
@@ -61,13 +64,13 @@
     "braco": {
       "nome": "tamsulosin",
       "texto": "tamsulosin 0.4mg once daily",
-      "textoPt": "",
-      "nomePt": ""
+      "textoPt": "tansulosina 0,4 mg uma vez ao dia",
+      "nomePt": "tansulosina"
     },
     "bracos": 3,
     "intervencaoVerificada": true,
     "esquema": null,
     "condPt": true,
-    "tituloPt": ""
+    "tituloPt": "Ensaio de hiperplasia prostática benigna com tratamento combinado de dutasterida e tansulosina"
   }
 ]

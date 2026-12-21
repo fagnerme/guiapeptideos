@@ -81,7 +81,7 @@
     "inicio": "2013",
     "fim": "2015",
     "condicoes": [
-      "Angiotensin Converting Enzyme Inhibitor Induced Angioedema"
+      "Angioedema induzido por inibidor da enzima conversora de angiotensina"
     ],
     "doses": [
       "30 mg"
@@ -97,13 +97,13 @@
     "braco": {
       "nome": "Icatibant",
       "texto": "Icatibant at a dose of 30 mg will be administered as a single subcutaneous injection",
-      "textoPt": "",
-      "nomePt": ""
+      "textoPt": "Icatibanto na dose de 30 mg será administrado em injeção subcutânea única",
+      "nomePt": "Icatibanto"
     },
     "bracos": 2,
     "intervencaoVerificada": true,
     "esquema": null,
     "condPt": true,
-    "tituloPt": ""
+    "tituloPt": "Estudo cego de segurança e eficácia controlado por placebo de icatibanto para angioedema induzido por inibidor da enzima de conversão de angiotensina"
   }
 ]

@@ -7,7 +7,7 @@
     "inicio": "2009",
     "fim": "2011",
     "condicoes": [
-      "Postmenopausal Endometrium"
+      "Endométrio pós-menopausa"
     ],
     "doses": [
       "20 mg"
@@ -23,14 +23,14 @@
     "braco": {
       "nome": "progesterone",
       "texto": "Each subject in this group will be give progesterone oil 20mg via intramuscular route once a day for 7 days totally",
-      "textoPt": "",
-      "nomePt": ""
+      "textoPt": "Cada sujeito neste grupo receberá óleo de progesterona 20mg por via intramuscular uma vez ao dia durante 7 dias totalmente",
+      "nomePt": "progesterona"
     },
     "bracos": 2,
     "intervencaoVerificada": true,
     "esquema": null,
     "condPt": true,
-    "tituloPt": ""
+    "tituloPt": "Compare a diferença da concentração de P4 no soro e no endométrio após administração vaginal e IM P"
   },
   {
     "nct": "NCT01143064",
@@ -40,7 +40,7 @@
     "inicio": "2010",
     "fim": "2014",
     "condicoes": [
-      "Brain Injuries"
+      "Lesões cerebrais"
     ],
     "doses": [
       "0,5, 0,71 mg/kg"
@@ -54,13 +54,13 @@
     "braco": {
       "nome": "Progesterone",
       "texto": "",
-      "nomePt": ""
+      "nomePt": "Progesterona"
     },
     "bracos": 2,
     "intervencaoVerificada": true,
     "esquema": null,
     "condPt": true,
-    "tituloPt": ""
+    "tituloPt": "Estudo de eficácia e segurança da progesterona intravenosa em pacientes com lesão cerebral traumática grave"
   },
   {
     "nct": "NCT00585520",
@@ -70,7 +70,7 @@
     "inicio": "2007",
     "fim": "2013",
     "condicoes": [
-      "Cocaine Dependence"
+      "Dependência de cocaína"
     ],
     "doses": [
       "200 mg"
@@ -84,12 +84,12 @@
     "braco": {
       "nome": "PG",
       "texto": "",
-      "nomePt": ""
+      "nomePt": "PG"
     },
     "bracos": 2,
     "intervencaoVerificada": true,
     "esquema": null,
     "condPt": true,
-    "tituloPt": ""
+    "tituloPt": "Diferenças sexuais nos efeitos da progesterona nas respostas ao estresse e aos estímulos das drogas"
   }
 ]

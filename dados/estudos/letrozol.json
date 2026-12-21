@@ -23,7 +23,7 @@
     "braco": {
       "nome": "Letrozole",
       "texto": "Letrozole for 5 years after randomization.",
-      "textoPt": "",
+      "textoPt": "Letrozol por 5 anos após a randomização.",
       "nomePt": "Letrozol"
     },
     "bracos": 4,
@@ -89,7 +89,7 @@
     "braco": {
       "nome": "Letrozole",
       "texto": "Women in the letrozole group will be given letrozole (Femara, Novartis Pharmaceuticals, Basel, Switzerland) from day 3 to day 7 of the spontaneous menstrual cycle or after a withdrawal bleeding following progestin. The maximum daily dose of letrozole will be 7.5 mg (3 pills) daily for five days.",
-      "textoPt": "",
+      "textoPt": "As mulheres no grupo letrozol receberão letrozol (Femara, Novartis Pharmaceuticals, Basel, Suíça) do dia 3 ao dia 7 do ciclo menstrual espontâneo ou após sangramento de privação após progesterona. A dose diária máxima de letrozol será de 7,5 mg (3 comprimidos) por dia durante cinco dias.",
       "nomePt": "Letrozol"
     },
     "bracos": 4,
@@ -101,9 +101,12 @@
       ],
       "trechos": [
         "Women in the letrozole group will be given letrozole (Femara, Novartis Pharmaceuticals, Basel, Switzerland) from day 3 to day 7 of the spontaneous menstrual cycle or after a withdrawal bleeding following progestin."
+      ],
+      "trechosPt": [
+        "As mulheres no grupo letrozol receberão letrozol (Femara, Novartis Pharmaceuticals, Basel, Suíça) do dia 3 ao dia 7 do ciclo menstrual espontâneo ou após sangramento de privação após progesterona."
       ]
     },
     "condPt": true,
-    "tituloPt": ""
+    "tituloPt": "Um ensaio de acupuntura personalizada, acupuntura fixa, letrozol e placebo em nascidos vivos em mulheres com SOP"
   }
 ]

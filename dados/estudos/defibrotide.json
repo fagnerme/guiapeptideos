@@ -71,7 +71,7 @@
     "inicio": "2006",
     "fim": "2008",
     "condicoes": [
-      "Severe Hepatic Veno-Occlusive Disease"
+      "Doença veno-oclusiva hepática grave"
     ],
     "doses": [
       "6,25 mg/kg"
@@ -87,13 +87,13 @@
     "braco": {
       "nome": "Defibrotide",
       "texto": "Defibrotide treatment",
-      "textoPt": "",
+      "textoPt": "Tratamento com desfibrotida",
       "nomePt": "Desfibrotida"
     },
     "bracos": 2,
     "intervencaoVerificada": true,
     "esquema": null,
     "condPt": true,
-    "tituloPt": ""
+    "tituloPt": "Defibrotida para o tratamento de doença veno-oclusiva hepática grave em pacientes com transplante de células-tronco hematopoéticas"
   }
 ]

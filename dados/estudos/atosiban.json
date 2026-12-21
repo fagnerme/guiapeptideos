@@ -21,8 +21,8 @@
     "braco": {
       "nome": "Group 1 - Atosiban",
       "texto": "Patients on single agent atosiban alone",
-      "textoPt": "",
-      "nomePt": ""
+      "textoPt": "Pacientes em uso único de atosiban sozinho",
+      "nomePt": "Grupo 1 - Atosibana"
     },
     "bracos": 2,
     "intervencaoVerificada": true,

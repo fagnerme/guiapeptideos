@@ -1,0 +1,631 @@
+{
+  "consultado_em": "2026-12-21T17:24:30.991564+00:00",
+  "estudos": [
+    {
+      "nct": "NCT00888940",
+      "titulo": "Outcomes and Safety Trial Investigating Ecallantide's Effect on Reducing Surgical Blood Loss Volume in Subjects at High Risk of Bleeding Exposed to Cardio-pulmonary Bypass During Cardiac Surgery",
+      "atualizado_em": "2015-08-10",
+      "nivel_evidencia": "humanos",
+      "linhas": [
+        "O registro foi encontrado, mas faltam dados estruturados suficientes para apresentar resultados com contexto. Consulte a fonte."
+      ],
+      "preservado": false,
+      "consultado_em_registro": "2026-12-21T17:24:30.991564+00:00",
+      "contexto_original": {
+        "fonte": "https://clinicaltrials.gov/study/NCT00888940",
+        "condicoes": [
+          "Bloodloss",
+          "Surgical Procedures, Operative"
+        ],
+        "intervencoes": [
+          {
+            "type": "DRUG",
+            "name": "Ecallantide",
+            "description": "2.25 mg/L pump prime, 0.13 mg/kg loading dose, 2.25 mg/L constant infusion",
+            "armGroupLabels": [
+              "ecallantide"
+            ]
+          },
+          {
+            "type": "DRUG",
+            "name": "Cyklokapron(R)",
+            "description": "1000-mg loading dose followed by a continuous infusion of 400 mg/hr with an additional 500 mg added to the pump prime",
+            "armGroupLabels": [
+              "Cyklokapron(R)"
+            ]
+          }
+        ],
+        "desenho": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE2"
+          ],
+          "designInfo": {
+            "allocation": "RANDOMIZED",
+            "interventionModel": "PARALLEL",
+            "primaryPurpose": "PREVENTION",
+            "maskingInfo": {
+              "masking": "QUADRUPLE",
+              "whoMasked": [
+                "PARTICIPANT",
+                "CARE_PROVIDER",
+                "INVESTIGATOR",
+                "OUTCOMES_ASSESSOR"
+              ]
+            }
+          },
+          "enrollmentInfo": {
+            "count": 243,
+            "type": "ACTUAL"
+          }
+        },
+        "elegibilidade": {
+          "eligibilityCriteria": "Inclusion Criteria:\n\n* Written informed consent (by study subject) prior to any study-related procedure not part of normal medical care;\n* Male or female between the ages of 18 and 85 years old, inclusive; and\n* Planned cardiac surgery using cardio-pulmonary bypass, for one of the following procedures: any repeat sternotomy; surgery to repair or replace more than one valve; combined CABG plus repair or replacement of at least one valve\n* If female, subject is non-lactating, and is either:Not of childbearing potential, defined as postmenopausal for at least one year or surgically sterile due to bilateral tubal ligation, bilateral oophorectomy, or hysterectomy;Of childbearing potential but is not pregnant as confirmed by negative pregnancy test at time of screening (based on the β-subunit of HCG), and is practicing the barrier method of birth control along with one of the following methods: oral or parenteral contraceptives for three months prior to study drug administration, a vasectomized partner, or abstinence from sexual intercourse.\n\nExclusion Criteria:\n\n* Planned primary CABG, single valve repair or replacement surgery, or any off pump procedure;\n* Body weight \\<55 kg;\n* Planned hypothermia (\\<28ºC);\n* Planned transfusion in the peri-operative or post-operative periods;\n* Planned transfusion of pre-operatively donated autologous blood;\n* Female subjects who are pregnant or lactating;\n* Planned use of desmopressin, lysine analogs (other than study medication), atrial natriuretic hormone or recombinant activated Factor VII;\n* Planned use of corticosteroids in the pump prime solution;\n* Ejection fraction \\<30% within 90 days prior to surgery;\n* Evidence of a myocardial infarction within 5 days prior to surgery;\n* History of stroke or transient ischemic attack within 3 months prior to surgery;\n* Hypotension or heart failure requiring the use of inotropes or mechanical devices within 24 hours prior to surgery;\n* Serum creatinine \\>2.0 mg/dL within 48 hours prior to surgery;\n* Serum hepatic enzymes (aspartate aminotransferase or alanine aminotransferase) above 2.5 times the upper limit of normal for the applicable laboratory;\n* Hematocrit \\<32% within 48 hours prior to surgery;\n* Platelet count below the normal range for the applicable laboratory within 14 days prior to surgery;\n* History of, or family history of, bleeding or clotting disorder (e.g. von Willebrand's Disease, idiopathic thrombocytopenia purpura) or thrombophilia such as anti-thrombin III deficiency or Factor V Leiden mutation;\n* History of heparin-induced thrombocytopenia;\n* Prothrombin time (PT) and/or activated partial thromboplastin time (aPTT) \\>1.5 X normal range unless subject received heparin within 24 hours of test;\n* Serious intercurrent illness or active infection (e.g. endocarditis, sepsis, active malignancy requiring treatment);\n* Any previous exposure to ecallantide;\n* Receipt of an investigational drug or device 30 days prior to participation in the current study;\n* Any other condition that, in the opinion of the investigator, may compromise the safety or compliance of the subject or would preclude the subject from successful completion of the study;\n* Inability to comply with the protocol for the duration of the study;\n* Known allergy to any agent expected to be used in the intra-operative or post-operative periods; and\n* Administration of: Eptifibatide within 6 hours prior to surgery, Tirofiban hydrochloride within 6 hours prior to surgery, (Enoxaparin sodium or other low-molecular-weight heparin \\<24 hours prior to surgery), Prasugrel within 10 days prior to surgery, Clopidogrel within 3 days prior to surgery, Ticlopidine within 7 days prior to surgery, Abciximab within 5 days prior to surgery, (Bivalirudin, argatroban or lepirudin within 6 hours prior to surgery), (Fondaparinux within 72 hours prior to surgery), Chlorpromazine within 7 days prior to surgery (Prophylactic use permitted for the prevention of deep vein thrombosis.)\n* Planned use of heparin bonded bypass circuits;\n* Known allergy or hypersensitivity to tranexamic acid or any of the other ingredients;\n* Disturbance of color sense;\n* Evidence of hematuria or any acute thromboses or thromboembolic diseases such as deep vein thrombosis, pulmonary embolism, or vertebral vein thrombosis.",
+          "healthyVolunteers": false,
+          "sex": "ALL",
+          "minimumAge": "18 Years",
+          "maximumAge": "85 Years",
+          "stdAges": [
+            "ADULT",
+            "OLDER_ADULT"
+          ]
+        },
+        "desfechos_primarios": [
+          {
+            "title": "Cumulative Volume of Packed Red Blood Cells Transfused",
+            "populationDescription": "Modified Intent to Treat = all subjects received at least one dose and analyzed according to planned treatment assignment. 3 subjects in ecallantide group not included due to no value being present",
+            "timeFrame": "12 hours after the end of surgery",
+            "unitOfMeasure": "mL",
+            "paramType": "MEAN",
+            "dispersionType": "Standard Deviation",
+            "groups": [
+              {
+                "id": "OG000",
+                "title": "Ecallantide",
+                "description": "2.25 mg/L pump prime, 0.13 mg/kg loading dose, 2.25 mg/L constant infusion"
+              },
+              {
+                "id": "OG001",
+                "title": "Cyklokapron(R)",
+                "description": "1000-mg loading dose followed by a continuous infusion of 400 mg/hr with an additional 500 mg added to the pump prime"
+              }
+            ],
+            "denoms": [
+              {
+                "units": "Participants",
+                "counts": [
+                  {
+                    "groupId": "OG000",
+                    "value": "106"
+                  },
+                  {
+                    "groupId": "OG001",
+                    "value": "109"
+                  }
+                ]
+              }
+            ],
+            "classes": [
+              {
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "1223.2",
+                        "spread": "1334.57"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "623.5",
+                        "spread": "974.64"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "analyses": [
+              {
+                "groupIds": [
+                  "OG000",
+                  "OG001"
+                ],
+                "testedNonInferiority": false,
+                "nonInferiorityType": "SUPERIORITY_OR_OTHER",
+                "pValue": "0.001",
+                "statisticalMethod": "Wilcoxon (Mann-Whitney)",
+                "ciPctValue": "95"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "nct": "NCT00456508",
+      "titulo": "Safety and Efficacy Study of Repeated Doses of DX-88 (Ecallantide) to Treat Attacks of Hereditary Angioedema (HAE)",
+      "atualizado_em": "2021-06-08",
+      "nivel_evidencia": "humanos",
+      "linhas": [
+        "Condições registradas: Hereditary Angioedema (HAE)",
+        "Participantes inscritos: 147. Sexo: ALL; idade mínima: 10 Years; idade máxima: não informada.",
+        "Desfecho primário: Change From Baseline in Mean Symptom Complex Severity (MSCS) Score at 4 Hrs Post Dosing. Período: 4 hrs post dose after every episode. Medida: MEAN; unidade: scores on a scale.",
+        "Descrição do desfecho: Mean Symptom Complex Severity (MSCS) score is a validated point-in-time measure of symptom severity. At baseline and 4 hrs, patients rated the severity on a categorical scale (0=normal, 1=mild, 2=moderate, 3=severe) for symptoms at each affected anatomical location. Ratings were averaged to obtain the MSCS score. A decrease in MSCS score reflected an improvement in symptoms; clinically meaningful improvement was indicated by a reduction in the score of 0.30 or more.",
+        "População analisada: All efficacy analyses were to be based on the safety population (all treated patients). Only those patients with non-missing severity and response assessment were included in the change in MSCS score.",
+        "Grupo DX-88 (Ecallantide): Patients were treated with DX-88 (ecallantide) when they experienced an HAE attack. 30 mg dose of ecallantide given via 3 SC injections; a second 30 mg dose can be administered if needed. Patients were to be assessed until 4 hrs post-dose. Patients were asked to return for 3 follow-up visits: 7 days, 28 days and 90 days post-dose.",
+        "Desfecho primário: Change From Baseline in Mean Symptom Complex Severity (MSCS) Score at 4 Hrs Post Dosing; período: 4 hrs post dose after every episode; medida: MEAN; unidade: scores on a scale. change in MSCS at 4 hrs episode 1 (n=138): DX-88 (Ecallantide): -1.04 | change in MSCS at 4 hrs episode 2 (n=98): DX-88 (Ecallantide): -1.06 | change in MSCS at 4 hrs episode 3 (n=73): DX-88 (Ecallantide): -1.07 | change in MSCS at 4 hrs episode 4 (n=52): DX-88 (Ecallantide): -1.15 | change in MSCS at 4 hrs episode 5 (n=38): DX-88 (Ecallantide): -1.16 | change in MSCS at 4 hrs episode 6 (n=32): DX-88 (Ecallantide): -1.07 | change in MSCS at 4 hrs episode 7 (n=25): DX-88 (Ecallantide): -1.24 | change in MSCS at 4 hrs episode 8 (n=22): DX-88 (Ecallantide): -1.31 | change in MSCS at 4 hrs episode 9 (n=22): DX-88 (Ecallantide): -1.20 | change in MSCS at 4 hrs episode 10 (n=16): DX-88 (Ecallantide): -1.27 | change in MSCS at 4 hrs episode 11 (n=16): DX-88 (Ecallantide): -1.22 | change in MSCS at 4 hrs episode 12 (n=12): DX-88 (Ecallantide): -1.36 | change in MSCS at 4 hrs episode 13 (n=12): DX-88 (Ecallantide): -1.10",
+        "Denominadores registrados (change in MSCS at 4 hrs episode 1 (n=138), Participants): DX-88 (Ecallantide): 138",
+        "Denominadores registrados (change in MSCS at 4 hrs episode 2 (n=98), Participants): DX-88 (Ecallantide): 138",
+        "Denominadores registrados (change in MSCS at 4 hrs episode 3 (n=73), Participants): DX-88 (Ecallantide): 138",
+        "Denominadores registrados (change in MSCS at 4 hrs episode 4 (n=52), Participants): DX-88 (Ecallantide): 138",
+        "Denominadores registrados (change in MSCS at 4 hrs episode 5 (n=38), Participants): DX-88 (Ecallantide): 138",
+        "Denominadores registrados (change in MSCS at 4 hrs episode 6 (n=32), Participants): DX-88 (Ecallantide): 138",
+        "Denominadores registrados (change in MSCS at 4 hrs episode 7 (n=25), Participants): DX-88 (Ecallantide): 138",
+        "Denominadores registrados (change in MSCS at 4 hrs episode 8 (n=22), Participants): DX-88 (Ecallantide): 138",
+        "Denominadores registrados (change in MSCS at 4 hrs episode 9 (n=22), Participants): DX-88 (Ecallantide): 138",
+        "Denominadores registrados (change in MSCS at 4 hrs episode 10 (n=16), Participants): DX-88 (Ecallantide): 138",
+        "Denominadores registrados (change in MSCS at 4 hrs episode 11 (n=16), Participants): DX-88 (Ecallantide): 138",
+        "Denominadores registrados (change in MSCS at 4 hrs episode 12 (n=12), Participants): DX-88 (Ecallantide): 138",
+        "Denominadores registrados (change in MSCS at 4 hrs episode 13 (n=12), Participants): DX-88 (Ecallantide): 138"
+      ],
+      "preservado": false,
+      "consultado_em_registro": "2026-12-21T17:24:30.991564+00:00",
+      "contexto_original": {
+        "fonte": "https://clinicaltrials.gov/study/NCT00456508",
+        "condicoes": [
+          "Hereditary Angioedema (HAE)"
+        ],
+        "intervencoes": [
+          {
+            "type": "DRUG",
+            "name": "ecallantide",
+            "description": "solution for SC injection, one 30 mg dose per HAE attack",
+            "armGroupLabels": [
+              "DX-88 (ecallantide)"
+            ],
+            "otherNames": [
+              "DX-88"
+            ]
+          }
+        ],
+        "desenho": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE3"
+          ],
+          "designInfo": {
+            "allocation": "NA",
+            "interventionModel": "SINGLE_GROUP",
+            "primaryPurpose": "TREATMENT",
+            "maskingInfo": {
+              "masking": "NONE"
+            }
+          },
+          "enrollmentInfo": {
+            "count": 147,
+            "type": "ACTUAL"
+          }
+        },
+        "elegibilidade": {
+          "eligibilityCriteria": "Inclusion Criteria:\n\n* 10 years of age or older\n* Documented diagnosis of HAE (Type I or II)\n* Willing and able to give informed consent\n* Acute HAE attack at time of presentation\n\nExclusion Criteria:\n\n* Receipt of an investigational drug or device, within 30 days prior to study treatment, other than DX-88 (ecallantide)\n* Pregnancy or breastfeeding\n* Receipt of non-investigational C1-INH or DX-88 within 72 hours of treatment\n* Patients eligible for current, ongoing clinical trial in which DX 88 (ecallantide) is offered",
+          "healthyVolunteers": false,
+          "sex": "ALL",
+          "minimumAge": "10 Years",
+          "stdAges": [
+            "CHILD",
+            "ADULT",
+            "OLDER_ADULT"
+          ]
+        },
+        "desfechos_primarios": [
+          {
+            "title": "Change From Baseline in Mean Symptom Complex Severity (MSCS) Score at 4 Hrs Post Dosing",
+            "description": "Mean Symptom Complex Severity (MSCS) score is a validated point-in-time measure of symptom severity. At baseline and 4 hrs, patients rated the severity on a categorical scale (0=normal, 1=mild, 2=moderate, 3=severe) for symptoms at each affected anatomical location. Ratings were averaged to obtain the MSCS score. A decrease in MSCS score reflected an improvement in symptoms; clinically meaningful improvement was indicated by a reduction in the score of 0.30 or more.",
+            "populationDescription": "All efficacy analyses were to be based on the safety population (all treated patients). Only those patients with non-missing severity and response assessment were included in the change in MSCS score.",
+            "timeFrame": "4 hrs post dose after every episode",
+            "unitOfMeasure": "scores on a scale",
+            "paramType": "MEAN",
+            "dispersionType": "Standard Deviation",
+            "groups": [
+              {
+                "id": "OG000",
+                "title": "DX-88 (Ecallantide)",
+                "description": "Patients were treated with DX-88 (ecallantide) when they experienced an HAE attack. 30 mg dose of ecallantide given via 3 SC injections; a second 30 mg dose can be administered if needed. Patients were to be assessed until 4 hrs post-dose. Patients were asked to return for 3 follow-up visits: 7 days, 28 days and 90 days post-dose."
+              }
+            ],
+            "denoms": [
+              {
+                "units": "Participants",
+                "counts": [
+                  {
+                    "groupId": "OG000",
+                    "value": "138"
+                  }
+                ]
+              }
+            ],
+            "classes": [
+              {
+                "title": "change in MSCS at 4 hrs episode 1 (n=138)",
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "-1.04",
+                        "spread": "0.773"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "change in MSCS at 4 hrs episode 2 (n=98)",
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "-1.06",
+                        "spread": "0.731"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "change in MSCS at 4 hrs episode 3 (n=73)",
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "-1.07",
+                        "spread": "0.801"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "change in MSCS at 4 hrs episode 4 (n=52)",
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "-1.15",
+                        "spread": "0.791"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "change in MSCS at 4 hrs episode 5 (n=38)",
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "-1.16",
+                        "spread": "0.746"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "change in MSCS at 4 hrs episode 6 (n=32)",
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "-1.07",
+                        "spread": "0.806"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "change in MSCS at 4 hrs episode 7 (n=25)",
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "-1.24",
+                        "spread": "0.797"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "change in MSCS at 4 hrs episode 8 (n=22)",
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "-1.31",
+                        "spread": "0.667"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "change in MSCS at 4 hrs episode 9 (n=22)",
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "-1.20",
+                        "spread": "0.764"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "change in MSCS at 4 hrs episode 10 (n=16)",
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "-1.27",
+                        "spread": "1.027"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "change in MSCS at 4 hrs episode 11 (n=16)",
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "-1.22",
+                        "spread": "0.643"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "change in MSCS at 4 hrs episode 12 (n=12)",
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "-1.36",
+                        "spread": "0.677"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "change in MSCS at 4 hrs episode 13 (n=12)",
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "-1.10",
+                        "spread": "0.657"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "nct": "NCT00457015",
+      "titulo": "Efficacy Study of DX-88 (Ecallantide) to Treat Acute Attacks of Hereditary Angioedema (HAE)",
+      "atualizado_em": "2021-06-08",
+      "nivel_evidencia": "humanos",
+      "linhas": [
+        "Condições registradas: Hereditary Angioedema (HAE)",
+        "Participantes inscritos: 96. Sexo: ALL; idade mínima: 10 Years; idade máxima: não informada.",
+        "Desfecho primário: Change From Baseline in Mean Symptom Complex Severity (MSCS) Score at 4 Hours Post-dose. Período: baseline, 4 hours post-dose. Medida: MEAN; unidade: units on a scale.",
+        "Descrição do desfecho: The Mean Symptom Complex Severity (MSCS) score is a validated, comprehensive point-in-time measure of symptom severity. At baseline and 4 hours, patients rated the severity on a categorical scale (0 = normal, 1 = mild, 2 = moderate, 3 = severe) for symptoms at each affected anatomical location. Ratings were averaged to obtain the MSCS score. A decrease in MSCS score reflected an improvement in symptoms; clinically meaningful improvement was indicated by a reduction in the score of 0.30 or more.",
+        "População analisada: Patients were excluded from the analysis if they did not have data for the endpoint being analyzed. Reasons for patients being excluded are for ecallantide: 1 patient treated for severe upper airway compromise; for placebo: 3 patient treated for severe upper airway compromise and 3 patients with missing 4-hour data. Best score=0.0; worst score=3.0.",
+        "Grupo KALBITOR (Ecallantide): KALBITOR (ecallantide, DX-88) 30 mg given as three 10 mg/mL subcutaneous injections.",
+        "Grupo Placebo: Placebo, Phosphate Buffer Saline (PBS), pH 7.0 given as 3 subcutaneous injections.",
+        "Desfecho primário: Change From Baseline in Mean Symptom Complex Severity (MSCS) Score at 4 Hours Post-dose; período: baseline, 4 hours post-dose; medida: MEAN; unidade: units on a scale. MSCS Score at baseline: KALBITOR (Ecallantide): 2.2; Placebo: 2.0 | MSCS Score at 4 hours post-dose: KALBITOR (Ecallantide): 1.4; Placebo: 1.6 | Change from baseline in MSCS at 4 hours post-dose: KALBITOR (Ecallantide): -0.8; Placebo: -0.4",
+        "Denominadores registrados (MSCS Score at baseline, Participants): KALBITOR (Ecallantide): 47; Placebo: 42",
+        "Denominadores registrados (MSCS Score at 4 hours post-dose, Participants): KALBITOR (Ecallantide): 47; Placebo: 42",
+        "Denominadores registrados (Change from baseline in MSCS at 4 hours post-dose, Participants): KALBITOR (Ecallantide): 47; Placebo: 42"
+      ],
+      "preservado": false,
+      "consultado_em_registro": "2026-12-21T17:24:30.991564+00:00",
+      "contexto_original": {
+        "fonte": "https://clinicaltrials.gov/study/NCT00457015",
+        "condicoes": [
+          "Hereditary Angioedema (HAE)"
+        ],
+        "intervencoes": [
+          {
+            "type": "DRUG",
+            "name": "ecallantide",
+            "description": "dose of 30 mg (10 mg/ml) given as 3 subcutaneous injections.",
+            "armGroupLabels": [
+              "DX-88 (ecallantide)"
+            ],
+            "otherNames": [
+              "DX-88"
+            ]
+          },
+          {
+            "type": "DRUG",
+            "name": "Phosphate Buffer Saline (PBS), pH 7.0",
+            "description": "given as three 1mL subcutaneous injections.",
+            "armGroupLabels": [
+              "Placebo"
+            ]
+          }
+        ],
+        "desenho": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE3"
+          ],
+          "designInfo": {
+            "allocation": "RANDOMIZED",
+            "interventionModel": "PARALLEL",
+            "primaryPurpose": "TREATMENT",
+            "maskingInfo": {
+              "masking": "QUADRUPLE",
+              "whoMasked": [
+                "PARTICIPANT",
+                "CARE_PROVIDER",
+                "INVESTIGATOR",
+                "OUTCOMES_ASSESSOR"
+              ]
+            }
+          },
+          "enrollmentInfo": {
+            "count": 96,
+            "type": "ACTUAL"
+          }
+        },
+        "elegibilidade": {
+          "eligibilityCriteria": "Inclusion Criteria:\n\n* 10 years of age or older\n* Executed informed consent\n* Documented diagnosis of HAE (Type I or II)\n* Presentation at the site within 8 hours of patient recognition of an moderate to severe HAE acute attack\n\nExclusion Criteria:\n\n* Receipt of an investigational drug or device, within 30 days prior to study treatment\n* Receipt of non-investigational C1-INH within 7 days of treatment\n* Receipt of DX-88 (ecallantide) within 3 days prior to study treatment\n* Diagnosis of acquired angioedema (AAE), estrogen-dependent angioedema or drug-induced angioedema (including angiotensin-converting enzyme inhibitor induced angioedema)\n* Pregnancy or breastfeeding",
+          "healthyVolunteers": false,
+          "sex": "ALL",
+          "minimumAge": "10 Years",
+          "stdAges": [
+            "CHILD",
+            "ADULT",
+            "OLDER_ADULT"
+          ]
+        },
+        "desfechos_primarios": [
+          {
+            "title": "Change From Baseline in Mean Symptom Complex Severity (MSCS) Score at 4 Hours Post-dose",
+            "description": "The Mean Symptom Complex Severity (MSCS) score is a validated, comprehensive point-in-time measure of symptom severity. At baseline and 4 hours, patients rated the severity on a categorical scale (0 = normal, 1 = mild, 2 = moderate, 3 = severe) for symptoms at each affected anatomical location. Ratings were averaged to obtain the MSCS score. A decrease in MSCS score reflected an improvement in symptoms; clinically meaningful improvement was indicated by a reduction in the score of 0.30 or more.",
+            "populationDescription": "Patients were excluded from the analysis if they did not have data for the endpoint being analyzed. Reasons for patients being excluded are for ecallantide: 1 patient treated for severe upper airway compromise; for placebo: 3 patient treated for severe upper airway compromise and 3 patients with missing 4-hour data. Best score=0.0; worst score=3.0.",
+            "timeFrame": "baseline, 4 hours post-dose",
+            "unitOfMeasure": "units on a scale",
+            "paramType": "MEAN",
+            "dispersionType": "Standard Deviation",
+            "groups": [
+              {
+                "id": "OG000",
+                "title": "KALBITOR (Ecallantide)",
+                "description": "KALBITOR (ecallantide, DX-88) 30 mg given as three 10 mg/mL subcutaneous injections."
+              },
+              {
+                "id": "OG001",
+                "title": "Placebo",
+                "description": "Placebo, Phosphate Buffer Saline (PBS), pH 7.0 given as 3 subcutaneous injections."
+              }
+            ],
+            "denoms": [
+              {
+                "units": "Participants",
+                "counts": [
+                  {
+                    "groupId": "OG000",
+                    "value": "47"
+                  },
+                  {
+                    "groupId": "OG001",
+                    "value": "42"
+                  }
+                ]
+              }
+            ],
+            "classes": [
+              {
+                "title": "MSCS Score at baseline",
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "2.2",
+                        "spread": "0.50"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "2.0",
+                        "spread": "0.35"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "MSCS Score at 4 hours post-dose",
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "1.4",
+                        "spread": "0.75"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "1.6",
+                        "spread": "0.77"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "Change from baseline in MSCS at 4 hours post-dose",
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "-0.8",
+                        "spread": "0.63"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "-0.4",
+                        "spread": "0.82"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "analyses": [
+              {
+                "groupIds": [
+                  "OG000",
+                  "OG001"
+                ],
+                "groupDescription": "The primary efficacy analysis compared the change from baseline in MSCS Score at 4 hours post-dosing for patients treated with ecallantide and placebo. Treatment effect was assessed by the nonparametric Blocked Wilcoxon Rank Sum test because of an assumed non-normal distribution.",
+                "nonInferiorityType": "SUPERIORITY_OR_OTHER_LEGACY",
+                "pValue": "0.010",
+                "pValueComment": "No adjustment was made for multiple comparisons. Treatment effect will be deemed statistically significant if the coefficient for the treatment group within the statistical model is significant at level 0.05.",
+                "statisticalMethod": "Blocked Wilcoxon rank sum test",
+                "ciPctValue": "95"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

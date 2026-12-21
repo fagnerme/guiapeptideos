@@ -19,14 +19,14 @@
     "braco": {
       "nome": "Abicipar pegol 2 mg",
       "texto": "Abicipar pegol 2 mg administered to the study eye by intravitreal injection on Day 1 and Weeks 4, 8, 16, and 24.",
-      "textoPt": "",
-      "nomePt": ""
+      "textoPt": "Abicipar pegol 2 mg administrado no olho do estudo por injeção intravítrea no Dia 1 e nas Semanas 4, 8, 16 e 24.",
+      "nomePt": "Abicipar pegol 2 mg"
     },
     "bracos": 1,
     "intervencaoVerificada": true,
     "esquema": null,
     "condPt": true,
-    "tituloPt": ""
+    "tituloPt": "Um estudo para avaliar o Abicipar Pegol quanto à segurança e efeito do tratamento em participantes com degeneração macular relacionada à idade neovascular (DMRI)"
   },
   {
     "nct": "NCT02859766",
@@ -48,14 +48,14 @@
     "braco": {
       "nome": "Abicipar Pegol_Repeat Dose",
       "texto": "Treatment Group 1: Abicipar pegol 2 mg administered to the study eye by intravitreal injection, 3 injections 4 weeks apart. \\[Day 1, Weeks 4 and 8\\]",
-      "textoPt": "",
-      "nomePt": ""
+      "textoPt": "Grupo de tratamento 1: Abicipar pegol 2 mg administrado no olho do estudo por injeção intravítrea, 3 injeções com intervalo de 4 semanas. \\[Dia 1, semanas 4 e 8\\]",
+      "nomePt": "Abicipar Pegol_Dose Repetida"
     },
     "bracos": 2,
     "intervencaoVerificada": true,
     "esquema": null,
     "condPt": true,
-    "tituloPt": ""
+    "tituloPt": "Segurança e farmacocinética de injeções intravítreas de Abicipar Pegol em pacientes com DMRI neovascular"
   },
   {
     "nct": "NCT03335852",
@@ -77,13 +77,13 @@
     "braco": {
       "nome": "Abicipar pegol",
       "texto": "Abicipar pegol 2 mg administered to the study eye by intravitreal injection",
-      "textoPt": "",
-      "nomePt": ""
+      "textoPt": "Abicipar pegol 2 mg administrado no olho do estudo por injeção intravítrea",
+      "nomePt": "Abicipar pegol"
     },
     "bracos": 1,
     "intervencaoVerificada": true,
     "esquema": null,
     "condPt": true,
-    "tituloPt": ""
+    "tituloPt": "Segurança e farmacocinética de injeções intravítreas de Abicipar Pegol em pacientes japoneses com DMRI neovascular"
   }
 ]

@@ -87,13 +87,13 @@
     "braco": {
       "nome": "group B",
       "texto": "while in group B (Cabergoline group), 1 tab/day Cabergoline(Dostinex)( 0.5 mg) will be givenat day of HCG injection and for 8 days .",
-      "textoPt": "",
-      "nomePt": ""
+      "textoPt": "enquanto no grupo B (grupo Cabergolina), 1 comprimido / dia de Cabergolina (Dostinex) (0,5 mg) será administrado no dia da injeção de HCG e por 8 dias.",
+      "nomePt": "grupo B"
     },
     "bracos": 2,
     "intervencaoVerificada": true,
     "esquema": null,
     "condPt": true,
-    "tituloPt": ""
+    "tituloPt": "Dobesilato de cálcio versus cabergolina para prevenção da síndrome de hiperestimulação ovariana"
   }
 ]

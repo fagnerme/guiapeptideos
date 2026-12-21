@@ -1,0 +1,487 @@
+{
+  "consultado_em": "2026-12-21T17:24:30.146007+00:00",
+  "estudos": [
+    {
+      "nct": "NCT00604019",
+      "titulo": "Dopamine Versus Norepinephrine for the Treatment of Vasopressor Dependent Septic Shock",
+      "atualizado_em": "2023-01-11",
+      "nivel_evidencia": "humanos",
+      "linhas": [
+        "O registro foi encontrado, mas faltam dados estruturados suficientes para apresentar resultados com contexto. Consulte a fonte."
+      ],
+      "preservado": false,
+      "consultado_em_registro": "2026-12-21T17:24:30.146007+00:00",
+      "contexto_original": {
+        "fonte": "https://clinicaltrials.gov/study/NCT00604019",
+        "condicoes": [
+          "Septic Shock"
+        ],
+        "intervencoes": [
+          {
+            "type": "DRUG",
+            "name": "Dopamine",
+            "description": "Dopamine 5-20 mcg/kg/min to pre-determined max of 20",
+            "armGroupLabels": [
+              "Dopamine"
+            ]
+          },
+          {
+            "type": "DRUG",
+            "name": "Norepinephrine",
+            "description": "Norepinephrine 5-20 mcg/min, to a pre-determined max of 20",
+            "armGroupLabels": [
+              "Norepinephrine"
+            ]
+          }
+        ],
+        "desenho": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE3"
+          ],
+          "designInfo": {
+            "allocation": "RANDOMIZED",
+            "interventionModel": "PARALLEL",
+            "primaryPurpose": "TREATMENT",
+            "maskingInfo": {
+              "masking": "NONE"
+            }
+          },
+          "enrollmentInfo": {
+            "count": 252,
+            "type": "ACTUAL"
+          }
+        },
+        "elegibilidade": {
+          "eligibilityCriteria": "Inclusion Criteria:\n\n* Patients are transferred to our medical intensive care unit from the emergency room (ER), general medical floors, and from outside hospitals.\n* Patients were eligible if they were greater than 18 years of age\n* Presented with a diagnosis of SIRS plus a suspected or documented source of infection.\n\nExclusion Criteria:\n\n* Patients were not eligible if they were found to have hypovolemic and/or hemorrhagic etiologies of their vasodilatory shock or another etiology of their SIRS.",
+          "healthyVolunteers": false,
+          "sex": "ALL",
+          "minimumAge": "18 Years",
+          "stdAges": [
+            "ADULT",
+            "OLDER_ADULT"
+          ]
+        },
+        "desfechos_primarios": [
+          {
+            "title": "Efficacy and Safety of Dopamine Versus Norepinephrine in Septic Shock",
+            "description": "We measured 28 day all-cause mortality in randomized patients with septic shock managed with a vasopressor protocol containing either dopamine versus norepinephrine.",
+            "timeFrame": "28 days",
+            "unitOfMeasure": "participants",
+            "paramType": "NUMBER",
+            "groups": [
+              {
+                "id": "OG000",
+                "title": "Dopamine",
+                "description": "Patients getting DA infusion"
+              },
+              {
+                "id": "OG001",
+                "title": "Norepinephrine",
+                "description": "Patients getting NE infusion"
+              }
+            ],
+            "denoms": [
+              {
+                "units": "Participants",
+                "counts": [
+                  {
+                    "groupId": "OG000",
+                    "value": "134"
+                  },
+                  {
+                    "groupId": "OG001",
+                    "value": "118"
+                  }
+                ]
+              }
+            ],
+            "classes": [
+              {
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "67"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "51"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "nct": "NCT01132846",
+      "titulo": "Renal Optimization Strategies Evaluation in Acute Heart Failure and Reliable Evaluation of Dyspnea in the Heart Failure Network (ROSE) Study",
+      "atualizado_em": "2014-08-21",
+      "nivel_evidencia": "humanos",
+      "linhas": [
+        "Condições registradas: Acute Heart Failure",
+        "Participantes inscritos: 360. Sexo: ALL; idade mínima: 18 Years; idade máxima: não informada.",
+        "Desfecho primário: Decongestive Changes- RED-ROSE. Período: Baseline to 72 hours. Medida: MEAN; unidade: mL.",
+        "Descrição do desfecho: To determine whether changes in pDSS or dyspnea VAS are related to the response to decongestive therapy as evidenced by fluid volume loss\n\nFluid volume loss is defined as cumulative urinary output minus fluid intake during the first 72 hours post randomization.",
+        "População analisada: RED-ROSE is a substudy of the overall ROSE study. Only consented and enrolled RED-ROSE subjects participated.",
+        "Grupo Low Dose Dopamine: Drug: Dopamine\n\nParticipants will be randomized to receive low dose dopamine or placebo during first 72 hours of participation in the study\n\nDopamine: Participants randomized to the low dose dopamine arm will receive dopamine of 2ug/kg/min or placebo during the first 72 hours in the trial.",
+        "Grupo Placebo: Drug: Placebo\n\nParticipants will receive placebo in place of low dose dopamine or low dose nesiritide depending on randomization.\n\nPlacebo: Participants will be randomized to receive Low dose Dopamine or placebo plus optimal diuretic or Low dose Nesiritide or placebo plus optimal diuretic.",
+        "Grupo Low Dose Nesiritide: Drug: Nesiritide\n\nParticipants could be randomized to receive low dose nesiritide or placebo during the first 72 hours in the trial.\n\nParticipants randomized to the low dose nesiritide arm will receive nesiritide of 0.005 ug/kg/min or placebo during the first 72 hours in the trial.",
+        "Desfecho primário: Decongestive Changes- RED-ROSE; período: Baseline to 72 hours; medida: MEAN; unidade: mL. Low Dose Dopamine: 4526.0; Placebo: 4659.9; Low Dose Nesiritide: 5177.2",
+        "Denominadores registrados (grupo, Participants): Low Dose Dopamine: 74; Placebo: 72; Low Dose Nesiritide: 72"
+      ],
+      "preservado": false,
+      "consultado_em_registro": "2026-12-21T17:24:30.146007+00:00",
+      "contexto_original": {
+        "fonte": "https://clinicaltrials.gov/study/NCT01132846",
+        "condicoes": [
+          "Acute Heart Failure"
+        ],
+        "intervencoes": [
+          {
+            "type": "OTHER",
+            "name": "Placebo",
+            "description": "Participants will be randomized to receive Low dose Dopamine or placebo plus optimal diuretic or Low dose Nesiritide or placebo plus optimal diuretic.",
+            "armGroupLabels": [
+              "Placebo"
+            ]
+          },
+          {
+            "type": "DRUG",
+            "name": "Nesiritide",
+            "description": "Active Comparator: Low Dose Nesiritide\n\nParticipants randomized to the low dose nesiritide arm will receive nesiritide of 0.005 ug/kg/min or placebo during the first 72 hours in the trial.",
+            "armGroupLabels": [
+              "Low Dose Nesiritide"
+            ]
+          },
+          {
+            "type": "DRUG",
+            "name": "Dopamine",
+            "description": "Participants randomized to the low dose dopamine arm will receive dopamine of 2ug/kg/min or placebo during the first 72 hours in the trial.",
+            "armGroupLabels": [
+              "Low dose Dopamine"
+            ]
+          }
+        ],
+        "desenho": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE2"
+          ],
+          "designInfo": {
+            "allocation": "RANDOMIZED",
+            "interventionModel": "PARALLEL",
+            "primaryPurpose": "TREATMENT",
+            "maskingInfo": {
+              "masking": "QUADRUPLE",
+              "whoMasked": [
+                "PARTICIPANT",
+                "CARE_PROVIDER",
+                "INVESTIGATOR",
+                "OUTCOMES_ASSESSOR"
+              ]
+            }
+          },
+          "enrollmentInfo": {
+            "count": 360,
+            "type": "ACTUAL"
+          }
+        },
+        "elegibilidade": {
+          "eligibilityCriteria": "Inclusion Criteria:\n\n* A diagnosis of heart failure as defined by the presence of at least 1 symptom (dyspnea, orthopnea, or edema) AND 1 sign (rales on auscultation, peripheral edema, ascites, pulmonary vascular congestion on chest radiography)\n* Prior clinical diagnosis of heart failure Must be identified within 24 hours of hospital admission (24 hour clock begins when the admission orders are placed)\n* Estimated GFR of \\> 15 but \\< 60 mL/min/1.73m2 determined by the MDRD equation\n* Male or female patient ≥18 years old\n* Willingness to provide informed consent\n* Ability to have a PICC or central line placed (if needed) within 12 hours of randomization and study drug infusion started\n* Anticipated hospitalization of at least 72 hours\n\nExclusion Criteria:\n\n* Received IV vasoactive treatment or ultra-filtration therapy for heart failure since initial presentation\n* Anticipated need for IV vasoactive treatment or ultra-filtration for heart failure during this hospitalization\n* Systolic BP \\<90 mmHg\n* Hemoglobin (Hgb) \\< 9 g/dl\n* Renal replacement therapy\n* History of renal artery stenosis \\> 50%\n* Hemodynamically significant arrhythmias including ventricular tachycardia or defibrillator shock within 4 weeks\n* Acute coronary syndrome within 4 weeks as defined by electrocardiographic (ECG) ST-segment depression or prominent T-wave inversion and/or positive biomarkers of necrosis (e.g., troponin) in the absence of ST-segment elevation and in an appropriate clinical setting (chest discomfort or anginal equivalent)\n* Active myocarditis\n* Hypertrophic obstructive cardiomyopathy\n* Greater than moderate stenotic valvular disease\n* Restrictive or constrictive cardiomyopathy\n* Complex congenital heart disease\n* Constrictive pericarditis\n* Non-cardiac pulmonary edema\n* Clinical evidence of digoxin toxicity\n* Need for mechanical hemodynamic support\n* Sepsis\n* Terminal illness (other than HF) with expected survival of less than 1 year\n* Previous adverse reaction to the study drugs\n* Use of IV iodinated radiocontrast material in last 72 hours or planned during hospitalization\n* Enrollment or planned enrollment in another randomized clinical trial during this hospitalization\n* Inability to comply with planned study procedures\n* Pregnancy or nursing mothers",
+          "healthyVolunteers": false,
+          "sex": "ALL",
+          "minimumAge": "18 Years",
+          "stdAges": [
+            "ADULT",
+            "OLDER_ADULT"
+          ]
+        },
+        "desfechos_primarios": [
+          {
+            "title": "Change in Cystatin C",
+            "description": "The primary Safety endpoint is change in serum cystatin C from randomization to 72 hours.",
+            "timeFrame": "Randomization to 72 hours",
+            "unitOfMeasure": "mg/L",
+            "paramType": "MEAN",
+            "dispersionType": "Standard Deviation",
+            "groups": [
+              {
+                "id": "OG000",
+                "title": "Low Dose Dopamine",
+                "description": "Drug: Dopamine\n\nParticipants will be randomized to receive low dose dopamine or placebo during first 72 hours of participation in the study\n\nDopamine: Participants randomized to the low dose dopamine arm will receive dopamine of 2ug/kg/min or placebo during the first 72 hours in the trial."
+              },
+              {
+                "id": "OG001",
+                "title": "Placebo",
+                "description": "Drug: Placebo Participants will receive placebo in place of low dose dopamine or low dose nesiritide depending on randomization.\n\nPlacebo: Participants will be randomized to receive Low dose Dopamine or placebo plus optimal diuretic or Low dose Nesiritide or placebo plus optimal diuretic."
+              },
+              {
+                "id": "OG002",
+                "title": "Low Dose Nesiritide",
+                "description": "Drug: Nesiritide Participants could be randomized to receive low dose nesiritide or placebo during the first 72 hours in the trial.\n\nParticipants randomized to the low dose nesiritide arm will receive nesiritide of 0.005 ug/kg/min or placebo during the first 72 hours in the trial."
+              }
+            ],
+            "denoms": [
+              {
+                "units": "Participants",
+                "counts": [
+                  {
+                    "groupId": "OG000",
+                    "value": "122"
+                  },
+                  {
+                    "groupId": "OG001",
+                    "value": "119"
+                  },
+                  {
+                    "groupId": "OG002",
+                    "value": "119"
+                  }
+                ]
+              }
+            ],
+            "classes": [
+              {
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": ".12",
+                        "spread": ".32"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": ".11",
+                        "spread": ".27"
+                      },
+                      {
+                        "groupId": "OG002",
+                        "value": ".07",
+                        "spread": ".34"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "title": "Change in Dyspnea Assessment (RED-ROSE Substudy)",
+            "description": "To determine whether the pDSS is a more sensitive index of variability in dyspnea status than the dyspnea VAS assessed without standardization of conditions at assessment as assessed by change in Dyspnea VAS.\n\nDyspnea VAS range -100 to + 100 Larger number is better",
+            "timeFrame": "Baseline to 72 hours",
+            "unitOfMeasure": "units on a scale",
+            "paramType": "MEAN",
+            "dispersionType": "Standard Deviation",
+            "groups": [
+              {
+                "id": "OG000",
+                "title": "Low Dose Dopamine",
+                "description": "Drug: Dopamine\n\nParticipants will be randomized to receive low dose dopamine or placebo during first 72 hours of participation in the study\n\nDopamine: Participants randomized to the low dose dopamine arm will receive dopamine of 2ug/kg/min or placebo during the first 72 hours in the trial."
+              },
+              {
+                "id": "OG001",
+                "title": "Placebo",
+                "description": "Drug: Placebo\n\nParticipants will receive placebo in place of low dose dopamine or low dose nesiritide depending on randomization.\n\nPlacebo: Participants will be randomized to receive Low dose Dopamine or placebo plus optimal diuretic or Low dose Nesiritide or placebo plus optimal diuretic."
+              },
+              {
+                "id": "OG002",
+                "title": "Low Dose Nesiritide",
+                "description": "Drug: Nesiritide\n\nParticipants could be randomized to receive low dose nesiritide or placebo during the first 72 hours in the trial.\n\nParticipants randomized to the low dose nesiritide arm will receive nesiritide of 0.005 ug/kg/min or placebo during the first 72 hours in the trial."
+              }
+            ],
+            "denoms": [
+              {
+                "units": "Participants",
+                "counts": [
+                  {
+                    "groupId": "OG000",
+                    "value": "70"
+                  },
+                  {
+                    "groupId": "OG001",
+                    "value": "70"
+                  },
+                  {
+                    "groupId": "OG002",
+                    "value": "73"
+                  }
+                ]
+              }
+            ],
+            "classes": [
+              {
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "16.1",
+                        "spread": "30.7"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "16.2",
+                        "spread": "22.3"
+                      },
+                      {
+                        "groupId": "OG002",
+                        "value": "16.8",
+                        "spread": "24.2"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "title": "Decongestive Changes- RED-ROSE",
+            "description": "To determine whether changes in pDSS or dyspnea VAS are related to the response to decongestive therapy as evidenced by fluid volume loss\n\nFluid volume loss is defined as cumulative urinary output minus fluid intake during the first 72 hours post randomization.",
+            "populationDescription": "RED-ROSE is a substudy of the overall ROSE study. Only consented and enrolled RED-ROSE subjects participated.",
+            "timeFrame": "Baseline to 72 hours",
+            "unitOfMeasure": "mL",
+            "paramType": "MEAN",
+            "dispersionType": "Standard Deviation",
+            "groups": [
+              {
+                "id": "OG000",
+                "title": "Low Dose Dopamine",
+                "description": "Drug: Dopamine\n\nParticipants will be randomized to receive low dose dopamine or placebo during first 72 hours of participation in the study\n\nDopamine: Participants randomized to the low dose dopamine arm will receive dopamine of 2ug/kg/min or placebo during the first 72 hours in the trial."
+              },
+              {
+                "id": "OG001",
+                "title": "Placebo",
+                "description": "Drug: Placebo\n\nParticipants will receive placebo in place of low dose dopamine or low dose nesiritide depending on randomization.\n\nPlacebo: Participants will be randomized to receive Low dose Dopamine or placebo plus optimal diuretic or Low dose Nesiritide or placebo plus optimal diuretic."
+              },
+              {
+                "id": "OG002",
+                "title": "Low Dose Nesiritide",
+                "description": "Drug: Nesiritide\n\nParticipants could be randomized to receive low dose nesiritide or placebo during the first 72 hours in the trial.\n\nParticipants randomized to the low dose nesiritide arm will receive nesiritide of 0.005 ug/kg/min or placebo during the first 72 hours in the trial."
+              }
+            ],
+            "denoms": [
+              {
+                "units": "Participants",
+                "counts": [
+                  {
+                    "groupId": "OG000",
+                    "value": "74"
+                  },
+                  {
+                    "groupId": "OG001",
+                    "value": "72"
+                  },
+                  {
+                    "groupId": "OG002",
+                    "value": "72"
+                  }
+                ]
+              }
+            ],
+            "classes": [
+              {
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "4526.0",
+                        "spread": "3191.9"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "4659.9",
+                        "spread": "2862.5"
+                      },
+                      {
+                        "groupId": "OG002",
+                        "value": "5177.2",
+                        "spread": "2830.5"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "title": "Cumulative Urinary Volume",
+            "description": "The primary efficacy endpoint is cumulative urinary volume (UV; +/- indwelling urinary catheter) at 72 hours",
+            "timeFrame": "Randomization to 72 hours",
+            "unitOfMeasure": "mL",
+            "paramType": "MEAN",
+            "dispersionType": "Standard Deviation",
+            "groups": [
+              {
+                "id": "OG000",
+                "title": "Low Dose Dopamine",
+                "description": "Drug: Dopamine\n\nParticipants will be randomized to receive low dose dopamine or placebo during first 72 hours of participation in the study\n\nDopamine: Participants randomized to the low dose dopamine arm will receive dopamine of 2ug/kg/min or placebo during the first 72 hours in the trial."
+              },
+              {
+                "id": "OG001",
+                "title": "Placebo",
+                "description": "Drug: Placebo Participants will receive placebo in place of low dose dopamine or low dose nesiritide depending on randomization.\n\nPlacebo: Participants will be randomized to receive Low dose Dopamine or placebo plus optimal diuretic or Low dose Nesiritide or placebo plus optimal diuretic."
+              },
+              {
+                "id": "OG002",
+                "title": "Low Dose Nesiritide",
+                "description": "Drug: Nesiritide Participants could be randomized to receive low dose nesiritide or placebo during the first 72 hours in the trial.\n\nParticipants randomized to the low dose nesiritide arm will receive nesiritide of 0.005 ug/kg/min or placebo during the first 72 hours in the trial."
+              }
+            ],
+            "denoms": [
+              {
+                "units": "Participants",
+                "counts": [
+                  {
+                    "groupId": "OG000",
+                    "value": "122"
+                  },
+                  {
+                    "groupId": "OG001",
+                    "value": "119"
+                  },
+                  {
+                    "groupId": "OG002",
+                    "value": "119"
+                  }
+                ]
+              }
+            ],
+            "classes": [
+              {
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "8524",
+                        "spread": "3418"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "8296",
+                        "spread": "2973"
+                      },
+                      {
+                        "groupId": "OG002",
+                        "value": "8574",
+                        "spread": "3115"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

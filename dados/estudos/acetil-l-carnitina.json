@@ -7,9 +7,9 @@
     "inicio": "2010",
     "fim": "2013",
     "condicoes": [
-      "Work Stress",
-      "Work Ability",
-      "Work Performance"
+      "Estresse no trabalho",
+      "Capacidade de Trabalho",
+      "Desempenho no Trabalho"
     ],
     "doses": [
       "2 g"
@@ -23,14 +23,14 @@
     "braco": {
       "nome": "acetyl-L-carnitine",
       "texto": "2 g acetyl-L carnitine twice a day for 90 days",
-      "textoPt": "",
-      "nomePt": ""
+      "textoPt": "2 g de acetil-L-carnitina duas vezes ao dia durante 90 dias",
+      "nomePt": "acetil-L-carnitina"
     },
     "bracos": 2,
     "intervencaoVerificada": true,
     "esquema": null,
     "condPt": true,
-    "tituloPt": ""
+    "tituloPt": "Acetil-L-carnitina reduz o estresse percebido no trabalho e melhora a capacidade e o desempenho no trabalho na encefalopatia hepática"
   },
   {
     "nct": "NCT00592488",
@@ -54,13 +54,13 @@
     "braco": {
       "nome": "B",
       "texto": "Acetyl-L-Carnitine (ALC) for first 12 hours then placebo for next 6 hours",
-      "textoPt": "",
+      "textoPt": "Acetil-L-Carnitina (ALC) nas primeiras 12 horas e depois placebo nas 6 horas seguintes",
       "nomePt": "B"
     },
     "bracos": 2,
     "intervencaoVerificada": true,
     "esquema": null,
     "condPt": true,
-    "tituloPt": ""
+    "tituloPt": "Acetil-L-Carnitina no Tratamento do Choque Séptico"
   }
 ]

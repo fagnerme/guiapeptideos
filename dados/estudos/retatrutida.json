@@ -9,7 +9,7 @@
     "condicoes": [
       "Obesidade",
       "Sobrepeso",
-      "Osteo Arthritis Knee"
+      "Osteoartrite do joelho"
     ],
     "doses": [
       "2, 9, 12 mg"
@@ -25,8 +25,8 @@
     "braco": {
       "nome": "Retatrutide 9 mg",
       "texto": "Participants received retatrutide, administered subcutaneously QW, starting at a dose of 2 milligrams (mg) and escalated every 4 weeks until reaching a dose of 9 mg at week 12, which was then maintained up to week 68.",
-      "textoPt": "",
-      "nomePt": ""
+      "textoPt": "Os participantes receberam retatrutida, administrada por via subcutânea QW, começando com uma dose de 2 miligramas (mg) e aumentando a cada 4 semanas até atingir uma dose de 9 mg na semana 12, que foi então mantida até a semana 68.",
+      "nomePt": "Retatrutida 9 mg"
     },
     "bracos": 3,
     "intervencaoVerificada": true,
@@ -36,10 +36,13 @@
       ],
       "trechos": [
         "Participants received retatrutide, administered subcutaneously QW, starting at a dose of 2 milligrams (mg) and escalated every 4 weeks until reaching a dose of 9 mg at week 12, which was then maintained up to week 68."
+      ],
+      "trechosPt": [
+        "Os participantes receberam retatrutida, administrada por via subcutânea QW, começando com uma dose de 2 miligramas (mg) e aumentando a cada 4 semanas até atingir uma dose de 9 mg na semana 12, que foi então mantida até a semana 68."
       ]
     },
     "condPt": true,
-    "tituloPt": ""
+    "tituloPt": "Um estudo de retatrutida (LY3437943) uma vez por semana em participantes com obesidade ou sobrepeso e osteoartrite do joelho"
   },
   {
     "nct": "NCT05936151",

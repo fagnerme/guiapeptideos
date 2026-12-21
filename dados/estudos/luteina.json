@@ -7,7 +7,7 @@
     "inicio": "2003",
     "fim": "2008",
     "condicoes": [
-      "Retinitis Pigmentosa"
+      "Retinite Pigmentosa"
     ],
     "doses": [
       "15.000 UI",
@@ -22,13 +22,13 @@
     "braco": {
       "nome": "Lutein plus 15,000 IU/d Vitamin A",
       "texto": "Daily intake of 12mg of Lutein plus 15,000 IU/d of Vitamin A palmitate",
-      "textoPt": "",
-      "nomePt": ""
+      "textoPt": "Ingestão diária de 12 mg de luteína mais 15.000 UI/d de palmitato de vitamina A",
+      "nomePt": "Luteína mais 15.000 UI/d de vitamina A"
     },
     "bracos": 2,
     "intervencaoVerificada": true,
     "esquema": null,
     "condPt": true,
-    "tituloPt": ""
+    "tituloPt": "Ensaio clínico de luteína para pacientes com retinite pigmentosa recebendo vitamina A"
   }
 ]

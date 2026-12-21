@@ -21,13 +21,13 @@
     "braco": {
       "nome": "1.5 gram of l-cysteine",
       "texto": "Intervention: single dose of 1.5 g L-Cysteine.",
-      "textoPt": "",
-      "nomePt": ""
+      "textoPt": "Intervenção: dose única de 1,5 g de L-cisteína.",
+      "nomePt": "1,5 gramas de l-cisteína"
     },
     "bracos": 3,
     "intervencaoVerificada": true,
     "esquema": null,
     "condPt": true,
-    "tituloPt": ""
+    "tituloPt": "O efeito dos suplementos de cisteína, triptofano e tirosina no leite materno"
   }
 ]

@@ -83,13 +83,13 @@
     "braco": {
       "nome": "Healthy subjects - Preprandial & prandial AG",
       "texto": "Control group of healthy subjects. Subjects will eat standardized, provided breakfast at home; then after a 4 hour fast, they will receive a preprandial AG bolus over 1 minute. Sixty minutes later, they will receive another AG bolus over 1 minute starting at the same time as the liquid mixed meal (Ensure: 2 cans/474 ml). Venous blood samples will be taken over the entire 245 minutes.",
-      "textoPt": "",
-      "nomePt": ""
+      "textoPt": "Grupo controle de indivíduos saudáveis. Os participantes comerão café da manhã padronizado em casa; então, após um jejum de 4 horas, eles receberão um bolus AG pré-prandial durante 1 minuto. Sessenta minutos depois, eles receberão outro bolus AG durante 1 minuto, começando no mesmo horário da refeição líquida mista (Garantir: 2 latas/474 ml). Amostras de sangue venoso serão coletadas durante todos os 245 minutos.",
+      "nomePt": "Indivíduos saudáveis ​​- AG pré-prandial e prandial"
     },
     "bracos": 6,
     "intervencaoVerificada": true,
     "esquema": null,
     "condPt": true,
-    "tituloPt": ""
+    "tituloPt": "Efeito Pré-prandial da Grelina"
   }
 ]

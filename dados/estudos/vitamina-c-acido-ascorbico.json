@@ -9,7 +9,7 @@
     "condicoes": [
       "Sepse",
       "Vitamina C",
-      "Intensive Care Unit"
+      "Unidade de Terapia Intensiva"
     ],
     "doses": [
       "50 mg/kg"
@@ -25,14 +25,14 @@
     "braco": {
       "nome": "Vitamin C",
       "texto": "Vitamin C: 50 mg/kg every 6 hours for 96 hours.",
-      "textoPt": "",
+      "textoPt": "Vitamina C: 50 mg/kg a cada 6 horas durante 96 horas.",
       "nomePt": "Vitamina C"
     },
     "bracos": 2,
     "intervencaoVerificada": true,
     "esquema": null,
     "condPt": true,
-    "tituloPt": ""
+    "tituloPt": "Reduzindo a disfunção de órgãos com vitamina C"
   },
   {
     "nct": "NCT03872011",
@@ -57,13 +57,13 @@
     "braco": {
       "nome": "Vitamin C,thiamine,hydrocortisone",
       "texto": "The combination of vitamin C, thiamine, hydrocortisone :\n\nVitamin C 2g every 6 hours x 5-days Thiamine 200mg every 12 hours x 5-days Hydrocortisone 200mg as a continuous infusion x 5-days",
-      "textoPt": "",
-      "nomePt": ""
+      "textoPt": "A combinação de vitamina C, tiamina, hidrocortisona :\n\nVitamina C 2g a cada 6 horas x 5 dias Tiamina 200mg a cada 12 horas x 5 dias Hidrocortisona 200mg em infusão contínua x 5 dias",
+      "nomePt": "Vitamina C,tiamina,hidrocortisona"
     },
     "bracos": 2,
     "intervencaoVerificada": true,
     "esquema": null,
     "condPt": true,
-    "tituloPt": ""
+    "tituloPt": "Vitamina C, tiamina e hidrocortisona para o tratamento de choque séptico"
   }
 ]

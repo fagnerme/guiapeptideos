@@ -68,14 +68,14 @@
     "braco": {
       "nome": "Arm 1: Lipoic Acid",
       "texto": "59 subjects receive oral lipoic acid 1200mg daily",
-      "textoPt": "",
-      "nomePt": ""
+      "textoPt": "59 indivíduos receberam ácido lipóico oral 1200 mg diariamente",
+      "nomePt": "Braço 1: Ácido Lipóico"
     },
     "bracos": 2,
     "intervencaoVerificada": true,
     "esquema": null,
     "condPt": true,
-    "tituloPt": ""
+    "tituloPt": "Ácido lipóico para esclerose múltipla progressiva (EM)"
   },
   {
     "nct": "NCT06703593",
@@ -99,13 +99,13 @@
     "braco": {
       "nome": "Alpha Lipoic acid intervention arm",
       "texto": "Alpha Lipoic acid 1200 mg daily for 6 months",
-      "textoPt": "",
-      "nomePt": ""
+      "textoPt": "Ácido alfa lipóico 1200 mg por dia durante 6 meses",
+      "nomePt": "Braço de intervenção com ácido alfa lipóico"
     },
     "bracos": 2,
     "intervencaoVerificada": true,
     "esquema": null,
     "condPt": true,
-    "tituloPt": ""
+    "tituloPt": "Prevenção da cardiotoxicidade induzida pela doxorrubicina em pacientes com câncer de mama"
   }
 ]

@@ -21,14 +21,14 @@
     "braco": {
       "nome": "Belatacept",
       "texto": "Belatacept 5 mg/kg intravenous 30 minute infusion on Days 1, 15, 29, 43, 57 then every 28 days for 24 months",
-      "textoPt": "",
-      "nomePt": ""
+      "textoPt": "Belatacept 5 mg/kg por infusão intravenosa de 30 minutos nos dias 1, 15, 29, 43, 57 e depois a cada 28 dias durante 24 meses",
+      "nomePt": "Belatacept"
     },
     "bracos": 2,
     "intervencaoVerificada": true,
     "esquema": null,
     "condPt": true,
-    "tituloPt": ""
+    "tituloPt": "Um estudo em destinatários de transplante renal de manutenção após conversão para Nulojix® (Belatacept) à base de"
   },
   {
     "nct": "NCT00569803",
@@ -38,7 +38,7 @@
     "inicio": "2007",
     "fim": "2008",
     "condicoes": [
-      "Transplantation"
+      "Transplantação"
     ],
     "doses": [
       "50, 75, 100, 125, 150, 200, 250 mg"
@@ -55,14 +55,14 @@
     "braco": {
       "nome": "Belatacept 50 mg Subcutaneous Injection",
       "texto": "Belatacept 50 mg subcutaneous (SC) injection",
-      "textoPt": "",
-      "nomePt": ""
+      "textoPt": "Belatacept 50 mg injeção subcutânea (SC)",
+      "nomePt": "Belatacept 50 mg injeção subcutânea"
     },
     "bracos": 8,
     "intervencaoVerificada": true,
     "esquema": null,
     "condPt": true,
-    "tituloPt": ""
+    "tituloPt": "Farmacocinética Subcutânea de Belatacept"
   },
   {
     "nct": "NCT04955366",
@@ -72,7 +72,7 @@
     "inicio": "2021",
     "fim": "2026",
     "condicoes": [
-      "Renal Transplant Recipient"
+      "Destinatário de transplante renal"
     ],
     "doses": [
       "5 mg/kg"
@@ -88,13 +88,13 @@
     "braco": {
       "nome": "Belatacept group (Control Group)",
       "texto": "Participants will receive the following:\n\n* Belatacept: 5 mg/kg i.v. monthly\n* Blood draws for PD studies at baseline/Month 0 and Month 6 fora total of two timepoints.\n* HLA labs at 6, 12 and 24 months\n* Basic chemistry panel (CP Basic) every 3 months per clinical protocol for efficacy analysis\n* Hemoglobin A1c at Screening visit\n* Urine pregnancy test via test kit for WOCP at Screening visit\n* BK and CMV testing at ",
-      "textoPt": "",
-      "nomePt": ""
+      "textoPt": "Os participantes receberão o seguinte:\n\n* Belatacept: 5 mg/kg i.v. mensalmente\n* Coletas de sangue para estudos de DP na linha de base/Mês 0 e Mês 6 para um total de dois pontos de tempo.\n* Laboratórios HLA aos 6, 12 e 24 meses\n* Painel de química básica (CP Basic) a cada 3 meses por protocolo clínico para análise de eficácia\n* Hemoglobina A1c na consulta de triagem\n* Teste de gravidez de urina via kit de teste para WOCP na consulta de triagem\n* Testes BK e CMV em",
+      "nomePt": "Grupo Belatacept (Grupo Controle)"
     },
     "bracos": 2,
     "intervencaoVerificada": true,
     "esquema": null,
     "condPt": true,
-    "tituloPt": ""
+    "tituloPt": "Conversão de abatacept no transplante renal"
   }
 ]

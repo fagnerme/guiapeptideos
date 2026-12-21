@@ -21,14 +21,14 @@
     "braco": {
       "nome": "C1 esterase inhibitor",
       "texto": "10 subjects will receive C1 esterase inhibitor in addition to standard of care immunosuppressive therapy.",
-      "textoPt": "",
-      "nomePt": ""
+      "textoPt": "10 indivíduos receberão inibidor da esterase C1, além da terapia imunossupressora padrão.",
+      "nomePt": "Inibidor da esterase C1"
     },
     "bracos": 2,
     "intervencaoVerificada": true,
     "esquema": null,
     "condPt": true,
-    "tituloPt": ""
+    "tituloPt": "Segurança e tolerabilidade da terapia Berinert® (inibidor C1) para prevenir a rejeição"
   },
   {
     "nct": "NCT00168103",
@@ -52,14 +52,14 @@
     "braco": {
       "nome": "C1-INH 10 U/kg bw",
       "texto": "10 Units (U)/kg body weight (bw) dose",
-      "textoPt": "",
-      "nomePt": ""
+      "textoPt": "Dose de 10 unidades (U)/kg de peso corporal (pc)",
+      "nomePt": "C1-INH 10 U/kg peso corporal"
     },
     "bracos": 3,
     "intervencaoVerificada": true,
     "esquema": null,
     "condPt": true,
-    "tituloPt": ""
+    "tituloPt": "Inibidor da esterase C1 humana (C1-INH) em indivíduos com ataques agudos de angioedema hereditário abdominal ou facial (AEH)"
   },
   {
     "nct": "NCT02134314",
@@ -69,9 +69,9 @@
     "inicio": "2014",
     "fim": "2017",
     "condicoes": [
-      "End Stage Renal Disease",
-      "Kidney Failure",
-      "Delayed Graft Function"
+      "Doença Renal em Estágio Final",
+      "Insuficiência Renal",
+      "Função de enxerto retardado"
     ],
     "doses": [
       "50 unidades"
@@ -85,13 +85,13 @@
     "braco": {
       "nome": "C1-Inhibitor (Berinert) (Human) (C1INH)",
       "texto": "35 patients will receive C1 esterase inhibitor in addition to standard of care immunosuppressive therapy.",
-      "textoPt": "",
-      "nomePt": ""
+      "textoPt": "35 pacientes receberão inibidor da esterase C1, além da terapia imunossupressora padrão.",
+      "nomePt": "Inibidor C1 (Berinert) (Humano) (C1INH)"
     },
     "bracos": 2,
     "intervencaoVerificada": true,
     "esquema": null,
     "condPt": true,
-    "tituloPt": ""
+    "tituloPt": "Inibidor C1INH pré-operatório e pós-transplante renal para prevenir DGF e IRI"
   }
 ]

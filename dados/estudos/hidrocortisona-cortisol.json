@@ -57,7 +57,7 @@
     "braco": {
       "nome": "Hydrocortisone",
       "texto": "Hydrocortisone 10 mg/g in the ointment vehicle",
-      "textoPt": "",
+      "textoPt": "Hidrocortisona 10 mg/g no veículo pomada",
       "nomePt": "Hidrocortisona"
     },
     "bracos": 4,
@@ -74,7 +74,7 @@
     "inicio": "2015",
     "fim": "2020",
     "condicoes": [
-      "Community Acquired Pneumonia"
+      "Pneumonia adquirida na comunidade"
     ],
     "doses": [
       "50, 100, 200 mg"
@@ -90,7 +90,7 @@
     "braco": {
       "nome": "Hydrocortisone",
       "texto": "Patients in the treatment group will receive intra-venous hydrocortisone (in addition to the standard treatment of severe Community-Acquired Pneumonia (CAP)",
-      "textoPt": "",
+      "textoPt": "Os pacientes do grupo de tratamento receberão hidrocortisona intravenosa (além do tratamento padrão de pneumonia adquirida na comunidade (PAC) grave",
       "nomePt": "Hidrocortisona"
     },
     "bracos": 2,
@@ -101,9 +101,12 @@
       ],
       "trechos": [
         "The treatment course will include 4 or 7 days of full dose (200 mg/day by continuous infusion), 2 or 4 days of half dose (100 mg/day by continuous infusion), and 2 or 3 days of tapering dose (50 mg/day by continuous infusion)."
+      ],
+      "trechosPt": [
+        "O curso de tratamento incluirá 4 ou 7 dias de dose completa (200 mg/dia por infusão contínua), 2 ou 4 dias de meia dose (100 mg/dia por infusão contínua) e 2 ou 3 dias de redução gradual da dose (50 mg/dia por infusão contínua)."
       ]
     },
     "condPt": true,
-    "tituloPt": ""
+    "tituloPt": "Pneumonia adquirida na comunidade: avaliação de corticosteróides"
   }
 ]

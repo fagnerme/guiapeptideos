@@ -54,13 +54,13 @@
     "braco": {
       "nome": "Pegvisomant",
       "texto": "Open-label, non-randomized single arm variable dose study of pegvisomant conducted in a real world setting.",
-      "textoPt": "",
-      "nomePt": ""
+      "textoPt": "Estudo aberto, não randomizado, de dose variável de braço único de pegvisomant, realizado em um ambiente do mundo real.",
+      "nomePt": "Pegvisomante"
     },
     "bracos": 1,
     "intervencaoVerificada": true,
     "esquema": null,
     "condPt": true,
-    "tituloPt": ""
+    "tituloPt": "Controle rigoroso de IGF-1 na acromegalia"
   }
 ]

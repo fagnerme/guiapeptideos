@@ -89,13 +89,13 @@
     "braco": {
       "nome": "Zinc",
       "texto": "Zinc sulphate 10 or 20 mg (elemental zinc) per day. Intervention and placebo given perorally mixed with approximately 5 mL of breastmilk or clean water",
-      "textoPt": "",
-      "nomePt": ""
+      "textoPt": "Sulfato de zinco 10 ou 20 mg (zinco elementar) por dia. Intervenção e placebo administrados por via oral misturados com aproximadamente 5 mL de leite materno ou água limpa",
+      "nomePt": "Zinco"
     },
     "bracos": 2,
     "intervencaoVerificada": true,
     "esquema": null,
     "condPt": true,
-    "tituloPt": ""
+    "tituloPt": "CHIZAP: intervenção baseada na comunidade e em unidades de saúde com zinco como terapia adjuvante para pneumonia infantil"
   }
 ]

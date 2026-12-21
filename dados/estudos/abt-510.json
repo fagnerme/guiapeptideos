@@ -23,8 +23,8 @@
     "braco": {
       "nome": "ABT 510",
       "texto": "The only arm will receive the ABT 510 following standard therapy with radiation and temozolomide chemotherapy concurrent.",
-      "textoPt": "",
-      "nomePt": ""
+      "textoPt": "O único braço receberá o ABT 510 após terapia padrão com radiação e quimioterapia com temozolomida concomitantes.",
+      "nomePt": "ABT 510"
     },
     "bracos": 1,
     "intervencaoVerificada": true,
@@ -34,10 +34,13 @@
       ],
       "trechos": [
         "Doses will be escalated by approximately 50% increments in consecutive cohorts of 3-6 patients until maximum tolerated dose is achieved."
+      ],
+      "trechosPt": [
+        "As doses serão aumentadas em incrementos de aproximadamente 50% em coortes consecutivas de 3-6 pacientes até que a dose máxima tolerada seja alcançada."
       ]
     },
     "condPt": true,
-    "tituloPt": ""
+    "tituloPt": "Um estudo de fase I do ABT 510 para glioblastoma multiforme recentemente diagnosticado"
   },
   {
     "nct": "NCT00113334",

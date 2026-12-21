@@ -41,7 +41,7 @@
     "inicio": "2018",
     "fim": "2023",
     "condicoes": [
-      "Chronic Kidney Diseases",
+      "Doenças Renais Crônicas",
       "Declínio cognitivo"
     ],
     "doses": [
@@ -58,14 +58,14 @@
     "braco": {
       "nome": "Curcumin",
       "texto": "Patients will receive curcumin (Lonvida) 2000 mg PO once a day",
-      "textoPt": "",
-      "nomePt": ""
+      "textoPt": "Os pacientes receberão curcumina (Lonvida) 2.000 mg PO uma vez ao dia",
+      "nomePt": "Curcumina"
     },
     "bracos": 2,
     "intervencaoVerificada": true,
     "esquema": null,
     "condPt": true,
-    "tituloPt": ""
+    "tituloPt": "Curcumina e função vascular e cognitiva em pacientes com doença renal crônica"
   },
   {
     "nct": "NCT05753436",
@@ -93,13 +93,13 @@
     "braco": {
       "nome": "Group 1, Curcumin group",
       "texto": "Group 1, Curcumin group (n=36): Patients will receive conventional treatment co-administrated with Turmeric Curcumin 500 mg thrice daily for 14 weeks.",
-      "textoPt": "",
-      "nomePt": ""
+      "textoPt": "Grupo 1, grupo curcumina (n = 36): os pacientes receberão tratamento convencional coadministrado com curcumina cúrcuma 500 mg três vezes ao dia durante 14 semanas.",
+      "nomePt": "Grupo 1, grupo Curcumina"
     },
     "bracos": 2,
     "intervencaoVerificada": true,
     "esquema": null,
     "condPt": true,
-    "tituloPt": ""
+    "tituloPt": "Efeito da curcumina em pacientes diabéticos com risco cardiovascular aterosclerótico"
   }
 ]

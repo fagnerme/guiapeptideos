@@ -40,7 +40,7 @@
     "inicio": "2014",
     "fim": "2019",
     "condicoes": [
-      "Autosomal Dominant Polycystic Kidney Disease (ADPKD"
+      "Doença renal policística autossômica dominante (DRPAD)"
     ],
     "doses": [
       "120 mg"
@@ -56,12 +56,12 @@
     "braco": {
       "nome": "A - treated group",
       "texto": "",
-      "nomePt": ""
+      "nomePt": "A - grupo tratado"
     },
     "bracos": 2,
     "intervencaoVerificada": true,
     "esquema": null,
     "condPt": true,
-    "tituloPt": ""
+    "tituloPt": "Estudo de lanreotida em doença renal policística"
   }
 ]

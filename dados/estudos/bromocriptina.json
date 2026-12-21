@@ -54,8 +54,8 @@
     "braco": {
       "nome": "Control group",
       "texto": "patients at high risk for OHSS who are receiving conventional treatment either as a prophylaxis (in the form of bromocriptine) or as a management in case of developing OHSS (as continual bromocriptine and fluid monitoring and or paracentesis and or tube thoracostomy)",
-      "textoPt": "",
-      "nomePt": ""
+      "textoPt": "pacientes com alto risco de OHSS que estão recebendo tratamento convencional como profilaxia (na forma de bromocriptina) ou como tratamento em caso de desenvolvimento de OHSS (como bromocriptina contínua e monitoramento de fluidos e/ou paracentese e/ou toracostomia com tubo)",
+      "nomePt": "Grupo de controle"
     },
     "bracos": 3,
     "intervencaoVerificada": true,
@@ -83,13 +83,13 @@
     "braco": {
       "nome": "FTO SNP rs8050136 (CA), Bromocriptine",
       "texto": "Participants with FTO SNP rs8050136 CA receiving Bromocriptine up to 5 mg",
-      "textoPt": "",
-      "nomePt": ""
+      "textoPt": "Participantes com FTO SNP rs8050136 CA recebendo bromocriptina até 5 mg",
+      "nomePt": "FTO SNP rs8050136 (CA), Bromocriptina"
     },
     "bracos": 6,
     "intervencaoVerificada": true,
     "esquema": null,
     "condPt": true,
-    "tituloPt": ""
+    "tituloPt": "Ação da dopamina no metabolismo em relação ao genótipo"
   }
 ]

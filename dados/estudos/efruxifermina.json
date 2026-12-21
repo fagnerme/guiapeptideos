@@ -31,5 +31,36 @@
     "esquema": null,
     "condPt": true,
     "tituloPt": "Um estudo de efruxifermina em indivíduos não cirróticos com esteatohepatite não alcoólica (NASH) confirmada histologicamente"
+  },
+  {
+    "nct": "NCT06161571",
+    "titulo": "A Study Evaluating Efruxifermin in Subjects With Non-invasively Diagnosed Nonalcoholic Steatohepatitis (NASH)/Metabolic Dysfunction-Associated Steatohepatitis (MASH) and Nonalcoholic Fatty Liver Disease (NAFLD)/Metabolic Dysfunction-Associated Steatotic Liver Disease (MASLD)",
+    "fase": "Fase 3",
+    "n": 668,
+    "inicio": "2023",
+    "fim": "2026",
+    "condicoes": [
+      "NASH/MASH",
+      "NAFLD/MASLD"
+    ],
+    "doses": [
+      "50 mg"
+    ],
+    "frequencia": [],
+    "via": [
+      "subcutânea"
+    ],
+    "duracao": "52 semanas",
+    "duracaoOrigem": "desfecho",
+    "braco": {
+      "nome": "EFX 50 mg",
+      "texto": "",
+      "nomePt": "EFE 50 mg"
+    },
+    "bracos": 3,
+    "intervencaoVerificada": true,
+    "esquema": null,
+    "condPt": true,
+    "tituloPt": "Um estudo que avalia a efruxifermina em indivíduos com esteatohepatite não alcoólica diagnosticada de forma não invasiva (NASH) / esteatohepatite associada à disfunção metabólica (MASH) e doença hepática gordurosa não alcoólica (NAFLD) / doença hepática esteatótica associada à disfunção metabólica (MASLD)"
   }
 ]

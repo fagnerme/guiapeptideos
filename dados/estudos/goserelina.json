@@ -7,7 +7,7 @@
     "inicio": "2017",
     "fim": "2018",
     "condicoes": [
-      "Cancer of Prostate"
+      "Câncer de Próstata"
     ],
     "doses": [
       "3,6 mg"
@@ -21,13 +21,13 @@
     "braco": {
       "nome": "Zoladex",
       "texto": "One Zoladex 3.6 mg subcutaneous injection into the anterior abdominal wall",
-      "textoPt": "",
-      "nomePt": ""
+      "textoPt": "Uma injeção subcutânea de Zoladex 3,6 mg na parede abdominal anterior",
+      "nomePt": "Zoladex"
     },
     "bracos": 2,
     "intervencaoVerificada": true,
     "esquema": null,
     "condPt": true,
-    "tituloPt": ""
+    "tituloPt": "Um estudo para avaliar o comparador LY01005 versus goserelina (ZOLADEX®) em pacientes com câncer de próstata"
   }
 ]

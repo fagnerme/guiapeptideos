@@ -57,7 +57,7 @@
     "braco": {
       "nome": "Lira",
       "texto": "",
-      "nomePt": ""
+      "nomePt": "Lira"
     },
     "bracos": 3,
     "intervencaoVerificada": true,
@@ -67,6 +67,9 @@
       ],
       "trechos": [
         "Liraglutide will be started with 0.6 mg and subsequent 0.6 mg weekly dose escalation to 1.8 mg."
+      ],
+      "trechosPt": [
+        "A liraglutida será iniciada com 0,6 mg e subsequente aumento da dose semanal de 0,6 mg para 1,8 mg."
       ]
     },
     "condPt": true,
@@ -97,8 +100,8 @@
     "braco": {
       "nome": "Lira 3.0 mg",
       "texto": "Dose 0.6, 1.2, 1.8, 2.4, 3.0 mg with dose escalation every week",
-      "textoPt": "",
-      "nomePt": ""
+      "textoPt": "Dose 0,6, 1,2, 1,8, 2,4, 3,0 mg com aumento da dose a cada semana",
+      "nomePt": "Lira 3,0 mg"
     },
     "bracos": 16,
     "intervencaoVerificada": true,
@@ -108,9 +111,12 @@
       ],
       "trechos": [
         "Dose 0.6, 1.2, 1.8, 2.4, 3.0 mg with dose escalation every week Once-daily subcutaneous (s.c., under the skin) administration with dose escalation."
+      ],
+      "trechosPt": [
+        "Dose 0,6, 1,2, 1,8, 2,4, 3,0 mg com aumento de dose a cada semana Administração subcutânea (s.c., sob a pele) uma vez ao dia com aumento de dose."
       ]
     },
     "condPt": true,
-    "tituloPt": ""
+    "tituloPt": "Investigação da segurança e eficácia da semaglutida uma vez ao dia em indivíduos obesos sem diabetes mellitus"
   }
 ]

@@ -41,7 +41,7 @@
     "fim": "2011",
     "condicoes": [
       "Mucosite Oral",
-      "Hematopoietic Stem Cell Transplantation"
+      "Transplante de células-tronco hematopoiéticas"
     ],
     "doses": [
       "40, 60, 90 mcg/kg"
@@ -57,14 +57,14 @@
     "braco": {
       "nome": "Dose Level 1",
       "texto": "Palifermin 40 mcg/kg/day intravenous",
-      "textoPt": "",
-      "nomePt": ""
+      "textoPt": "Palifermina 40 mcg/kg/dia intravenosa",
+      "nomePt": "Dose Nível 1"
     },
     "bracos": 3,
     "intervencaoVerificada": true,
     "esquema": null,
     "condPt": true,
-    "tituloPt": ""
+    "tituloPt": "Estudo de escalonamento de dose de palifermina em participantes de pesquisa pediátrica submetidos a transplante alogênico de células-tronco hematopoiéticas"
   },
   {
     "nct": "NCT01163097",
@@ -90,13 +90,13 @@
     "braco": {
       "nome": "Palifermin 40 µg/kg",
       "texto": "Treatment B: palifermin 40 µg/kg/day for three consecutive days as IV bolus injections",
-      "textoPt": "",
-      "nomePt": ""
+      "textoPt": "Tratamento B: palifermina 40 µg/kg/dia durante três dias consecutivos como injeções IV em bolus",
+      "nomePt": "Palifermina 40 µg/kg"
     },
     "bracos": 3,
     "intervencaoVerificada": true,
     "esquema": null,
     "condPt": true,
-    "tituloPt": ""
+    "tituloPt": "Estudo para caracterizar o efeito da heparina na atividade da palifermina"
   }
 ]

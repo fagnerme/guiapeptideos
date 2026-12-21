@@ -92,13 +92,13 @@
     "braco": {
       "nome": "0.005% estriol vaginal gel",
       "texto": "Route: Vaginal. Administration by an applicator inserted deep inside the vagina Dose: 1 g of gel, containing 50 Mcg of estriol Dosage schedule: Weeks 1-3: single daily application Weeks 4-12: twice weekly administration",
-      "textoPt": "",
+      "textoPt": "Via: Vaginal. Administração por um aplicador inserido profundamente na vagina Dose: 1 g de gel, contendo 50 mcg de estriol Esquema de dosagem: Semanas 1-3: aplicação única diária Semanas 4-12: administração duas vezes por semana",
       "nomePt": "Gel vaginal de estriol 0,005%"
     },
     "bracos": 2,
     "intervencaoVerificada": true,
     "esquema": null,
     "condPt": true,
-    "tituloPt": ""
+    "tituloPt": "Um ensaio clínico para avaliar a segurança do gel vaginal de estriol 0,005% em mulheres na pós-menopausa com receptor hormonal positivo com câncer de mama em estágio inicial em tratamento com inibidor de aromatase em ambiente adjuvante"
   }
 ]

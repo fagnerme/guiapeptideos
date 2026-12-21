@@ -7,7 +7,7 @@
     "inicio": "2004",
     "fim": "2007",
     "condicoes": [
-      "Alzheimer´s Disease"
+      "Doença de Alzheimer"
     ],
     "doses": [
       "8 mg"
@@ -21,13 +21,13 @@
     "braco": {
       "nome": "1",
       "texto": "efficacy of the intake of 8 mg of copper daily per os for one year under observation of cognitive status unless unacceptable side effects appear",
-      "textoPt": "",
+      "textoPt": "eficácia da ingestão de 8 mg de cobre diariamente por via oral durante um ano sob observação do estado cognitivo, a menos que apareçam efeitos colaterais inaceitáveis",
       "nomePt": "1"
     },
     "bracos": 2,
     "intervencaoVerificada": true,
     "esquema": null,
     "condPt": true,
-    "tituloPt": ""
+    "tituloPt": "Tratamento com cobre em pacientes com demência de Alzheimer leve"
   }
 ]

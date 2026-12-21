@@ -8,8 +8,8 @@
     "fim": "2023",
     "condicoes": [
       "Hipertensão arterial pulmonar",
-      "Familial Primary Pulmonary Hypertension",
-      "Primary Pulmonary Hypertension"
+      "Hipertensão Pulmonar Primária Familiar",
+      "Hipertensão Pulmonar Primária"
     ],
     "doses": [
       "500 mg",
@@ -27,14 +27,14 @@
     "braco": {
       "nome": "Supplement",
       "texto": "Form: 500 mg L-carnitine tablet Dosage: Subjects 50-90kg: 3g/day Subjects \\<50kg or \\>90kg: 50mg/kg/day Frequency: twice a day for 2 weeks",
-      "textoPt": "",
-      "nomePt": ""
+      "textoPt": "Forma: comprimido de 500 mg de L-carnitina Dosagem: Indivíduos 50-90kg: 3g/dia Indivíduos \\<50kg ou \\>90kg: 50mg/kg/dia Frequência: duas vezes ao dia durante 2 semanas",
+      "nomePt": "Suplemento"
     },
     "bracos": 1,
     "intervencaoVerificada": true,
     "esquema": null,
     "condPt": true,
-    "tituloPt": ""
+    "tituloPt": "Consumo e aumento de carnitina na hipertensão arterial pulmonar"
   },
   {
     "nct": "NCT05355311",
@@ -58,13 +58,13 @@
     "braco": {
       "nome": "L-Carnitine",
       "texto": "L-carnitine is a nutritional supplement and emerging research shows it has neuroprotective properties and may help treat alcohol use disorder and depression, 2.97 g daily for 6 weeks",
-      "textoPt": "",
-      "nomePt": ""
+      "textoPt": "A L-carnitina é um suplemento nutricional e pesquisas emergentes mostram que ela tem propriedades neuroprotetoras e pode ajudar a tratar o transtorno por uso de álcool e a depressão, 2,97 g por dia durante 6 semanas",
+      "nomePt": "L-Carnitina"
     },
     "bracos": 1,
     "intervencaoVerificada": true,
     "esquema": null,
     "condPt": true,
-    "tituloPt": ""
+    "tituloPt": "Melhorando os efeitos do tratamento do álcool com L-carnitina"
   }
 ]

@@ -8,8 +8,8 @@
     "fim": "2021",
     "condicoes": [
       "Insuficiência cardíaca",
-      "Heart Failure With Reduced Ejection Fraction",
-      "Thiamine Deficiency"
+      "Insuficiência Cardíaca com Fração de Ejeção Reduzida",
+      "Deficiência de tiamina"
     ],
     "doses": [
       "500 mg"
@@ -25,8 +25,8 @@
     "braco": {
       "nome": "Thiamine mononitrate 500mg po daily",
       "texto": "3 months on thiamine, followed by 6 week washout period, and then 3 months on placebo arm",
-      "textoPt": "",
-      "nomePt": ""
+      "textoPt": "3 meses com tiamina, seguidos por um período de suspensão de 6 semanas e depois 3 meses com placebo",
+      "nomePt": "Mononitrato de tiamina 500mg VO diariamente"
     },
     "bracos": 2,
     "intervencaoVerificada": true,
@@ -36,10 +36,13 @@
       ],
       "trechos": [
         "3 months on thiamine, followed by 6 week washout period, and then 3 months on placebo arm Capsules"
+      ],
+      "trechosPt": [
+        "3 meses com tiamina, seguido por um período de suspensão de 6 semanas e depois 3 meses com cápsulas do braço placebo"
       ]
     },
     "condPt": true,
-    "tituloPt": ""
+    "tituloPt": "Suplementação de tiamina na insuficiência cardíaca: um ensaio piloto randomizado controlado cruzado"
   },
   {
     "nct": "NCT03389555",
@@ -66,14 +69,14 @@
     "braco": {
       "nome": "Vitamin C, Vitamin B1, Corticosteroids",
       "texto": "The combination of vitamin C, vitamin B1, hydrocortisone :\n\n* Vitamin C (ascorbic acid) 1.5g every 6 hours x 4-days\n* Vitamin B1 (thiamine) 100mg every 6 hours x 4-days\n* Hydrocortisone 50mg every 6 hours x 4-days",
-      "textoPt": "",
-      "nomePt": ""
+      "textoPt": "A combinação de vitamina C, vitamina B1, hidrocortisona :\n\n* Vitamina C (ácido ascórbico) 1,5g a cada 6 horas x 4 dias\n* Vitamina B1 (tiamina) 100 mg a cada 6 horas x 4 dias\n* Hidrocortisona 50 mg a cada 6 horas x 4 dias",
+      "nomePt": "Vitamina C, Vitamina B1, Corticosteroides"
     },
     "bracos": 2,
     "intervencaoVerificada": true,
     "esquema": null,
     "condPt": true,
-    "tituloPt": ""
+    "tituloPt": "Ensaio de ácido ascórbico, corticosteróides e tiamina na sepse (ACTS)"
   },
   {
     "nct": "NCT03550794",
@@ -84,8 +87,8 @@
     "fim": "2022",
     "condicoes": [
       "Sepse",
-      "Kidney Injury",
-      "Thiamine Deficiency"
+      "Lesão renal",
+      "Deficiência de tiamina"
     ],
     "doses": [
       "200 mg"
@@ -99,13 +102,13 @@
     "braco": {
       "nome": "Thiamine",
       "texto": "200mg parenterally administered thiamine hydrochloride given twice daily for a 3 days (6 doses)",
-      "textoPt": "",
+      "textoPt": "200 mg de cloridrato de tiamina administrado por via parenteral administrado duas vezes ao dia durante 3 dias (6 doses)",
       "nomePt": "Tiamina"
     },
     "bracos": 2,
     "intervencaoVerificada": true,
     "esquema": null,
     "condPt": true,
-    "tituloPt": ""
+    "tituloPt": "Tiamina como agente protetor renal no choque séptico"
   }
 ]

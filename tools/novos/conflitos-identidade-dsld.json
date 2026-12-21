@@ -104286,35 +104286,6 @@
       "n": 5877
     },
     {
-      "id": "2188",
-      "nome": "L-Leucine",
-      "cat": "Suplemento e metabólito",
-      "sin": [
-        "leucatine",
-        "l-leucine",
-        "l-leucine/l-leucine akg"
-      ],
-      "fs": 0,
-      "n": 5473
-    },
-    {
-      "id": "2406",
-      "nome": "Valine",
-      "cat": "Suplemento e metabólito",
-      "sin": [
-        "instantized l-valine",
-        "instant l-valine",
-        "l-valine",
-        "l-valine ethyl ester",
-        "l-valine ethyl ester hcl",
-        "l-valine ethyl ester hydrochloride",
-        "l-valine, fermented",
-        "l-valine hydrochloride"
-      ],
-      "fs": 0,
-      "n": 5324
-    },
-    {
       "id": "7470",
       "nome": "IP-6",
       "cat": "Suplemento e metabólito",

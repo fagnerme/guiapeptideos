@@ -1,5 +1,38 @@
 [
   {
+    "nct": "NCT04330690",
+    "titulo": "Treatments for COVID-19: Canadian Arm of the SOLIDARITY Trial",
+    "fase": "Fase 3",
+    "n": 1533,
+    "inicio": "2020",
+    "fim": "2024",
+    "condicoes": [
+      "COVID 19"
+    ],
+    "doses": [
+      "5 mg"
+    ],
+    "frequencia": [
+      "1×/dia"
+    ],
+    "via": [
+      "intravenosa"
+    ],
+    "duracao": "28 dias",
+    "duracaoOrigem": "desfecho",
+    "braco": {
+      "nome": "LSALT Peptide",
+      "texto": "Subjects will be randomized between LSALT vs standard of care.",
+      "textoPt": "Os indivíduos serão randomizados entre LSALT versus tratamento padrão.",
+      "nomePt": "Peptídeo LSALT"
+    },
+    "bracos": 9,
+    "intervencaoVerificada": true,
+    "esquema": null,
+    "condPt": true,
+    "tituloPt": "Tratamentos para COVID-19: braço canadense do ensaio SOLIDARITY"
+  },
+  {
     "nct": "NCT04402957",
     "titulo": "LSALT Peptide vs. Placebo to Prevent ARDS and Acute Kidney Injury in Patients Infected With SARS-CoV-2 (COVID-19)",
     "fase": "Fase 2",

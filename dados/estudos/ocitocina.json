@@ -83,13 +83,13 @@
     "braco": {
       "nome": "Group B",
       "texto": "Participants receive prophylactic oxytocin (5 IU iv) slow administration on delivery of the baby",
-      "textoPt": "",
-      "nomePt": ""
+      "textoPt": "Os participantes recebem ocitocina profilática (5 UI iv) administração lenta no parto do bebê",
+      "nomePt": "Grupo B"
     },
     "bracos": 2,
     "intervencaoVerificada": true,
     "esquema": null,
     "condPt": true,
-    "tituloPt": ""
+    "tituloPt": "Eficácia do ácido tranexâmico na prevenção de hemorragia pós-parto após cesariana eletiva"
   }
 ]

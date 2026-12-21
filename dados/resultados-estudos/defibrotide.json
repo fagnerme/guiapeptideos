@@ -1,0 +1,308 @@
+{
+  "consultado_em": "2026-12-21T17:24:27.027571+00:00",
+  "estudos": [
+    {
+      "nct": "NCT02851407",
+      "titulo": "Study Comparing Efficacy and Safety of Defibrotide vs Best Supportive Care in the Prevention of Hepatic Veno-Occlusive Disease in Adult and Pediatric Patients",
+      "atualizado_em": "2022-03-02",
+      "nivel_evidencia": "humanos",
+      "linhas": [
+        "Condições registradas: Veno-occlusive Disease",
+        "Participantes inscritos: 372. Sexo: ALL; idade mínima: 1 Month; idade máxima: não informada.",
+        "Desfecho primário: Veno-occlusive Disease (VOD)-Free Survival by Day +30 Post-Hematopoietic Stem Cell Transplant (HSCT) Per the Independent Endpoint Adjudication Committee (EPAC). Período: Day +30 Post-HSCT. Medida: NUMBER; unidade: KM Estimate % of participants.",
+        "Descrição do desfecho: VOD-free survival is a composite of survival status and VOD occurrence as determined by modified Seattle criteria adjudicated by a blinded independent EPAC. An event is defined as a VOD diagnosis (as assessed by the EPAC) or death, whichever, is earlier, up to and including Day +30 post-HSCT. The values reported below are participants who did not experience VOD or death by Day +30 post-HSCT.",
+        "População analisada: VOD-free survival was assessed using the Intent-to-Treat Analysis Set.",
+        "Grupo Defibrotide Prophylaxis: Defibrotide was administered intravenously at a dose of 6.25mg/kg/day in 4 divided doses by IV infusion over 2 hours in addition to best supportive care within 24 hours before the first dose of the conditioning regimen and continued (for those participants without a VOD diagnosis) for a recommended minimum of 21 days and end no later than Day +30 post-HSCT.",
+        "Grupo Best Supportive Care: Best supportive care alone (without the addition of defibrotide) according to institutional guidelines and participant need, was administered on the first day of conditioning and continued until Day +30 post HSCT or hospital discharge, whichever was sooner, or diagnosis of VOD, if applicable.",
+        "Desfecho primário: Veno-occlusive Disease (VOD)-Free Survival by Day +30 Post-Hematopoietic Stem Cell Transplant (HSCT) Per the Independent Endpoint Adjudication Committee (EPAC); período: Day +30 Post-HSCT; medida: NUMBER; unidade: KM Estimate % of participants. Defibrotide Prophylaxis: 66.8; Best Supportive Care: 72.5",
+        "Denominadores registrados (grupo, Participants): Defibrotide Prophylaxis: 190; Best Supportive Care: 182"
+      ],
+      "preservado": false,
+      "consultado_em_registro": "2026-12-21T17:24:27.027571+00:00",
+      "contexto_original": {
+        "fonte": "https://clinicaltrials.gov/study/NCT02851407",
+        "condicoes": [
+          "Veno-occlusive Disease"
+        ],
+        "intervencoes": [
+          {
+            "type": "DRUG",
+            "name": "Defibrotide",
+            "armGroupLabels": [
+              "Defibrotide"
+            ]
+          },
+          {
+            "type": "OTHER",
+            "name": "Best Supportive Care",
+            "armGroupLabels": [
+              "Best Supportive Care"
+            ]
+          }
+        ],
+        "desenho": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE3"
+          ],
+          "designInfo": {
+            "allocation": "RANDOMIZED",
+            "interventionModel": "PARALLEL",
+            "primaryPurpose": "PREVENTION",
+            "maskingInfo": {
+              "masking": "NONE"
+            }
+          },
+          "enrollmentInfo": {
+            "count": 372,
+            "type": "ACTUAL"
+          }
+        },
+        "elegibilidade": {
+          "eligibilityCriteria": "Inclusion Criteria:\n\n1. Patient must be above the age of 1 month as of the start date of study treatment.\n2. Patient must be scheduled to undergo allogeneic hematopoietic stem cell transplant (HSCT) (adults or pediatric patients) or autologous HSCT (pediatric patients only) and be at high risk or very high risk of developing veno-occlusive disease (VOD).\n3. Female patients (and female partners of male patients) of childbearing potential who are sexually active must agree to use a highly effective method of contraception with their partners during exposure to defibrotide and for 1 week after the last dose of defibrotide.\n4. Adult patients must be able to understand and sign a written informed consent. For minor patients, the parent/legal guardian or representative must be able to understand and sign a written informed consent. Assent, when appropriate, will be obtained according to institutional guidelines.\n\nExclusion Criteria:\n\n1. Patient has hemodynamic instability within 24 hours before the start of study treatment.\n2. Patient has acute bleeding that is clinically significant within 24 hours before the start of study treatment.\n3. Patient used any medication that increases the risk of bleeding within 24 hours before the start of study treatment.\n4. Patient is using or plans to use an investigational agent for the prevention or treatment of VOD.\n5. Patient, in the opinion of the investigator, may not be able to comply with the safety monitoring requirements of the study.\n6. Patient or parent/legal guardian or representative has a psychiatric illness that would prevent the patient or parent/legal guardian or representative from giving informed consent and/or assent.\n7. Patient has a serious active disease or co-morbid medical condition, as judged by the investigator, which would interfere with the conduct of this study.\n8. Patient is pregnant or lactating and does not agree to stop breastfeeding.\n9. Patient has a known history of hypersensitivity to defibrotide or any of the excipients.\n10. Patient or parent/legal guardian or representative lacks the full mental capacity to understand and sign a written informed consent.\n11. Patient is receiving or plans to receive other investigational therapy during study.",
+          "healthyVolunteers": false,
+          "sex": "ALL",
+          "minimumAge": "1 Month",
+          "stdAges": [
+            "CHILD",
+            "ADULT",
+            "OLDER_ADULT"
+          ]
+        },
+        "desfechos_primarios": [
+          {
+            "title": "Veno-occlusive Disease (VOD)-Free Survival by Day +30 Post-Hematopoietic Stem Cell Transplant (HSCT) Per the Independent Endpoint Adjudication Committee (EPAC)",
+            "description": "VOD-free survival is a composite of survival status and VOD occurrence as determined by modified Seattle criteria adjudicated by a blinded independent EPAC. An event is defined as a VOD diagnosis (as assessed by the EPAC) or death, whichever, is earlier, up to and including Day +30 post-HSCT. The values reported below are participants who did not experience VOD or death by Day +30 post-HSCT.",
+            "populationDescription": "VOD-free survival was assessed using the Intent-to-Treat Analysis Set.",
+            "timeFrame": "Day +30 Post-HSCT",
+            "unitOfMeasure": "KM Estimate % of participants",
+            "paramType": "NUMBER",
+            "dispersionType": "95% Confidence Interval",
+            "groups": [
+              {
+                "id": "OG000",
+                "title": "Defibrotide Prophylaxis",
+                "description": "Defibrotide was administered intravenously at a dose of 6.25mg/kg/day in 4 divided doses by IV infusion over 2 hours in addition to best supportive care within 24 hours before the first dose of the conditioning regimen and continued (for those participants without a VOD diagnosis) for a recommended minimum of 21 days and end no later than Day +30 post-HSCT."
+              },
+              {
+                "id": "OG001",
+                "title": "Best Supportive Care",
+                "description": "Best supportive care alone (without the addition of defibrotide) according to institutional guidelines and participant need, was administered on the first day of conditioning and continued until Day +30 post HSCT or hospital discharge, whichever was sooner, or diagnosis of VOD, if applicable."
+              }
+            ],
+            "denoms": [
+              {
+                "units": "Participants",
+                "counts": [
+                  {
+                    "groupId": "OG000",
+                    "value": "190"
+                  },
+                  {
+                    "groupId": "OG001",
+                    "value": "182"
+                  }
+                ]
+              }
+            ],
+            "classes": [
+              {
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "66.8",
+                        "lowerLimit": "57.8",
+                        "upperLimit": "74.4"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "72.5",
+                        "lowerLimit": "62.3",
+                        "upperLimit": "80.4"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "nct": "NCT00358501",
+      "titulo": "Defibrotide for the Treatment of Severe Hepatic Veno-Occlusive Disease in Hematopoetic Stem Cell Transplant Patients",
+      "atualizado_em": "2017-01-30",
+      "nivel_evidencia": "humanos",
+      "linhas": [
+        "O registro foi encontrado, mas faltam dados estruturados suficientes para apresentar resultados com contexto. Consulte a fonte."
+      ],
+      "preservado": false,
+      "consultado_em_registro": "2026-12-21T17:24:27.027571+00:00",
+      "contexto_original": {
+        "fonte": "https://clinicaltrials.gov/study/NCT00358501",
+        "condicoes": [
+          "Severe Hepatic Veno-Occlusive Disease"
+        ],
+        "intervencoes": [
+          {
+            "type": "DRUG",
+            "name": "Defibrotide",
+            "description": "Defibrotide 6.25 mg/kg i.v. administered four times a day via 2 hour continuous infusion. Minimum duration 21 days.",
+            "armGroupLabels": [
+              "Defibrotide"
+            ]
+          }
+        ],
+        "desenho": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE3"
+          ],
+          "designInfo": {
+            "allocation": "NON_RANDOMIZED",
+            "interventionModel": "SINGLE_GROUP",
+            "primaryPurpose": "TREATMENT",
+            "maskingInfo": {
+              "masking": "NONE"
+            }
+          },
+          "enrollmentInfo": {
+            "count": 134,
+            "type": "ACTUAL"
+          }
+        },
+        "elegibilidade": {
+          "eligibilityCriteria": "Inclusion Criteria:\n\n* Clinical diagnosis of VOD, defined by jaundice (bilirubin \\>/= 2 mg/dL) and at least 2 of the following clinical findings, by Day+21 post stem cell transplant: ascites; weight gain \\>/= 5% above baseline weight; hepatomegaly.\n* Severe VOD, defined as VOD with multi-organ failure, i.e., presence of one or both of the following, by Day+28 post stem cell transplant: renal or pulmonary dysfunction.\n* Provide voluntary written informed consent.\n\nExclusion Criteria:\n\n* Pre-existing (prior to SCT) cirrhosis\n* An alternative diagnosis for weight gain, ascites and jaundice\n* Graft-versus-host disease (GVHD) grade B or higher involving liver or gut or grade C or higher involving skin\n* Prior solid organ transplant\n* Dependent on dialysis prior to and/or at the time of SCT\n* Dependent on oxygen supplementation prior to SCT\n* Significant acute bleeding or hemodynamic instability\n* Requirement for the use of any medications that increase risk of hemorrhage will be excluded from the treatment group",
+          "healthyVolunteers": false,
+          "sex": "ALL",
+          "stdAges": [
+            "CHILD",
+            "ADULT",
+            "OLDER_ADULT"
+          ]
+        },
+        "desfechos_primarios": [
+          {
+            "title": "Survival at Day+100 Following Hematopoietic Stem Cell Transplant",
+            "description": "The 95.1% CI instead of 95% CI is used for the final analysis to provide a small adjustment for the fact that an interim analysis was performed.",
+            "populationDescription": "Intent-to-Treat",
+            "timeFrame": "Day+100 post hematopoietic stem cell transplant",
+            "unitOfMeasure": "percentage of participants",
+            "paramType": "NUMBER",
+            "dispersionType": "95.1% Confidence Interval",
+            "groups": [
+              {
+                "id": "OG000",
+                "title": "Defibrotide",
+                "description": "Defibrotide treatment\n\nDefibrotide: Defibrotide 6.25 mg/kg i.v. administered four times a day via 2 hour continuous infusion. Minimum duration 21 days."
+              },
+              {
+                "id": "OG001",
+                "title": "Historical Control",
+                "description": "The control group was selected from the historical medical charts of patients undergoing HSCT."
+              }
+            ],
+            "denoms": [
+              {
+                "units": "Participants",
+                "counts": [
+                  {
+                    "groupId": "OG000",
+                    "value": "102"
+                  },
+                  {
+                    "groupId": "OG001",
+                    "value": "32"
+                  }
+                ]
+              }
+            ],
+            "classes": [
+              {
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "38.2",
+                        "lowerLimit": "28.8",
+                        "upperLimit": "47.7"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "25.0",
+                        "lowerLimit": "9.9",
+                        "upperLimit": "40.1"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "title": "Complete Response by Day+100 Post Hematopoietic Stem Cell Transplant",
+            "description": "The 95.1% CI instead of 95% CI is used for the final analysis to provide a small adjustment for the fact that an interim analysis was performed.",
+            "populationDescription": "Intent-to-Treat",
+            "timeFrame": "Day+100 post hematopoietic stem cell transplant",
+            "unitOfMeasure": "percentage of participants",
+            "paramType": "NUMBER",
+            "dispersionType": "95.1% Confidence Interval",
+            "groups": [
+              {
+                "id": "OG000",
+                "title": "Defibrotide",
+                "description": "Defibrotide treatment\n\nDefibrotide: Defibrotide 6.25 mg/kg i.v. administered four times a day via 2 hour continuous infusion. Minimum duration 21 days."
+              },
+              {
+                "id": "OG001",
+                "title": "Historical Control",
+                "description": "The control group was selected from the historical medical charts of patients undergoing HSCT."
+              }
+            ],
+            "denoms": [
+              {
+                "units": "Participants",
+                "counts": [
+                  {
+                    "groupId": "OG000",
+                    "value": "102"
+                  },
+                  {
+                    "groupId": "OG001",
+                    "value": "32"
+                  }
+                ]
+              }
+            ],
+            "classes": [
+              {
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "25.5",
+                        "lowerLimit": "17.0",
+                        "upperLimit": "34.0"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "12.5",
+                        "lowerLimit": "1.0",
+                        "upperLimit": "24.0"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

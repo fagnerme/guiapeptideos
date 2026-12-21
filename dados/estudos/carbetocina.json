@@ -40,7 +40,7 @@
     "inicio": "2013",
     "fim": "2015",
     "condicoes": [
-      "Severe Pre-eclampsia, Postpartum Condition or Complication"
+      "Pré-eclâmpsia grave, condição ou complicação pós-parto"
     ],
     "doses": [
       "100 mcg"
@@ -56,14 +56,14 @@
     "braco": {
       "nome": "cabetocin",
       "texto": "a single dose of carbetocin (100 μg in 1 mL ampoule, Pabal) given intravenously after delivery of anterior shoulder",
-      "textoPt": "",
-      "nomePt": ""
+      "textoPt": "uma dose única de carbetocina (100 μg em ampola de 1 mL, Pabal) administrada por via intravenosa após a entrega da parte anterior do ombro",
+      "nomePt": "cabetocina"
     },
     "bracos": 2,
     "intervencaoVerificada": true,
     "esquema": null,
     "condPt": true,
-    "tituloPt": ""
+    "tituloPt": "Prevenção de hemorragia pós-parto em pacientes com pré-eclâmpsia grave usando carbetocina versus misoprostol"
   },
   {
     "nct": "NCT05986266",
@@ -73,7 +73,7 @@
     "inicio": "2023",
     "fim": "2023",
     "condicoes": [
-      "Uterine Fibroid"
+      "Mioma Uterino"
     ],
     "doses": [
       "100 mcg",
@@ -89,13 +89,13 @@
     "braco": {
       "nome": "Group B",
       "texto": "patients will receive adrenalin, infiltration of the serosa and/or myometrium overlying the leiomyoma before uterine incision with a solution composed of 50 ml Bupivacaine HCL 0.25% and 0.5 mg of adrenaline.The anesthesiologist will be informed prior to the injection of the solution to ensure proper monitoring. The solution will be prepared just before the procedure. Before each infiltration, aspiration will be perfo",
-      "textoPt": "",
-      "nomePt": ""
+      "textoPt": "os pacientes receberão adrenalina, infiltração da serosa e/ou miométrio sobrejacente ao leiomioma antes da incisão uterina com solução composta por 50 ml de bupivacaína HCL 0,25% e 0,5 mg de adrenalina. O anestesiologista será informado antes da injeção da solução para garantir o monitoramento adequado. A solução será preparada pouco antes do procedimento. Antes de cada infiltração será realizada aspiração",
+      "nomePt": "Grupo B"
     },
     "bracos": 2,
     "intervencaoVerificada": true,
     "esquema": null,
     "condPt": true,
-    "tituloPt": ""
+    "tituloPt": "Avaliação da eficácia da carbetocina intravenosa versus injeção intramiometrial de adrenalina na redução da perda de sangue"
   }
 ]

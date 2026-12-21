@@ -30,7 +30,7 @@
     "intervencaoVerificada": true,
     "esquema": null,
     "condPt": true,
-    "tituloPt": ""
+    "tituloPt": "Tratamento de extensão aberto com etanercept (TNFR:Fc) para pacientes participantes em ensaios clínicos com etanercept (TNFR:Fc)"
   },
   {
     "nct": "NCT00111436",
@@ -54,14 +54,14 @@
     "braco": {
       "nome": "100 mg",
       "texto": "50 mg twice weekly",
-      "textoPt": "",
-      "nomePt": ""
+      "textoPt": "50 mg duas vezes por semana",
+      "nomePt": "100mg"
     },
     "bracos": 2,
     "intervencaoVerificada": true,
     "esquema": null,
     "condPt": true,
-    "tituloPt": ""
+    "tituloPt": "Avaliando a segurança do etanercept no tratamento da psoríase em adultos"
   },
   {
     "nct": "NCT02115750",
@@ -85,13 +85,13 @@
     "braco": {
       "nome": "Enbrel (etanercept)",
       "texto": "Enbrel 50mg weekly times 24 weeks.",
-      "textoPt": "",
-      "nomePt": ""
+      "textoPt": "Enbrel 50 mg semanalmente, 24 semanas.",
+      "nomePt": "Enbrel (etanercepte)"
     },
     "bracos": 2,
     "intervencaoVerificada": true,
     "esquema": null,
     "condPt": true,
-    "tituloPt": ""
+    "tituloPt": "Comparação de CHS-0214 com Enbrel (Etanercept) em pacientes com artrite reumatóide (AR)"
   }
 ]

@@ -61,7 +61,7 @@
     "intervencaoVerificada": true,
     "esquema": null,
     "condPt": true,
-    "tituloPt": ""
+    "tituloPt": "Investigação de FSH recombinante no tratamento da infertilidade com tecnologia de reprodução assistida (ART) (RITA-1)"
   },
   {
     "nct": "NCT03228680",
@@ -87,13 +87,13 @@
     "braco": {
       "nome": "Follitropin delta",
       "texto": "FE 999049 was administered as single daily subcutaneous injections in the abdomen. Participants randomized to FE 999049 had their individual dose determined on the basis of their anti-Müllerian hormone (AMH) level at screening and their body weight at randomization. The daily FE 999049 dose was fixed throughout the stimulation period. The minimum allowed daily FE 999049 dose was 6 μg and maximum allowed daily dose wa",
-      "textoPt": "",
-      "nomePt": ""
+      "textoPt": "FE 999049 foi administrado como injeções subcutâneas diárias únicas no abdômen. Os participantes randomizados para o FE 999049 tiveram sua dose individual determinada com base no nível do hormônio anti-Mülleriano (AMH) na triagem e no peso corporal na randomização. A dose diária de FE 999049 foi fixada durante todo o período de estimulação. A dose diária mínima permitida de FE 999049 foi de 6 μg e a dose diária máxima permitida foi de 6 μg.",
+      "nomePt": "Folitropina delta"
     },
     "bracos": 2,
     "intervencaoVerificada": true,
     "esquema": null,
     "condPt": true,
-    "tituloPt": ""
+    "tituloPt": "Eficácia e segurança de FE 999049 na estimulação ovariana controlada em mulheres japonesas"
   }
 ]

@@ -69,7 +69,7 @@
     "inicio": "2012",
     "fim": "2017",
     "condicoes": [
-      "Schizo-affective Disorder",
+      "Transtorno Esquizoafetivo",
       "Transtorno bipolar"
     ],
     "doses": [
@@ -84,13 +84,13 @@
     "braco": {
       "nome": "glycine",
       "texto": "Glycine, up to 0.8 g/kg, administered with TID dosing for 6 weeks Double-blind",
-      "textoPt": "",
-      "nomePt": ""
+      "textoPt": "Glicina, até 0,8 g/kg, administrada com dosagem TID por 6 semanas Duplo-cego",
+      "nomePt": "glicina"
     },
     "bracos": 3,
     "intervencaoVerificada": true,
     "esquema": null,
     "condPt": true,
-    "tituloPt": ""
+    "tituloPt": "Neurobiologia de uma mutação no metabolismo da glicina em transtornos psicóticos"
   }
 ]

@@ -87,13 +87,13 @@
     "braco": {
       "nome": "Ubiquinol",
       "texto": "600mg ubiquinol daily for 24 weeks",
-      "textoPt": "",
+      "textoPt": "600 mg de ubiquinol diariamente durante 24 semanas",
       "nomePt": "Ubiquinol"
     },
     "bracos": 2,
     "intervencaoVerificada": true,
     "esquema": null,
     "condPt": true,
-    "tituloPt": ""
+    "tituloPt": "Ubiquinol na doença de Parkinson: segurança, tolerabilidade e efeitos sobre danos oxidativos e biomarcadores mitocondriais"
   }
 ]

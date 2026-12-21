@@ -42,7 +42,7 @@
     "inicio": "2019",
     "fim": "2019",
     "condicoes": [
-      "Psychological Stress"
+      "Estresse Psicológico"
     ],
     "doses": [
       "19,6 mg"
@@ -58,13 +58,13 @@
     "braco": {
       "nome": "Panax ginseng",
       "texto": "Panax ginseng standardized to 19.6 mg of total ginsenosides taken orally once daily in the morning after a meal.",
-      "textoPt": "",
-      "nomePt": ""
+      "textoPt": "Panax ginseng padronizado para 19,6 mg de ginsenosídeos totais tomados por via oral uma vez ao dia pela manhã após uma refeição.",
+      "nomePt": "Panax ginseng"
     },
     "bracos": 3,
     "intervencaoVerificada": true,
     "esquema": null,
     "condPt": true,
-    "tituloPt": ""
+    "tituloPt": "Ginseng HRG80 no estresse e fadiga"
   }
 ]

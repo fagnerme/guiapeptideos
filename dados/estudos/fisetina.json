@@ -74,7 +74,7 @@
     "fim": "2022",
     "condicoes": [
       "COVID 19",
-      "Coronavirus Infection"
+      "Contágio do coronavírus"
     ],
     "doses": [
       "20 mg/kg"
@@ -90,13 +90,13 @@
     "braco": {
       "nome": "Treatment Group",
       "texto": "Subjects will receive treatment drug Fisetin",
-      "textoPt": "",
-      "nomePt": ""
+      "textoPt": "Os participantes receberão o medicamento de tratamento Fisetin",
+      "nomePt": "Grupo de Tratamento"
     },
     "bracos": 2,
     "intervencaoVerificada": true,
     "esquema": null,
     "condPt": true,
-    "tituloPt": ""
+    "tituloPt": "COVFIS-HOME: Estudo piloto COVID-19 de fisetina para aliviar disfunções e diminuir complicações"
   }
 ]

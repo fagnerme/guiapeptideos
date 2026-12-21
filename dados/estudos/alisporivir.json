@@ -25,8 +25,8 @@
     "braco": {
       "nome": "ALV 1000 mg",
       "texto": "Alisporivir (ALV) 600 mg twice daily (BID) for 1 week, followed by ALV 1000 mg once daily (QD) during Weeks 2 to 24.",
-      "textoPt": "",
-      "nomePt": ""
+      "textoPt": "Alisporivir (ALV) 600 mg duas vezes ao dia (BID) durante 1 semana, seguido de ALV 1000 mg uma vez ao dia (QD) durante as semanas 2 a 24.",
+      "nomePt": "ALV 1000mg"
     },
     "bracos": 5,
     "intervencaoVerificada": true,
@@ -42,7 +42,7 @@
     "inicio": "2011",
     "fim": "2011",
     "condicoes": [
-      "Hepatic Insufficiency"
+      "Insuficiência Hepática"
     ],
     "doses": [
       "200 mg"
@@ -56,14 +56,14 @@
     "braco": {
       "nome": "Alisporivir",
       "texto": "Single 200 mg oral dose",
-      "textoPt": "",
-      "nomePt": ""
+      "textoPt": "Dose oral única de 200 mg",
+      "nomePt": "Alisporivir"
     },
     "bracos": 1,
     "intervencaoVerificada": true,
     "esquema": null,
     "condPt": true,
-    "tituloPt": ""
+    "tituloPt": "Avalie a farmacocinética, a segurança e a tolerabilidade do alisporivir em indivíduos com deficiência hepática em comparação com indivíduos saudáveis"
   },
   {
     "nct": "NCT04608214",
@@ -87,13 +87,13 @@
     "braco": {
       "nome": "Alisporivir",
       "texto": "Administration of alisporivir and standard of care (SOC)",
-      "textoPt": "",
-      "nomePt": ""
+      "textoPt": "Administração de alisporivir e tratamento padrão (SOC)",
+      "nomePt": "Alisporivir"
     },
     "bracos": 2,
     "intervencaoVerificada": true,
     "esquema": null,
     "condPt": true,
-    "tituloPt": ""
+    "tituloPt": "Avaliação do Alisporivir para o Tratamento de Pacientes Hospitalizados com Infecções por SARS-CoV-2 (COVID-19)"
   }
 ]

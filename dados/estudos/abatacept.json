@@ -23,14 +23,14 @@
     "braco": {
       "nome": "Treatment B",
       "texto": "Participants will receive abatacept at a single dose 750 mg as IV infusion on Day 1 converted from drug substance by converted from drug substance by the current process.",
-      "textoPt": "",
-      "nomePt": ""
+      "textoPt": "Os participantes receberão abatacept em dose única de 750 mg como infusão IV no Dia 1, convertido de substância medicamentosa por convertido de substância medicamentosa pelo processo atual.",
+      "nomePt": "Tratamento B"
     },
     "bracos": 2,
     "intervencaoVerificada": true,
     "esquema": null,
     "condPt": true,
-    "tituloPt": ""
+    "tituloPt": "Um estudo para avaliar a farmacocinética do abatacept convertido de substância medicamentosa por dois processos diferentes"
   },
   {
     "nct": "NCT00929864",
@@ -56,13 +56,13 @@
     "braco": {
       "nome": "Abatacept",
       "texto": "",
-      "nomePt": ""
+      "nomePt": "Abatacept"
     },
     "bracos": 2,
     "intervencaoVerificada": true,
     "esquema": null,
     "condPt": true,
-    "tituloPt": ""
+    "tituloPt": "Confronto direto entre Abatacept e Adalimumabe"
   },
   {
     "nct": "NCT00410410",
@@ -86,8 +86,8 @@
     "braco": {
       "nome": "abatacept",
       "texto": "1 arm for open-label extension phase (ABA \\~10 mg/kg)",
-      "textoPt": "",
-      "nomePt": ""
+      "textoPt": "1 braço para fase de extensão aberta (ABA \\~10 mg/kg)",
+      "nomePt": "abatacept"
     },
     "bracos": 3,
     "intervencaoVerificada": true,
@@ -97,9 +97,12 @@
       ],
       "trechos": [
         "1 arm for open-label extension phase (ABA \\~10 mg/kg) \\~10 mg/kg, once monthly"
+      ],
+      "trechosPt": [
+        "1 braço para fase de extensão aberta (ABA \\~10 mg/kg) \\~10 mg/kg, uma vez por mês"
       ]
     },
     "condPt": true,
-    "tituloPt": ""
+    "tituloPt": "Um estudo de abatacept em pacientes com colite ulcerativa ativa"
   }
 ]

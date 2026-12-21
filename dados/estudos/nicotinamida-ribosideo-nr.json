@@ -83,7 +83,7 @@
     "inicio": "2020",
     "fim": "2023",
     "condicoes": [
-      "Small Fiber Neuropathy"
+      "Neuropatia de pequenas fibras"
     ],
     "doses": [
       "900 mg"
@@ -99,13 +99,13 @@
     "braco": {
       "nome": "Nicotinamide Riboside",
       "texto": "Experimental group of participants will receive Nicotinamide riboside at a dose of 900 mg twice a day orally.",
-      "textoPt": "",
+      "textoPt": "O grupo experimental de participantes receberá ribosídeo de nicotinamida na dose de 900 mg duas vezes ao dia por via oral.",
       "nomePt": "Ribosídeo de nicotinamida"
     },
     "bracos": 2,
     "intervencaoVerificada": true,
     "esquema": null,
     "condPt": true,
-    "tituloPt": ""
+    "tituloPt": "Avaliação do Ribosídeo de Nicotinamida na Prevenção da Degeneração de Axônios de Fibras Pequenas e Promoção da Regeneração Nervosa"
   }
 ]

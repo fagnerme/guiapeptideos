@@ -54,14 +54,14 @@
     "braco": {
       "nome": "L-citrulline",
       "texto": "L-citrulline (100mg/kg of body weight per day for 2 weeks)",
-      "textoPt": "",
+      "textoPt": "L-citrulina (100mg/kg de peso corporal por dia durante 2 semanas)",
       "nomePt": "L-citrulina"
     },
     "bracos": 2,
     "intervencaoVerificada": true,
     "esquema": null,
     "condPt": true,
-    "tituloPt": ""
+    "tituloPt": "Suplementação de L-citrulina e exposição ao frio"
   },
   {
     "nct": "NCT02104375",
@@ -85,13 +85,13 @@
     "braco": {
       "nome": "L-citrulline",
       "texto": "L-citrulline (6 g/day for 2 weeks)",
-      "textoPt": "",
+      "textoPt": "L-citrulina (6 g/dia durante 2 semanas)",
       "nomePt": "L-citrulina"
     },
     "bracos": 2,
     "intervencaoVerificada": true,
     "esquema": null,
     "condPt": true,
-    "tituloPt": ""
+    "tituloPt": "Suplementação de L-citrulina, exposição ao frio e isquemia muscular pós-exercício"
   }
 ]

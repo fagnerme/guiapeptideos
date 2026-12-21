@@ -74,7 +74,7 @@
     "inicio": "2009",
     "fim": "2011",
     "condicoes": [
-      "Low Bone Mineral Density",
+      "Baixa densidade mineral óssea",
       "Osteoporose pós-menopausa"
     ],
     "doses": [
@@ -91,13 +91,13 @@
     "braco": {
       "nome": "Teriparatide",
       "texto": "Participants received open-label teriparatide 20 μg subcutaneously every day (QD) for 12 months. At month 12 participants ended study participation.",
-      "textoPt": "",
+      "textoPt": "Os participantes receberam teriparatida de rótulo aberto 20 μg por via subcutânea todos os dias (QD) durante 12 meses. No mês 12, os participantes encerraram a participação no estudo.",
       "nomePt": "Teriparatida"
     },
     "bracos": 8,
     "intervencaoVerificada": true,
     "esquema": null,
     "condPt": true,
-    "tituloPt": ""
+    "tituloPt": "Romosozumabe (AMG 785) em mulheres na pós-menopausa com baixa densidade mineral óssea"
   }
 ]

@@ -101,13 +101,13 @@
     "braco": {
       "nome": "Etelcalcetide",
       "texto": "Participants received etelcalcetide administered by intravenous bolus injection at the end of each hemodialysis session three times a week, for 26 weeks.",
-      "textoPt": "",
+      "textoPt": "Os participantes receberam etelcalcetida administrada por injeção intravenosa em bolus no final de cada sessão de hemodiálise, três vezes por semana, durante 26 semanas.",
       "nomePt": "Etelcalcetida"
     },
     "bracos": 2,
     "intervencaoVerificada": true,
     "esquema": null,
     "condPt": true,
-    "tituloPt": ""
+    "tituloPt": "Eficácia e segurança da etelcalcetida (AMG 416) no tratamento do hiperparatireoidismo secundário (HPTS) em pacientes com doença renal crônica em hemodiálise"
   }
 ]

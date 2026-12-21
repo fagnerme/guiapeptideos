@@ -76,7 +76,7 @@
     "inicio": "2022",
     "fim": "2024",
     "condicoes": [
-      "Cold Agglutinin Disease"
+      "Doença de aglutinina fria"
     ],
     "doses": [
       "1.080 mg"
@@ -92,13 +92,13 @@
     "braco": {
       "nome": "Pegcetacoplan Double Blind During Part A",
       "texto": "1080 mg, subcutaneous injection, twice weekly",
-      "textoPt": "",
-      "nomePt": ""
+      "textoPt": "1.080 mg, injeção subcutânea, duas vezes por semana",
+      "nomePt": "Pegcetacoplan duplo-cego durante a parte A"
     },
     "bracos": 4,
     "intervencaoVerificada": true,
     "esquema": null,
     "condPt": true,
-    "tituloPt": ""
+    "tituloPt": "Um estudo para avaliar a eficácia e segurança do Pegcetacoplan em pacientes com doença de aglutininas frias (DAC)"
   }
 ]

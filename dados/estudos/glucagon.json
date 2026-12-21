@@ -21,14 +21,14 @@
     "braco": {
       "nome": "Cohort B1",
       "texto": "Glucagon challenge test",
-      "textoPt": "",
-      "nomePt": ""
+      "textoPt": "Teste de desafio com glucagon",
+      "nomePt": "Coorte B1"
     },
     "bracos": 4,
     "intervencaoVerificada": true,
     "esquema": null,
     "condPt": true,
-    "tituloPt": ""
+    "tituloPt": "Um estudo de fase 1 para avaliar a segurança e tolerabilidade de GSK1362885 em indivíduos saudáveis ​​normais"
   },
   {
     "nct": "NCT02660008",
@@ -52,14 +52,14 @@
     "braco": {
       "nome": "GlucaGen",
       "texto": "GlucaGen (native glucagon) Planned doses: 0.5, 1.0 mg s.c.",
-      "textoPt": "",
-      "nomePt": ""
+      "textoPt": "GlucaGen (glucagon nativo) Doses planejadas: 0,5, 1,0 mg s.c.",
+      "nomePt": "GlucaGen"
     },
     "bracos": 2,
     "intervencaoVerificada": true,
     "esquema": null,
     "condPt": true,
-    "tituloPt": ""
+    "tituloPt": "Doses únicas de ZP4207 Adm. sc para hipoglicêmico TD1 pt. para descrever o PK e PD do ZP4207 como Comp. para Glucagon Comercializado"
   },
   {
     "nct": "NCT02656069",
@@ -84,13 +84,13 @@
     "braco": {
       "nome": "G-Pen first, then Lilly Glucagon",
       "texto": "A single 1 mg subcutaneous (SC) injection of G-Pen (glucagon injection) with a 7-28 day wash-out, followed by a single 1 mg SC injection of Lilly Glucagon (glucagon injection \\[rDNA origin\\])",
-      "textoPt": "",
-      "nomePt": ""
+      "textoPt": "Uma única injeção subcutânea (SC) de 1 mg de G-Pen (injeção de glucagon) com um intervalo de 7 a 28 dias, seguida por uma única injeção SC de 1 mg de Lilly Glucagon (injeção de glucagon \\[origem do rDNA\\])",
+      "nomePt": "G-Pen primeiro, depois Lilly Glucagon"
     },
     "bracos": 2,
     "intervencaoVerificada": true,
     "esquema": null,
     "condPt": true,
-    "tituloPt": ""
+    "tituloPt": "Segurança e eficácia da G-Pen em comparação com o Lilly Glucagon para resgate de hipoglicemia em diabéticos adultos tipo 1"
   }
 ]

@@ -7,7 +7,7 @@
     "inicio": "2011",
     "fim": "2013",
     "condicoes": [
-      "Hepatitis C Virus"
+      "Vírus da Hepatite C"
     ],
     "doses": [
       "1, 1,5, 2, 3 mcg/kg",
@@ -25,13 +25,13 @@
     "braco": {
       "nome": "recombinant interferon",
       "texto": "PEG-IFN-SA 1.0μg/kg for 12 times, Peginterferon alfa-2a 180 μg for 12 times, PEG-IFN-SA 1.5 μg/kg for 12 times, PEG-IFN-SA 2 μg/kg for 12 times, PEG-IFN-SA 3 μg/kg for 12 times, PEG-IFN-SA 1.5μg/kg + ribavirin 0.45g/bid group for 12 times, Intergen 15μg/48hours for 7 times, ribavirin 0.45g/bid for 10 times",
-      "textoPt": "",
-      "nomePt": ""
+      "textoPt": "PEG-IFN-SA 1,0 μg/kg por 12 vezes, Peginterferon alfa-2a 180 μg por 12 vezes, PEG-IFN-SA 1,5 μg/kg por 12 vezes, PEG-IFN-SA 2 μg/kg por 12 vezes, PEG-IFN-SA 3 μg/kg por 12 vezes, PEG-IFN-SA 1,5 μg/kg + ribavirina 0,45g/bid grupo por 12 vezes, Intergen 15μg/48 horas por 7 vezes, ribavirina 0,45g/bid por 10 vezes",
+      "nomePt": "interferon recombinante"
     },
     "bracos": 1,
     "intervencaoVerificada": true,
     "esquema": null,
     "condPt": true,
-    "tituloPt": ""
+    "tituloPt": "Estudo de segurança da variante de interferon recombinante (PEG-IFN-SA) para tratar a doença do HCV"
   }
 ]

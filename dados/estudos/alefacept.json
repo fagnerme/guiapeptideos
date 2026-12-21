@@ -23,14 +23,14 @@
     "braco": {
       "nome": "alefacept",
       "texto": "Determine both the maximum tolerated dose level as well as the optimal immunologic dose and toxicity.",
-      "textoPt": "",
-      "nomePt": ""
+      "textoPt": "Determine o nível de dose máxima tolerada, bem como a dose imunológica ideal e a toxicidade.",
+      "nomePt": "alefacept"
     },
     "bracos": 1,
     "intervencaoVerificada": true,
     "esquema": null,
     "condPt": true,
-    "tituloPt": ""
+    "tituloPt": "Alefacept no tratamento de pacientes com linfoma cutâneo de células T recidivante ou refratário ou linfoma não-Hodgkin periférico de células T"
   },
   {
     "nct": "NCT00376129",

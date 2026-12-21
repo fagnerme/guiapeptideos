@@ -7,8 +7,8 @@
     "inicio": "2018",
     "fim": "2018",
     "condicoes": [
-      "Glutathione",
-      "Skin Whitening"
+      "Glutationa",
+      "Clareamento da pele"
     ],
     "doses": [
       "500 mg"
@@ -24,14 +24,14 @@
     "braco": {
       "nome": "Glutathione Group",
       "texto": "Subjects were randomised to receive Glutathione capsules. The capsules were taken once daily for 12 weeks and evaluated every 4 weeks.",
-      "textoPt": "",
-      "nomePt": ""
+      "textoPt": "Os indivíduos foram randomizados para receber cápsulas de glutationa. As cápsulas foram tomadas uma vez ao dia durante 12 semanas e avaliadas a cada 4 semanas.",
+      "nomePt": "Grupo Glutationa"
     },
     "bracos": 2,
     "intervencaoVerificada": true,
     "esquema": null,
     "condPt": true,
-    "tituloPt": ""
+    "tituloPt": "Glutationa oral como agente clareador da pele"
   },
   {
     "nct": "NCT01016080",
@@ -41,7 +41,7 @@
     "inicio": "2009",
     "fim": "2009",
     "condicoes": [
-      "Skin Whitening"
+      "Clareamento da pele"
     ],
     "doses": [
       "500 mg"
@@ -57,13 +57,13 @@
     "braco": {
       "nome": "oral glutathione",
       "texto": "glutathione, 500 mg, taken orally twice daily",
-      "textoPt": "",
-      "nomePt": ""
+      "textoPt": "glutationa, 500 mg, tomada por via oral duas vezes ao dia",
+      "nomePt": "glutationa oral"
     },
     "bracos": 2,
     "intervencaoVerificada": true,
     "esquema": null,
     "condPt": true,
-    "tituloPt": ""
+    "tituloPt": "Papel da glutationa oral no clareamento da pele"
   }
 ]

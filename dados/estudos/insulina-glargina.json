@@ -65,8 +65,8 @@
     "braco": {
       "nome": "US-Lantus Treatment B (Reference)",
       "texto": "Subjects will receive single doses of Reference Formulation Lantus on Day 1 followed of Treatment periods 1 and 2 by at least 7-21 days washout.",
-      "textoPt": "",
-      "nomePt": ""
+      "textoPt": "Os indivíduos receberão doses únicas da Formulação de Referência Lantus no Dia 1, seguidos dos períodos de tratamento 1 e 2 por pelo menos 7-21 dias de intervalo.",
+      "nomePt": "Tratamento US-Lantus B (referência)"
     },
     "bracos": 2,
     "intervencaoVerificada": true,
@@ -76,9 +76,12 @@
       ],
       "trechos": [
         "Subjects will receive single doses of Reference Formulation Lantus on Day 1 followed of Treatment periods 1 and 2 by at least 7-21 days washout."
+      ],
+      "trechosPt": [
+        "Os indivíduos receberão doses únicas da Formulação de Referência Lantus no Dia 1, seguidos dos períodos de tratamento 1 e 2 por pelo menos 7-21 dias de intervalo."
       ]
     },
     "condPt": true,
-    "tituloPt": ""
+    "tituloPt": "Um estudo para demonstrar a biossimilaridade farmacocinética e farmacodinâmica entre HEC-Glargina e US-Lantus® em voluntários saudáveis ​​do sexo masculino"
   }
 ]

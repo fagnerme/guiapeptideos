@@ -35,7 +35,7 @@
     "inicio": "2015",
     "fim": "2020",
     "condicoes": [
-      "Osteo Arthritis Shoulders"
+      "Osteoartrite Ombros"
     ],
     "doses": [
       "80 mg"
@@ -47,13 +47,13 @@
     "braco": {
       "nome": "Cortisone",
       "texto": "Patients randomized to this arm will receive one (1) ultrasound guided injection of 80mg Depo Medrol cortisone in the glenohumeral joint of the affected shoulder. Procedure time of approximately 10 minutes",
-      "textoPt": "",
+      "textoPt": "Os pacientes randomizados para este braço receberão uma (1) injeção guiada por ultrassom de 80 mg de cortisona Depo Medrol na articulação glenoumeral do ombro afetado. Tempo de procedimento de aproximadamente 10 minutos",
       "nomePt": "Cortisona"
     },
     "bracos": 2,
     "intervencaoVerificada": true,
     "esquema": null,
     "condPt": true,
-    "tituloPt": ""
+    "tituloPt": "BMA vs Cortisona para Osteoartrite Glenoumeral"
   }
 ]

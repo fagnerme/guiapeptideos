@@ -23,14 +23,14 @@
     "braco": {
       "nome": "1",
       "texto": "The dietary supplement is 400 mg/day of the omega 3 fatty acid docosahexaenoic acid . The docosahexaenoic acid is provided in triglycerides from Martek Biosciences, Maryland. The supplement is a blend of soybean and canola oil, blended to resemble the usual fat composition of the diet. Both the supplement and placebo provide a total of about 10 calories per day to the diet.",
-      "textoPt": "",
+      "textoPt": "O suplemento dietético é de 400 mg/dia de ácido graxo ômega 3, ácido docosahexaenóico. O ácido docosahexaenóico é fornecido em triglicerídeos pela Martek Biosciences, Maryland. O suplemento é uma mistura de óleo de soja e canola, misturado para se assemelhar à composição usual de gordura da dieta. Tanto o suplemento quanto o placebo fornecem um total de cerca de 10 calorias por dia à dieta.",
       "nomePt": "1"
     },
     "bracos": 2,
     "intervencaoVerificada": true,
     "esquema": null,
     "condPt": true,
-    "tituloPt": ""
+    "tituloPt": "Requisitos de ácidos graxos N-3 para o desenvolvimento humano"
   },
   {
     "nct": "NCT00970489",
@@ -60,6 +60,6 @@
     "intervencaoVerificada": true,
     "esquema": null,
     "condPt": true,
-    "tituloPt": ""
+    "tituloPt": "Ácidos graxos ômega-3 para prevenção de fibrilação atrial pós-operatória"
   }
 ]

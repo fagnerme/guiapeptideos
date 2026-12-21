@@ -21,13 +21,13 @@
     "braco": {
       "nome": "Rhu-pGSN",
       "texto": "Recombinant human plasma gelsolin reconstituted for slow bolus injection.",
-      "textoPt": "",
-      "nomePt": ""
+      "textoPt": "Gelsolina plasmática humana recombinante reconstituída para injeção lenta em bolus.",
+      "nomePt": "Rhu-pGSN"
     },
     "bracos": 2,
     "intervencaoVerificada": true,
     "esquema": null,
     "condPt": true,
-    "tituloPt": ""
+    "tituloPt": "Rhu-pGSN para pneumonia grave por Covid-19"
   }
 ]

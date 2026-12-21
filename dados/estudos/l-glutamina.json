@@ -55,13 +55,13 @@
     "braco": {
       "nome": "Glutamine",
       "texto": "TrophAmine (B. Braun/McGaw) with cysteine hydrochloride (40mg/gm amino acids) with L-glutamine added (20% of the total amount of amino acids)",
-      "textoPt": "",
-      "nomePt": ""
+      "textoPt": "TrophAmine (B. Braun/McGaw) com cloridrato de cisteína (40 mg/g de aminoácidos) com adição de L-glutamina (20% da quantidade total de aminoácidos)",
+      "nomePt": "Glutamina"
     },
     "bracos": 2,
     "intervencaoVerificada": true,
     "esquema": null,
     "condPt": true,
-    "tituloPt": ""
+    "tituloPt": "Suplementação de glutamina para prevenir morte ou infecção em bebês extremamente prematuros"
   }
 ]

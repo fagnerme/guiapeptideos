@@ -56,13 +56,13 @@
     "braco": {
       "nome": "Exenatide ER 2.0 mg",
       "texto": "",
-      "nomePt": ""
+      "nomePt": "Exenatida ER 2,0 mg"
     },
     "bracos": 2,
     "intervencaoVerificada": true,
     "esquema": null,
     "condPt": true,
-    "tituloPt": ""
+    "tituloPt": "Eficácia e segurança da semaglutida uma vez por semana versus exenatida ER 2,0 mg uma vez por semana como complemento de 1-2 medicamentos antidiabéticos orais (OADs) em indivíduos com diabetes tipo 2"
   },
   {
     "nct": "NCT00717457",
@@ -86,12 +86,12 @@
     "braco": {
       "nome": "exenatide",
       "texto": "",
-      "nomePt": ""
+      "nomePt": "exenatida"
     },
     "bracos": 3,
     "intervencaoVerificada": true,
     "esquema": null,
     "condPt": true,
-    "tituloPt": ""
+    "tituloPt": "Um estudo de taspoglutida versus exenatida para o tratamento de pacientes com diabetes mellitus tipo 2 inadequadamente controlados com metformina, tiazolidinediona ou uma combinação de ambos."
   }
 ]

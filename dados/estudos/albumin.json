@@ -7,9 +7,9 @@
     "inicio": "2023",
     "fim": "2024",
     "condicoes": [
-      "Stroke, Acute Ischemic",
-      "Albumin",
-      "Endovascular Procedures"
+      "Acidente Vascular Cerebral Isquêmico Agudo",
+      "Albumina",
+      "Procedimentos Endovasculares"
     ],
     "doses": [
       "0,25, 0,35, 0,4, 0,45, 0,5, 0,55, 0,6 g/kg"
@@ -23,7 +23,7 @@
     "braco": {
       "nome": "Intra-arterial albumin infusion",
       "texto": "",
-      "nomePt": ""
+      "nomePt": "Infusão intra-arterial de albumina"
     },
     "bracos": 1,
     "intervencaoVerificada": true,
@@ -33,9 +33,12 @@
       ],
       "trechos": [
         "In the first phase of the study, a 3 + 3 dose-escalation study with 7 doses (0.25g/kg, 0.35g/kg, 0.40g/kg, 0.45g/kg, 0.5g/kg, 0.55g/kg, 0.60g/kg)."
+      ],
+      "trechosPt": [
+        "Na primeira fase do estudo, um estudo de escalonamento de dose 3 + 3 com 7 doses (0,25g/kg, 0,35g/kg, 0,40g/kg, 0,45g/kg, 0,5g/kg, 0,55g/kg, 0,60g/kg)."
       ]
     },
     "condPt": true,
-    "tituloPt": ""
+    "tituloPt": "Infusão intra-arterial de albumina após terapia endovascular para pacientes com AVC"
   }
 ]

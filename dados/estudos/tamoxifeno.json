@@ -40,7 +40,7 @@
     "fim": "2016",
     "condicoes": [
       "Câncer de mama",
-      "Mammographic Density"
+      "Densidade Mamográfica"
     ],
     "doses": [
       "10, 20 mg"
@@ -56,14 +56,14 @@
     "braco": {
       "nome": "Tamoxifen 10mg",
       "texto": "Randomised dose of daily oral Tamoxifen 10mg, for 180 days",
-      "textoPt": "",
-      "nomePt": ""
+      "textoPt": "Dose randomizada de Tamoxifeno oral diário 10mg, por 180 dias",
+      "nomePt": "Tamoxifeno 10mg"
     },
     "bracos": 2,
     "intervencaoVerificada": true,
     "esquema": null,
     "condPt": true,
-    "tituloPt": ""
+    "tituloPt": "Estudo Intervencionista Karolinska de Densidade Mamográfica (Karisma-1)"
   },
   {
     "nct": "NCT00784862",
@@ -89,13 +89,13 @@
     "braco": {
       "nome": "3",
       "texto": "Arimidex 1mg + Nolvadex 20mg",
-      "textoPt": "",
+      "textoPt": "Arimidex 1mg + Nolvadex 20mg",
       "nomePt": "3"
     },
     "bracos": 3,
     "intervencaoVerificada": true,
     "esquema": null,
     "condPt": true,
-    "tituloPt": ""
+    "tituloPt": "ATAC - Subprotocolo de Farmacocinética (PK)"
   }
 ]

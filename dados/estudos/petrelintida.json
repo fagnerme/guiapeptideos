@@ -23,13 +23,13 @@
     "braco": {
       "nome": "Petrelintide 1.0 mg",
       "texto": "Participants will self-inject petrelintide 1.0 mg subcutaneously once a week.",
-      "textoPt": "",
-      "nomePt": ""
+      "textoPt": "Os participantes autoinjetarão petrelintida 1,0 mg por via subcutânea uma vez por semana.",
+      "nomePt": "Petrelintida 1,0 mg"
     },
     "bracos": 6,
     "intervencaoVerificada": true,
     "esquema": null,
     "condPt": true,
-    "tituloPt": ""
+    "tituloPt": "Petrelintida versus placebo uma vez por semana para obesidade ou sobrepeso com comorbidades"
   }
 ]

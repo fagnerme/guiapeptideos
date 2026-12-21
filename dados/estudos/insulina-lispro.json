@@ -23,13 +23,13 @@
     "braco": {
       "nome": "Formulation C",
       "texto": "Insulin Lispro for subcutaneous application",
-      "textoPt": "",
-      "nomePt": ""
+      "textoPt": "Insulina Lispro para aplicação subcutânea",
+      "nomePt": "Formulação C"
     },
     "bracos": 3,
     "intervencaoVerificada": true,
     "esquema": null,
     "condPt": true,
-    "tituloPt": ""
+    "tituloPt": "Um estudo avaliando a bioequivalência do VIAject®7 em comparação com o VIAject®25 e comparando as propriedades farmacocinéticas e farmacodinâmicas do VIAject®7 com a insulina Lispro em indivíduos com diabetes mellitus tipo 1"
   }
 ]

@@ -24,14 +24,14 @@
     "braco": {
       "nome": "IV Dasiglucagon",
       "texto": "Dasiglucagon 0.1, 0.3, 0.6, 1.5 or 2.0 mg administered IV as a single dose",
-      "textoPt": "",
-      "nomePt": ""
+      "textoPt": "Dasiglucagon 0,1, 0,3, 0,6, 1,5 ou 2,0 mg administrado IV em dose única",
+      "nomePt": "Dasiglucagon IV"
     },
     "bracos": 3,
     "intervencaoVerificada": true,
     "esquema": null,
     "condPt": true,
-    "tituloPt": ""
+    "tituloPt": "Avaliação da segurança, tolerabilidade e biodisponibilidade do Dasiglucagon após administração subcutânea (SC) em comparação com administração IV"
   },
   {
     "nct": "NCT03941236",

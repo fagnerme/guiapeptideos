@@ -7,7 +7,7 @@
     "inicio": "2020",
     "fim": "2021",
     "condicoes": [
-      "Subcutaneous Fat"
+      "Gordura Subcutânea"
     ],
     "doses": [
       "320, 480, 640, 800 mg"
@@ -21,14 +21,14 @@
     "braco": {
       "nome": "CBL-514 480 mg",
       "texto": "CBL-514 will be administered via injection into the abdomen subcutaneous adipose layer.",
-      "textoPt": "",
-      "nomePt": ""
+      "textoPt": "CBL-514 será administrado por injeção na camada adiposa subcutânea do abdômen.",
+      "nomePt": "CBL-514 480mg"
     },
     "bracos": 4,
     "intervencaoVerificada": true,
     "esquema": null,
     "condPt": true,
-    "tituloPt": ""
+    "tituloPt": "Um estudo para avaliar a eficácia, segurança e tolerabilidade da injeção de CBL-514 para redução de gordura subcutânea (estágio 1)"
   },
   {
     "nct": "NCT05234736",
@@ -38,7 +38,7 @@
     "inicio": "2022",
     "fim": "2022",
     "condicoes": [
-      "Subcutaneous Fat"
+      "Gordura Subcutânea"
     ],
     "doses": [
       "2, 800 mg"
@@ -52,14 +52,14 @@
     "braco": {
       "nome": "CBL-514",
       "texto": "All 10 participants enrolled in the study will receive a single course of treatment with CBL-514 800 mg (unit dose: 2.0 mg/cm\\^2) on the abdomen (administered as multiple subcutaneous injections) on Day 1 only.",
-      "textoPt": "",
-      "nomePt": ""
+      "textoPt": "Todos os 10 participantes inscritos no estudo receberão um único curso de tratamento com CBL-514 800 mg (dose unitária: 2,0 mg/cm\\^2) no abdômen (administrado como múltiplas injeções subcutâneas) apenas no Dia 1.",
+      "nomePt": "CBL-514"
     },
     "bracos": 1,
     "intervencaoVerificada": true,
     "esquema": null,
     "condPt": true,
-    "tituloPt": ""
+    "tituloPt": "Um estudo para avaliar o perfil farmacocinético da injeção de CBL-514 em voluntários saudáveis"
   },
   {
     "nct": "NCT04698642",
@@ -69,7 +69,7 @@
     "inicio": "2020",
     "fim": "2020",
     "condicoes": [
-      "Subcutaneous Fat"
+      "Gordura Subcutânea"
     ],
     "doses": [
       "1,2, 1,6, 2, 180, 240, 300 mg"
@@ -81,13 +81,13 @@
     "braco": {
       "nome": "CBL-514 180 mg, 1.2 mg/cm^2",
       "texto": "CBL-514 will be administrated with the grid spacing of 2.5 cm\\^2",
-      "textoPt": "",
-      "nomePt": ""
+      "textoPt": "CBL-514 será administrado com espaçamento de grade de 2,5 cm\\^2",
+      "nomePt": "CBL-514 180 mg, 1,2 mg/cm^2"
     },
     "bracos": 3,
     "intervencaoVerificada": true,
     "esquema": null,
     "condPt": true,
-    "tituloPt": ""
+    "tituloPt": "Um estudo para avaliar a segurança, tolerabilidade e eficácia preliminar da injeção de CBL-514 para reduzir a convexidade ou plenitude da gordura subcutânea abdominal"
   }
 ]

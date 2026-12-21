@@ -7,9 +7,9 @@
     "inicio": "2014",
     "fim": "2016",
     "condicoes": [
-      "Gastroesophageal Reflux Disease",
+      "Doença do refluxo gastroesofágico",
       "DRGE",
-      "Acid Reflux"
+      "Refluxo ácido"
     ],
     "doses": [
       "250 mg"
@@ -25,14 +25,14 @@
     "braco": {
       "nome": "Quercetin",
       "texto": "Two 250 mg capsules of oral quercetin (Q) twice-a-day (BID) one hour before meals with a glass of water for 6 weeks.",
-      "textoPt": "",
-      "nomePt": ""
+      "textoPt": "Duas cápsulas de 250 mg de quercetina (Q) oral duas vezes ao dia (BID) uma hora antes das refeições com um copo de água durante 6 semanas.",
+      "nomePt": "Quercetina"
     },
     "bracos": 1,
     "intervencaoVerificada": true,
     "esquema": null,
     "condPt": true,
-    "tituloPt": ""
+    "tituloPt": "A quercetina pode aumentar a Claudina-4 e melhorar a função da barreira esofágica na DRGE?"
   },
   {
     "nct": "NCT04907253",
@@ -56,14 +56,14 @@
     "braco": {
       "nome": "Quercetin",
       "texto": "Patients receiving 500 mg quercetin twice daily",
-      "textoPt": "",
-      "nomePt": ""
+      "textoPt": "Pacientes recebendo 500 mg de quercetina duas vezes ao dia",
+      "nomePt": "Quercetina"
     },
     "bracos": 2,
     "intervencaoVerificada": true,
     "esquema": null,
     "condPt": true,
-    "tituloPt": ""
+    "tituloPt": "Quercetina em cirurgia de revascularização do miocárdio"
   },
   {
     "nct": "NCT06650891",
@@ -73,8 +73,8 @@
     "inicio": "2024",
     "fim": "2025",
     "condicoes": [
-      "Post Operative Pain",
-      "Cesarean Section Complications"
+      "Dor pós-operatória",
+      "Complicações da cesariana"
     ],
     "doses": [
       "500 mg"
@@ -88,13 +88,13 @@
     "braco": {
       "nome": "Quercetin",
       "texto": "receive 500mg of oral quercetin 1 hour preoperatively.",
-      "textoPt": "",
-      "nomePt": ""
+      "textoPt": "receber 500 mg de quercetina oral 1 hora antes da cirurgia.",
+      "nomePt": "Quercetina"
     },
     "bracos": 2,
     "intervencaoVerificada": true,
     "esquema": null,
     "condPt": true,
-    "tituloPt": ""
+    "tituloPt": "Efeito da quercetina na dor pós-cesariana"
   }
 ]

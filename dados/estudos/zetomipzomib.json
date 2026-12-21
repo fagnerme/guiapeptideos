@@ -23,8 +23,8 @@
     "braco": {
       "nome": "zetomipzomib + standard-of-care (glucocorticoids)",
       "texto": "Initial 30 mg dose of zetomipzomib, followed by weekly 60 mg doses of zetomipzomib, for the remaining 23 weeks of the treatment period.",
-      "textoPt": "",
-      "nomePt": ""
+      "textoPt": "Dose inicial de 30 mg de zetomipzomibe, seguida por doses semanais de 60 mg de zetomipzomibe, durante as 23 semanas restantes do período de tratamento.",
+      "nomePt": "zetomipzomibe + tratamento padrão (glicocorticóides)"
     },
     "bracos": 3,
     "intervencaoVerificada": true,

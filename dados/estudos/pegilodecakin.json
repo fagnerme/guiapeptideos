@@ -25,8 +25,8 @@
     "braco": {
       "nome": "Part A: Pegilodecakin 0.08/0.1 mg",
       "texto": "Participants received 0.08 or 0.1 mg of Pegilodecakin once daily (QD) administered subcutaneously (SC).\n\nStudy treatment continued until disease progression, death, unacceptable toxicity, or end of trial.",
-      "textoPt": "",
-      "nomePt": ""
+      "textoPt": "Os participantes receberam 0,08 ou 0,1 mg de Pegilodecakin uma vez ao dia (QD) administrado por via subcutânea (SC).\n\nO tratamento do estudo continuou até progressão da doença, morte, toxicidade inaceitável ou final do ensaio.",
+      "nomePt": "Parte A: Pegilodecacina 0,08/0,1 mg"
     },
     "bracos": 23,
     "intervencaoVerificada": true,
@@ -67,17 +67,17 @@
     "tituloPt": "Um estudo para avaliar a farmacocinética em participantes após dosagem de pegilodecacina (LY3500518)"
   },
   {
-    "nct": "NCT03381547",
-    "titulo": "A 3-Way Crossover Study to Evaluate the Pharmacokinetics in Participants After Dosing With Pegilodecakin (LY3500518)",
+    "nct": "NCT04194892",
+    "titulo": "A Crossover Study to Evaluate Pegilodecakin (LY3500518) in Healthy Participants",
     "fase": "Fase 1",
     "n": 12,
-    "inicio": "2017",
+    "inicio": "2018",
     "fim": "2018",
     "condicoes": [
       "Sujeitos Adultos Saudáveis"
     ],
     "doses": [
-      "0,4, 0,8, 1,6 mg"
+      "0,8 mg"
     ],
     "frequencia": [],
     "via": [
@@ -86,15 +86,15 @@
     "duracao": null,
     "duracaoOrigem": null,
     "braco": {
-      "nome": "Pegilodecakin: Treatment A",
-      "texto": "Participants received AM0010 (pegilodecakin) subcutaneous (SQ) doses of 0.8 mg at 4 mg/mL administered as 0.2 mL injections for body weight ≤80 kg and SQ doses of 1.6 mg at 4 mg/mL administered as 0.4 mL injections for body weight \\>80 kg.",
-      "textoPt": "",
-      "nomePt": ""
+      "nome": "Pegilodecakin Vial",
+      "texto": "Participants received Pegilodecakin subcutaneous (SQ) doses of 0.8 milligrams (mg) at 4 milligrams per milliliter (mg/mL) administered as 0.2 mL injections from a vial drawn into a conventional syringe",
+      "textoPt": "Os participantes receberam doses subcutâneas de Pegilodecacina (SQ) de 0,8 miligramas (mg) a 4 miligramas por mililitro (mg/mL) administradas como injeções de 0,2 mL de um frasco colocado em uma seringa convencional",
+      "nomePt": "Frasco de Pegilodecacina"
     },
-    "bracos": 3,
+    "bracos": 2,
     "intervencaoVerificada": true,
     "esquema": null,
     "condPt": true,
-    "tituloPt": ""
+    "tituloPt": "Um estudo cruzado para avaliar a pegilodecacina (LY3500518) em participantes saudáveis"
   }
 ]

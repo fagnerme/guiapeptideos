@@ -1197,6 +1197,11 @@ Object.assign(EXTRA, {
   "Isoleucina": ["Isoleucina, também chamada de L-isoleucina ou ácido (2S,3S)-2-Amino-3-metilpentanóico, é um aminoácido essencial de fórmula C6H13NO2 e peso molecular 131,175 g/mol, que possui cadeia lateral alifática e apolar. É um isômero da leucina, importante na síntese da hemoglobina e na regulação dos níveis sanguíneos de glicose. A ocorrência média da isoleucina em proteínas é de 6%.", "Esta ficha é automática e não traz texto editorial sobre benefícios; consulte os estudos e as revisões nas fontes."],
 });
 
+Object.assign(EXTRA, {
+  "Leucina": ["A leucina é um dos aminoácidos codificados pelo código genético, sendo portanto um dos componentes das proteínas dos seres vivos.", "Esta ficha é automática e não traz texto editorial sobre benefícios; consulte os estudos e as revisões nas fontes."],
+  "Valina": ["A valina (VAL ou V ) é um α-aminoácido de cadeia ramificada usado para a biossíntese de proteínas. Contém um grupamento α-amino e um grupamento ácido α-carboxílico, os quais em pH fisiológico se encontram ionizados, respectivamente, nas formas de NH3+ e COO-, o que lhe confere propriedades anfotéricas, podendo então atuar tanto como um ácido, bem como uma base. Contém ainda uma cadeia lateral hidrocarbonada alifática formada por um grupamento isopropil, caracterizando este aminoácido como apolar. É codificada através de códons iniciados por GU, ou seja, GUA, GUC, GUG e GUU. A fórmula estrutural da valina está demostrada abaixo.", "Esta ficha é automática e não traz texto editorial sobre benefícios; consulte os estudos e as revisões nas fontes."],
+});
+
 PEPTIDES.forEach(p => {
   const e = EXTRA[p.nome];
   p.oQueFaz = e ? e[0] : SEM_DADO;
@@ -1221,3 +1226,5 @@ var AUTO_DADOS = (typeof AUTO_DADOS !== "undefined" ? AUTO_DADOS : []).concat(["
 var AUTO_DADOS = (typeof AUTO_DADOS !== "undefined" ? AUTO_DADOS : []).concat(["ulimorelin", "orotirelin", "relamorelin", "rovatirelin", "danegaptide", "muramyl-dipeptide", "murabutide", "romurtide", "ilatreotide", "mifamurtide", "defibrotide", "gozetotide", "pimelautide", "temurtide", "tabilautide", "almurtide", "etarfolatide", "dazdotuftide", "bevemipretide", "urofollitropin", "albusomatropin"]);
 
 var DSLD_DADOS = (typeof DSLD_DADOS !== "undefined" ? DSLD_DADOS : []).concat(["omega-3", "isoleucina"]);
+
+var DSLD_DADOS = (typeof DSLD_DADOS !== "undefined" ? DSLD_DADOS : []).concat(["leucina", "valina"]);

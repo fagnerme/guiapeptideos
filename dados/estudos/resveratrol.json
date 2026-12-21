@@ -58,14 +58,14 @@
     "braco": {
       "nome": "Resveratrol",
       "texto": "Subjects will take 500 mg by mouth once daily increasing at 13 week intervals to a maximum of 1 gram by mouth twice daily with or without food.",
-      "textoPt": "",
-      "nomePt": ""
+      "textoPt": "Os participantes tomarão 500 mg por via oral uma vez ao dia, aumentando em intervalos de 13 semanas até um máximo de 1 grama por via oral, duas vezes ao dia, com ou sem alimentos.",
+      "nomePt": "Resveratrol"
     },
     "bracos": 2,
     "intervencaoVerificada": true,
     "esquema": null,
     "condPt": true,
-    "tituloPt": ""
+    "tituloPt": "Resveratrol para a doença de Alzheimer"
   },
   {
     "nct": "NCT06131918",
@@ -75,7 +75,7 @@
     "inicio": "2023",
     "fim": "2023",
     "condicoes": [
-      "Peripheral Diabetic Neuropathy"
+      "Neuropatia Diabética Periférica"
     ],
     "doses": [
       "250, 600, 1.500 mg"
@@ -87,13 +87,13 @@
     "braco": {
       "nome": "Resveratrol+ Alpha lipoic acid +Superoxide dismutase",
       "texto": "This group will receive Resveratrol 1500 mg BD Tab Alpha lipoic acid 600 mg BD Tab Superoxide dismutase 250 mg BD",
-      "textoPt": "",
-      "nomePt": ""
+      "textoPt": "Este grupo receberá Resveratrol 1500 mg BD Tab Ácido alfa lipóico 600 mg BD Tab Superóxido dismutase 250 mg BD",
+      "nomePt": "Resveratrol + ácido alfa lipóico + superóxido dismutase"
     },
     "bracos": 4,
     "intervencaoVerificada": true,
     "esquema": null,
     "condPt": true,
-    "tituloPt": ""
+    "tituloPt": "Avaliação da terapia antioxidante em biomarcadores de estresse oxidativo em pacientes diabéticos tipo 2 com neuropatia"
   }
 ]

@@ -7,7 +7,7 @@
     "inicio": "2020",
     "fim": "2023",
     "condicoes": [
-      "Cardiac Disease"
+      "Doença Cardíaca"
     ],
     "doses": [
       "20 UI"
@@ -21,14 +21,14 @@
     "braco": {
       "nome": "use of norepinephrine",
       "texto": "Hemodynamic effect of norepinephrine on the pulmonary circulation in cardiac surgery patients",
-      "textoPt": "",
-      "nomePt": ""
+      "textoPt": "Efeito hemodinâmico da norepinefrina na circulação pulmonar em pacientes de cirurgia cardíaca",
+      "nomePt": "uso de norepinefrina"
     },
     "bracos": 2,
     "intervencaoVerificada": true,
     "esquema": null,
     "condPt": true,
-    "tituloPt": ""
+    "tituloPt": "Efeito hemodinâmico da norepinefrina versus vasopressina na circulação pulmonar em pacientes de cirurgia cardíaca:"
   },
   {
     "nct": "NCT00628550",
@@ -38,7 +38,7 @@
     "inicio": "2008",
     "fim": "2010",
     "condicoes": [
-      "Cardiopulmonary Arrest",
+      "Parada Cardiorrespiratória",
       "Parada cardíaca"
     ],
     "doses": [
@@ -54,14 +54,14 @@
     "braco": {
       "nome": "1",
       "texto": "Pediatric patients that experience in-hospital CPA who remain in cardiac arrest despite CPR and an initial, standard dose of epinephrine (0.01 mg/kg), will be randomly assigned to receive vasopressin (0.8 units/kg) rescue as the second vasopressor medication.",
-      "textoPt": "",
+      "textoPt": "Pacientes pediátricos que apresentam PCR intra-hospitalar e permanecem em parada cardíaca apesar da RCP e de uma dose inicial padrão de epinefrina (0,01 mg/kg), serão designados aleatoriamente para receber resgate de vasopressina (0,8 unidades/kg) como segunda medicação vasopressora.",
       "nomePt": "1"
     },
     "bracos": 2,
     "intervencaoVerificada": true,
     "esquema": null,
     "condPt": true,
-    "tituloPt": ""
+    "tituloPt": "Ensaio de vasopressina e epinefrina em epinefrina apenas para reanimação cardiopulmonar pediátrica hospitalar"
   },
   {
     "nct": "NCT01611935",
@@ -71,7 +71,7 @@
     "inicio": "2013",
     "fim": "2016",
     "condicoes": [
-      "Traumatic Shock"
+      "Choque Traumático"
     ],
     "doses": [
       "0,04, 4 unidades"
@@ -85,7 +85,7 @@
     "braco": {
       "nome": "Vasopressin",
       "texto": "Vasopressin will be given as an initial bolus (4 Units) followed by an infusion titrated between 0 units/min to 0.04 units per min to maintain a mean arterial blood pressure greater than or equal to 65 mmHg",
-      "textoPt": "",
+      "textoPt": "A vasopressina será administrada em bolus inicial (4 unidades) seguido por uma infusão titulada entre 0 unidades/min a 0,04 unidades por minuto para manter uma pressão arterial média maior ou igual a 65 mmHg",
       "nomePt": "Vasopressina"
     },
     "bracos": 2,
@@ -96,9 +96,12 @@
       ],
       "trechos": [
         "Subjects will receive an initial 4 unit bolus followed by an infusion of 0 to 0.04 units titrated to maintain a mean arterial blood pressure of equal to or greater than 65 mmHg for a total of 48 hours."
+      ],
+      "trechosPt": [
+        "Os indivíduos receberão um bolus inicial de 4 unidades seguido por uma infusão de 0 a 0,04 unidades titulada para manter uma pressão arterial média igual ou superior a 65 mmHg por um total de 48 horas."
       ]
     },
     "condPt": true,
-    "tituloPt": ""
+    "tituloPt": "AVERT Shock: Arginina Vasopressina durante a reanimação precoce do choque traumático"
   }
 ]

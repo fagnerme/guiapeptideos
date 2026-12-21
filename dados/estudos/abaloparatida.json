@@ -8,8 +8,8 @@
     "fim": "2021",
     "condicoes": [
       "Osteoporose",
-      "Osteoporosis, Age-Related",
-      "Osteoporosis Localized to Spine"
+      "Osteoporose Relacionada à Idade",
+      "Osteoporose localizada na coluna"
     ],
     "doses": [
       "80 mcg"
@@ -25,13 +25,13 @@
     "braco": {
       "nome": "Abaloparatide",
       "texto": "Participants self-administered daily doses of abaloparatide 80 mcg SC using a single-participant, multiple-use, prefilled injection pen that delivers 30 doses. Participants received a new injection pen every 30 days.",
-      "textoPt": "",
-      "nomePt": ""
+      "textoPt": "Os participantes autoadministraram doses diárias de abaloparatida 80 mcg SC usando uma caneta injetável pré-cheia de uso múltiplo e para um único participante que administra 30 doses. Os participantes receberam uma nova caneta injetável a cada 30 dias.",
+      "nomePt": "Abaloparatida"
     },
     "bracos": 2,
     "intervencaoVerificada": true,
     "esquema": null,
     "condPt": true,
-    "tituloPt": ""
+    "tituloPt": "Segurança e eficácia da abaloparatida-SC em homens com osteoporose (ATOM)"
   }
 ]

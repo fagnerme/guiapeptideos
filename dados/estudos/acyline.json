@@ -25,14 +25,14 @@
     "braco": {
       "nome": "Group 3",
       "texto": "Acyline 300 μg/kg injections every two weeks (2 doses) for 28 days + Testosterone gel 100 mg daily for 28 days + oral anastrozole pill 1 mg daily for 28 days",
-      "textoPt": "",
-      "nomePt": ""
+      "textoPt": "Injeções de acilina 300 μg/kg a cada duas semanas (2 doses) por 28 dias + gel de testosterona 100 mg por dia por 28 dias + comprimido de anastrozol oral 1 mg por dia por 28 dias",
+      "nomePt": "Grupo 3"
     },
     "bracos": 3,
     "intervencaoVerificada": true,
     "esquema": null,
     "condPt": true,
-    "tituloPt": ""
+    "tituloPt": "Regulação hormonal CEP-1 de células progenitoras endoteliais circulantes e HDL-C em homens"
   },
   {
     "nct": "NCT00471185",
@@ -56,13 +56,13 @@
     "braco": {
       "nome": "A",
       "texto": "Subjects will receive progressively increasing doses of 10, 20 and 40 mg of oral acyline, on 3 occasions, each separated by 1 week",
-      "textoPt": "",
+      "textoPt": "Os indivíduos receberão doses progressivamente crescentes de 10, 20 e 40 mg de acilina oral, em 3 ocasiões, cada uma separada por 1 semana",
       "nomePt": "UM"
     },
     "bracos": 1,
     "intervencaoVerificada": true,
     "esquema": null,
     "condPt": true,
-    "tituloPt": ""
+    "tituloPt": "ACY-6 Administração Oral de Acilina"
   }
 ]

@@ -8,8 +8,8 @@
     "fim": "2025",
     "condicoes": [
       "Síndrome dos ovários policísticos",
-      "Anovulation",
-      "Hyperandrogenism"
+      "Anovulação",
+      "Hiperandrogenismo"
     ],
     "doses": [
       "25, 50, 75, 1.000, 2.000, 3.000 mg"
@@ -23,13 +23,13 @@
     "braco": {
       "nome": "Active Treatment with Inositol 1gm/bid",
       "texto": "Women with PCOS will receive daily inositol powder BID as active drug (each dose with 1000 mg of myo-inositol and 25 mg of d-chiro-inositol) over the initial 3 mos RCT period.",
-      "textoPt": "",
-      "nomePt": ""
+      "textoPt": "Mulheres com SOP receberão pó de inositol diariamente BID como medicamento ativo (cada dose com 1000 mg de mio-inositol e 25 mg de d-quiro-inositol) durante o período inicial de 3 meses do RCT.",
+      "nomePt": "Tratamento Ativo com Inositol 1g/bid"
     },
     "bracos": 4,
     "intervencaoVerificada": true,
     "esquema": null,
     "condPt": true,
-    "tituloPt": ""
+    "tituloPt": "Suplementação de inositol para tratar SOP (INSUPP-SOP)"
   }
 ]

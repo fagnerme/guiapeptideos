@@ -63,14 +63,14 @@
     "braco": {
       "nome": "Cohort 1",
       "texto": "Peginesatide starting dose of 0.05 milligram per kilogram (mg/kg) administered subcutaneously (SC) once every 4 weeks (Q4W) for a total of 6 doses.",
-      "textoPt": "",
+      "textoPt": "Dose inicial de peginesatida de 0,05 miligramas por quilograma (mg/kg) administrada por via subcutânea (SC) uma vez a cada 4 semanas (Q4W) para um total de 6 doses.",
       "nomePt": "Coorte 1"
     },
     "bracos": 8,
     "intervencaoVerificada": true,
     "esquema": null,
     "condPt": true,
-    "tituloPt": ""
+    "tituloPt": "Segurança, PD e PK de doses múltiplas de peginesatida para anemia em pacientes com doença renal crônica"
   },
   {
     "nct": "NCT00752609",
@@ -97,12 +97,12 @@
     "braco": {
       "nome": "Peginesatide",
       "texto": "",
-      "nomePt": ""
+      "nomePt": "Peginesatida"
     },
     "bracos": 1,
     "intervencaoVerificada": true,
     "esquema": null,
     "condPt": true,
-    "tituloPt": ""
+    "tituloPt": "Segurança e eficácia da injeção de peginesatida para a manutenção da anemia em participantes com insuficiência renal crônica que estão em hemodiálise ou não necessitam de diálise e previamente tratados com darbepoetina Alfa."
   }
 ]

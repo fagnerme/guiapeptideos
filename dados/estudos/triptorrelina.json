@@ -23,7 +23,7 @@
     "braco": {
       "nome": "2",
       "texto": "triptorelin",
-      "textoPt": "",
+      "textoPt": "triptorelina",
       "nomePt": "2"
     },
     "bracos": 2,
@@ -36,10 +36,14 @@
       "trechos": [
         "Triptorelin treatment will start in the luteal phase at day 21-24 of the menstrual cycle.",
         "If downregulation is not reached within 28 days of pre-treatment with triptorelin, the subject will be discontinued from further hormonal treatment."
+      ],
+      "trechosPt": [
+        "O tratamento com triptorelina começará na fase lútea, nos dias 21-24 do ciclo menstrual.",
+        "Se a regulação negativa não for alcançada dentro de 28 dias após o pré-tratamento com triptorelina, o sujeito será descontinuado do tratamento hormonal adicional."
       ]
     },
     "condPt": true,
-    "tituloPt": ""
+    "tituloPt": "Um estudo para avaliar a eficácia e segurança do tratamento com Ganirelix (Orgalutran®) em mulheres chinesas submetidas à estimulação ovariana controlada para fertilização in vitro (FIV) ou injeção intracitoplasmática de espermatozóides (ICSI) (Estudo 38651) (P05703)"
   },
   {
     "nct": "NCT04189900",
@@ -65,13 +69,13 @@
     "braco": {
       "nome": "Triptorelin",
       "texto": "The subjects in this group receive a single dose treatment. Biologic sample collection (urine) from 48 hours pre-administration to 48 hours post administration.",
-      "textoPt": "",
-      "nomePt": ""
+      "textoPt": "Os indivíduos deste grupo recebem um tratamento de dose única. Coleta de amostras biológicas (urina) de 48 horas antes da administração até 48 horas após a administração.",
+      "nomePt": "Triptorelina"
     },
     "bracos": 1,
     "intervencaoVerificada": true,
     "esquema": null,
     "condPt": true,
-    "tituloPt": ""
+    "tituloPt": "Geração de amostras biológicas positivas para triptorelina para controle antidoping"
   }
 ]

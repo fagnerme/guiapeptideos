@@ -39,8 +39,8 @@
     "fim": "2024",
     "condicoes": [
       "Norepinefrina",
-      "Hypotension",
-      "Anesthesiology"
+      "Hipotensão",
+      "Anestesiologia"
     ],
     "doses": [
       "0,48 mg"
@@ -54,14 +54,14 @@
     "braco": {
       "nome": "Test group",
       "texto": "Immediately use of norepinephrine by intravenous injection using an electric syringe pump, at a dilution of 0.016 mg / ml, at the time of anesthetic induction and without waiting the 1st possible arterial hypotension. Noradrenaline will be started at a dose of 0.48 mg / h and then adapted according to the blood pressure objectives.",
-      "textoPt": "",
+      "textoPt": "Uso imediato de norepinefrina por injeção intravenosa com bomba elétrica de seringa, na diluição de 0,016 mg/ml, no momento da indução anestésica e sem esperar a 1ª hipotensão arterial possível. A noradrenalina será iniciada na dose de 0,48 mg/h e depois adaptada de acordo com os objetivos de pressão arterial.",
       "nomePt": "Grupo de teste"
     },
     "bracos": 2,
     "intervencaoVerificada": true,
     "esquema": null,
     "condPt": true,
-    "tituloPt": ""
+    "tituloPt": "Avaliação do uso precoce de norepinefrina em cirurgia abdominal de grande porte em disfunção orgânica pós-operatória"
   },
   {
     "nct": "NCT03833895",
@@ -71,7 +71,7 @@
     "inicio": "2019",
     "fim": "2019",
     "condicoes": [
-      "Cesarean Section Complications"
+      "Complicações da cesariana"
     ],
     "doses": [
       "0,05 mcg/kg"
@@ -85,13 +85,13 @@
     "braco": {
       "nome": "Group 1 Elements",
       "texto": "Continuously infusion of 0.05ug/kg/min Norepinephrine during the Cesarean Section operation",
-      "textoPt": "",
-      "nomePt": ""
+      "textoPt": "Infusão contínua de 0,05ug/kg/min de norepinefrina durante a operação de cesariana",
+      "nomePt": "Elementos do Grupo 1"
     },
     "bracos": 3,
     "intervencaoVerificada": true,
     "esquema": null,
     "condPt": true,
-    "tituloPt": ""
+    "tituloPt": "A infusão de fenilefrina vs. norepinefrina submetida a cesariana"
   }
 ]

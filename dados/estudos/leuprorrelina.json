@@ -7,8 +7,8 @@
     "inicio": "1992",
     "fim": "2020",
     "condicoes": [
-      "Premenstrual Syndrome",
-      "Menstruation Disturbances"
+      "Síndrome Pré-Menstrual",
+      "Distúrbios menstruais"
     ],
     "doses": [
       "3,75 mg"
@@ -24,14 +24,14 @@
     "braco": {
       "nome": "Study 1, Phase 1, Assignment 2 - GnRH agonist injections (Lupron-L only)",
       "texto": "As part of double Blind randomized trial, participants in Assignment 2 were randomized to 8 weeks of GnRH agonist treatment 3.75 mg given intramuscularly monthly. Those who exhibited a remission of symptoms after 8 weeks continued on to receive one more month of GnRH agonist treatment (12 weeks total) and then entered Study 1, Phase 2.",
-      "textoPt": "",
-      "nomePt": ""
+      "textoPt": "Como parte do ensaio randomizado duplo-cego, os participantes da Tarefa 2 foram randomizados para 8 semanas de tratamento com agonista de GnRH 3,75 mg administrados por via intramuscular mensalmente. Aqueles que apresentaram remissão dos sintomas após 8 semanas continuaram a receber mais um mês de tratamento com agonista de GnRH (12 semanas no total) e depois entraram no Estudo 1, Fase 2.",
+      "nomePt": "Estudo 1, Fase 1, Tarefa 2 - Injeções de agonistas de GnRH (somente Lupron-L)"
     },
     "bracos": 7,
     "intervencaoVerificada": true,
     "esquema": null,
     "condPt": true,
-    "tituloPt": ""
+    "tituloPt": "Um estudo de tratamento para síndrome pré-menstrual (TPM)"
   },
   {
     "nct": "NCT03085095",
@@ -84,13 +84,13 @@
     "braco": {
       "nome": "Lupron Group",
       "texto": "Participants in this group will receive leuprolide acetate (Lupron) treatment for 7 weeks resulting in temporary decreases in testosterone levels.",
-      "textoPt": "",
-      "nomePt": ""
+      "textoPt": "Os participantes deste grupo receberão tratamento com acetato de leuprolida (Lupron) por 7 semanas, resultando em reduções temporárias nos níveis de testosterona.",
+      "nomePt": "Grupo Lupron"
     },
     "bracos": 3,
     "intervencaoVerificada": true,
     "esquema": null,
     "condPt": true,
-    "tituloPt": ""
+    "tituloPt": "Influência dos hormônios masculinos no metabolismo regional da gordura"
   }
 ]

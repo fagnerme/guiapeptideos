@@ -58,8 +58,8 @@
     "braco": {
       "nome": "Lanifibranor (800 mg/day)",
       "texto": "Lanifibranor (800 mg/day): two film-coated tablets of 400 mg each, once-a-day (QD) with food. For oral use. QD for 24 weeks.",
-      "textoPt": "",
-      "nomePt": ""
+      "textoPt": "Lanifibranor (800 mg/dia): dois comprimidos revestidos por película de 400 mg cada, uma vez ao dia (QD) com alimentos. Para uso oral. QD por 24 semanas.",
+      "nomePt": "Lanifibranor (800 mg/dia)"
     },
     "bracos": 3,
     "intervencaoVerificada": true,

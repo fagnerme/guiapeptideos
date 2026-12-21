@@ -57,8 +57,8 @@
     "braco": {
       "nome": "Tesamorelin 12 months (T-T)",
       "texto": "Tesamorelin 2 mg/day for 12 months",
-      "textoPt": "",
-      "nomePt": ""
+      "textoPt": "Tesamorelina 2 mg/dia por 12 meses",
+      "nomePt": "Tesamorelina 12 meses (T-T)"
     },
     "bracos": 3,
     "intervencaoVerificada": true,

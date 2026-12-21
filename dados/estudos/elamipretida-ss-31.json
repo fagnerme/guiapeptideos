@@ -42,7 +42,7 @@
     "inicio": "2016",
     "fim": "2017",
     "condicoes": [
-      "Chronic Heart Failure"
+      "Insuficiência Cardíaca Crônica"
     ],
     "doses": [
       "40 mg"
@@ -65,7 +65,7 @@
     "intervencaoVerificada": true,
     "esquema": null,
     "condPt": true,
-    "tituloPt": ""
+    "tituloPt": "Um estudo para avaliar os efeitos do tratamento de 4 semanas com elamipretida subcutânea na função ventricular esquerda em indivíduos com insuficiência cardíaca estável com fração de ejeção preservada"
   },
   {
     "nct": "NCT05168774",
@@ -75,7 +75,7 @@
     "inicio": "2022",
     "fim": "2024",
     "condicoes": [
-      "Friedreich Ataxia"
+      "Ataxia de Friedreich"
     ],
     "doses": [
       "30, 60 mg"
@@ -91,13 +91,13 @@
     "braco": {
       "nome": "Low Dose (20-30mg)",
       "texto": "Subjects will receive daily subcutaneous (SC) dosing of Elamipretide (20-30 mg) for 52 weeks",
-      "textoPt": "",
-      "nomePt": ""
+      "textoPt": "Os indivíduos receberão dosagem subcutânea diária (SC) de Elamipretide (20-30 mg) por 52 semanas",
+      "nomePt": "Dose Baixa (20-30mg)"
     },
     "bracos": 2,
     "intervencaoVerificada": true,
     "esquema": null,
     "condPt": true,
-    "tituloPt": ""
+    "tituloPt": "Estudo iniciado pelo investigador da FRDA (IIS) com Elamipretide"
   }
 ]

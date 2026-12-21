@@ -8,7 +8,7 @@
     "fim": "",
     "condicoes": [
       "Diabetes tipo 2",
-      "Subclinical Inflammation"
+      "Inflamação Subclínica"
     ],
     "doses": [
       "50, 100 mg"
@@ -22,14 +22,14 @@
     "braco": {
       "nome": "1",
       "texto": "treatment with Acarbose: 2 weeks 1 x 50mg; 2 weeks 3 x 50mg; 16 weeks 3 x 100mg",
-      "textoPt": "",
+      "textoPt": "tratamento com Acarbose: 2 semanas 1 x 50mg; 2 semanas 3 x 50 mg; 16 semanas 3 x 100mg",
       "nomePt": "1"
     },
     "bracos": 2,
     "intervencaoVerificada": true,
     "esquema": null,
     "condPt": true,
-    "tituloPt": ""
+    "tituloPt": "AI(I)DA Acarbose e a inflamação subclínica"
   },
   {
     "nct": "NCT01839344",
@@ -55,14 +55,14 @@
     "braco": {
       "nome": "Acarbose",
       "texto": "Acarbose 100 mg tablet; oral single dose of 100 mg",
-      "textoPt": "",
-      "nomePt": ""
+      "textoPt": "Comprimido de acarbose 100 mg; dose única oral de 100 mg",
+      "nomePt": "Acarbose"
     },
     "bracos": 3,
     "intervencaoVerificada": true,
     "esquema": null,
     "condPt": true,
-    "tituloPt": ""
+    "tituloPt": "Efeitos da quercetina no açúcar no sangue e na função dos vasos sanguíneos no diabetes tipo 2."
   },
   {
     "nct": "NCT01914133",
@@ -72,8 +72,8 @@
     "inicio": "2014",
     "fim": "2021",
     "condicoes": [
-      "Other Specified Hypotension",
-      "Syncope"
+      "Outra hipotensão especificada",
+      "Síncope"
     ],
     "doses": [
       "25, 50 mg"
@@ -85,13 +85,13 @@
     "braco": {
       "nome": "Acarbose",
       "texto": "Screening Meal Test performed and subject meets criteria for Postprandial Hypotension. During the second Meal Test subject will receive Acarbose 50mg and will take Acarbose 25mg with first bite of each of the next 3 meals.",
-      "textoPt": "",
-      "nomePt": ""
+      "textoPt": "Teste de triagem de refeições realizado e o sujeito atende aos critérios para hipotensão pós-prandial. Durante a segunda refeição, o sujeito do teste receberá Acarbose 50mg e tomará Acarbose 25mg na primeira mordida de cada uma das próximas 3 refeições.",
+      "nomePt": "Acarbose"
     },
     "bracos": 3,
     "intervencaoVerificada": true,
     "esquema": null,
     "condPt": true,
-    "tituloPt": ""
+    "tituloPt": "Acarbose e idosos com hipotensão pós-prandial"
   }
 ]

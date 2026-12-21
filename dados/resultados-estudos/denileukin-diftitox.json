@@ -1,0 +1,423 @@
+{
+  "consultado_em": "2026-12-21T17:24:27.860740+00:00",
+  "estudos": [
+    {
+      "nct": "NCT01127451",
+      "titulo": "Study of Denileukin Diftitox in Participants With Stage IIIC and Stage IV Melanoma",
+      "atualizado_em": "2022-04-13",
+      "nivel_evidencia": "humanos",
+      "linhas": [
+        "Condições registradas: Stage IIIC Melanoma; Stage IV Melanoma",
+        "Participantes inscritos: 75. Sexo: ALL; idade mínima: 18 Years; idade máxima: não informada.",
+        "Desfecho primário: Percentage of Participants With Immune-related Overall Response Rate (irORR). Período: From the start of treatment up to 1 year 6 months. Medida: NUMBER; unidade: percentage of participants.",
+        "Descrição do desfecho: irORR was defined as the percentage of participants with best confirmed response (immune-related complete response \\[irCR\\] or immune-related partial response \\[irPR\\]). irORR was assessed by immune-related response criteria (irRC). Per irRC criteria, irCR was defined as complete disappearance of all tumor lesions, whether measurable or not, and no new lesions. irPR was defined as decrease in tumor burden by 50 percent (%) or greater (confirmed in 2 observations at least 4 weeks apart).",
+        "População analisada: MITT included all participants enrolled and randomized to treatment and had an efficacy evaluation.",
+        "Grupo Denileukin Diftitox on Days 1 to 4: Participants received Denileukin Diftitox 12 mcg/kg/day on Days 1 to 4 of 21-day treatment cycle for a total of 4 cycles (12 weeks) or until unacceptable toxicity or rapid and life-threatening progressive disease.",
+        "Grupo Denileukin Diftitox on Days 1, 8, and 15: Participants received Denileukin Diftitox 12 mcg/kg/day on Days 1, 8 and 15 of 21-day treatment cycle for a total of 4 cycles (12 weeks) or until unacceptable toxicity or rapid and life-threatening progressive disease.",
+        "Desfecho primário: Percentage of Participants With Immune-related Overall Response Rate (irORR); período: From the start of treatment up to 1 year 6 months; medida: NUMBER; unidade: percentage of participants. Denileukin Diftitox on Days 1 to 4: 9.5; Denileukin Diftitox on Days 1, 8, and 15: 3.1",
+        "Denominadores registrados (grupo, Participants): Denileukin Diftitox on Days 1 to 4: 42; Denileukin Diftitox on Days 1, 8, and 15: 32"
+      ],
+      "preservado": false,
+      "consultado_em_registro": "2026-12-21T17:24:27.860740+00:00",
+      "contexto_original": {
+        "fonte": "https://clinicaltrials.gov/study/NCT01127451",
+        "condicoes": [
+          "Stage IIIC Melanoma",
+          "Stage IV Melanoma"
+        ],
+        "intervencoes": [
+          {
+            "type": "DRUG",
+            "name": "Denileukin diftitox",
+            "description": "Denileukin diftitox intravenous infusion over 30-60 minutes.",
+            "armGroupLabels": [
+              "Denileukin Diftitox on Days 1 to 4",
+              "Denileukin Diftitox on Days 1, 8, and 15"
+            ]
+          }
+        ],
+        "desenho": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE2"
+          ],
+          "designInfo": {
+            "allocation": "NON_RANDOMIZED",
+            "interventionModel": "PARALLEL",
+            "primaryPurpose": "TREATMENT",
+            "maskingInfo": {
+              "masking": "NONE"
+            }
+          },
+          "enrollmentInfo": {
+            "count": 75,
+            "type": "ACTUAL"
+          }
+        },
+        "elegibilidade": {
+          "eligibilityCriteria": "Inclusion Criteria Participants may be entered in the study only if they meet all of the following criteria.\n\n1. Male or female participants greater than or equal to18 years of age;\n2. Participants with histologically confirmed melanoma (Stage IIIC or Stage IV, American Joint Commission on Cancer);\n3. Naive to prior systemic chemotherapy, targeted therapy (eg, BRAF), or immunotherapy (eg, interleukin-2 \\[IL-2\\] or interferon) for the treatment of melanoma, including any cytotoxic agents or IL-2 used for adjuvant therapy (adjuvant interferon is allowed). Prior granulocyte macrophage colony-stimulating factor (GM-CSF) is allowed;\n4. Eastern Cooperative Oncology Group (ECOG) Performance Status (PS) of 0 to 2;\n5. Life expectancy greater than or equal to 3 months;\n6. At least 1 site of radiographically measurable disease by immune-related response criteria (irRC);\n7. Serum albumin greater than or equal to 3 g/dL;\n8. Adequate hematologic, renal, and liver function as defined by laboratory values performed within 21 days prior to initiation of dosing:\n\n   * Absolute neutrophil count (ANC) greater than or equal to 1.5 x 109/L;\n   * Platelet count greater than or equal to 100 x 10\\^9/L;\n   * Hemoglobin greater than or equal to 9 g/dL;\n   * Serum creatinine less than or equal 1.5 x upper limit of normal (ULN) or creatinine clearance greater than or equal to 50 mL/min;\n   * Total serum bilirubin less than or equal to 1.5 x ULN;\n   * Serum aspartate transaminase (AST/SGOT) or serum alanine transaminase (ALT/SGPT) less than or equal to 2.5 x ULN, and less than or equal to 5 x ULN if liver metastases are present.\n9. Fertile males should use an effective method of contraception during treatment and for at least 3 months after completion of treatment, as directed by their physician;\n10. Pre-menopausal females and females less than 2 years after the onset of menopause should have a negative pregnancy test at Screening. Pre-menopausal females must agree to use an acceptable method of birth control from the time of the negative pregnancy test up to 90 days after the last dose of study drug. Females of non-childbearing potential may be included if they are either surgically sterile or have been postmenopausal for greater than or equal to 1 year; Before study entry, written informed consent must be obtained from the participants prior to performing any study-related procedures.\n\nExclusion Criteria\n\nParticipants will not be entered in the study for any of the following:\n\n1. Known central nervous system (CNS) lesions, except for asymptomatic non-progressing, treated brain metastases.\n\n   Treated brain metastases are defined as having no evidence of progression or hemorrhage for 2 months, as ascertained by clinical examination and brain imaging (magnetic resonance imaging \\[MRI\\] or computerized tomography \\[CT\\]) during the Screening period (using the pretreatment brain image as Baseline). Treatment for brain metastases must have been completed at least 2 months prior to Day 1 of the first treatment cycle and may include whole brain radiotherapy, radiosurgery (Gamma Knife, LINAC, or equivalent), or a combination as deemed appropriate by the treating physician. Dexamethasone must be discontinued at least 4 weeks prior to Day 1. Participants with CNS metastases treated by neurosurgical resection or brain biopsy performed within 2 months prior to Day 1 will be excluded;\n2. Carcinomatous meningitis;\n3. Prior treatment with denileukin diftitox;\n4. Known hypersensitivity to denileukin diftitox or any of its components: diphtheria toxin, IL-2, or excipients;\n5. Prior surgery for melanoma less than 4 weeks before enrollment;\n6. Other malignancy within 3 years of randomization, with the exception of adequately treated carcinoma in situ of the cervix or non-melanoma skin cancer, with no subsequent evidence of recurrence and/or malignancies diagnosed at a stage where definitive therapy results in near certain cures. The Medical Monitor must be consulted in such cases;\n7. Currently receiving any other anticancer treatment for melanoma (including palliative radiotherapy);\n8. Received treatment in another clinical study within the 4 weeks prior to commencing study treatment or participants who have not recovered from side effects of an investigational drug to Common Terminology Criteria for Adverse Events (CTCAE) Grade less than or equal to 1, except for alopecia;\n9. Received radiotherapy for non-CNS disease within the 2 weeks prior to commencing study treatment or have not recovered from side effects of all radiation-related toxicities to Grade less than or equal to 1, except for alopecia;\n10. Significant cardiovascular impairment (history of congestive heart failure New York Heart Association \\[NYHA\\] Grade greater than 2 \\[see Appendix 5\\], unstable angina, or myocardial infarction within the past 6 months, or serious cardiac arrhythmia);\n11. Use of chronic systemic steroids (\\>5 days) within 2 weeks of Day 1 of the first treatment cycle (replacement therapy for adrenal insufficiency is allowed);\n12. Participants with an allograft requiring immunosuppression;\n13. Known positive human immunodeficiency virus (HIV), known hepatitis B surface antigen, or hepatitis C positive;\n14. Pregnant, breast-feeding, or refusing double barrier contraception, oral contraceptives, or avoidance of pregnancy measures; Have any other uncontrolled infection or medical condition that could interfere with the conduct of the study.",
+          "healthyVolunteers": false,
+          "sex": "ALL",
+          "minimumAge": "18 Years",
+          "stdAges": [
+            "ADULT",
+            "OLDER_ADULT"
+          ]
+        },
+        "desfechos_primarios": [
+          {
+            "title": "Percentage of Participants With Immune-related Overall Response Rate (irORR)",
+            "description": "irORR was defined as the percentage of participants with best confirmed response (immune-related complete response \\[irCR\\] or immune-related partial response \\[irPR\\]). irORR was assessed by immune-related response criteria (irRC). Per irRC criteria, irCR was defined as complete disappearance of all tumor lesions, whether measurable or not, and no new lesions. irPR was defined as decrease in tumor burden by 50 percent (%) or greater (confirmed in 2 observations at least 4 weeks apart).",
+            "populationDescription": "MITT included all participants enrolled and randomized to treatment and had an efficacy evaluation.",
+            "timeFrame": "From the start of treatment up to 1 year 6 months",
+            "unitOfMeasure": "percentage of participants",
+            "paramType": "NUMBER",
+            "dispersionType": "90% Confidence Interval",
+            "groups": [
+              {
+                "id": "OG000",
+                "title": "Denileukin Diftitox on Days 1 to 4",
+                "description": "Participants received Denileukin Diftitox 12 mcg/kg/day on Days 1 to 4 of 21-day treatment cycle for a total of 4 cycles (12 weeks) or until unacceptable toxicity or rapid and life-threatening progressive disease."
+              },
+              {
+                "id": "OG001",
+                "title": "Denileukin Diftitox on Days 1, 8, and 15",
+                "description": "Participants received Denileukin Diftitox 12 mcg/kg/day on Days 1, 8 and 15 of 21-day treatment cycle for a total of 4 cycles (12 weeks) or until unacceptable toxicity or rapid and life-threatening progressive disease."
+              }
+            ],
+            "denoms": [
+              {
+                "units": "Participants",
+                "counts": [
+                  {
+                    "groupId": "OG000",
+                    "value": "42"
+                  },
+                  {
+                    "groupId": "OG001",
+                    "value": "32"
+                  }
+                ]
+              }
+            ],
+            "classes": [
+              {
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "9.5",
+                        "lowerLimit": "3.3",
+                        "upperLimit": "20.4"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "3.1",
+                        "lowerLimit": "0.1",
+                        "upperLimit": "13.9"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "nct": "NCT00880360",
+      "titulo": "A Trial of Intravenous Denileukin Diftitox in Stage III or IV Ovarian Cancer",
+      "atualizado_em": "2018-03-27",
+      "nivel_evidencia": "humanos",
+      "linhas": [
+        "Condições registradas: Epithelial Ovarian Cancer; Extraovarian Peritoneal Cancer; Fallopian Tube Carcinoma",
+        "Participantes inscritos: 19. Sexo: FEMALE; idade mínima: 18 Years; idade máxima: não informada.",
+        "Desfecho primário: Number of Participants Demonstrating Clinical Response. Período: 2 years. Medida: NUMBER; unidade: participants.",
+        "Descrição do desfecho: Assess the efficacy of Ontak to treat selected advanced-stage ovarian epithelial cancers measured by clinical response rate, disease-free progression, and overall survival.",
+        "População analisada: Measurements performed by RECIST criteria and response reported as a percent. 56 subjects needed to be recruited to the study to determine efficacy. Analysis was on an intent to treat basis.",
+        "Grupo Ontak: Ontak : Patients will be treated with Ontak at 12 µg/kg monthly as long as they meet response criteria.",
+        "Desfecho primário: Number of Participants Demonstrating Clinical Response; período: 2 years; medida: NUMBER; unidade: participants. Ontak: 19",
+        "Denominadores registrados (grupo, Participants): Ontak: 19"
+      ],
+      "preservado": false,
+      "consultado_em_registro": "2026-12-21T17:24:27.860740+00:00",
+      "contexto_original": {
+        "fonte": "https://clinicaltrials.gov/study/NCT00880360",
+        "condicoes": [
+          "Epithelial Ovarian Cancer",
+          "Extraovarian Peritoneal Cancer",
+          "Fallopian Tube Carcinoma"
+        ],
+        "intervencoes": [
+          {
+            "type": "DRUG",
+            "name": "Ontak",
+            "description": "Patients will be treated with Ontak at 12 µg/kg monthly as long as they meet response criteria.",
+            "armGroupLabels": [
+              "Ontak"
+            ],
+            "otherNames": [
+              "Denileukin Diftitox"
+            ]
+          }
+        ],
+        "desenho": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE2"
+          ],
+          "designInfo": {
+            "allocation": "NA",
+            "interventionModel": "SINGLE_GROUP",
+            "primaryPurpose": "TREATMENT",
+            "maskingInfo": {
+              "masking": "NONE"
+            }
+          },
+          "enrollmentInfo": {
+            "count": 19,
+            "type": "ACTUAL"
+          }
+        },
+        "elegibilidade": {
+          "eligibilityCriteria": "Inclusion Criteria:\n\n* Able to provide informed consent\n* Not on Immune modulating drugs\n* Life expectancy less than 6 months\n\nExclusion Criteria:\n\n* Unable to tolerate phlebotomy\n* Germ cell or stromal cell cancers of the ovaries\n* Active autoimmune disease",
+          "healthyVolunteers": false,
+          "sex": "FEMALE",
+          "minimumAge": "18 Years",
+          "stdAges": [
+            "ADULT",
+            "OLDER_ADULT"
+          ]
+        },
+        "desfechos_primarios": [
+          {
+            "title": "Number of Participants Demonstrating Clinical Response",
+            "description": "Assess the efficacy of Ontak to treat selected advanced-stage ovarian epithelial cancers measured by clinical response rate, disease-free progression, and overall survival.",
+            "populationDescription": "Measurements performed by RECIST criteria and response reported as a percent. 56 subjects needed to be recruited to the study to determine efficacy. Analysis was on an intent to treat basis.",
+            "timeFrame": "2 years",
+            "unitOfMeasure": "participants",
+            "paramType": "NUMBER",
+            "groups": [
+              {
+                "id": "OG000",
+                "title": "Ontak",
+                "description": "Ontak : Patients will be treated with Ontak at 12 µg/kg monthly as long as they meet response criteria."
+              }
+            ],
+            "denoms": [
+              {
+                "units": "Participants",
+                "counts": [
+                  {
+                    "groupId": "OG000",
+                    "value": "19"
+                  }
+                ]
+              }
+            ],
+            "classes": [
+              {
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "19"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "nct": "NCT00224874",
+      "titulo": "Treatment for Acute Graft-Versus-Host Disease (BMT CTN 0302)",
+      "atualizado_em": "2021-11-01",
+      "nivel_evidencia": "humanos",
+      "linhas": [
+        "Condições registradas: Graft vs Host Disease; Immune System Disorders",
+        "Participantes inscritos: 180. Sexo: ALL; idade mínima: 2 Years; idade máxima: não informada.",
+        "Desfecho primário: Number of Complete Response (CR) at Day 28 of Therapy. Período: Measured at Day 28. Medida: NUMBER; unidade: participants.",
+        "Descrição do desfecho: Complete response at day 28 after randomization. CR was defined as resolution of all signs and symptoms of Graft-Versus-Host Disease (GVHD) in all evaluable organs in comparison to Day 1 scoring.",
+        "População analisada: All patients randomized were included in the analysis on an intent-to-treat basis",
+        "Grupo Etanercept: Patients received 25 mg Etanercept subcutaneously twice weekly for up to 4 weeks; discontinue if in Complete Response (CR) by 4 weeks",
+        "Grupo Mycophenolate Mofetil: Patients received Mycophenolate Mofetil (MMF) 20 mg/kg (maximum 1 gm) per oral or intravenously twice daily; continue through prednisone taper, then taper MMF over 4 weeks",
+        "Grupo Denileukin Diftitox: Patients received Denileukin Diftitox 9 mcg/kg intravenously over 1 hour on days 1, 3, 5, 15, 17, 19.",
+        "Grupo Pentostatin: Patients received Pentostatin 1.5 mg/m2 intravenously daily on days 1-3 and 15-17.",
+        "Desfecho primário: Number of Complete Response (CR) at Day 28 of Therapy; período: Measured at Day 28; medida: NUMBER; unidade: participants. Etanercept: 12; Mycophenolate Mofetil: 27; Denileukin Diftitox: 25; Pentostatin: 16",
+        "Denominadores registrados (grupo, Participants): Etanercept: 46; Mycophenolate Mofetil: 45; Denileukin Diftitox: 47; Pentostatin: 42"
+      ],
+      "preservado": false,
+      "consultado_em_registro": "2026-12-21T17:24:27.860740+00:00",
+      "contexto_original": {
+        "fonte": "https://clinicaltrials.gov/study/NCT00224874",
+        "condicoes": [
+          "Graft vs Host Disease",
+          "Immune System Disorders"
+        ],
+        "intervencoes": [
+          {
+            "type": "DRUG",
+            "name": "Etanercept",
+            "description": "Etanercept \\[25 mg subcutaneously twice weekly for up to 4 weeks; discontinue if in complete response by 4 weeks\\].",
+            "armGroupLabels": [
+              "Etanercept"
+            ],
+            "otherNames": [
+              "ENBREL®"
+            ]
+          },
+          {
+            "type": "DRUG",
+            "name": "Mycophenolate Mofetil",
+            "description": "Mycophenolate mofetil (MMF) \\[20 mg/kg (maximum 1 gm) orally or intravenously twice daily; continue through prednisone taper, then taper MMF over 4 weeks\\].",
+            "armGroupLabels": [
+              "Mycophenolate Mofetil"
+            ],
+            "otherNames": [
+              "CellCept®"
+            ]
+          },
+          {
+            "type": "DRUG",
+            "name": "Denileukin Diftitox",
+            "description": "Denileukin Diftitox (ONTAK®) \\[9 mcg/kg intravenously Days 1, 3, 5, 15, 17, 19\\].",
+            "armGroupLabels": [
+              "Denileukin Diftitox"
+            ],
+            "otherNames": [
+              "ONTAK®"
+            ]
+          },
+          {
+            "type": "DRUG",
+            "name": "Pentostatin",
+            "description": "Pentostatin \\[1.5 mg/m2 daily for 3 days; Days 1-3 and repeat Days 15-17",
+            "armGroupLabels": [
+              "Pentostatin"
+            ],
+            "otherNames": [
+              "Nipent®"
+            ]
+          }
+        ],
+        "desenho": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE2"
+          ],
+          "designInfo": {
+            "allocation": "RANDOMIZED",
+            "interventionModel": "PARALLEL",
+            "primaryPurpose": "TREATMENT",
+            "maskingInfo": {
+              "masking": "NONE"
+            }
+          },
+          "enrollmentInfo": {
+            "count": 180,
+            "type": "ACTUAL"
+          }
+        },
+        "elegibilidade": {
+          "eligibilityCriteria": "Inclusion Criteria:\n\n* Prior allogeneic hematopoietic stem cell transplant using either bone marrow, peripheral blood stem cells, or cord blood\n* De novo acute GVHD diagnosed within 48 hours prior to enrollment; biopsy confirmation of GVHD is strongly recommended but not required; enrollment should not be delayed awaiting biopsy or pathology results; the patient must have had no previous systemic immune suppressive therapy given for treatment of acute GVHD except for a maximum 48 hours of prior corticosteroid therapy (at least 1 mg/kg/day methylprednisolone)\n* Patients that have undergone a scheduled donor lymphocyte infusion (DLI) as part of their original transplant therapy plan\n* Absolute neutrophil count (ANC) greater than 500/µL\n* Clinical status at enrollment to allow tapering of steroids to not less than 1 mg/kg/day methylprednisolone (1.4 mg/kg/day prednisone) at Day 28 of therapy (e.g., persisting malignant disease suggesting the need for accelerated taper of immunosuppression)\n* Estimated creatinine clearance greater than 30 mL/minute\n* Assent and educational materials provided to, and reviewed with, patients under the age of 18\n\nExclusion Criteria:\n\n* ONTAK, pentostatin, or etanercept given within 7 days of enrollment\n* Active uncontrolled infection\n* Patients that have undergone an unscheduled DLI, or DLI that was not part of their original transplant therapy plan\n* If any prior steroid therapy (for indication other than GVHD), treatment at doses of at least 0.5 mg/kg/day methylprednisolone within 7 days prior to onset of GVHD\n* Patients unlikely to be available at the transplant center on Day 28 and 56 of therapy\n* A clinical syndrome resembling de novo chronic GVHD developing at any time after allotransplantation (see Chapter 2 of the BMT CTN Manual of Procedures for details of de novo chronic GVHD)\n* Other investigational therapeutics for GVHD within 30 days, including agents used for GVHD prophylaxis\n* Patients who are pregnant, breast feeding, or if sexually active, unwilling to use effective birth control for the duration of the study\n* Adults unable to provide informed consent\n* Patients with a history of intolerance to any of the study drugs",
+          "healthyVolunteers": false,
+          "sex": "ALL",
+          "minimumAge": "2 Years",
+          "stdAges": [
+            "CHILD",
+            "ADULT",
+            "OLDER_ADULT"
+          ]
+        },
+        "desfechos_primarios": [
+          {
+            "title": "Number of Complete Response (CR) at Day 28 of Therapy",
+            "description": "Complete response at day 28 after randomization. CR was defined as resolution of all signs and symptoms of Graft-Versus-Host Disease (GVHD) in all evaluable organs in comparison to Day 1 scoring.",
+            "populationDescription": "All patients randomized were included in the analysis on an intent-to-treat basis",
+            "timeFrame": "Measured at Day 28",
+            "unitOfMeasure": "participants",
+            "paramType": "NUMBER",
+            "groups": [
+              {
+                "id": "OG000",
+                "title": "Etanercept",
+                "description": "Patients received 25 mg Etanercept subcutaneously twice weekly for up to 4 weeks; discontinue if in Complete Response (CR) by 4 weeks"
+              },
+              {
+                "id": "OG001",
+                "title": "Mycophenolate Mofetil",
+                "description": "Patients received Mycophenolate Mofetil (MMF) 20 mg/kg (maximum 1 gm) per oral or intravenously twice daily; continue through prednisone taper, then taper MMF over 4 weeks"
+              },
+              {
+                "id": "OG002",
+                "title": "Denileukin Diftitox",
+                "description": "Patients received Denileukin Diftitox 9 mcg/kg intravenously over 1 hour on days 1, 3, 5, 15, 17, 19."
+              },
+              {
+                "id": "OG003",
+                "title": "Pentostatin",
+                "description": "Patients received Pentostatin 1.5 mg/m2 intravenously daily on days 1-3 and 15-17."
+              }
+            ],
+            "denoms": [
+              {
+                "units": "Participants",
+                "counts": [
+                  {
+                    "groupId": "OG000",
+                    "value": "46"
+                  },
+                  {
+                    "groupId": "OG001",
+                    "value": "45"
+                  },
+                  {
+                    "groupId": "OG002",
+                    "value": "47"
+                  },
+                  {
+                    "groupId": "OG003",
+                    "value": "42"
+                  }
+                ]
+              }
+            ],
+            "classes": [
+              {
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "12"
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "27"
+                      },
+                      {
+                        "groupId": "OG002",
+                        "value": "25"
+                      },
+                      {
+                        "groupId": "OG003",
+                        "value": "16"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

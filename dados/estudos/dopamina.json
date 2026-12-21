@@ -38,7 +38,7 @@
     "inicio": "2013",
     "fim": "2016",
     "condicoes": [
-      "Hyperglycemia",
+      "Hiperglicemia",
       "Sepse"
     ],
     "doses": [
@@ -54,7 +54,7 @@
     "braco": {
       "nome": "Dopamine",
       "texto": "All patients will receive the same intervention.",
-      "textoPt": "",
+      "textoPt": "Todos os pacientes receberão a mesma intervenção.",
       "nomePt": "Dopamina"
     },
     "bracos": 1,
@@ -65,10 +65,13 @@
       ],
       "trechos": [
         "Then, dopamine (200mg/250ml) will be titrated up to 5 mcg/kg/min with care not to increase blood pressure greater than 160 systolic."
+      ],
+      "trechosPt": [
+        "Em seguida, a dopamina (200mg/250ml) será titulada até 5 mcg/kg/min com cuidado para não aumentar a pressão arterial superior a 160 sistólica."
       ]
     },
     "condPt": true,
-    "tituloPt": ""
+    "tituloPt": "Impacto da infusão de dopamina na secreção de insulina em indivíduos saudáveis"
   },
   {
     "nct": "NCT01132846",
@@ -78,7 +81,7 @@
     "inicio": "2010",
     "fim": "2013",
     "condicoes": [
-      "Acute Heart Failure"
+      "Insuficiência Cardíaca Aguda"
     ],
     "doses": [
       "2 mcg/kg"
@@ -90,13 +93,13 @@
     "braco": {
       "nome": "Low dose Dopamine",
       "texto": "Drug: Dopamine\n\nParticipants will be randomized to receive low dose dopamine or placebo during first 72 hours of participation in the study",
-      "textoPt": "",
-      "nomePt": ""
+      "textoPt": "Droga: Dopamina\n\nOs participantes serão randomizados para receber dopamina em dose baixa ou placebo durante as primeiras 72 horas de participação no estudo",
+      "nomePt": "Dopamina em dose baixa"
     },
     "bracos": 3,
     "intervencaoVerificada": true,
     "esquema": null,
     "condPt": true,
-    "tituloPt": ""
+    "tituloPt": "Avaliação de estratégias de otimização renal na insuficiência cardíaca aguda e avaliação confiável da dispneia no estudo Heart Failure Network (ROSE)"
   }
 ]

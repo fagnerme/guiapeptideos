@@ -72,8 +72,8 @@
     "fim": "2012",
     "condicoes": [
       "Mania",
-      "Hypomania",
-      "Cocaine Abuse"
+      "Hipomania",
+      "Abuso de cocaína"
     ],
     "doses": [
       "500, 1.000, 1.500, 2.000 mg"
@@ -89,13 +89,13 @@
     "braco": {
       "nome": "Citicoline",
       "texto": "Citicoline is an over the counter supplement that may have neuroprotective properties and may have antidepressant effects.",
-      "textoPt": "",
+      "textoPt": "A citicolina é um suplemento de venda livre que pode ter propriedades neuroprotetoras e efeitos antidepressivos.",
       "nomePt": "Citicolina"
     },
     "bracos": 2,
     "intervencaoVerificada": true,
     "esquema": null,
     "condPt": true,
-    "tituloPt": ""
+    "tituloPt": "Ensaio de terapia com citicolina em pacientes com mania ou hipomania e abuso/dependência de cocaína"
   }
 ]

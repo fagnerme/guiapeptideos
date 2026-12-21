@@ -7,9 +7,9 @@
     "inicio": "2025",
     "fim": "2025",
     "condicoes": [
-      "Hemodynamics Instability",
-      "Pain After Surgery",
-      "PONV in Laparoscopic Cholocystectomies"
+      "Instabilidade hemodinâmica",
+      "Dor após a cirurgia",
+      "NVPO em colocistectomias laparoscópicas"
     ],
     "doses": [
       "3 g"
@@ -21,13 +21,13 @@
     "braco": {
       "nome": "groupB",
       "texto": "3g magnesium sulphate",
-      "textoPt": "",
-      "nomePt": ""
+      "textoPt": "3g de sulfato de magnésio",
+      "nomePt": "grupoB"
     },
     "bracos": 2,
     "intervencaoVerificada": true,
     "esquema": null,
     "condPt": true,
-    "tituloPt": ""
+    "tituloPt": "Efeito do sulfato de magnésio na hemodinâmica de pacientes com colecistectomia laparoscópica"
   }
 ]

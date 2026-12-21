@@ -24,14 +24,14 @@
     "braco": {
       "nome": "degarelix/ placebo/placebo/no patch",
       "texto": "degarelix 80 mg (given as two s.c. injections of 60 mg) once \\[called day 1\\]; placebo i.m. given on day 1, 8 and 15; Oral placebo once daily x 22 days; and no patch beginning on day 1 and changed every 3 days through day 22.",
-      "textoPt": "",
-      "nomePt": ""
+      "textoPt": "degarelix 80 mg (administrado em duas injeções s.c. de 60 mg) uma vez \\[chamado dia 1\\]; placebo i.m. administrado nos dias 1, 8 e 15; Placebo oral uma vez ao dia x 22 dias; e nenhum adesivo começando no dia 1 e trocado a cada 3 dias até o dia 22.",
+      "nomePt": "degarrelix/placebo/placebo/sem adesivo"
     },
     "bracos": 4,
     "intervencaoVerificada": true,
     "esquema": null,
     "condPt": true,
-    "tituloPt": ""
+    "tituloPt": "Impacto do Addback de Estradiol"
   },
   {
     "nct": "NCT00946920",
@@ -55,13 +55,13 @@
     "braco": {
       "nome": "Degarelix 240 mg/480 mg",
       "texto": "",
-      "nomePt": ""
+      "nomePt": "Degarrelix 240 mg/480 mg"
     },
     "bracos": 2,
     "intervencaoVerificada": true,
     "esquema": null,
     "condPt": true,
-    "tituloPt": ""
+    "tituloPt": "Um ensaio de Degarelix em pacientes com câncer de próstata"
   },
   {
     "nct": "NCT01712763",
@@ -83,13 +83,13 @@
     "braco": {
       "nome": "Degarelix",
       "texto": "180 women will be treated with degarelix 120mg in one administration",
-      "textoPt": "",
-      "nomePt": ""
+      "textoPt": "180 mulheres serão tratadas com degarelix 120mg em uma administração",
+      "nomePt": "Degarelix"
     },
     "bracos": 2,
     "intervencaoVerificada": true,
     "esquema": null,
     "condPt": true,
-    "tituloPt": ""
+    "tituloPt": "Degarelix no tratamento da recorrência da endometriose"
   }
 ]

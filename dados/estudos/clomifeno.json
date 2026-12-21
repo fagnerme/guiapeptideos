@@ -22,7 +22,7 @@
     "braco": {
       "nome": "A",
       "texto": "Clomiphene citrate 50 mg every day for 5 days (day 3-7 of cycle), for a total of 5 cycles or 20 weeks",
-      "textoPt": "",
+      "textoPt": "Citrato de clomifeno 50 mg todos os dias durante 5 dias (dia 3-7 do ciclo), num total de 5 ciclos ou 20 semanas",
       "nomePt": "UM"
     },
     "bracos": 2,
@@ -33,10 +33,13 @@
       ],
       "trechos": [
         "Clomiphene citrate 50 mg every day for 5 days (day 3-7 of cycle), for a total of 5 cycles or 20 weeks Clomiphene citrate 50 mg every day for 5 days (day 3-7 of cycle), for a total of 5 cycles or 20 weeks"
+      ],
+      "trechosPt": [
+        "Citrato de clomifeno 50 mg todos os dias durante 5 dias (dia 3-7 do ciclo), por um total de 5 ciclos ou 20 semanas Citrato de clomifeno 50 mg todos os dias durante 5 dias (dia 3-7 do ciclo), por um total de 5 ciclos ou 20 semanas"
       ]
     },
     "condPt": true,
-    "tituloPt": ""
+    "tituloPt": "Gravidez na Síndrome dos Ovários Policísticos II"
   },
   {
     "nct": "NCT01044862",
@@ -47,7 +50,7 @@
     "fim": "2013",
     "condicoes": [
       "Gravidez",
-      "Unexplained Infertility"
+      "Infertilidade inexplicável"
     ],
     "doses": [
       "100, 150 mg"
@@ -59,8 +62,8 @@
     "braco": {
       "nome": "Clomiphene Citrate (CC)",
       "texto": "CC will be administered at a dose of 100 mg/d on cycle days 3-7. Future cycles can be started at 50-150 mg/d.",
-      "textoPt": "",
-      "nomePt": ""
+      "textoPt": "O CC será administrado na dose de 100 mg/d nos dias 3-7 do ciclo. Os ciclos futuros podem ser iniciados com 50-150 mg/d.",
+      "nomePt": "Citrato de Clomifeno (CC)"
     },
     "bracos": 3,
     "intervencaoVerificada": true,
@@ -70,9 +73,12 @@
       ],
       "trechos": [
         "CC will be administered at a dose of 100 mg/d on cycle days 3-7."
+      ],
+      "trechosPt": [
+        "O CC será administrado na dose de 100 mg/d nos dias 3-7 do ciclo."
       ]
     },
     "condPt": true,
-    "tituloPt": ""
+    "tituloPt": "Avaliação de múltiplas gestações intrauterinas por estimulação ovariana"
   }
 ]

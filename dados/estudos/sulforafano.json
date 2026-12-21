@@ -41,8 +41,8 @@
     "fim": "2019",
     "condicoes": [
       "Transtorno do espectro do autismo",
-      "Autistic Disorder",
-      "Neurodevelopmental Disorder"
+      "Transtorno Autista",
+      "Transtorno do Neurodesenvolvimento"
     ],
     "doses": [
       "50, 125 mg"
@@ -58,13 +58,13 @@
     "braco": {
       "nome": "Sulforaphane",
       "texto": "Participants will take a sulforaphane supplement 3-8 tablets daily, with dose depending upon body weight. Each tablet contains 125 mg broccoli seed powder and 50 mg broccoli sprout extract, providing approximately 15 µmol sulforaphane.\n\nThe weight-based dosing schedule is as follows:\n\n3 tablets (approx. 46.5 µmol SF) if \\<100 lb; 5 tablets (approx. 77.5 µmol SF) if 100-125 lb; 6 tablets (approx. 93 µmol SF) if 126-17",
-      "textoPt": "",
+      "textoPt": "Os participantes tomarão um suplemento de sulforafano de 3 a 8 comprimidos por dia, com dose dependendo do peso corporal. Cada comprimido contém 125 mg de pó de semente de brócolis e 50 mg de extrato de broto de brócolis, fornecendo aproximadamente 15 µmol de sulforafano.\n\nO esquema de dosagem baseado em peso é o seguinte:\n\n3 comprimidos (aproximadamente 46,5 µmol SF) se \\<100 lb; 5 comprimidos (aproximadamente 77,5 µmol SF) se 100-125 lb; 6 comprimidos (aprox. 93 µmol SF) se 126-17",
       "nomePt": "Sulforafano"
     },
     "bracos": 2,
     "intervencaoVerificada": true,
     "esquema": null,
     "condPt": true,
-    "tituloPt": ""
+    "tituloPt": "Sulforafano para o tratamento de homens jovens com transtorno do espectro do autismo"
   }
 ]

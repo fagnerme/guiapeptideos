@@ -40,7 +40,7 @@
     "inicio": "2023",
     "fim": "2026",
     "condicoes": [
-      "Burn Injury",
+      "Lesão por Queimadura",
       "Dor crônica"
     ],
     "doses": [
@@ -57,13 +57,13 @@
     "braco": {
       "nome": "Vitamin D2 (Ergocalciferol)",
       "texto": "One time, oral dose of Vitamin D2 administered via 6 50,000 IU Ergocalciferol capsules. Capsules will be encapsulated and masked to be indistinguishable from placebo.",
-      "textoPt": "",
-      "nomePt": ""
+      "textoPt": "Dose oral única de vitamina D2 administrada por meio de 6 cápsulas de 50.000 UI de Ergocalciferol. As cápsulas serão encapsuladas e mascaradas para serem indistinguíveis do placebo.",
+      "nomePt": "Vitamina D2 (Ergocalciferol)"
     },
     "bracos": 2,
     "intervencaoVerificada": true,
     "esquema": null,
     "condPt": true,
-    "tituloPt": ""
+    "tituloPt": "Mecanismos imunológicos da vitamina D para reduzir a dor crônica após queimadura"
   }
 ]

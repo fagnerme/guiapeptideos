@@ -7,7 +7,7 @@
     "inicio": "2019",
     "fim": "2022",
     "condicoes": [
-      "Benign Prostatic Hyperplasia (BPH)"
+      "Hiperplasia Prostática Benigna (HPB)"
     ],
     "doses": [
       "0,56, 1,12 mg"
@@ -23,14 +23,14 @@
     "braco": {
       "nome": "Study Group 1",
       "texto": "GV1001 0.56 mg ID injection administered every 2 weeks through Week 24\n\n\\+ Proscar-placebo PO administered once a day through Week 24",
-      "textoPt": "",
-      "nomePt": ""
+      "textoPt": "GV1001 injeção ID de 0,56 mg administrada a cada 2 semanas até a semana 24\n\n\\+ Proscar-placebo PO administrado uma vez ao dia até a semana 24",
+      "nomePt": "Grupo de Estudo 1"
     },
     "bracos": 3,
     "intervencaoVerificada": true,
     "esquema": null,
     "condPt": true,
-    "tituloPt": ""
+    "tituloPt": "Avalie a eficácia e segurança do GV1001 em pacientes com hiperplasia prostática benigna (HPB)"
   },
   {
     "nct": "NCT02781311",
@@ -40,7 +40,7 @@
     "inicio": "2016",
     "fim": "2018",
     "condicoes": [
-      "Alopecia"
+      "Alopécia"
     ],
     "doses": [
       "1 mg"
@@ -56,14 +56,14 @@
     "braco": {
       "nome": "Finasteride",
       "texto": "Finasteride 1 mg tablet, orally, once daily for 24 weeks.",
-      "textoPt": "",
-      "nomePt": ""
+      "textoPt": "Comprimido de finasterida 1 mg, por via oral, uma vez ao dia durante 24 semanas.",
+      "nomePt": "Finasterida"
     },
     "bracos": 3,
     "intervencaoVerificada": true,
     "esquema": null,
     "condPt": true,
-    "tituloPt": ""
+    "tituloPt": "Um estudo de segurança e eficácia de comprimidos de setipiprant na alopecia androgenética em homens"
   },
   {
     "nct": "NCT06601205",
@@ -74,7 +74,7 @@
     "fim": "2008",
     "condicoes": [
       "Câncer de próstata",
-      "Prostatic Intraepithelial Neoplasia"
+      "Neoplasia Intraepitelial Prostática"
     ],
     "doses": [
       "5 mg"
@@ -90,13 +90,13 @@
     "braco": {
       "nome": "Finasteride",
       "texto": "1 tablet 5 mg daily until the day before surgery",
-      "textoPt": "",
-      "nomePt": ""
+      "textoPt": "1 comprimido de 5 mg por dia até um dia antes da cirurgia",
+      "nomePt": "Finasterida"
     },
     "bracos": 3,
     "intervencaoVerificada": true,
     "esquema": null,
     "condPt": true,
-    "tituloPt": ""
+    "tituloPt": "Finasterida e Flutamida em ensaio pré-cirúrgico em câncer de próstata."
   }
 ]

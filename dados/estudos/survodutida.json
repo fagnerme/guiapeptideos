@@ -30,7 +30,7 @@
     "intervencaoVerificada": true,
     "esquema": null,
     "condPt": true,
-    "tituloPt": ""
+    "tituloPt": "Um estudo para testar se a survodutida (BI 456906) ajuda os chineses que vivem com sobrepeso ou obesidade a perder peso"
   },
   {
     "nct": "NCT06176365",
@@ -56,13 +56,13 @@
     "braco": {
       "nome": "Survodutide - 3.6 mg",
       "texto": "",
-      "nomePt": ""
+      "nomePt": "Survodutida – 3,6 mg"
     },
     "bracos": 3,
     "intervencaoVerificada": true,
     "esquema": null,
     "condPt": true,
-    "tituloPt": ""
+    "tituloPt": "Um estudo para testar se a survodutida ajuda os japoneses que vivem com obesidade"
   },
   {
     "nct": "NCT04771273",
@@ -72,7 +72,7 @@
     "inicio": "2021",
     "fim": "2023",
     "condicoes": [
-      "Non-alcoholic Steatohepatitis (NASH)"
+      "Esteatohepatite não alcoólica (NASH)"
     ],
     "doses": [
       "2,4, 4,8, 6 mg"
@@ -84,12 +84,12 @@
     "braco": {
       "nome": "Survodutide 2.4 mg - planned maintenance treatment",
       "texto": "",
-      "nomePt": ""
+      "nomePt": "Survodutida 2,4 mg – tratamento de manutenção planejado"
     },
     "bracos": 4,
     "intervencaoVerificada": true,
     "esquema": null,
     "condPt": true,
-    "tituloPt": ""
+    "tituloPt": "Um estudo para testar a segurança e eficácia da survodutida (BI456906) em adultos com esteatohepatite não alcoólica (NASH) e fibrose (F1-F3)"
   }
 ]

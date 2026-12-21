@@ -48,8 +48,8 @@
     "braco": {
       "nome": "BTX-A-HAC NG",
       "texto": "Clostridium Botulinum Toxin Type A (BTX A HAC NG), total treatment volume 0.25mL will be divided into 5 injections (0.05mL per injections) injected in 5 pre-defined sites across the glabellar region. A total of 50 Units of BTX-A-HAC NG will be injected/ cycle.",
-      "textoPt": "",
-      "nomePt": ""
+      "textoPt": "Toxina Botulínica Clostridium Tipo A (BTX A HAC NG), volume total de tratamento de 0,25mL será dividido em 5 injeções (0,05mL por injeções) injetadas em 5 locais pré-definidos na região glabelar. Um total de 50 unidades de BTX-A-HAC NG serão injetadas/ciclo.",
+      "nomePt": "BTX-A-HAC NG"
     },
     "bracos": 2,
     "intervencaoVerificada": true,
@@ -59,9 +59,12 @@
       ],
       "trechos": [
         "A total of 50 Units of BTX-A-HAC NG will be injected/ cycle."
+      ],
+      "trechosPt": [
+        "Um total de 50 unidades de BTX-A-HAC NG serão injetadas/ciclo."
       ]
     },
     "condPt": true,
-    "tituloPt": ""
+    "tituloPt": "Eficácia e segurança do complexo de hemaglutinina da toxina botulínica tipo A de próxima geração (BTX-A-HAC NG) em linhas glabelares"
   }
 ]

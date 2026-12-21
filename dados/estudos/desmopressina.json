@@ -7,7 +7,7 @@
     "inicio": "2004",
     "fim": "2006",
     "condicoes": [
-      "Primary Nocturnal Enuresis"
+      "Enurese Noturna Primária"
     ],
     "doses": [
       "120, 240, 360 mcg"
@@ -23,14 +23,14 @@
     "braco": {
       "nome": "1",
       "texto": "desmopressin",
-      "textoPt": "",
+      "textoPt": "desmopressina",
       "nomePt": "1"
     },
     "bracos": 2,
     "intervencaoVerificada": true,
     "esquema": null,
     "condPt": true,
-    "tituloPt": ""
+    "tituloPt": "Resposta à desmopressina em jovens"
   },
   {
     "nct": "NCT01184859",
@@ -57,14 +57,14 @@
     "braco": {
       "nome": "Desmopressin 100µg",
       "texto": "Study period 1: single dose of desmopressin 100µg. Study period 2: daily doses of desmopressin 100µg taken before bedtime for 28 days.",
-      "textoPt": "",
-      "nomePt": ""
+      "textoPt": "Período de estudo 1: dose única de desmopressina 100µg. Período de estudo 2: doses diárias de desmopressina 100µg antes de dormir por 28 dias.",
+      "nomePt": "Desmopressina 100µg"
     },
     "bracos": 5,
     "intervencaoVerificada": true,
     "esquema": null,
     "condPt": true,
-    "tituloPt": ""
+    "tituloPt": "Ensaio comparativo para investigar a resposta à dose de 4 níveis de dose diferentes de Minirin Melt e Placebo"
   },
   {
     "nct": "NCT01262456",
@@ -88,8 +88,8 @@
     "braco": {
       "nome": "Desmopressin 50 μg Double-Blind / 100 μg Open-Label",
       "texto": "Participants took 1 orally disintegrating tablet of desmopressin 50 μg every night approximately 1 hour prior to bedtime for the entire duration of the 3-month double-blind treatment period. Participants completing the double-blind period were switched to desmopressin 100 μg for the 1-month open-label extension period.",
-      "textoPt": "",
-      "nomePt": ""
+      "textoPt": "Os participantes tomaram 1 comprimido de desmopressina de 50 μg de desintegração oral todas as noites, aproximadamente 1 hora antes de dormir, durante todo o período de tratamento duplo-cego de 3 meses. Os participantes que completaram o período duplo-cego foram transferidos para desmopressina 100 μg durante o período de extensão aberto de 1 mês.",
+      "nomePt": "Desmopressina 50 μg Duplo-Cego / 100 μg Open-Label"
     },
     "bracos": 3,
     "intervencaoVerificada": true,
@@ -99,9 +99,12 @@
       ],
       "trechos": [
         "Participants completing the double-blind period were switched to desmopressin 100 μg for the 1-month open-label extension period."
+      ],
+      "trechosPt": [
+        "Os participantes que completaram o período duplo-cego foram transferidos para desmopressina 100 μg durante o período de extensão aberto de 1 mês."
       ]
     },
     "condPt": true,
-    "tituloPt": ""
+    "tituloPt": "Investigação do efeito de superioridade dos comprimidos de desmopressina de desintegração oral em relação ao placebo em termos de redução de vazios noturnos em pacientes adultos do sexo masculino com noctúria"
   }
 ]

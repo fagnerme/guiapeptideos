@@ -7,7 +7,7 @@
     "inicio": "2016",
     "fim": "2016",
     "condicoes": [
-      "Hepatitis B， Chronic"
+      "Hepatite B, Crônica"
     ],
     "doses": [
       "4,2, 6,3, 8,4 mg"
@@ -23,14 +23,14 @@
     "braco": {
       "nome": "Hepalatide",
       "texto": "Hepalatide 4.2mg, 6.3mg and 8.4mg",
-      "textoPt": "",
-      "nomePt": ""
+      "textoPt": "Hepalatida 4,2 mg, 6,3 mg e 8,4 mg",
+      "nomePt": "Hepalatida"
     },
     "bracos": 2,
     "intervencaoVerificada": true,
     "esquema": null,
     "condPt": true,
-    "tituloPt": ""
+    "tituloPt": "Estudo de Hepalatide (L47) na Fase Ib em Voluntários Saudáveis"
   },
   {
     "nct": "NCT05827146",
@@ -73,7 +73,7 @@
     "inicio": "2024",
     "fim": "2026",
     "condicoes": [
-      "Hepatitis D"
+      "Hepatite D"
     ],
     "doses": [
       "2,1, 4,2 mg"
@@ -87,13 +87,13 @@
     "braco": {
       "nome": "Hepalatide 2.1mg",
       "texto": "hepalatide 2.1mg/d, s.c. for 48 weeks",
-      "textoPt": "",
+      "textoPt": "hepalatida 2,1mg/d, s.c. por 48 semanas",
       "nomePt": "Hepalatida 2,1 mg"
     },
     "bracos": 3,
     "intervencaoVerificada": true,
     "esquema": null,
     "condPt": true,
-    "tituloPt": ""
+    "tituloPt": "Um ensaio clínico de hepalatida para injeção em pacientes com hepatite D crônica"
   }
 ]

@@ -75,7 +75,7 @@
     "inicio": "2013",
     "fim": "2015",
     "condicoes": [
-      "Bacterial Infections."
+      "Infecções bacterianas."
     ],
     "doses": [
       "15, 25 mg/kg",
@@ -92,12 +92,12 @@
     "braco": {
       "nome": "Single dose Dalbavancin",
       "texto": "",
-      "nomePt": ""
+      "nomePt": "Dalbavancina em dose única"
     },
     "bracos": 1,
     "intervencaoVerificada": true,
     "esquema": null,
     "condPt": true,
-    "tituloPt": ""
+    "tituloPt": "Um estudo de dose única para investigar a farmacocinética e a segurança da dalbavancina em crianças hospitalizadas de 3 meses a 11 anos."
   }
 ]

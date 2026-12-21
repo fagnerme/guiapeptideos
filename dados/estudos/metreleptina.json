@@ -23,14 +23,14 @@
     "braco": {
       "nome": "Metreleptin",
       "texto": "subcutaneous metreleptin injections in one to two daily doses ranging from 0.06 to 0.24 mg/kg per day.",
-      "textoPt": "",
-      "nomePt": ""
+      "textoPt": "injeções subcutâneas de metreleptina em uma a duas doses diárias variando de 0,06 a 0,24 mg/kg por dia.",
+      "nomePt": "Metreleptina"
     },
     "bracos": 1,
     "intervencaoVerificada": true,
     "esquema": null,
     "condPt": true,
-    "tituloPt": ""
+    "tituloPt": "Leptina para tratar a lipodistrofia"
   },
   {
     "nct": "NCT00596934",
@@ -40,7 +40,7 @@
     "inicio": "2006",
     "fim": "2009",
     "condicoes": [
-      "Fatty Liver Disease, Nonalcoholic"
+      "Doença hepática gordurosa não alcoólica"
     ],
     "doses": [
       "0,1 mg/kg"
@@ -57,12 +57,12 @@
       "nome": "Metreleptin treatment group",
       "texto": "Treatment group",
       "textoPt": "Grupo de tratamento",
-      "nomePt": ""
+      "nomePt": "Grupo de tratamento com metreleptina"
     },
     "bracos": 1,
     "intervencaoVerificada": true,
     "esquema": null,
     "condPt": true,
-    "tituloPt": ""
+    "tituloPt": "Terapia com leptina recombinante para tratamento de esteatohepatite não alcoólica (NASH)"
   }
 ]

@@ -56,25 +56,24 @@
     "braco": {
       "nome": "ANAKINRA -- Severe COVID Population (WHO-Clinical Progression Scale =5 at baseline)",
       "texto": "Treatment includes the administration of Two IV infusions / day of ANAKINRA KINERET® 200mg (Total 400 mg) at day 1 (D1), D2 and D3, two IV infusions / day of ANAKINRA KINERET® 100mg (Total 200 mg) at day 4 (D4), and one IV infusion of ANAKINRA KINERET® 100mg (Total 100 mg) at day 5 (D5).\n\nIn case of absence of improvement at D4 (absence of clinical improvement AND absence of decrease of CRP level \\> 50%), 3 supplemen",
-      "textoPt": "",
-      "nomePt": ""
+      "textoPt": "O tratamento inclui a administração de duas infusões IV/dia de ANAKINRA KINERET® 200 mg (Total 400 mg) no dia 1 (D1), D2 e D3, duas infusões IV/dia de ANAKINRA KINERET® 100 mg (Total 200 mg) no dia 4 (D4), e uma infusão IV de ANAKINRA KINERET® 100 mg (Total 100 mg) no dia 5 (D5).\n\nEm caso de ausência de melhora no D4 (ausência de melhora clínica E ausência de diminuição do nível de PCR \\> 50%), 3 suplementos",
+      "nomePt": "ANAKINRA – População grave de COVID (escala de progressão clínica da OMS = 5 no início do estudo)"
     },
     "bracos": 4,
     "intervencaoVerificada": true,
     "esquema": null,
     "condPt": true,
-    "tituloPt": ""
+    "tituloPt": "CORIMUNO-ANA: ensaio que avalia a eficácia de Anakinra em pacientes com infecção por Covid-19"
   },
   {
-    "nct": "NCT02929251",
-    "titulo": "Randomized Trial Comparing Efficacy of Adalimumab, Anakinra and Tocilizumab in Non-infectious Refractory Uveitis",
-    "fase": "Fase 2",
-    "n": 112,
-    "inicio": "2017",
+    "nct": "NCT04544813",
+    "titulo": "A Study of JNJ-77474462 in Healthy Participants",
+    "fase": "Fase 1",
+    "n": 78,
+    "inicio": "2020",
     "fim": "2021",
     "condicoes": [
-      "Uveite",
-      "Biotherapy"
+      "Voluntários saudáveis"
     ],
     "doses": [
       "100 mg"
@@ -85,18 +84,18 @@
     "via": [
       "subcutânea"
     ],
-    "duracao": "16 semanas",
+    "duracao": "12 semanas",
     "duracaoOrigem": "desfecho",
     "braco": {
-      "nome": "Anakinra",
-      "texto": "Anakinra (100 mg/day subcutaneously) (n=40) for 16 weeks",
-      "textoPt": "",
-      "nomePt": "Anakinra"
+      "nome": "Cohort J: Anakinra SC",
+      "texto": "Participants will receive a SC injection of anakinra once daily for 3 days.",
+      "textoPt": "Os participantes receberão uma injeção SC de anakinra uma vez ao dia durante 3 dias.",
+      "nomePt": "Coorte J: Anakinra SC"
     },
-    "bracos": 3,
+    "bracos": 10,
     "intervencaoVerificada": true,
     "esquema": null,
     "condPt": true,
-    "tituloPt": ""
+    "tituloPt": "Um estudo de JNJ-77474462 em participantes saudáveis"
   }
 ]

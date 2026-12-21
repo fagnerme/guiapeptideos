@@ -23,8 +23,8 @@
     "braco": {
       "nome": "Bulevirtide 10 mg once a day",
       "texto": "Participants will receive bulevirtide 10 mg once a day subcutaneously for 96 weeks with additional 48 weeks follow-up",
-      "textoPt": "",
-      "nomePt": ""
+      "textoPt": "Os participantes receberão bulevirtida 10 mg uma vez ao dia por via subcutânea durante 96 semanas com acompanhamento adicional de 48 semanas",
+      "nomePt": "Bulevirtida 10 mg uma vez ao dia"
     },
     "bracos": 4,
     "intervencaoVerificada": true,

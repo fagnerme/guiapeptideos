@@ -74,7 +74,7 @@
     "inicio": "2016",
     "fim": "2021",
     "condicoes": [
-      "Enterostomy"
+      "Enterostomia"
     ],
     "doses": [
       "0,9, 60 mg"
@@ -91,13 +91,13 @@
     "braco": {
       "nome": "Pasireotide",
       "texto": "Pasireotide 0.9 mg by subcutaneous injection twice a day during 3 days and 1 intramuscular injection of pasireotide Long Acting Release (LAR) 60mg on Day 4 morning.",
-      "textoPt": "",
-      "nomePt": ""
+      "textoPt": "Pasireotida 0,9 mg por injeção subcutânea duas vezes ao dia durante 3 dias e 1 injeção intramuscular de pasireotida de liberação de ação prolongada (LAR) 60 mg no dia 4 pela manhã.",
+      "nomePt": "Pasireotida"
     },
     "bracos": 2,
     "intervencaoVerificada": true,
     "esquema": null,
     "condPt": true,
-    "tituloPt": ""
+    "tituloPt": "Redução pelo pasireotida do volume de efluente na enterostomia de alto débito em pacientes refratários ao tratamento médico usual"
   }
 ]

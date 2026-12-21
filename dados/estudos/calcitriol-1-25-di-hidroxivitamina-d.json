@@ -41,7 +41,7 @@
     "inicio": "2011",
     "fim": "2015",
     "condicoes": [
-      "Arterial Dysfunction",
+      "Disfunção Arterial",
       "Doença Renal Crônica"
     ],
     "doses": [
@@ -58,14 +58,14 @@
     "braco": {
       "nome": "Calcitriol",
       "texto": "Calcitriol 0.25 mcg capsule by mouth daily x 1 month then 0.5 mcg capsule by mouth daily x 5 months",
-      "textoPt": "",
+      "textoPt": "Calcitriol cápsula de 0,25 mcg por via oral diariamente x 1 mês, depois cápsula de 0,5 mcg por via oral diariamente x 5 meses",
       "nomePt": "Calcitriol"
     },
     "bracos": 2,
     "intervencaoVerificada": true,
     "esquema": null,
     "condPt": true,
-    "tituloPt": ""
+    "tituloPt": "Vitamina D e função arterial em pacientes com doença renal crônica"
   },
   {
     "nct": "NCT00763555",
@@ -91,12 +91,12 @@
     "braco": {
       "nome": "Calcitriol 3 mcg/g Spray",
       "texto": "",
-      "nomePt": ""
+      "nomePt": "Calcitriol 3 mcg/g Spray"
     },
     "bracos": 2,
     "intervencaoVerificada": true,
     "esquema": null,
     "condPt": true,
-    "tituloPt": ""
+    "tituloPt": "Estudo de eficácia e segurança do spray CD 2027 em indivíduos com psoríase tipo placa"
   }
 ]

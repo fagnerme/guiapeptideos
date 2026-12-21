@@ -8,8 +8,8 @@
     "fim": "2018",
     "condicoes": [
       "Infarto do Miocárdio",
-      "Acute Coronary Syndromes",
-      "Unstable Angina"
+      "Síndromes Coronarianas Agudas",
+      "Angina instável"
     ],
     "doses": [
       "2, 180 mcg/kg"
@@ -24,14 +24,14 @@
     "braco": {
       "nome": "Eptifibatide (Integrilin)",
       "texto": "Eptifibatide (Integrilin) will be dosed as a 180 mcg/kg bolus followed by a 2.0 mcg/kg/min infusion for 12 to 18 hours, with a second 180 mcg/kg bolus 10 min after the first.\n\nPatients will receive eptifibatide (Integrilin) on a background of dual oral anti-platelet agents and unfractionated heparin (50 U/kg and repeat dosing per protocol guidelines).",
-      "textoPt": "",
-      "nomePt": ""
+      "textoPt": "A eptifibatida (Integrilin) ​​será administrada em bolus de 180 mcg/kg seguido por uma infusão de 2,0 mcg/kg/min por 12 a 18 horas, com um segundo bolus de 180 mcg/kg 10 minutos após o primeiro.\n\nOs pacientes receberão eptifibatida (Integrilin) ​​com base em agentes antiplaquetários orais duplos e heparina não fracionada (50 U/kg e dosagem repetida de acordo com as diretrizes do protocolo).",
+      "nomePt": "Eptifibatida (Integrilina)"
     },
     "bracos": 3,
     "intervencaoVerificada": true,
     "esquema": null,
     "condPt": true,
-    "tituloPt": ""
+    "tituloPt": "Aggrastat® abreviado versus Integrilin na intervenção coronária percutânea"
   },
   {
     "nct": "NCT03735979",
@@ -41,7 +41,7 @@
     "inicio": "2019",
     "fim": "2023",
     "condicoes": [
-      "Acute Ischemic Stroke"
+      "AVC isquêmico agudo"
     ],
     "doses": [
       "0,75, 135 mcg/kg"
@@ -55,7 +55,7 @@
     "braco": {
       "nome": "Eptifibatide",
       "texto": "135µg/kg bolus followed by 0.75µg/kg/min infusion for two hours",
-      "textoPt": "",
+      "textoPt": "Bolus de 135 µg/kg seguido de infusão de 0,75 µg/kg/min por duas horas",
       "nomePt": "Eptifibatida"
     },
     "bracos": 3,
@@ -66,10 +66,13 @@
       ],
       "trechos": [
         "Eptifibatide was specifically developed to ensure rapid inhibition of platelet aggregation (within 15 minutes), a short half-life (\\~2 hours) and rapid dissociation from platelets with 50% restoration of platelet function within 2-4 hours of discontinuation."
+      ],
+      "trechosPt": [
+        "A eptifibatida foi desenvolvida especificamente para garantir a rápida inibição da agregação plaquetária (dentro de 15 minutos), uma meia-vida curta (~2 horas) e rápida dissociação das plaquetas com restauração de 50% da função plaquetária dentro de 2-4 horas após a descontinuação."
       ]
     },
     "condPt": true,
-    "tituloPt": ""
+    "tituloPt": "Otimização multibraços da trombólise de acidente vascular cerebral"
   },
   {
     "nct": "NCT00426751",
@@ -79,7 +82,7 @@
     "inicio": "2006",
     "fim": "2007",
     "condicoes": [
-      "Infarction, Myocardial"
+      "Infarto do Miocárdio"
     ],
     "doses": [
       "2, 180 mcg/kg"
@@ -93,13 +96,13 @@
     "braco": {
       "nome": "Eptifibatide",
       "texto": "Intravenous bolus of 180 mcg/kg followed immediately by a continuous infusion of 2.0 mcg/kg/ min for 20-24 h after end of PCI, and a second bolus of 180 mcg/kg administered 10 min after the first bolus.",
-      "textoPt": "",
+      "textoPt": "Bolus intravenoso de 180 mcg/kg seguido imediatamente por uma infusão contínua de 2,0 mcg/kg/min por 20-24 horas após o término da ICP e um segundo bolus de 180 mcg/kg administrado 10 minutos após o primeiro bolus.",
       "nomePt": "Eptifibatida"
     },
     "bracos": 2,
     "intervencaoVerificada": true,
     "esquema": null,
     "condPt": true,
-    "tituloPt": ""
+    "tituloPt": "Eficácia da eptifibatida em comparação com o abciximabe na intervenção coronária percutânea primária (ICP) para infarto agudo do miocárdio com elevação do segmento ST (STEMI)"
   }
 ]

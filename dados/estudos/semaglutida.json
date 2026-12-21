@@ -100,13 +100,13 @@
     "braco": {
       "nome": "1 mg Semaglutide",
       "texto": "1 mg semaglutide administered SC once a week.",
-      "textoPt": "",
-      "nomePt": ""
+      "textoPt": "1 mg de semaglutida administrado SC uma vez por semana.",
+      "nomePt": "1 mg de semaglutida"
     },
     "bracos": 4,
     "intervencaoVerificada": true,
     "esquema": null,
     "condPt": true,
-    "tituloPt": ""
+    "tituloPt": "Um estudo de tirzepatida (LY3298176) versus semaglutida uma vez por semana como terapia complementar à metformina em participantes com diabetes tipo 2"
   }
 ]

@@ -38,7 +38,7 @@
     "inicio": "2011",
     "fim": "2014",
     "condicoes": [
-      "Vitreomacular Adhesion Including Macular Hole"
+      "Adesão Vitreomacular Incluindo Buraco Macular"
     ],
     "doses": [
       "0,125 mg"
@@ -50,13 +50,13 @@
     "braco": {
       "nome": "Ocriplasmin",
       "texto": "",
-      "nomePt": ""
+      "nomePt": "Ocriplasmina"
     },
     "bracos": 2,
     "intervencaoVerificada": true,
     "esquema": null,
     "condPt": true,
-    "tituloPt": ""
+    "tituloPt": "Ocriplasmina para tratamento de adesão vitreomacular sintomática, incluindo buraco macular"
   },
   {
     "nct": "NCT00913744",
@@ -66,8 +66,8 @@
     "inicio": "2010",
     "fim": "2012",
     "condicoes": [
-      "Exudative Age-Related Macular Degeneration",
-      "Focal Vitreomacular Adhesion"
+      "Degeneração Macular Relacionada à Idade Exsudativa",
+      "Adesão Vitreomacular Focal"
     ],
     "doses": [
       "125 mcg"
@@ -79,12 +79,12 @@
     "braco": {
       "nome": "Ocriplasmin",
       "texto": "",
-      "nomePt": ""
+      "nomePt": "Ocriplasmina"
     },
     "bracos": 2,
     "intervencaoVerificada": true,
     "esquema": null,
     "condPt": true,
-    "tituloPt": ""
+    "tituloPt": "Estudo de segurança e eficácia da ocriplasmina intravítrea em indivíduos com DMRI com adesão vitreomacular focal"
   }
 ]

@@ -7,7 +7,7 @@
     "inicio": "2008",
     "fim": "2010",
     "condicoes": [
-      "Cardiopulmonary Arrest",
+      "Parada Cardiorrespiratória",
       "Parada cardíaca"
     ],
     "doses": [
@@ -22,13 +22,13 @@
     "braco": {
       "nome": "2",
       "texto": "Pediatric patients that experience in-hospital CPA who remain in cardiac arrest despite CPR and an initial, standard dose of epinephrine (0.01 mg/kg), will be randomly assigned to receive standard dose epinephrine (0.01 mg/kg)rescue as the second vasopressor medication.",
-      "textoPt": "",
+      "textoPt": "Pacientes pediátricos que apresentam PCR intra-hospitalar e permanecem em parada cardíaca apesar da RCP e de uma dose padrão inicial de epinefrina (0,01 mg/kg), serão designados aleatoriamente para receber resgate de epinefrina em dose padrão (0,01 mg/kg) como segunda medicação vasopressora.",
       "nomePt": "2"
     },
     "bracos": 2,
     "intervencaoVerificada": true,
     "esquema": null,
     "condPt": true,
-    "tituloPt": ""
+    "tituloPt": "Ensaio de vasopressina e epinefrina em epinefrina apenas para reanimação cardiopulmonar pediátrica hospitalar"
   }
 ]

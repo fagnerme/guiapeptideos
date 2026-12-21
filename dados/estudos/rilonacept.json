@@ -40,7 +40,7 @@
     "inicio": "2019",
     "fim": "2020",
     "condicoes": [
-      "Recurrent Pericarditis"
+      "Pericardite recorrente"
     ],
     "doses": [
       "160, 320 mg",
@@ -57,14 +57,14 @@
     "braco": {
       "nome": "Rilonacept",
       "texto": "RI period: single-blind rilonacept 320 mg (or 4.4 mg/kg in pediatric participants) SC, followed by 160 mg (or 2.2 mg/kg in pediatric participants) injections once weekly.\n\nRW period: eligible participants randomized to double-blinded administration of rilonacept 160 mg (or 2.2 mg/kg in pediatric participants) SC injections once weekly. Participants with pericarditis recurrence who meet the protocol criteria for bailo",
-      "textoPt": "",
-      "nomePt": ""
+      "textoPt": "Período RI: rilonacept simples-cego 320 mg (ou 4,4 mg/kg em participantes pediátricos) SC, seguido de injeções de 160 mg (ou 2,2 mg/kg em participantes pediátricos) uma vez por semana.\n\nPeríodo RW: participantes elegíveis randomizados para administração duplo-cego de rilonacept 160 mg (ou 2,2 mg/kg em participantes pediátricos) injeções SC uma vez por semana. Participantes com recorrência de pericardite que atendem aos critérios do protocolo para bailo",
+      "nomePt": "Rilonacept"
     },
     "bracos": 2,
     "intervencaoVerificada": true,
     "esquema": null,
     "condPt": true,
-    "tituloPt": ""
+    "tituloPt": "Estudo para avaliar a eficácia e segurança do tratamento com rilonacept em participantes com pericardite recorrente"
   },
   {
     "nct": "NCT00610363",
@@ -90,13 +90,13 @@
     "braco": {
       "nome": "Rilonacept 160 mg",
       "texto": "Two subcutaneous injections of Rilonacept 160 mg (for a total of 320 mg) as a loading dose on Day 1, followed by a single 160 mg injection of Rilonacept qw from Week 1 to Week 16.",
-      "textoPt": "",
+      "textoPt": "Duas injeções subcutâneas de Rilonacept 160 mg (para um total de 320 mg) como dose de ataque no Dia 1, seguidas por uma injeção única de 160 mg de Rilonacept qw da Semana 1 à Semana 16.",
       "nomePt": "Rilonacept 160 mg"
     },
     "bracos": 2,
     "intervencaoVerificada": true,
     "esquema": null,
     "condPt": true,
-    "tituloPt": ""
+    "tituloPt": "Estudo da segurança e eficácia do Rilonacept para a prevenção de crises de gota"
   }
 ]

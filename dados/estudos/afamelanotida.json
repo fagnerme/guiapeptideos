@@ -85,13 +85,13 @@
     "braco": {
       "nome": "Afamelanotide",
       "texto": "Dose: 16 mg implant; release of 16 mg over 7 to 10 days Mode of administration: Subcutaneous implantation Frequency: Every 60 days (on Days 0, 60 and 120)",
-      "textoPt": "",
+      "textoPt": "Dose: implante de 16 mg; liberação de 16 mg em 7 a 10 dias Modo de administração: Implante subcutâneo Frequência: A cada 60 dias (nos Dias 0, 60 e 120)",
       "nomePt": "Afamelanotida"
     },
     "bracos": 2,
     "intervencaoVerificada": true,
     "esquema": null,
     "condPt": true,
-    "tituloPt": ""
+    "tituloPt": "Estudo confirmatório de fase II em protoporfiria eritropoiética (EPP)"
   }
 ]

@@ -74,7 +74,7 @@
     "inicio": "2008",
     "fim": "2012",
     "condicoes": [
-      "Persian Gulf Syndrome"
+      "Síndrome do Golfo Pérsico"
     ],
     "doses": [
       "500 mg"
@@ -88,13 +88,13 @@
     "braco": {
       "nome": "Carnosine treatment group",
       "texto": "Carnosine treatment group",
-      "textoPt": "",
-      "nomePt": ""
+      "textoPt": "Grupo de tratamento com carnosina",
+      "nomePt": "Grupo de tratamento com carnosina"
     },
     "bracos": 2,
     "intervencaoVerificada": true,
     "esquema": null,
     "condPt": true,
-    "tituloPt": ""
+    "tituloPt": "Estudo de tratamento de carnosina versus placebo em doenças da Guerra do Golfo (GWI)"
   }
 ]

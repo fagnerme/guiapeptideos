@@ -21,8 +21,8 @@
     "braco": {
       "nome": "US-Neulasta",
       "texto": "Participants received a single subcutaneous injection of US-Neulasta 6 mg/0.6 mL on Day 1 in morning of treatment period 1 and 2. Period 1 and Period 2 are separated by a washout period of 35 Days.",
-      "textoPt": "",
-      "nomePt": ""
+      "textoPt": "Os participantes receberam uma única injeção subcutânea de US-Neulasta 6 mg/0,6 mL no Dia 1, na manhã dos períodos de tratamento 1 e 2. O Período 1 e o Período 2 são separados por um período de eliminação de 35 dias.",
+      "nomePt": "EUA-Neulasta"
     },
     "bracos": 2,
     "intervencaoVerificada": true,
@@ -32,10 +32,13 @@
       ],
       "trechos": [
         "Period 1 and Period 2 are separated by a washout period of 35 Days."
+      ],
+      "trechosPt": [
+        "O Período 1 e o Período 2 são separados por um período de eliminação de 35 dias."
       ]
     },
     "condPt": true,
-    "tituloPt": ""
+    "tituloPt": "Segurança e imunogenicidade de MSB11455 em participantes saudáveis"
   },
   {
     "nct": "NCT02479646",
@@ -59,13 +62,13 @@
     "braco": {
       "nome": "Treatment B",
       "texto": "EU-Neulasta: single subcutaneous injection (2mg)",
-      "textoPt": "",
-      "nomePt": ""
+      "textoPt": "EU-Neulasta: injeção subcutânea única (2 mg)",
+      "nomePt": "Tratamento B"
     },
     "bracos": 3,
     "intervencaoVerificada": true,
     "esquema": null,
     "condPt": true,
-    "tituloPt": ""
+    "tituloPt": "Estudo farmacocinético/farmacodinâmico comparando MYL-1401H, Neulasta de origem europeia e Neulasta licenciado nos EUA"
   }
 ]

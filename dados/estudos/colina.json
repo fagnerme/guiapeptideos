@@ -7,8 +7,8 @@
     "inicio": "2017",
     "fim": "2025",
     "condicoes": [
-      "Child Development",
-      "Prenatal Stress"
+      "Desenvolvimento Infantil",
+      "Estresse pré-natal"
     ],
     "doses": [
       "1.250, 4.500 mg"
@@ -24,14 +24,14 @@
     "braco": {
       "nome": "Drug: Choline",
       "texto": "Participants will take 4500 mg of phosphatidylcholine twice per day, the equivalent of approximately 1250 mg of choline per day until delivery",
-      "textoPt": "",
-      "nomePt": ""
+      "textoPt": "Os participantes tomarão 4.500 mg de fosfatidilcolina duas vezes ao dia, o equivalente a aproximadamente 1.250 mg de colina por dia até o parto",
+      "nomePt": "Droga: Colina"
     },
     "bracos": 2,
     "intervencaoVerificada": true,
     "esquema": null,
     "condPt": true,
-    "tituloPt": ""
+    "tituloPt": "Suplementação de colina durante a gravidez: impacto na atenção e no isolamento social"
   },
   {
     "nct": "NCT05880849",
@@ -57,14 +57,14 @@
     "braco": {
       "nome": "Choline",
       "texto": "2.2 g of choline, given as choline bitartrate, for a total of 180 days.",
-      "textoPt": "",
-      "nomePt": ""
+      "textoPt": "2,2 g de colina, administrados como bitartarato de colina, por um total de 180 dias.",
+      "nomePt": "Colina"
     },
     "bracos": 1,
     "intervencaoVerificada": true,
     "esquema": null,
     "condPt": true,
-    "tituloPt": ""
+    "tituloPt": "Efeitos da colina - DA pré-sintomática"
   },
   {
     "nct": "NCT00332124",
@@ -75,7 +75,7 @@
     "fim": "2017",
     "condicoes": [
       "Gravidez",
-      "Child Development"
+      "Desenvolvimento Infantil"
     ],
     "doses": [
       "900 mg"
@@ -89,13 +89,13 @@
     "braco": {
       "nome": "2",
       "texto": "Participants will take choline",
-      "textoPt": "",
+      "textoPt": "Os participantes tomarão colina",
       "nomePt": "2"
     },
     "bracos": 2,
     "intervencaoVerificada": true,
     "esquema": null,
     "condPt": true,
-    "tituloPt": ""
+    "tituloPt": "Segurança e eficácia do uso de suplementos de colina durante a gravidez para melhorar o desenvolvimento do cérebro infantil"
   }
 ]

@@ -41,7 +41,7 @@
     "inicio": "2023",
     "fim": "2025",
     "condicoes": [
-      "Systemic Lupus Erythematosus"
+      "Lúpus Eritematoso Sistêmico"
     ],
     "doses": [
       "2,5, 3,5 mg/kg",
@@ -58,13 +58,13 @@
     "braco": {
       "nome": "Telitacicept",
       "texto": "The dosing of Telitacicept frequency was based on body weight and age.",
-      "textoPt": "",
+      "textoPt": "A frequência da dosagem do Telitacicept foi baseada no peso corporal e na idade.",
       "nomePt": "Telitacicept"
     },
     "bracos": 1,
     "intervencaoVerificada": true,
     "esquema": null,
     "condPt": true,
-    "tituloPt": ""
+    "tituloPt": "Um estudo de telitacicept em indivíduos com lúpus eritematoso sistêmico de início na infância"
   }
 ]

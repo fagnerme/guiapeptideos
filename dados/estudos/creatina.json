@@ -7,7 +7,7 @@
     "inicio": "2013",
     "fim": "2014",
     "condicoes": [
-      "Nutritional Status"
+      "Estado nutricional"
     ],
     "doses": [
       "5, 30 g"
@@ -21,13 +21,13 @@
     "braco": {
       "nome": "Creatine Group",
       "texto": "Whey protein (30 g) and creatine supplement (5 g) shaken with 250-300 ml water in a blender bottle, and the full shake to be taken twice a day for 14 days.",
-      "textoPt": "",
-      "nomePt": ""
+      "textoPt": "Whey protein (30 g) e suplemento de creatina (5 g) batidos com 250-300 ml de água em um liquidificador, sendo o shake completo tomado duas vezes ao dia durante 14 dias.",
+      "nomePt": "Grupo Creatina"
     },
     "bracos": 2,
     "intervencaoVerificada": true,
     "esquema": null,
     "condPt": true,
-    "tituloPt": ""
+    "tituloPt": "Um estudo clínico para investigar os efeitos da suplementação de creatina na energia muscular e na função cognitiva em jovens atletas saudáveis ​​do sexo masculino e em uma população idosa"
   }
 ]

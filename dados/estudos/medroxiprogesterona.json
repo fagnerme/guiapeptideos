@@ -7,7 +7,7 @@
     "inicio": "2019",
     "fim": "2022",
     "condicoes": [
-      "Endometrial Hyperplasia Without Atypia"
+      "Hiperplasia Endometrial Sem Atipia"
     ],
     "doses": [
       "10 mg"
@@ -21,13 +21,13 @@
     "braco": {
       "nome": "Medroxyprogesterone Acetate",
       "texto": "EH patients will take MPA (Medroxyprogesterone Acetate) 10mg daily from tenth day of menstruation for 15 days for 3months. Endometrial Biopsy (Pipelle) will be performed every 3 months to examine the endometrium. All of the findings will be recorded.",
-      "textoPt": "",
-      "nomePt": ""
+      "textoPt": "Pacientes EH tomarão MPA (acetato de medroxiprogesterona) 10 mg diariamente a partir do décimo dia da menstruação por 15 dias durante 3 meses. A biópsia endometrial (Pipelle) será realizada a cada 3 meses para examinar o endométrio. Todas as descobertas serão registradas.",
+      "nomePt": "Acetato de Medroxiprogesterona"
     },
     "bracos": 2,
     "intervencaoVerificada": true,
     "esquema": null,
     "condPt": true,
-    "tituloPt": ""
+    "tituloPt": "MPA versus didrogesterona para tratamento de hiperplasia endometrial sem atipia"
   }
 ]

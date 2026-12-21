@@ -88,13 +88,13 @@
     "braco": {
       "nome": "raloxifene",
       "texto": "raloxifene 60 mg/day",
-      "textoPt": "",
-      "nomePt": ""
+      "textoPt": "raloxifeno 60 mg/dia",
+      "nomePt": "raloxifeno"
     },
     "bracos": 3,
     "intervencaoVerificada": true,
     "esquema": null,
     "condPt": true,
-    "tituloPt": ""
+    "tituloPt": "Comparação de raloxifeno e lasofoxifeno - um estudo randomizado e cego dessas drogas e placebo na perda óssea"
   }
 ]

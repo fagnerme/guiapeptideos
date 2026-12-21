@@ -73,7 +73,7 @@
     "inicio": "2017",
     "fim": "2018",
     "condicoes": [
-      "Iron Deficiency Anemia of Pregnancy"
+      "Anemia por Deficiência de Ferro na Gravidez"
     ],
     "doses": [
       "100 mg"
@@ -87,13 +87,13 @@
     "braco": {
       "nome": "Lactoferrin",
       "texto": "100mg of bovine lactoferrin (Pravotin sachets, Hygint, Egypt) twice a day.",
-      "textoPt": "",
+      "textoPt": "100mg de lactoferrina bovina (sachês Pravotin, Hygint, Egito) duas vezes ao dia.",
       "nomePt": "Lactoferrina"
     },
     "bracos": 2,
     "intervencaoVerificada": true,
     "esquema": null,
     "condPt": true,
-    "tituloPt": ""
+    "tituloPt": "Lactoferrina versus sulfato ferroso para tratamento da anemia por deficiência de ferro durante a gravidez"
   }
 ]

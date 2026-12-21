@@ -56,8 +56,8 @@
     "braco": {
       "nome": "Selonsertib 2 mg",
       "texto": "Participants will receive selonsertib 2 milligrams (mg) for 24 weeks and may continue on this dose during the long-term treatment phase.",
-      "textoPt": "",
-      "nomePt": ""
+      "textoPt": "Os participantes receberão 2 miligramas (mg) de selonsertibe por 24 semanas e poderão continuar com esta dose durante a fase de tratamento de longo prazo.",
+      "nomePt": "Selonsertibe 2 mg"
     },
     "bracos": 4,
     "intervencaoVerificada": true,
@@ -89,13 +89,13 @@
     "braco": {
       "nome": "Moderate hepatic impairment (Cohort 1)",
       "texto": "Participants with moderate hepatic impairment and matched healthy controls will receive a single dose of selonsertib on Day 1.",
-      "textoPt": "",
-      "nomePt": ""
+      "textoPt": "Os participantes com insuficiência hepática moderada e controles saudáveis ​​correspondentes receberão uma dose única de selonsertibe no Dia 1.",
+      "nomePt": "Insuficiência hepática moderada (Coorte 1)"
     },
     "bracos": 3,
     "intervencaoVerificada": true,
     "esquema": null,
     "condPt": true,
-    "tituloPt": ""
+    "tituloPt": "Estudo para avaliar a farmacocinética do Selonsertibe em participantes com função hepática normal e prejudicada"
   }
 ]

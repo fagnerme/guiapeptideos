@@ -21,8 +21,8 @@
     "braco": {
       "nome": "Period 1: Danuglipron",
       "texto": "Participants will receive a single 20 mg dose of danuglipron on Day 1.",
-      "textoPt": "",
-      "nomePt": ""
+      "textoPt": "Os participantes receberão uma dose única de 20 mg de danuglipron no Dia 1.",
+      "nomePt": "Período 1: Danuglipron"
     },
     "bracos": 3,
     "intervencaoVerificada": true,
